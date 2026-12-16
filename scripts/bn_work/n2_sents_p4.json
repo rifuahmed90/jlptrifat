@@ -1,0 +1,312 @@
+{
+  "k_n2_0311": {
+    "japanese": "古い家の軒にツバメの巣があります。",
+    "reading": "ふるい いえの のきに つばめの すが あります。",
+    "romaji": "Furui ie no noki ni tsubame no su ga arimasu.",
+    "meaning_bn": "পুরনো বাড়ির ছাউনিতে একটি তূর্ণ পাখির বাসা আছে।",
+    "meaning_en": "There is a swallow's nest under the eaves of the old house.",
+    "target": "軒",
+    "target_reading": "のき",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n2_0312": {
+    "japanese": "山では毒のあるキノコに注意してください。",
+    "reading": "やまでは どくのある きのこに ちゅういしてください。",
+    "romaji": "Yama de wa doku no aru kinoko ni chūi shite kudasai.",
+    "meaning_bn": "পাহাড়ে বিষাক্ত মাশরুম থেকে সতর্ক থাকুন।",
+    "meaning_en": "Be careful of poisonous mushrooms in the mountains.",
+    "target": "毒",
+    "target_reading": "どく",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n2_0313": {
+    "japanese": "彼は夢の中で大声で叫びました。",
+    "reading": "かれは ゆめの なかで おおごえで さけびました。",
+    "romaji": "Kare wa yume no naka de ōgoe de sakebimashita.",
+    "meaning_bn": "স্বপ্নে তিনি জোরে চিৎকার করে উঠেছিলেন।",
+    "meaning_en": "He shouted loudly in his dream.",
+    "target": "叫び",
+    "target_reading": "さけび",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n2_0315": {
+    "japanese": "コップの中の氷が溶けてきました。",
+    "reading": "こっぷの なかの こおりが とけてきました。",
+    "romaji": "Koppu no naka no kōri ga tokete kimashita.",
+    "meaning_bn": "গ্লাসের বরফ গলে যেতে শুরু করেছে।",
+    "meaning_en": "The ice in the glass has started to melt.",
+    "target": "氷",
+    "target_reading": "こおり",
+    "situation_bn": "খাবার"
+  },
+  "k_n2_0317": {
+    "japanese": "子供が棒で地面に線を描いています。",
+    "reading": "こどもが ぼうで じめんに せんを かいています。",
+    "romaji": "Kodomo ga bō de jimen ni sen o kaite imasu.",
+    "meaning_bn": "শিশুটি লাঠি দিয়ে মাটিতে দাগ আঁকছে।",
+    "meaning_en": "The child is drawing a line on the ground with a stick.",
+    "target": "棒",
+    "target_reading": "ぼう",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0318": {
+    "japanese": "彼女は試験に合格するように神社で祈りました。",
+    "reading": "かのじょは しけんに ごうかくするように じんじゃで いのりました。",
+    "romaji": "Kanojo wa shiken ni gōkaku suru yō ni jinja de inorimashita.",
+    "meaning_bn": "তিনি পরীক্ষায় পাসের জন্য মন্দিরে প্রার্থনা করেছেন।",
+    "meaning_en": "She prayed at the shrine to pass the exam.",
+    "target": "祈り",
+    "target_reading": "いのり",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0319": {
+    "japanese": "道で財布を拾って交番に届けました。",
+    "reading": "みちで さいふを ひろって こうばんに とどけました。",
+    "romaji": "Michi de saifu o hirotte kōban ni todokemashita.",
+    "meaning_bn": "রাস্তায় পাওয়া মানিব্যাগ পুলিশ ঘরে জমা দিয়েছি।",
+    "meaning_en": "I picked up a wallet on the street and took it to the police box.",
+    "target": "拾っ",
+    "target_reading": "ひろっ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n2_0320": {
+    "japanese": "パンを作るために小麦粉を買いました。",
+    "reading": "ぱんを つくるために こむぎこを かいました。",
+    "romaji": "Pan o tsukuru tame ni komugiko o kaimashita.",
+    "meaning_bn": "রুটি বানানোর জন্য ময়দা কিনেছি।",
+    "meaning_en": "I bought flour to make bread.",
+    "target": "粉",
+    "target_reading": "こ",
+    "situation_bn": "রান্নাঘর"
+  },
+  "k_n2_0322": {
+    "japanese": "この服は綿でできているので着心地がいいです。",
+    "reading": "この ふくは めんで できているので きごこちが いいです。",
+    "romaji": "Kono fuku wa men de dekite iru no de kitogochi ga ii desu.",
+    "meaning_bn": "এই পোশাকটি সুতির তাই পরতে আরামদায়ক।",
+    "meaning_en": "These clothes are made of cotton, so they are comfortable.",
+    "target": "綿",
+    "target_reading": "めん",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0323": {
+    "japanese": "夏の練習で選手たちはたくさん汗をかきました。",
+    "reading": "なつの れんしゅうで せんしゅたちは たくさん あせを かきました。",
+    "romaji": "Natsu no renshū de senshu-tachi wa takusan ase o kakimashita.",
+    "meaning_bn": "গ্রীষ্মের অনুশীলনে খেলোয়াড়রা অনেক ঘামেছে।",
+    "meaning_en": "The players sweated a lot in summer practice.",
+    "target": "汗",
+    "target_reading": "あせ",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n2_0326": {
+    "japanese": "空の瓶に水を入れてください。",
+    "reading": "からびんに みずを いれてください。",
+    "romaji": "Kara-bin ni mizu o irete kudasai.",
+    "meaning_bn": "খালি বোতলে পানি ভরে দিন।",
+    "meaning_en": "Please put water in the empty bottle.",
+    "target": "瓶",
+    "target_reading": "びん",
+    "situation_bn": "রান্নাঘর"
+  },
+  "k_n2_0327": {
+    "japanese": "春になると庭の桜の花が咲きます。",
+    "reading": "はるになると にわの さくらの はなが さきます。",
+    "romaji": "Haru ni naru to niwa no sakura no hana ga sakimasu.",
+    "meaning_bn": "বসন্তে বাগানের চেরি ফুল ফোটে।",
+    "meaning_en": "In spring the cherry blossoms in the garden bloom.",
+    "target": "咲き",
+    "target_reading": "さき",
+    "situation_bn": "আবহাওয়া"
+  },
+  "k_n2_0328": {
+    "japanese": "先生、どうぞお召し上がりください。",
+    "reading": "せんせい、どうぞ おめしあがりください。",
+    "romaji": "Sensei, dōzo o-meshiagari kudasai.",
+    "meaning_bn": "শিক্ষক, অনুগ্রহ করে খেয়ে নিন।",
+    "meaning_en": "Teacher, please eat (honorific).",
+    "target": "召し上がり",
+    "target_reading": "めしあがり",
+    "situation_bn": "খাবার"
+  },
+  "k_n2_0330": {
+    "japanese": "港に漁船が一隻だけ停まっていました。",
+    "reading": "みなとに ぎょせんが いっせいだけ とまっていました。",
+    "romaji": "Minato ni gyosen ga issai dake tomatte imashita.",
+    "meaning_bn": "বন্দরে একটিমাত্র মাছ ধরার নৌকা নোঙর করে ছিল।",
+    "meaning_en": "Only one fishing boat was moored at the port.",
+    "target": "隻",
+    "target_reading": "せい",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n2_0336": {
+    "japanese": "雨の日に靴が泥で汚れました。",
+    "reading": "あめの ひに くつが どろで よごれました。",
+    "romaji": "Ame no hi ni kutsu ga doro de yogoremashita.",
+    "meaning_bn": "বৃষ্টির দিনে জুতা কাদায় ময়লা হয়ে গেল।",
+    "meaning_en": "My shoes got muddy on a rainy day.",
+    "target": "泥",
+    "target_reading": "どろ",
+    "situation_bn": "আবহাওয়া"
+  },
+  "k_n2_0337": {
+    "japanese": "店の隅に小さなテーブルがありました。",
+    "reading": "みせの すみに ちいさな てーぶるが ありました。",
+    "romaji": "Mise no sumi ni chīsana tēburu ga arimashita.",
+    "meaning_bn": "দোকানের কোণায় একটি ছোট টেবিল ছিল।",
+    "meaning_en": "There was a small table in the corner of the shop.",
+    "target": "隅",
+    "target_reading": "すみ",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0344": {
+    "japanese": "寒い日が続いて鼻が赤くなりました。",
+    "reading": "さむい ひが つづいて はなが あかくなりました。",
+    "romaji": "Samui hi ga tsuzuite hana ga akaku narimashita.",
+    "meaning_bn": "ঠান্ডায় নাক লাল হয়ে গেল।",
+    "meaning_en": "After days of cold, my nose turned red.",
+    "target": "鼻",
+    "target_reading": "はな",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n2_0347": {
+    "japanese": "辛いものを食べすぎて胃が痛いです。",
+    "reading": "からい ものを たべすぎて いが いたいです。",
+    "romaji": "Karai mono o tabesugite i ga itai desu.",
+    "meaning_bn": "মসলাযুক্ত খাবার বেশি খেয়ে পেটে ব্যথা হচ্ছে।",
+    "meaning_en": "My stomach hurts from eating too much spicy food.",
+    "target": "胃",
+    "target_reading": "い",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n2_0349": {
+    "japanese": "机の上に辞書とノートがあります。",
+    "reading": "つくえの うえに じしょと のーとが あります。",
+    "romaji": "Tsukue no ue ni jisho to nōto ga arimasu.",
+    "meaning_bn": "টেবিলের ওপর অভিধান ও খাতা রাখা আছে।",
+    "meaning_en": "There is a dictionary and a notebook on the desk.",
+    "target": "机",
+    "target_reading": "つくえ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0351": {
+    "japanese": "日曜日にたくさんの洗濯をしました。",
+    "reading": "にちようびに たくさんの せんたくを しました。",
+    "romaji": "Nichiyōbi ni takusan no sentaku o shimashita.",
+    "meaning_bn": "রবিবার অনেক কাপড় ধুয়েছি।",
+    "meaning_en": "I did a lot of laundry on Sunday.",
+    "target": "洗濯",
+    "target_reading": "せんたく",
+    "situation_bn": "ঘর"
+  },
+  "k_n2_0352": {
+    "japanese": "ホテルの塔から街全体が見えました。",
+    "reading": "ほてるの とうから まちぜんたいが みえました。",
+    "romaji": "Hoteru no tō kara machi zentai ga miemashita.",
+    "meaning_bn": "হোটেলের উঁচু ভবন থেকে পুরো শহর দেখা গেল।",
+    "meaning_en": "The whole city was visible from the hotel tower.",
+    "target": "塔",
+    "target_reading": "とう",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n2_0353": {
+    "japanese": "お湯が沸いたのでラーメンを作ります。",
+    "reading": "おゆが わいたので らーめんを つくります。",
+    "romaji": "Oyu ga waita node rāmen o tsukurimasu.",
+    "meaning_bn": "পানি ফুটেছে তাই রামেন বানাব।",
+    "meaning_en": "The water has boiled, so I will make ramen.",
+    "target": "沸い",
+    "target_reading": "わい",
+    "situation_bn": "রান্নাঘর"
+  },
+  "k_n2_0355": {
+    "japanese": "この店の手作りの菓子は有名です。",
+    "reading": "この みせの てづくりの かしは ゆうめいです。",
+    "romaji": "Kono mise no tezukuri no kashi wa yūmei desu.",
+    "meaning_bn": "এই দোকানের হাতে বানানো মিষ্টান্ন বিখ্যাত।",
+    "meaning_en": "This shop's handmade sweets are famous.",
+    "target": "菓子",
+    "target_reading": "かし",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0356": {
+    "japanese": "冬の散歩には暖かい帽子が必要です。",
+    "reading": "ふゆの さんぽには あたたかい ぼうしが ひつようです。",
+    "romaji": "Fuyu no sanpo ni wa atatakai bōshi ga hitsuyō desu.",
+    "meaning_bn": "শীতের হাঁটার জন্য উষ্ণ টুপি দরকার।",
+    "meaning_en": "A warm hat is necessary for a winter walk.",
+    "target": "帽子",
+    "target_reading": "ぼうし",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0360": {
+    "japanese": "川を小さな舟がゆっくり渡りました。",
+    "reading": "かわを ちいさな ふねが ゆっくり わたりました。",
+    "romaji": "Kawa o chīsana fune ga yukkuri watarimashita.",
+    "meaning_bn": "নদী পার হলো ছোট একটি নৌকা।",
+    "meaning_en": "A small boat slowly crossed the river.",
+    "target": "舟",
+    "target_reading": "ふね",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n2_0362": {
+    "japanese": "京都へ行く切符を二枚買いました。",
+    "reading": "きょうとへ いく きっぷを にまい かいました。",
+    "romaji": "Kyōto e iku kippu o nimai kaimashita.",
+    "meaning_bn": "কিয়োটো যাওয়ার দুটি টিকিট কিনেছি।",
+    "meaning_en": "I bought two tickets to Kyoto.",
+    "target": "切符",
+    "target_reading": "きっぷ",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n2_0364": {
+    "japanese": "皿を二枚持ってきてください。",
+    "reading": "さらを にまい もってきてください。",
+    "romaji": "Sara o nimai motte kite kudasai.",
+    "meaning_bn": "দুটি প্লেট নিয়ে আসুন।",
+    "meaning_en": "Please bring two plates.",
+    "target": "皿",
+    "target_reading": "さら",
+    "situation_bn": "খাবার"
+  },
+  "k_n2_0367": {
+    "japanese": "祖父は昔、北海道で牧畜を営んでいました。",
+    "reading": "そふは むかし ほっかいどうで ぼくちくを いとなんでいました。",
+    "romaji": "Sofu wa mukashi Hokkaidō de bokuchiku o itonande imashita.",
+    "meaning_bn": "দাদা একসময় হকাইডোতে পশুপালন করতেন।",
+    "meaning_en": "My grandfather ran a livestock farm in Hokkaido long ago.",
+    "target": "牧畜",
+    "target_reading": "ぼくちく",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0370": {
+    "japanese": "今日は曇りで山がよく見えません。",
+    "reading": "きょうは くもりで やまが よく みえません。",
+    "romaji": "Kyō wa kumori de yama ga yoku miemasen.",
+    "meaning_bn": "আজ মেঘলা তাই পাহাড় ভালো দেখা যাচ্ছে না।",
+    "meaning_en": "Today is cloudy, so the mountains are hard to see.",
+    "target": "曇り",
+    "target_reading": "くもり",
+    "situation_bn": "আবহাওয়া"
+  },
+  "k_n2_0375": {
+    "japanese": "歴史ドラマで侍が刀を斬るように振りました。",
+    "reading": "れきしドラマで さむらいが かたなを きるように ふりました。",
+    "romaji": "Rekishi dorama de samurai ga katana o kiru yō ni furimashita.",
+    "meaning_bn": "ঐতিহাসিক নাটকে সামুরাই তরবারি চালাল।",
+    "meaning_en": "In a historical drama, a samurai swung his sword to cut.",
+    "target": "斬る",
+    "target_reading": "きる",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n2_0378": {
+    "japanese": "明日、社長の家に伺います。",
+    "reading": "あした、しゃちょうの いえに うかがいます。",
+    "romaji": "Ashita, shachō no ie ni ukagaimasu.",
+    "meaning_bn": "আগামীকাল বসের বাড়িতে যাব (বিনয়ের সাথে)।",
+    "meaning_en": "Tomorrow I will visit the company president's home (humble).",
+    "target": "伺い",
+    "target_reading": "うかがい",
+    "situation_bn": "কাজ"
+  }
+}

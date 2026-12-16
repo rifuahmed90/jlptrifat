@@ -1,0 +1,4385 @@
+[
+ {
+  "char": "協",
+  "id": "k_n2_0002",
+  "meaning_en": "co-, cooperation",
+  "meaning_bn": "সহযোগ",
+  "on": "キョウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "協力",
+    "reading": "きょうりょく",
+    "bn": "সহযোগিতা",
+    "en": "Cooperation",
+    "jlpt": "N3"
+   },
+   {
+    "word": "協力",
+    "reading": "きょうりょく",
+    "bn": "cooperation",
+    "en": "cooperation, collaboration",
+    "jlpt": "N3"
+   },
+   {
+    "word": "協会",
+    "reading": "きょうかい",
+    "bn": "সংস্থা, সংঘ",
+    "en": "association, society, organization",
+    "jlpt": "N1"
+   },
+   {
+    "word": "協議",
+    "reading": "きょうぎ",
+    "bn": "আলোচনা, পরামর্শ",
+    "en": "conference, consultation, discussion, negotiation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "協調",
+    "reading": "きょうちょう",
+    "bn": "সহযোগিতা, সমন্বয়",
+    "en": "co-operation, conciliation, harmony, firm (market) tone",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "県",
+  "id": "k_n2_0006",
+  "meaning_en": "prefecture",
+  "meaning_bn": "জেলা",
+  "on": "ケン",
+  "kun": "か.ける",
+  "candidates": [
+   {
+    "word": "県",
+    "reading": "けん",
+    "bn": "prefecture",
+    "en": "prefecture",
+    "jlpt": "N3"
+   },
+   {
+    "word": "県庁",
+    "reading": "けんちょう",
+    "bn": "প্রদেশের সরকারি দফতর",
+    "en": "prefectural office",
+    "jlpt": "N2"
+   }
+  ]
+ },
+ {
+  "char": "設",
+  "id": "k_n2_0007",
+  "meaning_en": "establishment, provision, prepare",
+  "meaning_bn": "স্থাপন",
+  "on": "セツ",
+  "kun": "もう.ける",
+  "candidates": [
+   {
+    "word": "建設",
+    "reading": "けんせつ",
+    "bn": "নির্মাণ",
+    "en": "construction",
+    "jlpt": "N3"
+   },
+   {
+    "word": "建設",
+    "reading": "けんせつ",
+    "bn": "construction",
+    "en": "construction, establishment",
+    "jlpt": "N3"
+   },
+   {
+    "word": "設計",
+    "reading": "せっけい",
+    "bn": "পরিকল্পনা",
+    "en": "plan, design",
+    "jlpt": "N3"
+   },
+   {
+    "word": "設備",
+    "reading": "せつび",
+    "bn": "equipment",
+    "en": "equipment, device, facilities, installation",
+    "jlpt": "N3"
+   },
+   {
+    "word": "施設",
+    "reading": "しせつ",
+    "bn": "প্রতিষ্ঠান, সুযোগ-সুবিধা",
+    "en": "institution, establishment, facility, (army) engineer",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "府",
+  "id": "k_n2_0009",
+  "meaning_en": "borough, urban prefecture, govt office, representative body, storehouse",
+  "meaning_bn": "প্রশাসন",
+  "on": "フ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "政府",
+    "reading": "せいふ",
+    "bn": "সরকার",
+    "en": "government, administration",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "委",
+  "id": "k_n2_0011",
+  "meaning_en": "committee, entrust to, leave to, devote, discard",
+  "meaning_bn": "কমিটি",
+  "on": "イ",
+  "kun": "ゆだ.ねる",
+  "candidates": [
+   {
+    "word": "委員",
+    "reading": "いいん",
+    "bn": "committee member",
+    "en": "committee member",
+    "jlpt": "N3"
+   },
+   {
+    "word": "委託",
+    "reading": "いたく",
+    "bn": "অর্পণ করা, ভার দেওয়া",
+    "en": "consign (goods (for sale) to a firm), entrust (person with something), commit",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "軍",
+  "id": "k_n2_0012",
+  "meaning_en": "army, force, troops, war, battle",
+  "meaning_bn": "সেনা",
+  "on": "グン",
+  "kun": "いくさ",
+  "candidates": [
+   {
+    "word": "軍",
+    "reading": "ぐん",
+    "bn": "army",
+    "en": "army, force, troops",
+    "jlpt": "N3"
+   },
+   {
+    "word": "軍",
+    "reading": "いくさ",
+    "bn": "যুদ্ধ, লড়াই",
+    "en": "war, battle, campaign, fight",
+    "jlpt": "N1"
+   },
+   {
+    "word": "軍隊",
+    "reading": "ぐんたい",
+    "bn": "army",
+    "en": "army, troops",
+    "jlpt": "N3"
+   },
+   {
+    "word": "軍艦",
+    "reading": "ぐんかん",
+    "bn": "যুদ্ধজাহাজ",
+    "en": "warship, battleship",
+    "jlpt": "N1"
+   },
+   {
+    "word": "軍事",
+    "reading": "ぐんじ",
+    "bn": "সামরিক বিষয়",
+    "en": "military affairs",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "革",
+  "id": "k_n2_0016",
+  "meaning_en": "leather, skin, reform, become serious",
+  "meaning_bn": "চামড়া",
+  "on": "カク",
+  "kun": "かわ",
+  "candidates": [
+   {
+    "word": "革",
+    "reading": "かわ",
+    "bn": "leather",
+    "en": "leather",
+    "jlpt": "N3"
+   },
+   {
+    "word": "改革",
+    "reading": "かいかく",
+    "bn": "সংস্কার, রূপান্তর",
+    "en": "reform, reformation, innovation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "革新",
+    "reading": "かくしん",
+    "bn": "সংস্কার, নবীকরণ",
+    "en": "reform, innovation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "革命",
+    "reading": "かくめい",
+    "bn": "বিপ্লব",
+    "en": "revolution",
+    "jlpt": "N1"
+   },
+   {
+    "word": "変革",
+    "reading": "へんかく",
+    "bn": "পরিবর্তন, সংস্কার",
+    "en": "change, reform, revolution, upheaval, (the) Reformation",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "村",
+  "id": "k_n2_0017",
+  "meaning_en": "village, town",
+  "meaning_bn": "গ্রাম",
+  "on": "ソン",
+  "kun": "むら",
+  "candidates": [
+   {
+    "word": "村",
+    "reading": "むら",
+    "bn": "গ্রাম",
+    "en": "village",
+    "jlpt": "N5"
+   },
+   {
+    "word": "農村",
+    "reading": "のうそん",
+    "bn": "গ্রাম (কৃষিনির্ভর)",
+    "en": "agricultural community, farm village, rural",
+    "jlpt": "N2"
+   },
+   {
+    "word": "漁村",
+    "reading": "ぎょそん",
+    "bn": "মাছ ধরার গ্রাম",
+    "en": "fishing village",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "営",
+  "id": "k_n2_0022",
+  "meaning_en": "camp, perform, build, conduct (business)",
+  "meaning_bn": "পরিচালনা, ব্যবসা",
+  "on": "エイ",
+  "kun": "いとな.む, いとな.み",
+  "candidates": [
+   {
+    "word": "営業",
+    "reading": "えいぎょう",
+    "bn": "ব্যবসা চালু থাকা",
+    "en": "Business Operation",
+    "jlpt": "N3"
+   },
+   {
+    "word": "営業",
+    "reading": "えいぎょう",
+    "bn": "ব্যবসা, বাণিজ্য",
+    "en": "business, trade, management",
+    "jlpt": "N3"
+   },
+   {
+    "word": "経営",
+    "reading": "けいえい",
+    "bn": "management",
+    "en": "management, administration",
+    "jlpt": "N3"
+   },
+   {
+    "word": "営む",
+    "reading": "いとなむ",
+    "bn": "পরিচালনা করা, ব্যবসা চালানো",
+    "en": "to carry on (e.g. in ceremony), to run a business",
+    "jlpt": "N1"
+   },
+   {
+    "word": "運営",
+    "reading": "うんえい",
+    "bn": "পরিচালনা, প্রশাসন",
+    "en": "management, administration, operation",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "導",
+  "id": "k_n2_0027",
+  "meaning_en": "guidance, leading, conduct, usher",
+  "meaning_bn": "পথ দেখান",
+  "on": "ドウ",
+  "kun": "みちび.く",
+  "candidates": [
+   {
+    "word": "指導",
+    "reading": "しどう",
+    "bn": "মার্গদর্শন, নির্দেশনা",
+    "en": "leadership, guidance, coaching",
+    "jlpt": "N3"
+   },
+   {
+    "word": "主導",
+    "reading": "しゅどう",
+    "bn": "প্রধান নেতৃত্ব",
+    "en": "main leadership",
+    "jlpt": "N1"
+   },
+   {
+    "word": "導入",
+    "reading": "どうにゅう",
+    "bn": "প্রবর্তন, আনা",
+    "en": "introduction, bringing in, leading in",
+    "jlpt": "N1"
+   },
+   {
+    "word": "導く",
+    "reading": "みちびく",
+    "bn": "পরিচালিত হওয়া, পথ দেখানো",
+    "en": "to be guided, to be shown",
+    "jlpt": "N1"
+   },
+   {
+    "word": "誘導",
+    "reading": "ゆうどう",
+    "bn": "পথ দেখানো, নির্দেশনা",
+    "en": "guidance, leading, induction, introduction, incitement, inducement",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "述",
+  "id": "k_n2_0031",
+  "meaning_en": "mention, state, speak, relate",
+  "meaning_bn": "বর্ণনা",
+  "on": "ジュツ",
+  "kun": "の.べる",
+  "candidates": [
+   {
+    "word": "述語",
+    "reading": "じゅつご",
+    "bn": "বিধেয় (ব্যাকরণ)",
+    "en": "predicate",
+    "jlpt": "N2"
+   },
+   {
+    "word": "記述",
+    "reading": "きじゅつ",
+    "bn": "বর্ণনা, লেখা",
+    "en": "describing, descriptor",
+    "jlpt": "N1"
+   },
+   {
+    "word": "口述",
+    "reading": "こうじゅつ",
+    "bn": "মুখে বলা, মৌখিক বিবৃতি",
+    "en": "verbal statement",
+    "jlpt": "N1"
+   },
+   {
+    "word": "述べる",
+    "reading": "のべる",
+    "bn": "to state",
+    "en": "to state, to express, to mention",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "州",
+  "id": "k_n2_0034",
+  "meaning_en": "state, province",
+  "meaning_bn": "প্রদেশ",
+  "on": "シュウ, ス",
+  "kun": "す",
+  "candidates": [
+   {
+    "word": "州",
+    "reading": "しゅう",
+    "bn": "state (of the US",
+    "en": "state (of the US, Australia, India, Germany, etc.), province (e.g. of Canada), county (e.g. of the UK), region (e.g. of Italy)",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "象",
+  "id": "k_n2_0036",
+  "meaning_en": "elephant, pattern after, imitate, image, shape, sign (of the times)",
+  "meaning_bn": "হাতি",
+  "on": "ショウ, ゾウ",
+  "kun": "かたど.る",
+  "candidates": [
+   {
+    "word": "象",
+    "reading": "ぞう",
+    "bn": "elephant",
+    "en": "elephant",
+    "jlpt": "N3"
+   },
+   {
+    "word": "象",
+    "reading": "しょう",
+    "bn": "প্রতিভা, উপসর্গ",
+    "en": "phenomenon",
+    "jlpt": "N1"
+   },
+   {
+    "word": "印象",
+    "reading": "いんしょう",
+    "bn": "impression",
+    "en": "impression",
+    "jlpt": "N3"
+   },
+   {
+    "word": "現象",
+    "reading": "げんしょう",
+    "bn": "phenomenon",
+    "en": "phenomenon",
+    "jlpt": "N3"
+   },
+   {
+    "word": "対象",
+    "reading": "たいしょう",
+    "bn": "পড়ালেখা, অধ্যয়ন",
+    "en": "target, object (of worship, study, etc), subject (of taxation, etc)",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "額",
+  "id": "k_n2_0038",
+  "meaning_en": "forehead, tablet, plaque, framed picture, sum, amount, volume",
+  "meaning_bn": "পরিমাণ",
+  "on": "ガク",
+  "kun": "ひたい",
+  "candidates": [
+   {
+    "word": "額",
+    "reading": "がく",
+    "bn": "ছবি, চিত্র",
+    "en": "(picture) frame, framed picture",
+    "jlpt": "N3"
+   },
+   {
+    "word": "半額",
+    "reading": "はんがく",
+    "bn": "অর্ধেক দাম",
+    "en": "half price",
+    "jlpt": ""
+   },
+   {
+    "word": "金額",
+    "reading": "きんがく",
+    "bn": "টাকা, অর্থ",
+    "en": "amount of money",
+    "jlpt": "N3"
+   },
+   {
+    "word": "差額",
+    "reading": "さがく",
+    "bn": "পার্থক্য, ব্যবধান",
+    "en": "balance, difference, margin",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "技",
+  "id": "k_n2_0046",
+  "meaning_en": "skill, art, craft, ability, feat, performance, vocation, arts",
+  "meaning_bn": "কৌশল",
+  "on": "ギ",
+  "kun": "わざ",
+  "candidates": [
+   {
+    "word": "技",
+    "reading": "わざ",
+    "bn": "কৌশল, দক্ষতা",
+    "en": "art, technique",
+    "jlpt": "N1"
+   },
+   {
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "bn": "কলা; প্রযুক্তি; দক্ষতা",
+    "en": "art; technology; skill",
+    "jlpt": "N4"
+   },
+   {
+    "word": "演技",
+    "reading": "えんぎ",
+    "bn": "acting",
+    "en": "acting, performance",
+    "jlpt": "N3"
+   },
+   {
+    "word": "技師",
+    "reading": "ぎし",
+    "bn": "engineer",
+    "en": "engineer, technician",
+    "jlpt": "N3"
+   },
+   {
+    "word": "競技",
+    "reading": "きょうぎ",
+    "bn": "খেলা",
+    "en": "game, match, contest",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "蔵",
+  "id": "k_n2_0056",
+  "meaning_en": "storehouse, hide, own, have, possess",
+  "meaning_bn": "ভাণ্ডার",
+  "on": "ゾウ, ソウ",
+  "kun": "くら, おさ.める, かく.れる",
+  "candidates": [
+   {
+    "word": "蔵",
+    "reading": "くら",
+    "bn": "গুদাম, ভাণ্ডার",
+    "en": "warehouse, cellar, magazine, granary, godown, depository, treasury, elevator",
+    "jlpt": "N1"
+   },
+   {
+    "word": "貯蔵",
+    "reading": "ちょぞう",
+    "bn": "সংরক্ষণ",
+    "en": "storage, preservation",
+    "jlpt": "N2"
+   },
+   {
+    "word": "蔵相",
+    "reading": "ぞうしょう",
+    "bn": "অর্থমন্ত্রী",
+    "en": "Minister of Finance",
+    "jlpt": "N1"
+   },
+   {
+    "word": "埋蔵",
+    "reading": "まいぞう",
+    "bn": "মাটির নিচে সমাহিত, গুপ্তধন",
+    "en": "buried property, treasure trove",
+    "jlpt": "N1"
+   },
+   {
+    "word": "冷蔵",
+    "reading": "れいぞう",
+    "bn": "ঠান্ডা সংরক্ষণ",
+    "en": "cold storage, refrigeration",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "型",
+  "id": "k_n2_0058",
+  "meaning_en": "mould, type, model",
+  "meaning_bn": "ধরন",
+  "on": "ケイ",
+  "kun": "かた, -がた",
+  "candidates": [
+   {
+    "word": "型",
+    "reading": "かた",
+    "bn": "mold",
+    "en": "mold, model, style, shape, data-type",
+    "jlpt": "N3"
+   },
+   {
+    "word": "典型",
+    "reading": "てんけい",
+    "bn": "type",
+    "en": "type, pattern, archetypal",
+    "jlpt": "N3"
+   },
+   {
+    "word": "模型",
+    "reading": "もけい",
+    "bn": "মডেল, অনুকৃতি",
+    "en": "model, dummy, maquette",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "況",
+  "id": "k_n2_0059",
+  "meaning_en": "condition, situation",
+  "meaning_bn": "অবস্থা",
+  "on": "キョウ",
+  "kun": "まし.て, いわ.んや, おもむき",
+  "candidates": [
+   {
+    "word": "状況",
+    "reading": "じょうきょう",
+    "bn": "state of affairs",
+    "en": "state of affairs, situation, circumstances",
+    "jlpt": "N3"
+   },
+   {
+    "word": "好況",
+    "reading": "こうきょう",
+    "bn": "সমৃদ্ধ অবস্থা, সুস্থ অর্থনীতি",
+    "en": "prosperous conditions, healthy economy",
+    "jlpt": "N1"
+   },
+   {
+    "word": "不況",
+    "reading": "ふきょう",
+    "bn": "মন্দা, অর্থনৈতিক সংকট",
+    "en": "recession, depression, slump",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "専",
+  "id": "k_n2_0061",
+  "meaning_en": "specialty, exclusive, mainly, solely",
+  "meaning_bn": "বিশেষ",
+  "on": "セン",
+  "kun": "もっぱ.ら",
+  "candidates": [
+   {
+    "word": "専攻",
+    "reading": "せんこう",
+    "bn": "পড়ালেখা, অধ্যয়ন",
+    "en": "major subject, special study",
+    "jlpt": "N3"
+   },
+   {
+    "word": "専制",
+    "reading": "せんせい",
+    "bn": "স্বৈরশাসন",
+    "en": "despotism, autocracy",
+    "jlpt": "N2"
+   },
+   {
+    "word": "専修",
+    "reading": "せんしゅう",
+    "bn": "বিশেষায়ন",
+    "en": "specialization",
+    "jlpt": "N1"
+   },
+   {
+    "word": "専用",
+    "reading": "せんよう",
+    "bn": "একচেটিয়া ব্যবহার, ব্যক্তিগত ব্যবহার",
+    "en": "exclusive use, personal use",
+    "jlpt": "N1"
+   },
+   {
+    "word": "専ら",
+    "reading": "もっぱら",
+    "bn": "সম্পূর্ণভাবে, শুধুমাত্র",
+    "en": "wholly, solely, entirely",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "谷",
+  "id": "k_n2_0062",
+  "meaning_en": "valley",
+  "meaning_bn": "উপত্যকা",
+  "on": "コク",
+  "kun": "たに, きわ.まる",
+  "candidates": [
+   {
+    "word": "谷",
+    "reading": "たに",
+    "bn": "valley",
+    "en": "valley",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "史",
+  "id": "k_n2_0063",
+  "meaning_en": "history, chronicle",
+  "meaning_bn": "ইতিহাস",
+  "on": "シ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "歴史",
+    "reading": "れきし",
+    "bn": "ইতিহাস",
+    "en": "history",
+    "jlpt": "N4"
+   },
+   {
+    "word": "女史",
+    "reading": "じょし",
+    "bn": "সম্মানিত মহিলা, সুশ্রী",
+    "en": "Ms.",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "管",
+  "id": "k_n2_0065",
+  "meaning_en": "pipe, tube, wind instrument, drunken talk, control, jurisdiction",
+  "meaning_bn": "নল",
+  "on": "カン",
+  "kun": "くだ",
+  "candidates": [
+   {
+    "word": "管",
+    "reading": "くだ",
+    "bn": "pipe",
+    "en": "pipe, tube",
+    "jlpt": "N3"
+   },
+   {
+    "word": "管",
+    "reading": "かん",
+    "bn": "নল, পাইপ",
+    "en": "pipe, tube",
+    "jlpt": "N1"
+   },
+   {
+    "word": "管理",
+    "reading": "かんり",
+    "bn": "ব্যবসা, বাণিজ্য",
+    "en": "control, management (e.g. of a business)",
+    "jlpt": "N3"
+   },
+   {
+    "word": "血管",
+    "reading": "けっかん",
+    "bn": "রক্তনালী",
+    "en": "blood vessel",
+    "jlpt": "N1"
+   },
+   {
+    "word": "保管",
+    "reading": "ほかん",
+    "bn": "সংরক্ষণ, রক্ষণাবেক্ষণ",
+    "en": "charge, custody, safekeeping, deposit, storage",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "細",
+  "id": "k_n2_0068",
+  "meaning_en": "dainty, get thin, taper, slender, narrow, detailed, precise",
+  "meaning_bn": "সূক্ষ্ম",
+  "on": "サイ",
+  "kun": "ほそ.い, ほそ.る, こま.か, こま.かい",
+  "candidates": [
+   {
+    "word": "細い",
+    "reading": "ほそい",
+    "bn": "সরু / চিকন",
+    "en": "thin",
+    "jlpt": "N5"
+   },
+   {
+    "word": "細菌",
+    "reading": "さいきん",
+    "bn": "ব্যাকটেরিয়া, জীবাণু",
+    "en": "bacillus, bacterium, germ",
+    "jlpt": "N1"
+   },
+   {
+    "word": "細工",
+    "reading": "さいく",
+    "bn": "কারুকাজ, কৌশল, ফাঁকি",
+    "en": "work, craftsmanship, tactics, trick",
+    "jlpt": "N1"
+   },
+   {
+    "word": "細胞",
+    "reading": "さいぼう",
+    "bn": "কোষ",
+    "en": "cell (biology)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "詳細",
+    "reading": "しょうさい",
+    "bn": "বিস্তারিত, খুঁটিনাটি",
+    "en": "detail, particulars",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "丸",
+  "id": "k_n2_0070",
+  "meaning_en": "round, full (month), perfection, -ship, pills, make round, roll up, curl up, seduce, explain away",
+  "meaning_bn": "গোলাকার",
+  "on": "ガン",
+  "kun": "まる, まる.める, まる.い",
+  "candidates": [
+   {
+    "word": "丸",
+    "reading": "まる",
+    "bn": "circle",
+    "en": "circle, full (month), perfection, purity, suffix for ship names",
+    "jlpt": "N3"
+   },
+   {
+    "word": "丸い",
+    "reading": "まるい",
+    "bn": "গোল; বৃত্তাকার",
+    "en": "round; circular",
+    "jlpt": "N5"
+   },
+   {
+    "word": "丸々",
+    "reading": "まるまる",
+    "bn": "সম্পূর্ণ",
+    "en": "completely",
+    "jlpt": "N1"
+   },
+   {
+    "word": "日の丸",
+    "reading": "ひのまる",
+    "bn": "জাপানের জাতীয় পতাকা",
+    "en": "the Japanese flag",
+    "jlpt": "N1"
+   },
+   {
+    "word": "丸ごと",
+    "reading": "まるごと",
+    "bn": "সম্পূর্ণভাবে, গোটা",
+    "en": "in its entirety, whole, wholly",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "湾",
+  "id": "k_n2_0071",
+  "meaning_en": "gulf, bay, inlet",
+  "meaning_bn": "প্রোম",
+  "on": "ワン",
+  "kun": "いりえ",
+  "candidates": [
+   {
+    "word": "湾",
+    "reading": "わん",
+    "bn": "bay",
+    "en": "bay, gulf, inlet",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "旧",
+  "id": "k_n2_0074",
+  "meaning_en": "old times, old things, old friend, former, ex-",
+  "meaning_bn": "পুরনো",
+  "on": "キュウ",
+  "kun": "ふる.い, もと",
+  "candidates": [
+   {
+    "word": "旧",
+    "reading": "きゅう",
+    "bn": "ex-",
+    "en": "ex-",
+    "jlpt": "N3"
+   },
+   {
+    "word": "旧知",
+    "reading": "きゅうち",
+    "bn": "পুরনো বন্ধু, পুরনো বন্ধুত্ব",
+    "en": "old friend, old friendship",
+    "jlpt": "N1"
+   },
+   {
+    "word": "旧事",
+    "reading": "くじ",
+    "bn": "অতীত ঘটনা, পুরনো কথা",
+    "en": "past events, bygones",
+    "jlpt": "N1"
+   },
+   {
+    "word": "復旧",
+    "reading": "ふっきゅう",
+    "bn": "পুনরুদ্ধার, মেরামত",
+    "en": "restoration, restitution, rehabilitation",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "岸",
+  "id": "k_n2_0076",
+  "meaning_en": "beach",
+  "meaning_bn": "তীর",
+  "on": "ガン",
+  "kun": "きし",
+  "candidates": [
+   {
+    "word": "岸",
+    "reading": "きし",
+    "bn": "ব্যাংক",
+    "en": "bank, coast, shore",
+    "jlpt": "N3"
+   },
+   {
+    "word": "海岸",
+    "reading": "かいがん",
+    "bn": "সমুদ্রতীর",
+    "en": "Coast, Seashore",
+    "jlpt": "N4"
+   },
+   {
+    "word": "沿岸",
+    "reading": "えんがん",
+    "bn": "উপকূল",
+    "en": "coast, shore",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "央",
+  "id": "k_n2_0080",
+  "meaning_en": "center, middle",
+  "meaning_bn": "মাঝ",
+  "on": "オウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "中央",
+    "reading": "ちゅうおう",
+    "bn": "centre",
+    "en": "centre, central, center, middle",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "療",
+  "id": "k_n2_0087",
+  "meaning_en": "heal, cure",
+  "meaning_bn": "চিকিৎসা",
+  "on": "リョウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "医療",
+    "reading": "いりょう",
+    "bn": "চিকিৎসাসেবা",
+    "en": "medical care",
+    "jlpt": "N3"
+   },
+   {
+    "word": "医療",
+    "reading": "いりょう",
+    "bn": "চিকিৎসা সংক্রান্ত",
+    "en": "medical care, medical treatment",
+    "jlpt": "N3"
+   },
+   {
+    "word": "診療",
+    "reading": "しんりょう",
+    "bn": "চিকিৎসা পরীক্ষা ও চিকিৎসা",
+    "en": "medical examination and treatment, diagnosis",
+    "jlpt": "N1"
+   },
+   {
+    "word": "治療",
+    "reading": "ちりょう",
+    "bn": "চিকিৎসা",
+    "en": "medical treatment",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "介",
+  "id": "k_n2_0091",
+  "meaning_en": "jammed in, shellfish, mediate, concern oneself with",
+  "meaning_bn": "মধ্যস্থতা",
+  "on": "カイ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "紹介",
+    "reading": "しょうかい",
+    "bn": "পরিচয় / পরিচিতি",
+    "en": "introduction",
+    "jlpt": "N4"
+   },
+   {
+    "word": "厄介",
+    "reading": "やっかい",
+    "bn": "trouble",
+    "en": "trouble, burden, care, bother",
+    "jlpt": "N3"
+   },
+   {
+    "word": "介護",
+    "reading": "かいご",
+    "bn": "রোগীর সেবা, নার্সিং",
+    "en": "nursing",
+    "jlpt": "N1"
+   },
+   {
+    "word": "介入",
+    "reading": "かいにゅう",
+    "bn": "হস্তক্ষেপ",
+    "en": "intervention",
+    "jlpt": "N1"
+   },
+   {
+    "word": "介抱",
+    "reading": "かいほう",
+    "bn": "সেবা করা, যত্ন নেওয়া",
+    "en": "nursing, looking after",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "販",
+  "id": "k_n2_0093",
+  "meaning_en": "marketing, sell, trade",
+  "meaning_bn": "বিক্রয়",
+  "on": "ハン",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "販売",
+    "reading": "はんばい",
+    "bn": "sale",
+    "en": "sale, selling, marketing",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "歴",
+  "id": "k_n2_0094",
+  "meaning_en": "curriculum, continuation, passage of time",
+  "meaning_bn": "ইতিহাস",
+  "on": "レキ, レッキ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "歴史",
+    "reading": "れきし",
+    "bn": "ইতিহাস",
+    "en": "history",
+    "jlpt": "N4"
+   },
+   {
+    "word": "学歴",
+    "reading": "がくれき",
+    "bn": "শিক্ষাগত যোগ্যতা",
+    "en": "academic background",
+    "jlpt": "N1"
+   },
+   {
+    "word": "経歴",
+    "reading": "けいれき",
+    "bn": "জীবনবৃত্তান্ত, কর্মজীবন",
+    "en": "personal history, career",
+    "jlpt": "N1"
+   },
+   {
+    "word": "履歴",
+    "reading": "りれき",
+    "bn": "ব্যক্তিগত ইতিহাস, কর্মজীবন",
+    "en": "personal history, background, career, log",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "幅",
+  "id": "k_n2_0096",
+  "meaning_en": "hanging scroll, width",
+  "meaning_bn": "প্রস্থ",
+  "on": "フク",
+  "kun": "はば",
+  "candidates": [
+   {
+    "word": "幅",
+    "reading": "はば",
+    "bn": "width",
+    "en": "width, breadth",
+    "jlpt": "N3"
+   },
+   {
+    "word": "大幅",
+    "reading": "おおはば",
+    "bn": "ব্যাপক, প্রবল",
+    "en": "full width, large scale, drastic",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "貿",
+  "id": "k_n2_0098",
+  "meaning_en": "trade, exchange",
+  "meaning_bn": "ব্যবসা",
+  "on": "ボウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "bn": "বাণিজ্য",
+    "en": "trade",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "諸",
+  "id": "k_n2_0102",
+  "meaning_en": "various, many, several, together",
+  "meaning_bn": "নানা",
+  "on": "ショ",
+  "kun": "もろ",
+  "candidates": [
+   {
+    "word": "諸",
+    "reading": "しょ",
+    "bn": "বিভিন্ন, নানা",
+    "en": "various, many, several",
+    "jlpt": "N1"
+   },
+   {
+    "word": "諸君",
+    "reading": "しょくん",
+    "bn": "সম্মানিত সকল!",
+    "en": "Gentlemen!, Ladies!",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "航",
+  "id": "k_n2_0105",
+  "meaning_en": "navigate, sail, cruise, fly",
+  "meaning_bn": "যাত্রা",
+  "on": "コウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "航空",
+    "reading": "こうくう",
+    "bn": "aviation",
+    "en": "aviation, flying",
+    "jlpt": "N3"
+   },
+   {
+    "word": "航海",
+    "reading": "こうかい",
+    "bn": "সমুদ্রযাত্রা",
+    "en": "sail, voyage",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "禁",
+  "id": "k_n2_0108",
+  "meaning_en": "prohibition, ban, forbid",
+  "meaning_bn": "নিষেধ",
+  "on": "キン",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "禁止",
+    "reading": "きんし",
+    "bn": "নিষেধ",
+    "en": "Prohibition",
+    "jlpt": "N3"
+   },
+   {
+    "word": "禁煙",
+    "reading": "きんえん",
+    "bn": "No Smoking!",
+    "en": "No Smoking!",
+    "jlpt": "N3"
+   },
+   {
+    "word": "禁止",
+    "reading": "きんし",
+    "bn": "prohibition",
+    "en": "prohibition, ban",
+    "jlpt": "N3"
+   },
+   {
+    "word": "禁物",
+    "reading": "きんもつ",
+    "bn": "নিষিদ্ধ বস্তু, অমঙ্গলজনক",
+    "en": "taboo, forbidden thing",
+    "jlpt": "N1"
+   },
+   {
+    "word": "禁じる",
+    "reading": "きんじる",
+    "bn": "নিষেধ করা",
+    "en": "to prohibit",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "久",
+  "id": "k_n2_0112",
+  "meaning_en": "long time, old story",
+  "meaning_bn": "দীর্ঘ",
+  "on": "キュウ, ク",
+  "kun": "ひさ.しい",
+  "candidates": [
+   {
+    "word": "永久",
+    "reading": "えいきゅう",
+    "bn": "eternity",
+    "en": "eternity, perpetuity, immortality",
+    "jlpt": "N3"
+   },
+   {
+    "word": "久しい",
+    "reading": "ひさしい",
+    "bn": "বহুদিন, দীর্ঘকাল",
+    "en": "long, long-continued, old (story)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "bn": "অনেকদিন পর",
+    "en": "after a long time",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "倍",
+  "id": "k_n2_0120",
+  "meaning_en": "double, twice, times, fold",
+  "meaning_bn": "গুণ",
+  "on": "バイ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "倍",
+    "reading": "ばい",
+    "bn": "দ্বিগুণ",
+    "en": "double",
+    "jlpt": "N4"
+   },
+   {
+    "word": "倍率",
+    "reading": "ばいりつ",
+    "bn": "অনুপাত, বিবর্ধন ক্ষমতা",
+    "en": "diameter, magnification",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "均",
+  "id": "k_n2_0121",
+  "meaning_en": "level, average",
+  "meaning_bn": "গড়ে",
+  "on": "キン",
+  "kun": "なら.す",
+  "candidates": [
+   {
+    "word": "平均",
+    "reading": "へいきん",
+    "bn": "equilibrium",
+    "en": "equilibrium, balance, average, mean",
+    "jlpt": "N3"
+   },
+   {
+    "word": "均衡",
+    "reading": "きんこう",
+    "bn": "ভারসাম্য",
+    "en": "equilibrium, balance",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "億",
+  "id": "k_n2_0122",
+  "meaning_en": "hundred million, 10**8",
+  "meaning_bn": "১০ কোটি",
+  "on": "オク",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "億",
+    "reading": "おく",
+    "bn": "দশ কোটি (১০০ মিলিয়ন)",
+    "en": "one hundred million",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "伸",
+  "id": "k_n2_0126",
+  "meaning_en": "expand, stretch, extend, lengthen, increase",
+  "meaning_bn": "প্রসারণ",
+  "on": "シン",
+  "kun": "の.びる, の.ばす, の.べる, の.す",
+  "candidates": [
+   {
+    "word": "伸ばす",
+    "reading": "のばす",
+    "bn": "বাইরে",
+    "en": "to lengthen, to stretch, to reach out, to grow (beard)",
+    "jlpt": "N3"
+   },
+   {
+    "word": "伸びる",
+    "reading": "のびる",
+    "bn": "শরীর, দেহ",
+    "en": "to stretch, to extend, to make progress, to grow (beard, body height)",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "爆",
+  "id": "k_n2_0128",
+  "meaning_en": "bomb, burst open, pop, split",
+  "meaning_bn": "বিস্ফোরণ",
+  "on": "バク",
+  "kun": "は.ぜる",
+  "candidates": [
+   {
+    "word": "爆発",
+    "reading": "ばくはつ",
+    "bn": "explosion",
+    "en": "explosion, detonation, eruption",
+    "jlpt": "N3"
+   },
+   {
+    "word": "原爆",
+    "reading": "げんばく",
+    "bn": "পারমাণবিক বোমা",
+    "en": "atomic bomb",
+    "jlpt": "N1"
+   },
+   {
+    "word": "爆弾",
+    "reading": "ばくだん",
+    "bn": "বোমা",
+    "en": "bomb",
+    "jlpt": "N1"
+   },
+   {
+    "word": "爆破",
+    "reading": "ばくは",
+    "bn": "বিস্ফোরণ, উড়িয়ে দেওয়া",
+    "en": "blast, explosion, blow up",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "陸",
+  "id": "k_n2_0129",
+  "meaning_en": "land, six",
+  "meaning_bn": "ভূমি",
+  "on": "リク, ロク",
+  "kun": "おか",
+  "candidates": [
+   {
+    "word": "陸",
+    "reading": "りく",
+    "bn": "six (used in legal documents)",
+    "en": "six (used in legal documents)",
+    "jlpt": "N3"
+   },
+   {
+    "word": "大陸",
+    "reading": "たいりく",
+    "bn": "continent",
+    "en": "continent",
+    "jlpt": "N3"
+   },
+   {
+    "word": "上陸",
+    "reading": "じょうりく",
+    "bn": "উপস্থিতি, ভূমিতে অবতরণ",
+    "en": "landing, disembarkation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "着陸",
+    "reading": "ちゃくりく",
+    "bn": "অবতরণ, মাটিতে নামা",
+    "en": "landing, alighting, touch down",
+    "jlpt": "N1"
+   },
+   {
+    "word": "内陸",
+    "reading": "ないりく",
+    "bn": "ভূ-অভ্যন্তর, সমুদ্র থেকে দূরের ভূমি",
+    "en": "inland",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "玉",
+  "id": "k_n2_0130",
+  "meaning_en": "jewel, ball",
+  "meaning_bn": "রত্ন",
+  "on": "ギョク",
+  "kun": "たま, たま-, -だま",
+  "candidates": [
+   {
+    "word": "玉",
+    "reading": "たま",
+    "bn": "ball",
+    "en": "ball, sphere, coin",
+    "jlpt": "N3"
+   },
+   {
+    "word": "玉",
+    "reading": "ぎょく",
+    "bn": "রাজা (শোগি খেলায়)",
+    "en": "king (shogi)",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "羽",
+  "id": "k_n2_0135",
+  "meaning_en": "feathers, counter for birds, rabbits",
+  "meaning_bn": "পালক",
+  "on": "ウ",
+  "kun": "は, わ, はね",
+  "candidates": [
+   {
+    "word": "羽",
+    "reading": "はね",
+    "bn": "feather",
+    "en": "feather, plume, down",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "豊",
+  "id": "k_n2_0141",
+  "meaning_en": "bountiful, excellent, rich",
+  "meaning_bn": "সমৃদ্ধ",
+  "on": "ホウ, ブ",
+  "kun": "ゆた.か, とよ",
+  "candidates": [
+   {
+    "word": "豊富",
+    "reading": "ほうふ",
+    "bn": "abundance",
+    "en": "abundance, wealth, plenty, bounty",
+    "jlpt": "N3"
+   },
+   {
+    "word": "豊か",
+    "reading": "ゆたか",
+    "bn": "ধনী, সমৃদ্ধ",
+    "en": "abundant, wealthy, plentiful, rich",
+    "jlpt": "N3"
+   },
+   {
+    "word": "豊作",
+    "reading": "ほうさく",
+    "bn": "প্রচুর ফসল, ভালো ফসল",
+    "en": "abundant harvest, bumper crop",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "齢",
+  "id": "k_n2_0143",
+  "meaning_en": "age",
+  "meaning_bn": "বয়স",
+  "on": "レイ",
+  "kun": "よわい, とし",
+  "candidates": [
+   {
+    "word": "年齢",
+    "reading": "ねんれい",
+    "bn": "age",
+    "en": "age, years",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "囲",
+  "id": "k_n2_0144",
+  "meaning_en": "surround, besiege, store, paling, enclosure, encircle, preserve, keep",
+  "meaning_bn": "ঘেরাও",
+  "on": "イ",
+  "kun": "かこ.む, かこ.う, かこ.い",
+  "candidates": [
+   {
+    "word": "囲む",
+    "reading": "かこむ",
+    "bn": "to surround",
+    "en": "to surround, to encircle",
+    "jlpt": "N3"
+   },
+   {
+    "word": "周囲",
+    "reading": "しゅうい",
+    "bn": "surroundings",
+    "en": "surroundings, circumference, environs",
+    "jlpt": "N3"
+   },
+   {
+    "word": "範囲",
+    "reading": "はんい",
+    "bn": "extent",
+    "en": "extent, scope, sphere, range",
+    "jlpt": "N3"
+   },
+   {
+    "word": "雰囲気",
+    "reading": "ふんいき",
+    "bn": "atmosphere (e.g. musical)",
+    "en": "atmosphere (e.g. musical), mood, ambience",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "卒",
+  "id": "k_n2_0145",
+  "meaning_en": "graduate, soldier, private, die",
+  "meaning_bn": "স্নাতক",
+  "on": "ソツ, シュツ",
+  "kun": "そっ.する, お.える, お.わる, ついに, にわか",
+  "candidates": [
+   {
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "bn": "স্নাতক হওয়া",
+    "en": "Graduation",
+    "jlpt": "N4"
+   },
+   {
+    "word": "何卒",
+    "reading": "なにとぞ",
+    "bn": "অনুগ্রহপূর্বক, দয়া করে",
+    "en": "please, kindly, by all means",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "練",
+  "id": "k_n2_0150",
+  "meaning_en": "practice, gloss, train, drill, polish, refine",
+  "meaning_bn": "অনুশীলন",
+  "on": "レン",
+  "kun": "ね.る, ね.り",
+  "candidates": [
+   {
+    "word": "練習",
+    "reading": "れんしゅう",
+    "bn": "অনুশীলন করা",
+    "en": "to practice",
+    "jlpt": "N5"
+   },
+   {
+    "word": "練習",
+    "reading": "れんしゅう",
+    "bn": "অনুশীলন",
+    "en": "Practice",
+    "jlpt": "N5"
+   },
+   {
+    "word": "訓練",
+    "reading": "くんれん",
+    "bn": "অনুশীলন",
+    "en": "practice, training",
+    "jlpt": "N3"
+   },
+   {
+    "word": "練る",
+    "reading": "ねる",
+    "bn": "গুঁড়ো করা, চূড়ান্ত রূপ দেওয়া",
+    "en": "to knead, to work over, to polish up",
+    "jlpt": "N1"
+   },
+   {
+    "word": "未練",
+    "reading": "みれん",
+    "bn": "আকাঙ্ক্ষা, বাসনা, খেদ",
+    "en": "lingering affection, attachment, regret(s), reluctance",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "軽",
+  "id": "k_n2_0151",
+  "meaning_en": "lightly, trifling, unimportant",
+  "meaning_bn": "হালকা",
+  "on": "ケイ, キョウ, キン",
+  "kun": "かる.い, かろ.やか, かろ.んじる",
+  "candidates": [
+   {
+    "word": "軽い",
+    "reading": "かるい",
+    "bn": "হালকা",
+    "en": "light",
+    "jlpt": "N5"
+   },
+   {
+    "word": "気軽",
+    "reading": "きがる",
+    "bn": "নির্বাহ, হালকা মন",
+    "en": "cheerful, buoyant, lighthearted",
+    "jlpt": "N1"
+   },
+   {
+    "word": "軽快",
+    "reading": "けいかい",
+    "bn": "ছন্দময়, হালকা, ক্ষিপ্র",
+    "en": "rhythmical (e.g. melody), casual (e.g. dress), light, nimble",
+    "jlpt": "N1"
+   },
+   {
+    "word": "軽減",
+    "reading": "けいげん",
+    "bn": "হ্রাস",
+    "en": "abatement",
+    "jlpt": "N1"
+   },
+   {
+    "word": "軽率",
+    "reading": "けいそつ",
+    "bn": "অবিবেচক, তাড়াহুড়ো করা",
+    "en": "rash, thoughtless, careless, hasty",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "城",
+  "id": "k_n2_0154",
+  "meaning_en": "castle",
+  "meaning_bn": "নগর",
+  "on": "ジョウ, セイ",
+  "kun": "しろ",
+  "candidates": [
+   {
+    "word": "城",
+    "reading": "しろ",
+    "bn": "castle",
+    "en": "castle",
+    "jlpt": "N3"
+   },
+   {
+    "word": "城下",
+    "reading": "じょうか",
+    "bn": "দুর্গের আশেপাশের এলাকা",
+    "en": "land near the castle",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "患",
+  "id": "k_n2_0155",
+  "meaning_en": "afflicted, disease, suffer from, be ill",
+  "meaning_bn": "যন্ত্রণা",
+  "on": "カン",
+  "kun": "わずら.う",
+  "candidates": [
+   {
+    "word": "患者",
+    "reading": "かんじゃ",
+    "bn": "রোগী",
+    "en": "patient",
+    "jlpt": "N3"
+   },
+   {
+    "word": "患者",
+    "reading": "かんじゃ",
+    "bn": "a patient",
+    "en": "a patient",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "版",
+  "id": "k_n2_0157",
+  "meaning_en": "printing block, printing plate, edition, impression, label",
+  "meaning_bn": "সংস্করণ",
+  "on": "ハン",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "版",
+    "reading": "はん",
+    "bn": "সংস্করণ, সংখ্যা (বইয়ের)",
+    "en": "edition",
+    "jlpt": "N1"
+   },
+   {
+    "word": "出版",
+    "reading": "しゅっぱん",
+    "bn": "publication",
+    "en": "publication",
+    "jlpt": "N3"
+   },
+   {
+    "word": "初版",
+    "reading": "しょはん",
+    "bn": "প্রথম সংস্করণ",
+    "en": "first edition",
+    "jlpt": "N1"
+   },
+   {
+    "word": "絶版",
+    "reading": "ぜっぱん",
+    "bn": "ছাপাবন্ধ, প্রকাশনা বন্ধ",
+    "en": "out of print",
+    "jlpt": "N1"
+   },
+   {
+    "word": "版画",
+    "reading": "はんが",
+    "bn": "কাঠ-মুদ্রণ ছাপ, প্রিন্ট শিল্প",
+    "en": "art print",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "令",
+  "id": "k_n2_0158",
+  "meaning_en": "orders, laws, command, decree, good",
+  "meaning_bn": "আদেশ",
+  "on": "レイ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "命令",
+    "reading": "めいれい",
+    "bn": "order",
+    "en": "order, command, decree, directive, (software) instruction",
+    "jlpt": "N3"
+   },
+   {
+    "word": "指令",
+    "reading": "しれい",
+    "bn": "নির্দেশ, আদেশ",
+    "en": "orders, instructions, directive",
+    "jlpt": "N1"
+   },
+   {
+    "word": "仮令",
+    "reading": "たとえ",
+    "bn": "যদিও, এমনকি যদি",
+    "en": "even if, if, though, although",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "絡",
+  "id": "k_n2_0160",
+  "meaning_en": "entwine, coil around, get caught in",
+  "meaning_bn": "জড়ানো",
+  "on": "ラク",
+  "kun": "から.む, から.まる",
+  "candidates": [
+   {
+    "word": "連絡",
+    "reading": "れんらく",
+    "bn": "যোগাযোগ",
+    "en": "contact",
+    "jlpt": "N4"
+   },
+   {
+    "word": "絡む",
+    "reading": "からむ",
+    "bn": "জট পাকানো, জড়িয়ে পড়া",
+    "en": "to entangle, to entwine",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "仏",
+  "id": "k_n2_0164",
+  "meaning_en": "Buddha, the dead, France",
+  "meaning_bn": "বুদ্ধ",
+  "on": "ブツ, フツ",
+  "kun": "ほとけ",
+  "candidates": [
+   {
+    "word": "仏",
+    "reading": "ほとけ",
+    "bn": "Buddha",
+    "en": "Buddha, merciful person, Buddhist image, the dead",
+    "jlpt": "N3"
+   },
+   {
+    "word": "仏",
+    "reading": "ふつ",
+    "bn": "ফরাসি",
+    "en": "French",
+    "jlpt": "N1"
+   },
+   {
+    "word": "仏像",
+    "reading": "ぶつぞう",
+    "bn": "বুদ্ধমূর্তি",
+    "en": "Buddhist image (statue)",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "築",
+  "id": "k_n2_0166",
+  "meaning_en": "fabricate, build, construct",
+  "meaning_bn": "গঠন",
+  "on": "チク",
+  "kun": "きず.く",
+  "candidates": [
+   {
+    "word": "建築",
+    "reading": "けんちく",
+    "bn": "স্থাপত্য বা নির্মাণশিল্প",
+    "en": "Architecture, construction",
+    "jlpt": "N3"
+   },
+   {
+    "word": "建築",
+    "reading": "けんちく",
+    "bn": "construction",
+    "en": "construction, architecture",
+    "jlpt": "N3"
+   },
+   {
+    "word": "築く",
+    "reading": "きずく",
+    "bn": "গড়ে তোলা, জমা",
+    "en": "to build, to pile up, to amass",
+    "jlpt": "N1"
+   },
+   {
+    "word": "新築",
+    "reading": "しんちく",
+    "bn": "নতুন নির্মাণ, নবনির্মিত ঘর",
+    "en": "new building, new construction",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "昇",
+  "id": "k_n2_0169",
+  "meaning_en": "rise up",
+  "meaning_bn": "উত্থান",
+  "on": "ショウ",
+  "kun": "のぼ.る",
+  "candidates": [
+   {
+    "word": "昇る",
+    "reading": "のぼる",
+    "bn": "to arise",
+    "en": "to arise, to ascend, to go up",
+    "jlpt": "N3"
+   },
+   {
+    "word": "上昇",
+    "reading": "じょうしょう",
+    "bn": "উত্থান, আরোহণ",
+    "en": "rising, ascending, climbing",
+    "jlpt": "N1"
+   },
+   {
+    "word": "昇進",
+    "reading": "しょうしん",
+    "bn": "পদোন্নতি",
+    "en": "promotion",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "星",
+  "id": "k_n2_0174",
+  "meaning_en": "star, spot, dot, mark",
+  "meaning_bn": "তারকা",
+  "on": "セイ, ショウ",
+  "kun": "ほし, -ぼし",
+  "candidates": [
+   {
+    "word": "星",
+    "reading": "ほし",
+    "bn": "তারা, নক্ষত্র",
+    "en": "star",
+    "jlpt": "N4"
+   },
+   {
+    "word": "衛星",
+    "reading": "えいせい",
+    "bn": "satellite",
+    "en": "satellite",
+    "jlpt": "N3"
+   },
+   {
+    "word": "火星",
+    "reading": "かせい",
+    "bn": "মঙ্গল গ্রহ",
+    "en": "Mars (planet)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "星座",
+    "reading": "せいざ",
+    "bn": "নক্ষত্রপুঞ্জ, রাশিচক্র",
+    "en": "constellation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "惑星",
+    "reading": "わくせい",
+    "bn": "গ্রহ, প্ল্যানেট",
+    "en": "planet",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "誌",
+  "id": "k_n2_0177",
+  "meaning_en": "document, records",
+  "meaning_bn": "সাময়িকী",
+  "on": "シ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "雑誌",
+    "reading": "ざっし",
+    "bn": "ম্যাগাজিন / পত্রিকা",
+    "en": "magazine",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "像",
+  "id": "k_n2_0180",
+  "meaning_en": "statue, picture, image, figure, portrait",
+  "meaning_bn": "মূর্তি",
+  "on": "ゾウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "像",
+    "reading": "ぞう",
+    "bn": "মূর্তি, ছবি, প্রতিমা",
+    "en": "statue, image, figure, picture, portrait",
+    "jlpt": "N1"
+   },
+   {
+    "word": "映像",
+    "reading": "えいぞう",
+    "bn": "ভিডিও / ছবি",
+    "en": "video, image",
+    "jlpt": "N1"
+   },
+   {
+    "word": "想像",
+    "reading": "そうぞう",
+    "bn": "imagination",
+    "en": "imagination, guess",
+    "jlpt": "N3"
+   },
+   {
+    "word": "映像",
+    "reading": "えいぞう",
+    "bn": "প্রতিবিম্ব, ছবি",
+    "en": "reflection, image",
+    "jlpt": "N1"
+   },
+   {
+    "word": "現像",
+    "reading": "げんぞう",
+    "bn": "ফিল্ম ধোয়া, রূপায়ণ",
+    "en": "developing (film)",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "坂",
+  "id": "k_n2_0182",
+  "meaning_en": "slope, incline, hill",
+  "meaning_bn": "ঢাল",
+  "on": "ハン",
+  "kun": "さか",
+  "candidates": [
+   {
+    "word": "坂",
+    "reading": "さか",
+    "bn": "ঢাল; ছোট পাহাড়",
+    "en": "slope; hill",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "底",
+  "id": "k_n2_0183",
+  "meaning_en": "bottom, sole, depth, bottom price, base, kind, sort",
+  "meaning_bn": "তল",
+  "on": "テイ",
+  "kun": "そこ",
+  "candidates": [
+   {
+    "word": "底",
+    "reading": "そこ",
+    "bn": "bottom",
+    "en": "bottom, sole",
+    "jlpt": "N3"
+   },
+   {
+    "word": "徹底",
+    "reading": "てってい",
+    "bn": "thoroughness",
+    "en": "thoroughness, completeness",
+    "jlpt": "N3"
+   },
+   {
+    "word": "根底",
+    "reading": "こんてい",
+    "bn": "মূল, ভিত্তি",
+    "en": "root, basis, foundation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "到底",
+    "reading": "とうてい",
+    "bn": "মোটেও (পারা না), সম্ভবত",
+    "en": "(cannot) possibly",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "宇",
+  "id": "k_n2_0186",
+  "meaning_en": "eaves, roof, house, heaven",
+  "meaning_bn": "মহাবিশ্ব",
+  "on": "ウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "宇宙",
+    "reading": "うちゅう",
+    "bn": "universe",
+    "en": "universe, cosmos, space",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "巨",
+  "id": "k_n2_0187",
+  "meaning_en": "gigantic, big, large, great",
+  "meaning_bn": "বিশাল",
+  "on": "キョ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "巨大",
+    "reading": "きょだい",
+    "bn": "huge",
+    "en": "huge, gigantic, enormous",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "震",
+  "id": "k_n2_0188",
+  "meaning_en": "quake, shake, tremble, quiver, shiver",
+  "meaning_bn": "কম্পন",
+  "on": "シン",
+  "kun": "ふる.う, ふる.える, ふる.わせる, ふる.わす",
+  "candidates": [
+   {
+    "word": "地震",
+    "reading": "じしん",
+    "bn": "ভূমিকম্প",
+    "en": "Earthquake",
+    "jlpt": "N4"
+   },
+   {
+    "word": "震える",
+    "reading": "ふるえる",
+    "bn": "to shiver",
+    "en": "to shiver, to shake, to quake",
+    "jlpt": "N3"
+   },
+   {
+    "word": "震わせる",
+    "reading": "ふるわせる",
+    "bn": "কাঁপা",
+    "en": "to be shaking, to be trembling",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "希",
+  "id": "k_n2_0189",
+  "meaning_en": "hope, beg, request, pray, beseech, Greece, dilute (acid), rare, few, phenomenal",
+  "meaning_bn": "বিরল",
+  "on": "キ, ケ",
+  "kun": "まれ, こいねが.う",
+  "candidates": [
+   {
+    "word": "希望",
+    "reading": "きぼう",
+    "bn": "hope",
+    "en": "hope, wish, aspiration",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "触",
+  "id": "k_n2_0190",
+  "meaning_en": "contact, touch, feel, hit, proclaim, announce, conflict",
+  "meaning_bn": "স্পর্শ",
+  "on": "ショク",
+  "kun": "ふ.れる, さわ.る, さわ",
+  "candidates": [
+   {
+    "word": "触る",
+    "reading": "さわる",
+    "bn": "ছোঁয়া, স্পর্শ করা",
+    "en": "to touch",
+    "jlpt": "N4"
+   },
+   {
+    "word": "感触",
+    "reading": "かんしょく",
+    "bn": "স্পর্শ অনুভূতি, অনুভূতি",
+    "en": "sense of touch, feeling, sensation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "接触",
+    "reading": "せっしょく",
+    "bn": "স্পর্শ, যোগাযোগ",
+    "en": "touch, contact",
+    "jlpt": "N1"
+   },
+   {
+    "word": "触れる",
+    "reading": "ふれる",
+    "bn": "আইন",
+    "en": "to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "依",
+  "id": "k_n2_0191",
+  "meaning_en": "reliant, depend on, consequently, therefore, due to",
+  "meaning_bn": "নির্ভরশীল",
+  "on": "イ, エ",
+  "kun": "よ.る",
+  "candidates": [
+   {
+    "word": "依頼",
+    "reading": "いらい",
+    "bn": "request",
+    "en": "request, commission, dispatch, dependence, trust",
+    "jlpt": "N3"
+   },
+   {
+    "word": "依然",
+    "reading": "いぜん",
+    "bn": "এখনও, যেমন আছে",
+    "en": "still, as yet",
+    "jlpt": "N1"
+   },
+   {
+    "word": "依存",
+    "reading": "いぞん",
+    "bn": "নির্ভরতা, আশ্রয়",
+    "en": "dependence, dependent, reliance",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "栄",
+  "id": "k_n2_0198",
+  "meaning_en": "flourish, prosperity, honor, glory, splendor",
+  "meaning_bn": "সম্মান",
+  "on": "エイ, ヨウ",
+  "kun": "さか.える, は.え, -ば.え, は.える, え",
+  "candidates": [
+   {
+    "word": "栄養",
+    "reading": "えいよう",
+    "bn": "nutrition",
+    "en": "nutrition, nourishment",
+    "jlpt": "N3"
+   },
+   {
+    "word": "繁栄",
+    "reading": "はんえい",
+    "bn": "সমৃদ্ধি, উন্নতি",
+    "en": "prospering, prosperity, thriving, flourishing",
+    "jlpt": "N1"
+   },
+   {
+    "word": "栄える",
+    "reading": "さかえる",
+    "bn": "সমৃদ্ধ হওয়া, উন্নতি করা",
+    "en": "to prosper, to flourish",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "骨",
+  "id": "k_n2_0201",
+  "meaning_en": "skeleton, bone, remains, frame",
+  "meaning_bn": "হাড়",
+  "on": "コツ",
+  "kun": "ほね",
+  "candidates": [
+   {
+    "word": "骨",
+    "reading": "ほね",
+    "bn": "bone",
+    "en": "bone",
+    "jlpt": "N3"
+   },
+   {
+    "word": "骨",
+    "reading": "こつ",
+    "bn": "কৌশল, দক্ষতা",
+    "en": "knack, skill",
+    "jlpt": "N1"
+   },
+   {
+    "word": "骨折",
+    "reading": "こっせつ",
+    "bn": "bone fracture",
+    "en": "bone fracture",
+    "jlpt": "N3"
+   },
+   {
+    "word": "露骨",
+    "reading": "ろこつ",
+    "bn": "খোলাখুলি, সরাসরি",
+    "en": "frank, blunt, plain, outspoken, conspicuous, open, broad, suggestive",
+    "jlpt": "N1"
+   },
+   {
+    "word": "骨董品",
+    "reading": "こっとうひん",
+    "bn": "প্রাচীন কৌতুহলপূর্ণ জিনিস",
+    "en": "curio",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "届",
+  "id": "k_n2_0203",
+  "meaning_en": "deliver, reach, arrive, report, notify, forward",
+  "meaning_bn": "পৌঁছান",
+  "on": "カイ",
+  "kun": "とど.ける, -とど.け, とど.く",
+  "candidates": [
+   {
+    "word": "届く",
+    "reading": "とどく",
+    "bn": "to reach",
+    "en": "to reach",
+    "jlpt": "N3"
+   },
+   {
+    "word": "届け",
+    "reading": "とどけ",
+    "bn": "রিপোর্ট, জানানো, নিবন্ধন",
+    "en": "report, notification, registration",
+    "jlpt": "N1"
+   },
+   {
+    "word": "届ける",
+    "reading": "とどける",
+    "bn": "পৌঁছে দেওয়া",
+    "en": "to reach",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "駐",
+  "id": "k_n2_0208",
+  "meaning_en": "stop-over, reside in, resident",
+  "meaning_bn": "নিয়োগ",
+  "on": "チュウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "駐車",
+    "reading": "ちゅうしゃ",
+    "bn": "গাড়ি, মোটরগাড়ি",
+    "en": "parking (e.g. car)",
+    "jlpt": "N3"
+   },
+   {
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "bn": "গাড়ি রাখার জায়গা / পার্কিং",
+    "en": "parking lot",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "紹",
+  "id": "k_n2_0210",
+  "meaning_en": "introduce, inherit, help",
+  "meaning_bn": "উপস্থাপন",
+  "on": "ショウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "紹介",
+    "reading": "しょうかい",
+    "bn": "পরিচয় / পরিচিতি",
+    "en": "introduction",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "雇",
+  "id": "k_n2_0211",
+  "meaning_en": "employ, hire",
+  "meaning_bn": "নিয়োগ",
+  "on": "コ",
+  "kun": "やと.う",
+  "candidates": [
+   {
+    "word": "雇う",
+    "reading": "やとう",
+    "bn": "to employ",
+    "en": "to employ, to hire",
+    "jlpt": "N3"
+   },
+   {
+    "word": "雇用",
+    "reading": "こよう",
+    "bn": "নিয়োগ, চাকরি",
+    "en": "employment (long term), hire",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "焼",
+  "id": "k_n2_0214",
+  "meaning_en": "bake, burning",
+  "meaning_bn": "পোড়া",
+  "on": "ショウ",
+  "kun": "や.く, や.き, や.き-, -や.き, や.ける",
+  "candidates": [
+   {
+    "word": "焼く",
+    "reading": "やく",
+    "bn": "সেঁকা, ঝলসানো (গ্রিল করা)",
+    "en": "to bake; to grill",
+    "jlpt": "N4"
+   },
+   {
+    "word": "燃焼",
+    "reading": "ねんしょう",
+    "bn": "দহন, পোড়া",
+    "en": "burning, combustion",
+    "jlpt": "N1"
+   },
+   {
+    "word": "焼ける",
+    "reading": "やける",
+    "bn": "পুড়ে যাওয়া; ভাজা/সেঁকা হওয়া",
+    "en": "to burn; to be roasted",
+    "jlpt": "N4"
+   },
+   {
+    "word": "日焼け",
+    "reading": "ひやけ",
+    "bn": "রোদে পোড়া, সানবার্ন",
+    "en": "sunburn",
+    "jlpt": "N1"
+   },
+   {
+    "word": "夕焼け",
+    "reading": "ゆうやけ",
+    "bn": "সূর্যাস্তের লাল আভা",
+    "en": "sunset",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "簡",
+  "id": "k_n2_0215",
+  "meaning_en": "simplicity, brevity",
+  "meaning_bn": "সরল",
+  "on": "カン, ケン",
+  "kun": "えら.ぶ, ふだ",
+  "candidates": [
+   {
+    "word": "簡単",
+    "reading": "かんたん",
+    "bn": "সহজ",
+    "en": "simple",
+    "jlpt": "N4"
+   },
+   {
+    "word": "簡易",
+    "reading": "かんい",
+    "bn": "সরল, সহজ, আধা-",
+    "en": "simplicity, easiness, quasi-",
+    "jlpt": "N1"
+   },
+   {
+    "word": "簡潔",
+    "reading": "かんけつ",
+    "bn": "সংক্ষিপ্ত, সরল, অবাক",
+    "en": "brevity, conciseness, simplicity",
+    "jlpt": "N1"
+   },
+   {
+    "word": "簡素",
+    "reading": "かんそ",
+    "bn": "সরল, সাদাসিধে",
+    "en": "simplicity, plain",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "章",
+  "id": "k_n2_0216",
+  "meaning_en": "badge, chapter, composition, poem, design",
+  "meaning_bn": "অধ্যায়",
+  "on": "ショウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "章",
+    "reading": "しょう",
+    "bn": "chapter",
+    "en": "chapter, section, medal",
+    "jlpt": "N3"
+   },
+   {
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "bn": "বাক্য, রচনা / লেখা",
+    "en": "sentence; text",
+    "jlpt": "N5"
+   },
+   {
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "bn": "বাক্য / লেখা",
+    "en": "Sentence, text",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "臓",
+  "id": "k_n2_0217",
+  "meaning_en": "entrails, viscera, bowels",
+  "meaning_bn": "অঙ্গ",
+  "on": "ゾウ",
+  "kun": "はらわた",
+  "candidates": [
+   {
+    "word": "心臓",
+    "reading": "しんぞう",
+    "bn": "হৃদপিণ্ড",
+    "en": "Heart (organ)",
+    "jlpt": "N3"
+   },
+   {
+    "word": "心臓",
+    "reading": "しんぞう",
+    "bn": "হৃদয়, অন্তর",
+    "en": "heart",
+    "jlpt": "N3"
+   },
+   {
+    "word": "内臓",
+    "reading": "ないぞう",
+    "bn": "অন্ত্র, ভেতরের অঙ্গপ্রত্যঙ্গ",
+    "en": "internal organs, intestines, viscera",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "贈",
+  "id": "k_n2_0219",
+  "meaning_en": "presents, send, give to, award to, confer on, presenting something",
+  "meaning_bn": "উপহার",
+  "on": "ゾウ, ソウ",
+  "kun": "おく.る",
+  "candidates": [
+   {
+    "word": "贈る",
+    "reading": "おくる",
+    "bn": "to send",
+    "en": "to send, to give to, to award to, to confer on",
+    "jlpt": "N3"
+   },
+   {
+    "word": "寄贈",
+    "reading": "きぞう",
+    "bn": "উপহার, দান",
+    "en": "donation, presentation",
+    "jlpt": "N1"
+   },
+   {
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "bn": "উপহার",
+    "en": "gift",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "秒",
+  "id": "k_n2_0223",
+  "meaning_en": "second (1/60 minute)",
+  "meaning_bn": "সেকেন্ড",
+  "on": "ビョウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "秒",
+    "reading": "びょう",
+    "bn": "second (60th min)",
+    "en": "second (60th min)",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "奥",
+  "id": "k_n2_0224",
+  "meaning_en": "heart, interior",
+  "meaning_bn": "গভীর",
+  "on": "オウ",
+  "kun": "おく, おく.まる, くま",
+  "candidates": [
+   {
+    "word": "奥",
+    "reading": "おく",
+    "bn": "interior",
+    "en": "interior, inner part",
+    "jlpt": "N3"
+   },
+   {
+    "word": "奥さん",
+    "reading": "おくさん",
+    "bn": "স্ত্রী (অন্যের, সম্মানসূচক)",
+    "en": "(honorable) wife",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "双",
+  "id": "k_n2_0226",
+  "meaning_en": "pair, set, comparison, counter for pairs",
+  "meaning_bn": "জোড়া",
+  "on": "ソウ",
+  "kun": "ふた, たぐい, ならぶ, ふたつ",
+  "candidates": [
+   {
+    "word": "双子",
+    "reading": "ふたご",
+    "bn": "twins",
+    "en": "twins, a twin",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "翌",
+  "id": "k_n2_0230",
+  "meaning_en": "the following, next",
+  "meaning_bn": "পরের",
+  "on": "ヨク",
+  "kun": "",
+  "candidates": []
+ },
+ {
+  "char": "悩",
+  "id": "k_n2_0234",
+  "meaning_en": "trouble, worry, in pain, distress, illness",
+  "meaning_bn": "দুশ্চিন্তা",
+  "on": "ノウ",
+  "kun": "なや.む, なや.ます, なや.ましい, なやみ",
+  "candidates": [
+   {
+    "word": "悩む",
+    "reading": "なやむ",
+    "bn": "to be worried",
+    "en": "to be worried, to be troubled",
+    "jlpt": "N3"
+   },
+   {
+    "word": "悩み",
+    "reading": "なやみ",
+    "bn": "চিন্তা, দুশ্চিন্তা, সমস্যা",
+    "en": "trouble(s), worry, distress, anguish, agony, problem",
+    "jlpt": "N1"
+   },
+   {
+    "word": "悩ます",
+    "reading": "なやます",
+    "bn": "কষ্ট দেওয়া, যন্ত্রণা দেওয়া",
+    "en": "to afflict, to torment, to harass, to molest",
+    "jlpt": "N1"
+   },
+   {
+    "word": "悩ましい",
+    "reading": "なやましい",
+    "bn": "মোহনীয়, বিষণ্ণ, মন ভাঙা",
+    "en": "seductive, melancholy, languid",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "貯",
+  "id": "k_n2_0239",
+  "meaning_en": "savings, store, lay in, keep, wear mustache",
+  "meaning_bn": "জমা",
+  "on": "チョ",
+  "kun": "た.める, たくわ.える",
+  "candidates": [
+   {
+    "word": "貯金",
+    "reading": "ちょきん",
+    "bn": "ব্যাংক",
+    "en": "(bank) savings",
+    "jlpt": "N3"
+   },
+   {
+    "word": "貯蔵",
+    "reading": "ちょぞう",
+    "bn": "সংরক্ষণ",
+    "en": "storage, preservation",
+    "jlpt": "N2"
+   },
+   {
+    "word": "貯蓄",
+    "reading": "ちょちく",
+    "bn": "সঞ্চয়",
+    "en": "savings",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "硬",
+  "id": "k_n2_0240",
+  "meaning_en": "stiff, hard",
+  "meaning_bn": "কঠিন",
+  "on": "コウ",
+  "kun": "かた.い",
+  "candidates": [
+   {
+    "word": "硬い",
+    "reading": "かたい",
+    "bn": "লেখা",
+    "en": "solid, hard (esp. metal, stone), unpolished writing",
+    "jlpt": "N3"
+   },
+   {
+    "word": "硬貨",
+    "reading": "こうか",
+    "bn": "coin",
+    "en": "coin",
+    "jlpt": "N3"
+   },
+   {
+    "word": "強硬",
+    "reading": "きょうこう",
+    "bn": "কঠোর, দৃঢ়, অনমনীয়",
+    "en": "firm, vigorous, unbending, unyielding, strong, stubborn",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "訓",
+  "id": "k_n2_0246",
+  "meaning_en": "instruction, Japanese character reading, explanation, read",
+  "meaning_bn": "পাঠ",
+  "on": "クン, キン",
+  "kun": "おし.える, よ.む, くん.ずる",
+  "candidates": [
+   {
+    "word": "訓",
+    "reading": "くん",
+    "bn": "native Japanese reading of a Chinese character",
+    "en": "native Japanese reading of a Chinese character",
+    "jlpt": "N3"
+   },
+   {
+    "word": "訓練",
+    "reading": "くんれん",
+    "bn": "অনুশীলন",
+    "en": "practice, training",
+    "jlpt": "N3"
+   },
+   {
+    "word": "教訓",
+    "reading": "きょうくん",
+    "bn": "নীতিকথা, শিক্ষা, পাঠ",
+    "en": "lesson, precept, moral instruction",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "宝",
+  "id": "k_n2_0249",
+  "meaning_en": "treasure, wealth, valuables",
+  "meaning_bn": "সম্পদ",
+  "on": "ホウ",
+  "kun": "たから",
+  "candidates": [
+   {
+    "word": "宝",
+    "reading": "たから",
+    "bn": "treasure",
+    "en": "treasure",
+    "jlpt": "N3"
+   },
+   {
+    "word": "宝石",
+    "reading": "ほうせき",
+    "bn": "gem",
+    "en": "gem, jewel",
+    "jlpt": "N3"
+   },
+   {
+    "word": "重宝",
+    "reading": "ちょうほう",
+    "bn": "উপযোগিতা, সুবিধাজনক; অমূল্য সম্পদ",
+    "en": "priceless treasure, convenience, usefulness",
+    "jlpt": "N1"
+   },
+   {
+    "word": "宝器",
+    "reading": "ほうき",
+    "bn": "মূল্যবান বস্তু, দক্ষ ব্যক্তি",
+    "en": "treasured article or vessel, outstanding individual",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "封",
+  "id": "k_n2_0250",
+  "meaning_en": "seal, closing",
+  "meaning_bn": "সিল",
+  "on": "フウ, ホウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "封",
+    "reading": "ふう",
+    "bn": "মোহর, সিল",
+    "en": "seal",
+    "jlpt": "N1"
+   },
+   {
+    "word": "封筒",
+    "reading": "ふうとう",
+    "bn": "খাম",
+    "en": "envelope",
+    "jlpt": "N5"
+   },
+   {
+    "word": "同封",
+    "reading": "どうふう",
+    "bn": "(চিঠিতে) ঢুকিয়ে দেওয়া",
+    "en": "enclosure (e.g. in a letter)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "封鎖",
+    "reading": "ふうさ",
+    "bn": "অবরোধ, হিমায়িত করা",
+    "en": "blockade, freezing (funds)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "封建",
+    "reading": "ほうけん",
+    "bn": "সামন্তবাদী",
+    "en": "feudalistic",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "胸",
+  "id": "k_n2_0251",
+  "meaning_en": "bosom, breast, chest, heart, feelings",
+  "meaning_bn": "বক্ষ",
+  "on": "キョウ",
+  "kun": "むね, むな-",
+  "candidates": [
+   {
+    "word": "胸",
+    "reading": "むね",
+    "bn": "breast",
+    "en": "breast, chest",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "砂",
+  "id": "k_n2_0252",
+  "meaning_en": "sand",
+  "meaning_bn": "বালি",
+  "on": "サ, シャ",
+  "kun": "すな",
+  "candidates": [
+   {
+    "word": "砂",
+    "reading": "すな",
+    "bn": "বালি",
+    "en": "sand",
+    "jlpt": "N4"
+   },
+   {
+    "word": "砂糖",
+    "reading": "さとう",
+    "bn": "চিনি",
+    "en": "sugar",
+    "jlpt": "N5"
+   },
+   {
+    "word": "砂漠",
+    "reading": "さばく",
+    "bn": "desert",
+    "en": "desert",
+    "jlpt": "N3"
+   },
+   {
+    "word": "砂利",
+    "reading": "じゃり",
+    "bn": "নুড়ি, চূর্ণ পাথর",
+    "en": "gravel, ballast, pebbles",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "賢",
+  "id": "k_n2_0254",
+  "meaning_en": "intelligent, wise, wisdom, cleverness",
+  "meaning_bn": "জ্ঞানী",
+  "on": "ケン",
+  "kun": "かしこ.い",
+  "candidates": [
+   {
+    "word": "賢い",
+    "reading": "かしこい",
+    "bn": "wise",
+    "en": "wise, clever, smart",
+    "jlpt": "N3"
+   },
+   {
+    "word": "賢明",
+    "reading": "けんめい",
+    "bn": "বুদ্ধিমান, বিচক্ষণ",
+    "en": "wisdom, intelligence, prudence",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "腕",
+  "id": "k_n2_0255",
+  "meaning_en": "arm, ability, talent",
+  "meaning_bn": "বাহু",
+  "on": "ワン",
+  "kun": "うで",
+  "candidates": [
+   {
+    "word": "腕",
+    "reading": "うで",
+    "bn": "বাহু, হাত",
+    "en": "arm",
+    "jlpt": "N4"
+   },
+   {
+    "word": "腕前",
+    "reading": "うでまえ",
+    "bn": "দক্ষতা, পারদর্শিতা",
+    "en": "ability, skill, facility",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "兆",
+  "id": "k_n2_0256",
+  "meaning_en": "portent, 10**12, trillion, sign, omen, symptoms",
+  "meaning_bn": "লক্ষণ",
+  "on": "チョウ",
+  "kun": "きざ.す, きざ.し",
+  "candidates": [
+   {
+    "word": "兆し",
+    "reading": "きざし",
+    "bn": "লক্ষণ, ইঙ্গিত, ভবিষ্যতের সংকেত",
+    "en": "signs, omen, symptoms",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "緑",
+  "id": "k_n2_0259",
+  "meaning_en": "green",
+  "meaning_bn": "সবুজ",
+  "on": "リョク, ロク",
+  "kun": "みどり",
+  "candidates": [
+   {
+    "word": "緑",
+    "reading": "みどり",
+    "bn": "সবুজ",
+    "en": "green",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "尊",
+  "id": "k_n2_0260",
+  "meaning_en": "revered, valuable, precious, noble, exalted",
+  "meaning_bn": "মূল্যবান",
+  "on": "ソン",
+  "kun": "たっと.い, とうと.い, たっと.ぶ, とうと.ぶ",
+  "candidates": [
+   {
+    "word": "尊敬",
+    "reading": "そんけい",
+    "bn": "respect",
+    "en": "respect, esteem, reverence, honour",
+    "jlpt": "N3"
+   },
+   {
+    "word": "尊重",
+    "reading": "そんちょう",
+    "bn": "respect",
+    "en": "respect, esteem, regard",
+    "jlpt": "N3"
+   },
+   {
+    "word": "尊い",
+    "reading": "たっとい",
+    "bn": "মূল্যবান, মহিমান্বিত",
+    "en": "precious, valuable, priceless, noble, exalted, sacred",
+    "jlpt": "N1"
+   },
+   {
+    "word": "尊ぶ",
+    "reading": "たっとぶ",
+    "bn": "মূল্য দেওয়া, সম্মান করা",
+    "en": "to value, to prize, to esteem",
+    "jlpt": "N1"
+   },
+   {
+    "word": "自尊心",
+    "reading": "じそんしん",
+    "bn": "আত্মমর্যাদা, স্বাভিমান",
+    "en": "self-respect, conceit",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "柔",
+  "id": "k_n2_0262",
+  "meaning_en": "tender, weakness, gentleness, softness",
+  "meaning_bn": "নরম",
+  "on": "ジュウ, ニュウ",
+  "kun": "やわ.らか, やわ.らかい, やわ, やわ.ら",
+  "candidates": [
+   {
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "bn": "জুডো (মার্শাল আর্ট)",
+    "en": "Judo",
+    "jlpt": "N4"
+   },
+   {
+    "word": "柔軟",
+    "reading": "じゅうなん",
+    "bn": "নমনীয়, নরম",
+    "en": "flexible, lithe",
+    "jlpt": "N1"
+   },
+   {
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "bn": "নরম",
+    "en": "soft",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "殿",
+  "id": "k_n2_0263",
+  "meaning_en": "Mr., hall, mansion, palace, temple, lord",
+  "meaning_bn": "মহাশয়",
+  "on": "デン, テン",
+  "kun": "との, -どの",
+  "candidates": [
+   {
+    "word": "殿",
+    "reading": "しんがり",
+    "bn": "পেছনের অংশ, পশ্চাতপাল",
+    "en": "rear, rear unit guard",
+    "jlpt": "N1"
+   },
+   {
+    "word": "宮殿",
+    "reading": "きゅうでん",
+    "bn": "প্রাসাদ, রাজপ্রাসাদ",
+    "en": "palace",
+    "jlpt": "N1"
+   },
+   {
+    "word": "神殿",
+    "reading": "しんでん",
+    "bn": "মন্দির, পবিত্র স্থান",
+    "en": "temple, sacred place",
+    "jlpt": "N1"
+   },
+   {
+    "word": "沈殿",
+    "reading": "ちんでん",
+    "bn": "তলানি পড়া, অবক্ষেপ",
+    "en": "precipitation, settlement",
+    "jlpt": "N1"
+   },
+   {
+    "word": "殿様",
+    "reading": "とのさま",
+    "bn": "সামন্ত প্রভু",
+    "en": "feudal lord",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "肩",
+  "id": "k_n2_0267",
+  "meaning_en": "shoulder",
+  "meaning_bn": "কাঁধ",
+  "on": "ケン",
+  "kun": "かた",
+  "candidates": [
+   {
+    "word": "肩",
+    "reading": "かた",
+    "bn": "shoulder",
+    "en": "shoulder",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "荷",
+  "id": "k_n2_0270",
+  "meaning_en": "baggage, shoulder-pole load, bear (a burden), shoulder (a gun), load, cargo, freight",
+  "meaning_bn": "চাপ",
+  "on": "カ",
+  "kun": "に",
+  "candidates": [
+   {
+    "word": "荷",
+    "reading": "に",
+    "bn": "বোঝা, মালামাল",
+    "en": "load, baggage, cargo",
+    "jlpt": "N1"
+   },
+   {
+    "word": "荷物",
+    "reading": "にもつ",
+    "bn": "মালপত্র, লাগেজ",
+    "en": "luggage",
+    "jlpt": "N5"
+   },
+   {
+    "word": "荷物",
+    "reading": "にもつ",
+    "bn": "মালপত্র বা লাগেজ",
+    "en": "Luggage, baggage",
+    "jlpt": "N5"
+   },
+   {
+    "word": "荷造り",
+    "reading": "にづくり",
+    "bn": "মালপত্র বাঁধাই, প্যাকিং",
+    "en": "packing, baling, crating",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "黄",
+  "id": "k_n2_0272",
+  "meaning_en": "yellow",
+  "meaning_bn": "হলুদ",
+  "on": "コウ, オウ",
+  "kun": "き, こ-",
+  "candidates": [
+   {
+    "word": "黄色",
+    "reading": "きいろ",
+    "bn": "হলুদ",
+    "en": "yellow",
+    "jlpt": "N5"
+   },
+   {
+    "word": "黄色",
+    "reading": "きいろ",
+    "bn": "হলুদ",
+    "en": "yellow",
+    "jlpt": "N5"
+   },
+   {
+    "word": "黄金",
+    "reading": "おうごん",
+    "bn": "সোনা, স্বর্ণ",
+    "en": "gold",
+    "jlpt": "N1"
+   },
+   {
+    "word": "黄色い",
+    "reading": "きいろい",
+    "bn": "হলুদ",
+    "en": "yellow",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "浅",
+  "id": "k_n2_0276",
+  "meaning_en": "shallow, superficial, frivolous, wretched, shameful",
+  "meaning_bn": "পাতলা",
+  "on": "セン",
+  "kun": "あさ.い",
+  "candidates": [
+   {
+    "word": "浅い",
+    "reading": "あさい",
+    "bn": "অগভীর; ভাসা ভাসা",
+    "en": "shallow; superficial",
+    "jlpt": "N4"
+   },
+   {
+    "word": "浅ましい",
+    "reading": "あさましい",
+    "bn": "দুর্ভাগা, কুৎসিত, নীচ",
+    "en": "wretched, miserable, shameful, mean, despicable, abject",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "雲",
+  "id": "k_n2_0278",
+  "meaning_en": "cloud",
+  "meaning_bn": "মেঘ",
+  "on": "ウン",
+  "kun": "くも, -ぐも",
+  "candidates": [
+   {
+    "word": "雲",
+    "reading": "くも",
+    "bn": "মেঘ",
+    "en": "cloud",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "沈",
+  "id": "k_n2_0282",
+  "meaning_en": "sink, be submerged, subside, be depressed, aloes",
+  "meaning_bn": "নিমজ্জিত",
+  "on": "チン, ジン",
+  "kun": "しず.む, しず.める",
+  "candidates": [
+   {
+    "word": "沈む",
+    "reading": "しずむ",
+    "bn": "to sink",
+    "en": "to sink, to feel depressed",
+    "jlpt": "N3"
+   },
+   {
+    "word": "沈殿",
+    "reading": "ちんでん",
+    "bn": "তলানি পড়া, অবক্ষেপ",
+    "en": "precipitation, settlement",
+    "jlpt": "N1"
+   },
+   {
+    "word": "沈没",
+    "reading": "ちんぼつ",
+    "bn": "ডুবে যাওয়া, নিমজ্জিত হওয়া",
+    "en": "sinking, foundering",
+    "jlpt": "N1"
+   },
+   {
+    "word": "沈黙",
+    "reading": "ちんもく",
+    "bn": "নীরবতা",
+    "en": "silence, reticence",
+    "jlpt": "N1"
+   },
+   {
+    "word": "沈める",
+    "reading": "しずめる",
+    "bn": "ডুবিয়ে দেওয়া",
+    "en": "to sink, to submerge",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "乳",
+  "id": "k_n2_0284",
+  "meaning_en": "milk, breasts",
+  "meaning_bn": "দুধ",
+  "on": "ニュウ",
+  "kun": "ちち, ち",
+  "candidates": [
+   {
+    "word": "乳",
+    "reading": "ちち",
+    "bn": "দুধ, স্তন",
+    "en": "milk, breast, loop",
+    "jlpt": "N1"
+   },
+   {
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "bn": "দুধ",
+    "en": "milk",
+    "jlpt": "N5"
+   },
+   {
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "bn": "দুধ",
+    "en": "Milk",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "郊",
+  "id": "k_n2_0287",
+  "meaning_en": "outskirts, suburbs, rural area",
+  "meaning_bn": "গ্রামীণ",
+  "on": "コウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "郊外",
+    "reading": "こうがい",
+    "bn": "শহরতলি",
+    "en": "outskirts",
+    "jlpt": "N4"
+   },
+   {
+    "word": "近郊",
+    "reading": "きんこう",
+    "bn": "উপশহর",
+    "en": "suburbs, outskirts",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "踊",
+  "id": "k_n2_0290",
+  "meaning_en": "jump, dance, leap, skip",
+  "meaning_bn": "নৃত্য",
+  "on": "ヨウ",
+  "kun": "おど.る",
+  "candidates": [
+   {
+    "word": "踊り",
+    "reading": "おどり",
+    "bn": "নাচ",
+    "en": "a dance",
+    "jlpt": "N4"
+   },
+   {
+    "word": "踊る",
+    "reading": "おどる",
+    "bn": "নাচা",
+    "en": "to dance",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "冊",
+  "id": "k_n2_0291",
+  "meaning_en": "tome, counter for books, volume",
+  "meaning_bn": "খণ্ড",
+  "on": "サツ, サク",
+  "kun": "ふみ",
+  "candidates": [
+   {
+    "word": "冊",
+    "reading": "さつ",
+    "bn": "বইয়ের গণনা শব্দ",
+    "en": "counter for books",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "菜",
+  "id": "k_n2_0294",
+  "meaning_en": "vegetable, side dish, greens",
+  "meaning_bn": "সবজি",
+  "on": "サイ",
+  "kun": "な",
+  "candidates": [
+   {
+    "word": "野菜",
+    "reading": "やさい",
+    "bn": "সবজি",
+    "en": "vegetable",
+    "jlpt": "N5"
+   },
+   {
+    "word": "野菜",
+    "reading": "やさい",
+    "bn": "সবজি",
+    "en": "vegetables",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "珍",
+  "id": "k_n2_0295",
+  "meaning_en": "rare, curious, strange",
+  "meaning_bn": "বিরল",
+  "on": "チン",
+  "kun": "めずら.しい, たから",
+  "candidates": [
+   {
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "bn": "বিরল, দুর্লভ",
+    "en": "rare",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "卵",
+  "id": "k_n2_0296",
+  "meaning_en": "egg, ovum, spawn, roe",
+  "meaning_bn": "ডিম",
+  "on": "ラン",
+  "kun": "たまご",
+  "candidates": [
+   {
+    "word": "卵",
+    "reading": "たまご",
+    "bn": "ডিম",
+    "en": "egg",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "湖",
+  "id": "k_n2_0297",
+  "meaning_en": "lake",
+  "meaning_bn": "সরোবর",
+  "on": "コ",
+  "kun": "みずうみ",
+  "candidates": [
+   {
+    "word": "湖",
+    "reading": "みずうみ",
+    "bn": "হ্রদ",
+    "en": "lake",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "喫",
+  "id": "k_n2_0298",
+  "meaning_en": "consume, eat, drink, smoke, receive (a blow)",
+  "meaning_bn": "খাওয়া",
+  "on": "キツ",
+  "kun": "の.む",
+  "candidates": [
+   {
+    "word": "喫茶",
+    "reading": "きっさ",
+    "bn": "চা পান, চায়ের দোকান",
+    "en": "tea drinking, tea house",
+    "jlpt": "N1"
+   },
+   {
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "bn": "কফিশপ, চায়ের দোকান",
+    "en": "coffee lounge",
+    "jlpt": "N5"
+   },
+   {
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "bn": "কফি শপ / চায়ের দোকান",
+    "en": "Coffee Shop, Café",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "虫",
+  "id": "k_n2_0300",
+  "meaning_en": "insect, bug, temper",
+  "meaning_bn": "পোকা",
+  "on": "チュウ, キ",
+  "kun": "むし",
+  "candidates": [
+   {
+    "word": "虫",
+    "reading": "むし",
+    "bn": "পোকা, কীট",
+    "en": "insect",
+    "jlpt": "N4"
+   },
+   {
+    "word": "虫歯",
+    "reading": "むしば",
+    "bn": "দাঁত",
+    "en": "cavity, tooth decay, decayed tooth, caries",
+    "jlpt": "N3"
+   },
+   {
+    "word": "昆虫",
+    "reading": "こんちゅう",
+    "bn": "পোকা, কীটপতঙ্গ",
+    "en": "insect, bug",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "涙",
+  "id": "k_n2_0305",
+  "meaning_en": "tears, sympathy",
+  "meaning_bn": "অশ্রু",
+  "on": "ルイ, レイ",
+  "kun": "なみだ",
+  "candidates": [
+   {
+    "word": "涙",
+    "reading": "なみだ",
+    "bn": "tear",
+    "en": "tear",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "匹",
+  "id": "k_n2_0306",
+  "meaning_en": "equal, head, counter for small animals, roll of cloth",
+  "meaning_bn": "একটি",
+  "on": "ヒツ",
+  "kun": "ひき",
+  "candidates": [
+   {
+    "word": "匹",
+    "reading": "ひき",
+    "bn": "ছোট প্রাণী গণনার একক",
+    "en": "head, small animal counter, roll of cloth",
+    "jlpt": "N1"
+   },
+   {
+    "word": "匹敵",
+    "reading": "ひってき",
+    "bn": "তুলনীয়, সমতুল্য হওয়া",
+    "en": "comparing with, match, rival, equal",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "鋭",
+  "id": "k_n2_0308",
+  "meaning_en": "pointed, sharpness, edge, weapon, sharp, violent",
+  "meaning_bn": "ধারালো",
+  "on": "エイ",
+  "kun": "するど.い",
+  "candidates": [
+   {
+    "word": "鋭い",
+    "reading": "するどい",
+    "bn": "pointed",
+    "en": "pointed, sharp",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "枝",
+  "id": "k_n2_0309",
+  "meaning_en": "bough, branch, twig, limb, counter for branches",
+  "meaning_bn": "ডাল",
+  "on": "シ",
+  "kun": "えだ",
+  "candidates": [
+   {
+    "word": "枝",
+    "reading": "えだ",
+    "bn": "ডাল; ডালপালা",
+    "en": "branch; twig",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "塗",
+  "id": "k_n2_0310",
+  "meaning_en": "paint, plaster, daub, smear, coating",
+  "meaning_bn": "রঙ",
+  "on": "ト",
+  "kun": "ぬ.る, ぬ.り, まみ.れる",
+  "candidates": [
+   {
+    "word": "塗る",
+    "reading": "ぬる",
+    "bn": "রং করা; লেপা",
+    "en": "to paint; to plaster",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "軒",
+  "id": "k_n2_0311",
+  "meaning_en": "flats, counter for houses, eaves",
+  "meaning_bn": "ছাদ",
+  "on": "ケン",
+  "kun": "のき",
+  "candidates": [
+   {
+    "word": "軒",
+    "reading": "のき",
+    "bn": "eaves",
+    "en": "eaves",
+    "jlpt": "N3"
+   },
+   {
+    "word": "軒並み",
+    "reading": "のきなみ",
+    "bn": "বাড়ির সারি, সবগুলো একসাথে",
+    "en": "row of houses",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "毒",
+  "id": "k_n2_0312",
+  "meaning_en": "poison, virus, venom, germ, harm, injury, spite",
+  "meaning_bn": "বিষ",
+  "on": "ドク",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "毒",
+    "reading": "どく",
+    "bn": "poison",
+    "en": "poison, toxicant",
+    "jlpt": "N3"
+   },
+   {
+    "word": "消毒",
+    "reading": "しょうどく",
+    "bn": "জীবাণুনাশক প্রয়োগ",
+    "en": "disinfection, sterilization",
+    "jlpt": "N2"
+   },
+   {
+    "word": "中毒",
+    "reading": "ちゅうどく",
+    "bn": "বিষক্রিয়া, নেশা",
+    "en": "poisoning",
+    "jlpt": "N1"
+   },
+   {
+    "word": "気の毒",
+    "reading": "きのどく",
+    "bn": "pitiful",
+    "en": "pitiful, a pity",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "叫",
+  "id": "k_n2_0313",
+  "meaning_en": "shout, exclaim, yell",
+  "meaning_bn": "চিৎকার",
+  "on": "キョウ",
+  "kun": "さけ.ぶ",
+  "candidates": [
+   {
+    "word": "叫ぶ",
+    "reading": "さけぶ",
+    "bn": "to shout",
+    "en": "to shout, to cry",
+    "jlpt": "N3"
+   },
+   {
+    "word": "叫び",
+    "reading": "さけび",
+    "bn": "চিৎকার, গোঙানি",
+    "en": "shout, scream, outcry",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "氷",
+  "id": "k_n2_0315",
+  "meaning_en": "icicle, ice, hail, freeze, congeal",
+  "meaning_bn": "বরফ",
+  "on": "ヒョウ",
+  "kun": "こおり, ひ, こお.る",
+  "candidates": [
+   {
+    "word": "氷",
+    "reading": "こおり",
+    "bn": "ice",
+    "en": "ice, hail",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "棒",
+  "id": "k_n2_0317",
+  "meaning_en": "rod, stick, cane, pole, club, line",
+  "meaning_bn": "কাঠি",
+  "on": "ボウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "棒",
+    "reading": "ぼう",
+    "bn": "pole",
+    "en": "pole, rod, stick",
+    "jlpt": "N3"
+   },
+   {
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "bn": "চোর",
+    "en": "thief",
+    "jlpt": "N4"
+   },
+   {
+    "word": "鉄棒",
+    "reading": "てつぼう",
+    "bn": "লোহার রড, জিমন্যাস্টিকের অনুভূমিক দণ্ড",
+    "en": "iron rod, crowbar, horizontal bar (gymnastics)",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "祈",
+  "id": "k_n2_0318",
+  "meaning_en": "pray, wish",
+  "meaning_bn": "প্রার্থনা",
+  "on": "キ",
+  "kun": "いの.る",
+  "candidates": [
+   {
+    "word": "祈る",
+    "reading": "いのる",
+    "bn": "প্রার্থনা করা",
+    "en": "to pray",
+    "jlpt": "N4"
+   },
+   {
+    "word": "祈り",
+    "reading": "いのり",
+    "bn": "প্রার্থনা",
+    "en": "prayer, supplication",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "拾",
+  "id": "k_n2_0319",
+  "meaning_en": "pick up, gather, find, go on foot, ten",
+  "meaning_bn": "তোলা",
+  "on": "シュウ, ジュウ",
+  "kun": "ひろ.う",
+  "candidates": [
+   {
+    "word": "拾う",
+    "reading": "ひろう",
+    "bn": "তুলে নেওয়া; কুড়ানো",
+    "en": "to pick up; to gather",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "粉",
+  "id": "k_n2_0320",
+  "meaning_en": "flour, powder, dust",
+  "meaning_bn": "গুঁড়া",
+  "on": "フン",
+  "kun": "デシメートル, こ, こな",
+  "candidates": [
+   {
+    "word": "粉",
+    "reading": "こな",
+    "bn": "খাবার, আহার",
+    "en": "flour, meal, powder",
+    "jlpt": "N3"
+   },
+   {
+    "word": "花粉",
+    "reading": "かふん",
+    "bn": "পরাগ, ফুলের রেণু",
+    "en": "pollen",
+    "jlpt": "N1"
+   },
+   {
+    "word": "粉々",
+    "reading": "こなごな",
+    "bn": "ছোট ছোট টুকরো",
+    "en": "in very small pieces",
+    "jlpt": "N1"
+   },
+   {
+    "word": "粉末",
+    "reading": "ふんまつ",
+    "bn": "গুঁড়ো",
+    "en": "fine powder",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "綿",
+  "id": "k_n2_0322",
+  "meaning_en": "cotton",
+  "meaning_bn": "পট",
+  "on": "メン",
+  "kun": "わた",
+  "candidates": [
+   {
+    "word": "綿",
+    "reading": "めん",
+    "bn": "cotton",
+    "en": "cotton, padding",
+    "jlpt": "N3"
+   },
+   {
+    "word": "木綿",
+    "reading": "もめん",
+    "bn": "সুতি, তুলা",
+    "en": "cotton",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "汗",
+  "id": "k_n2_0323",
+  "meaning_en": "sweat, perspire",
+  "meaning_bn": "ঘাম",
+  "on": "カン",
+  "kun": "あせ",
+  "candidates": [
+   {
+    "word": "汗",
+    "reading": "あせ",
+    "bn": "ঘাম",
+    "en": "sweat, perspiration",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "瓶",
+  "id": "k_n2_0326",
+  "meaning_en": "bottle, vial, jar, jug, vat, urn",
+  "meaning_bn": "বোতল",
+  "on": "ビン, ヘイ",
+  "kun": "かめ",
+  "candidates": [
+   {
+    "word": "瓶",
+    "reading": "びん",
+    "bn": "bottle",
+    "en": "bottle",
+    "jlpt": "N3"
+   },
+   {
+    "word": "瓶",
+    "reading": "かめ",
+    "bn": "মাটির কলসি",
+    "en": "earthenware pot",
+    "jlpt": "N1"
+   },
+   {
+    "word": "花瓶",
+    "reading": "かびん",
+    "bn": "ফুলদানি",
+    "en": "a vase",
+    "jlpt": "N5"
+   },
+   {
+    "word": "花瓶",
+    "reading": "かびん",
+    "bn": "ফুলদানি",
+    "en": "flower vase",
+    "jlpt": "N5"
+   },
+   {
+    "word": "瓶詰",
+    "reading": "びんづめ",
+    "bn": "বোতলবন্দি, বোতলে ভরা",
+    "en": "bottling, bottled",
+    "jlpt": "N2"
+   }
+  ]
+ },
+ {
+  "char": "咲",
+  "id": "k_n2_0327",
+  "meaning_en": "blossom, bloom",
+  "meaning_bn": "ফোলা",
+  "on": "ショウ",
+  "kun": "さ.く, -ざき",
+  "candidates": [
+   {
+    "word": "咲く",
+    "reading": "さく",
+    "bn": "ফুল ফোটা",
+    "en": "to bloom",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "召",
+  "id": "k_n2_0328",
+  "meaning_en": "seduce, call, send for, wear, put on, ride in, buy, eat, drink, catch (cold)",
+  "meaning_bn": "আহ্বান",
+  "on": "ショウ",
+  "kun": "め.す",
+  "candidates": [
+   {
+    "word": "召す",
+    "reading": "めす",
+    "bn": "সম্মানের সাথে বলা/করা (খাওয়া, পরা)",
+    "en": "to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a cold)",
+    "jlpt": "N1"
+   },
+   {
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "bn": "(ভদ্র রূপ) খাওয়া",
+    "en": "(polite) to eat",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "隻",
+  "id": "k_n2_0330",
+  "meaning_en": "vessels, counter for ships, fish, birds, arrows, one of a pair",
+  "meaning_bn": "একটি",
+  "on": "セキ",
+  "kun": "",
+  "candidates": []
+ },
+ {
+  "char": "泥",
+  "id": "k_n2_0336",
+  "meaning_en": "mud, mire, adhere to, be attached to",
+  "meaning_bn": "কাদা",
+  "on": "デイ, ナイ, デ, ニ",
+  "kun": "どろ, なず.む",
+  "candidates": [
+   {
+    "word": "泥",
+    "reading": "どろ",
+    "bn": "mud",
+    "en": "mud",
+    "jlpt": "N3"
+   },
+   {
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "bn": "চোর",
+    "en": "thief",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "隅",
+  "id": "k_n2_0337",
+  "meaning_en": "corner, nook",
+  "meaning_bn": "কোণা",
+  "on": "グウ",
+  "kun": "すみ",
+  "candidates": [
+   {
+    "word": "隅",
+    "reading": "すみ",
+    "bn": "কোণা, কোণ",
+    "en": "corner; nook",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "鼻",
+  "id": "k_n2_0344",
+  "meaning_en": "nose, snout",
+  "meaning_bn": "নাক",
+  "on": "ビ",
+  "kun": "はな",
+  "candidates": [
+   {
+    "word": "鼻",
+    "reading": "はな",
+    "bn": "নাক",
+    "en": "nose",
+    "jlpt": "N5"
+   },
+   {
+    "word": "耳鼻科",
+    "reading": "じびか",
+    "bn": "কান-নাক-গলা বিভাগ",
+    "en": "ENT department, otolaryngology",
+    "jlpt": "N1"
+   },
+   {
+    "word": "耳鼻科",
+    "reading": "じびか",
+    "bn": "কান-নাক-গলা চিকিৎসা",
+    "en": "otolaryngology",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "胃",
+  "id": "k_n2_0347",
+  "meaning_en": "stomach, paunch, crop, craw",
+  "meaning_bn": "পাকস্থলী",
+  "on": "イ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "胃",
+    "reading": "い",
+    "bn": "পেট",
+    "en": "stomach",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "机",
+  "id": "k_n2_0349",
+  "meaning_en": "desk, table",
+  "meaning_bn": "টেবিল",
+  "on": "キ",
+  "kun": "つくえ",
+  "candidates": [
+   {
+    "word": "机",
+    "reading": "つくえ",
+    "bn": "ডেস্ক, পড়ার টেবিল",
+    "en": "desk",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "濯",
+  "id": "k_n2_0351",
+  "meaning_en": "laundry, wash, pour on, rinse",
+  "meaning_bn": "ধোয়া",
+  "on": "タク",
+  "kun": "すす.ぐ, ゆす.ぐ",
+  "candidates": [
+   {
+    "word": "洗濯",
+    "reading": "せんたく",
+    "bn": "কাপড় ধোয়া",
+    "en": "washing",
+    "jlpt": "N5"
+   },
+   {
+    "word": "濯ぐ",
+    "reading": "すすぐ",
+    "bn": "ধুয়ে ফেলা, কুলকুচি করা",
+    "en": "to rinse, to wash out",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "塔",
+  "id": "k_n2_0352",
+  "meaning_en": "pagoda, tower, steeple",
+  "meaning_bn": "টাওয়ার",
+  "on": "トウ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "塔",
+    "reading": "とう",
+    "bn": "tower",
+    "en": "tower, pagoda",
+    "jlpt": "N3"
+   }
+  ]
+ },
+ {
+  "char": "沸",
+  "id": "k_n2_0353",
+  "meaning_en": "seethe, boil, ferment, uproar, breed",
+  "meaning_bn": "ফুটানো",
+  "on": "フツ",
+  "kun": "わ.く, わ.かす",
+  "candidates": [
+   {
+    "word": "沸く",
+    "reading": "わく",
+    "bn": "ফোটা (পানি); গরম হয়ে ওঠা; উত্তেজিত হওয়া",
+    "en": "to boil; to grow hot; to get excited",
+    "jlpt": "N4"
+   },
+   {
+    "word": "沸騰",
+    "reading": "ふっとう",
+    "bn": "সিদ্ধ হওয়া, ফুটন্ত অবস্থা",
+    "en": "boiling, seething",
+    "jlpt": "N1"
+   },
+   {
+    "word": "沸かす",
+    "reading": "わかす",
+    "bn": "ফোটানো; গরম করা",
+    "en": "to boil; to heat",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "菓",
+  "id": "k_n2_0355",
+  "meaning_en": "candy, cakes, fruit",
+  "meaning_bn": "ফল",
+  "on": "カ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "菓子",
+    "reading": "かし",
+    "bn": "pastry",
+    "en": "pastry",
+    "jlpt": "N3"
+   },
+   {
+    "word": "お菓子",
+    "reading": "おかし",
+    "bn": "মিষ্টি; ক্যান্ডি",
+    "en": "sweets; candy",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "帽",
+  "id": "k_n2_0356",
+  "meaning_en": "cap, headgear",
+  "meaning_bn": "টুপি",
+  "on": "ボウ, モウ",
+  "kun": "ずきん, おお.う",
+  "candidates": [
+   {
+    "word": "帽子",
+    "reading": "ぼうし",
+    "bn": "টুপি",
+    "en": "hat / Cap",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "舟",
+  "id": "k_n2_0360",
+  "meaning_en": "boat, ship",
+  "meaning_bn": "নৌকা",
+  "on": "シュウ",
+  "kun": "ふね, ふな-, -ぶね",
+  "candidates": [
+   {
+    "word": "舟",
+    "reading": "ふね",
+    "bn": "নৌকা, জাহাজ",
+    "en": "ship",
+    "jlpt": "N4"
+   }
+  ]
+ },
+ {
+  "char": "符",
+  "id": "k_n2_0362",
+  "meaning_en": "token, sign, mark, tally, charm",
+  "meaning_bn": "চিহ্ন",
+  "on": "フ",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "切符",
+    "reading": "きっぷ",
+    "bn": "টিকিট",
+    "en": "ticket",
+    "jlpt": "N5"
+   },
+   {
+    "word": "切符",
+    "reading": "きっぷ",
+    "bn": "টিকিট",
+    "en": "Ticket",
+    "jlpt": "N5"
+   },
+   {
+    "word": "符号",
+    "reading": "ふごう",
+    "bn": "প্রতীক, চিহ্ন",
+    "en": "sign, mark, symbol",
+    "jlpt": "N2"
+   }
+  ]
+ },
+ {
+  "char": "皿",
+  "id": "k_n2_0364",
+  "meaning_en": "dish, a helping, plate",
+  "meaning_bn": "পাতা",
+  "on": "ベイ",
+  "kun": "さら",
+  "candidates": [
+   {
+    "word": "皿",
+    "reading": "さら",
+    "bn": "plate",
+    "en": "plate, dish",
+    "jlpt": "N3"
+   },
+   {
+    "word": "お皿",
+    "reading": "おさら",
+    "bn": "প্লেট; থালা",
+    "en": "plate; dish",
+    "jlpt": "N5"
+   },
+   {
+    "word": "灰皿",
+    "reading": "はいざら",
+    "bn": "ছাইদানি",
+    "en": "ashtray",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "畜",
+  "id": "k_n2_0367",
+  "meaning_en": "livestock, domestic fowl and animals",
+  "meaning_bn": "পশু",
+  "on": "チク",
+  "kun": "",
+  "candidates": [
+   {
+    "word": "牧畜",
+    "reading": "ぼくちく",
+    "bn": "পশুপালন",
+    "en": "stock-farming",
+    "jlpt": "N2"
+   },
+   {
+    "word": "家畜",
+    "reading": "かちく",
+    "bn": "গৃহপালিত পশু, চতুষ্পদ",
+    "en": "domestic animals, livestock, cattle",
+    "jlpt": "N1"
+   },
+   {
+    "word": "畜産",
+    "reading": "ちくさん",
+    "bn": "পশুপালন",
+    "en": "animal husbandry",
+    "jlpt": "N1"
+   },
+   {
+    "word": "畜生",
+    "reading": "ちくしょう",
+    "bn": "পশু, বন্য প্রাণী; শাপার্থ শব্দ",
+    "en": "beast, brute, damn",
+    "jlpt": "N1"
+   }
+  ]
+ },
+ {
+  "char": "曇",
+  "id": "k_n2_0370",
+  "meaning_en": "cloudy weather, cloud up",
+  "meaning_bn": "মেঘলা",
+  "on": "ドン",
+  "kun": "くも.る",
+  "candidates": [
+   {
+    "word": "曇り",
+    "reading": "くもり",
+    "bn": "মেঘলা আবহাওয়া",
+    "en": "cloudy weather",
+    "jlpt": "N5"
+   },
+   {
+    "word": "曇る",
+    "reading": "くもる",
+    "bn": "মেঘলা হওয়া; ঝাপসা হওয়া",
+    "en": "to become cloudy; to become dim",
+    "jlpt": "N5"
+   }
+  ]
+ },
+ {
+  "char": "斬",
+  "id": "k_n2_0375",
+  "meaning_en": "beheading, kill, murder",
+  "meaning_bn": "কাটা",
+  "on": "ザン, サン, セン, ゼン",
+  "kun": "き.る",
+  "candidates": [
+   {
+    "word": "斬る",
+    "reading": "きる",
+    "bn": "মাথা কাটা",
+    "en": "to behead, to murder",
+    "jlpt": "N2"
+   }
+  ]
+ },
+ {
+  "char": "伺",
+  "id": "k_n2_0378",
+  "meaning_en": "pay respects, visit, ask, inquire, question, implore",
+  "meaning_bn": "পাল্টা",
+  "on": "シ",
+  "kun": "うかが.う",
+  "candidates": []
+ }
+]

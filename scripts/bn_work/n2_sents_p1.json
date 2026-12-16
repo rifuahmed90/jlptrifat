@@ -1,0 +1,402 @@
+{
+  "k_n2_0002": {
+    "japanese": "プロジェクトにご協力ありがとうございます。",
+    "reading": "ぷろじぇくとに ごきょうりょく ありがとうございます。",
+    "romaji": "Purojekuto ni go-kyōryoku arigatō gozaimasu.",
+    "meaning_bn": "প্রকল্পে সহযোগিতার জন্য ধন্যবাদ।",
+    "meaning_en": "Thank you for cooperating on the project.",
+    "target": "協力",
+    "target_reading": "きょうりょく",
+    "situation_bn": "কাজ"
+  },
+  "k_n2_0006": {
+    "japanese": "千葉県に住んでいます。",
+    "reading": "ちばけんに すんでいます。",
+    "romaji": "Chiba-ken ni sunde imasu.",
+    "meaning_bn": "আমি চিবা প্রদেশে থাকি।",
+    "meaning_en": "I live in Chiba Prefecture.",
+    "target": "県",
+    "target_reading": "けん",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n2_0007": {
+    "japanese": "新しい駅が建設中です。",
+    "reading": "あたらしい えきが けんせつちゅうです。",
+    "romaji": "Atarashii eki ga kensetsu-chū desu.",
+    "meaning_bn": "নতুন স্টেশনটি নির্মাণাধীন রয়েছে।",
+    "meaning_en": "A new station is under construction.",
+    "target": "建設",
+    "target_reading": "けんせつ",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n2_0009": {
+    "japanese": "政府は新しい法律を作りました。",
+    "reading": "せいふは あたらしい ほうりつを つくりました。",
+    "romaji": "Seifu wa atarashii hōritsu o tsukurimashita.",
+    "meaning_bn": "সরকার নতুন আইন তৈরি করেছে।",
+    "meaning_en": "The government made a new law.",
+    "target": "政府",
+    "target_reading": "せいふ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n2_0011": {
+    "japanese": "彼は委員会の委員です。",
+    "reading": "かれは いいんかいの いいんです。",
+    "romaji": "Kare wa iinkai no iin desu.",
+    "meaning_bn": "তিনি কমিটির সদস্য।",
+    "meaning_en": "He is a member of the committee.",
+    "target": "委員",
+    "target_reading": "いいん",
+    "situation_bn": "কাজ"
+  },
+  "k_n2_0012": {
+    "japanese": "彼の祖父は昔、軍にいました。",
+    "reading": "かれの そふは むかし ぐんに いました。",
+    "romaji": "Kare no sofu wa mukashi gun ni imashita.",
+    "meaning_bn": "তার দাদা একসময় সেনাবাহিনীতে ছিলেন।",
+    "meaning_en": "His grandfather was in the army long ago.",
+    "target": "軍",
+    "target_reading": "ぐん",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0016": {
+    "japanese": "この鞄は本革で作られています。",
+    "reading": "この かばんは ほんかわで つくられています。",
+    "romaji": "Kono kaban wa honkawa de tsukurarete imasu.",
+    "meaning_bn": "এই ব্যাগটি আসল চামড়ার তৈরি।",
+    "meaning_en": "This bag is made of genuine leather.",
+    "target": "革",
+    "target_reading": "かわ",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0017": {
+    "japanese": "祖父は山の中の村に住んでいます。",
+    "reading": "そふは やまの なかの むらに すんでいます。",
+    "romaji": "Sofu wa yama no naka no mura ni sunde imasu.",
+    "meaning_bn": "আমার দাদা পাহাড়ের মধ্যে একটি গ্রামে থাকেন।",
+    "meaning_en": "My grandfather lives in a village in the mountains.",
+    "target": "村",
+    "target_reading": "むら",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0022": {
+    "japanese": "この店は日曜日も営業しています。",
+    "reading": "この みせは にちようびも えいぎょうしています。",
+    "romaji": "Kono mise wa nichiyōbi mo eigyō shite imasu.",
+    "meaning_bn": "এই দোকানটি রবিবারও খোলা থাকে।",
+    "meaning_en": "This shop is open on Sundays too.",
+    "target": "営業",
+    "target_reading": "えいぎょう",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0027": {
+    "japanese": "先生が丁寧に指導してくれます。",
+    "reading": "せんせいが ていねいに しどうしてくれます。",
+    "romaji": "Sensei ga teinei ni shidō shite kuremasu.",
+    "meaning_bn": "শিক্ষক যত্নের সাথে পথনির্দেশ করেন।",
+    "meaning_en": "The teacher guides us carefully.",
+    "target": "指導",
+    "target_reading": "しどう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0031": {
+    "japanese": "会議で彼は意見を述べました。",
+    "reading": "かいぎで かれは いけんを のべました。",
+    "romaji": "Kaigi de kare wa iken o nobemashita.",
+    "meaning_bn": "সভায় তিনি তার মতামত ব্যক্ত করেছেন।",
+    "meaning_en": "At the meeting, he stated his opinion.",
+    "target": "述べ",
+    "target_reading": "のべ",
+    "situation_bn": "কাজ"
+  },
+  "k_n2_0034": {
+    "japanese": "カリフォルニア州に住む友人がいます。",
+    "reading": "かりふぉるにあしゅうに すむ ゆうじんが います。",
+    "romaji": "Kariforunia-shū ni sumu yūjin ga imasu.",
+    "meaning_bn": "ক্যালিফোর্নিয়া রাজ্যে থাকা আমার একজন বন্ধু আছে।",
+    "meaning_en": "I have a friend who lives in California.",
+    "target": "州",
+    "target_reading": "しゅう",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n2_0036": {
+    "japanese": "動物園で大きな象を見ました。",
+    "reading": "どうぶつえんで おおきな ぞうを みました。",
+    "romaji": "Dōbutsuen de ōkina zō o mimashita.",
+    "meaning_bn": "চিড়িয়াখানায় একটি বড় হাতি দেখেছি।",
+    "meaning_en": "I saw a big elephant at the zoo.",
+    "target": "象",
+    "target_reading": "ぞう",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n2_0038": {
+    "japanese": "壁に写真の額がかかっています。",
+    "reading": "かべに しゃしんの がくが かかっています。",
+    "romaji": "Kabe ni shashin no gaku ga kakatte imasu.",
+    "meaning_bn": "দেয়ালে ছবির একটি ফ্রেম ঝোলানো আছে।",
+    "meaning_en": "A picture frame hangs on the wall.",
+    "target": "額",
+    "target_reading": "がく",
+    "situation_bn": "ঘর"
+  },
+  "k_n2_0046": {
+    "japanese": "彼は素晴らしい技を見せました。",
+    "reading": "かれは すばらしい わざを みせました。",
+    "romaji": "Kare wa subarashii waza o misemashita.",
+    "meaning_bn": "তিনি দুর্দান্ত কৌশল দেখিয়েছেন।",
+    "meaning_en": "He showed a wonderful technique.",
+    "target": "技",
+    "target_reading": "わざ",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n2_0056": {
+    "japanese": "祖母の家に古い蔵があります。",
+    "reading": "そぼの いえに ふるいくらが あります。",
+    "romaji": "Sobo no ie ni furui kura ga arimasu.",
+    "meaning_bn": "দাদির বাড়িতে একটি পুরনো গুদাম আছে।",
+    "meaning_en": "There is an old storehouse at my grandmother's house.",
+    "target": "蔵",
+    "target_reading": "くら",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0058": {
+    "japanese": "これは新型のスマートフォンです。",
+    "reading": "これは しんがたの すまーとふぉんです。",
+    "romaji": "Kore wa shingata no sumātofon desu.",
+    "meaning_bn": "এটি নতুন মডেলের স্মার্টফোন।",
+    "meaning_en": "This is a new model smartphone.",
+    "target": "型",
+    "target_reading": "がた",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0059": {
+    "japanese": "電車の中で交通状況を確認しました。",
+    "reading": "でんしゃの なかで こうつうじょうきょうを かくにんしました。",
+    "romaji": "Densha no naka de kōtsū jōkyō o kakunin shimashita.",
+    "meaning_bn": "ট্রেনে যানবাহনের পরিস্থিতি দেখে নিয়েছি।",
+    "meaning_en": "I checked the traffic conditions on the train.",
+    "target": "状況",
+    "target_reading": "じょうきょう",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n2_0061": {
+    "japanese": "姉は大学で経済を専攻しています。",
+    "reading": "あねは だいがくで けいざいを せんこうしています。",
+    "romaji": "Ane wa daigaku de keizai o senkō shite imasu.",
+    "meaning_bn": "আমার বড় বোন বিশ্ববিদ্যালয়ে অর্থনীতি পড়ছে।",
+    "meaning_en": "My older sister majors in economics at university.",
+    "target": "専攻",
+    "target_reading": "せんこう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0062": {
+    "japanese": "川は深い谷を流れています。",
+    "reading": "かわは ふかいたにを ながれています。",
+    "romaji": "Kawa wa fukai tani o nagarete imasu.",
+    "meaning_bn": "নদীটি গভীর উপত্যকা দিয়ে বয়ে যাচ্ছে।",
+    "meaning_en": "The river flows through a deep valley.",
+    "target": "谷",
+    "target_reading": "たに",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n2_0063": {
+    "japanese": "学生時代に日本の歴史を勉強しました。",
+    "reading": "がくせいじだいに にほんの れきしを べんきょうしました。",
+    "romaji": "Gakusei jidai ni Nihon no rekishi o benkyō shimashita.",
+    "meaning_bn": "ছাত্র অবস্থায় জাপানের ইতিহাস পড়েছি।",
+    "meaning_en": "I studied Japanese history when I was a student.",
+    "target": "歴史",
+    "target_reading": "れきし",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0065": {
+    "japanese": "台所の水管が壊れました。",
+    "reading": "だいどころの すいかんが こわれました。",
+    "romaji": "Daidokoro no suikan ga kowaremashita.",
+    "meaning_bn": "রান্নাঘরের পানির পাইপটি ভেঙে গেছে।",
+    "meaning_en": "The water pipe in the kitchen broke.",
+    "target": "管",
+    "target_reading": "かん",
+    "situation_bn": "ঘর"
+  },
+  "k_n2_0068": {
+    "japanese": "この裏道はとても細いです。",
+    "reading": "この うらみちは とても ほそいです。",
+    "romaji": "Kono uramichi wa totemo hosoi desu.",
+    "meaning_bn": "এই গলি রাস্তাটি খুব সরু।",
+    "meaning_en": "This back street is very narrow.",
+    "target": "細い",
+    "target_reading": "ほそい",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n2_0070": {
+    "japanese": "この机は丸い形をしています。",
+    "reading": "この つくえは まるいかたちを しています。",
+    "romaji": "Kono tsukue wa marui katachi o shite imasu.",
+    "meaning_bn": "এই টেবিলটি গোলাকার।",
+    "meaning_en": "This desk is round.",
+    "target": "丸い",
+    "target_reading": "まるい",
+    "situation_bn": "ঘর"
+  },
+  "k_n2_0071": {
+    "japanese": "東京湾はとても広いです。",
+    "reading": "とうきょうわんは とても ひろいです。",
+    "romaji": "Tōkyō-wan wa totemo hiroi desu.",
+    "meaning_bn": "টোকিও উপসাগর খুব বিস্তৃত।",
+    "meaning_en": "Tokyo Bay is very wide.",
+    "target": "湾",
+    "target_reading": "わん",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n2_0074": {
+    "japanese": "駅で旧友に会いました。",
+    "reading": "えきで きゅうゆうに あいました。",
+    "romaji": "Eki de kyūyū ni aimashita.",
+    "meaning_bn": "স্টেশনে পুরনো বন্ধুর সাথে দেখা হলো।",
+    "meaning_en": "I met an old friend at the station.",
+    "target": "旧友",
+    "target_reading": "きゅうゆう",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n2_0076": {
+    "japanese": "川の岸で釣りをしました。",
+    "reading": "かわの きしで つりを しました。",
+    "romaji": "Kawa no kishi de tsuri o shimashita.",
+    "meaning_bn": "নদীর তীরে মাছ ধরেছি।",
+    "meaning_en": "I fished on the riverbank.",
+    "target": "岸",
+    "target_reading": "きし",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n2_0080": {
+    "japanese": "中央駅で電車を乗り換えました。",
+    "reading": "ちゅうおうえきで でんしゃを のりかえました。",
+    "romaji": "Chūō-eki de densha o norikaemashita.",
+    "meaning_bn": "কেন্দ্রীয় স্টেশনে ট্রেন বদলেছি।",
+    "meaning_en": "I changed trains at the central station.",
+    "target": "中央",
+    "target_reading": "ちゅうおう",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n2_0087": {
+    "japanese": "この病院は医療が進んでいます。",
+    "reading": "この びょういんは いりょうが すすんでいます。",
+    "romaji": "Kono byōin wa iryō ga susunde imasu.",
+    "meaning_bn": "এই হাসপাতালে চিকিৎসাসেবা উন্নত।",
+    "meaning_en": "This hospital has advanced medical care.",
+    "target": "医療",
+    "target_reading": "いりょう",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n2_0091": {
+    "japanese": "友達を両親に紹介しました。",
+    "reading": "ともだちを りょうしんに しょうかいしました。",
+    "romaji": "Tomodachi o ryōshin ni shōkai shimashita.",
+    "meaning_bn": "বন্ধুকে বাবা-মায়ের সাথে পরিচয় করিয়ে দিয়েছি।",
+    "meaning_en": "I introduced my friend to my parents.",
+    "target": "紹介",
+    "target_reading": "しょうかい",
+    "situation_bn": "পরিবার"
+  },
+  "k_n2_0093": {
+    "japanese": "この店は新製品を販売しています。",
+    "reading": "この みせは しんせいひんを はんばいしています。",
+    "romaji": "Kono mise wa shinseihin o hanbai shite imasu.",
+    "meaning_bn": "এই দোকানটি নতুন পণ্য বিক্রি করে।",
+    "meaning_en": "This shop sells new products.",
+    "target": "販売",
+    "target_reading": "はんばい",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0094": {
+    "japanese": "博物館で日本の歴史を学びました。",
+    "reading": "はくぶつかんで にほんの れきしを まなびました。",
+    "romaji": "Hakubutsukan de Nihon no rekishi o manabimashita.",
+    "meaning_bn": "জাদুঘরে জাপানের ইতিহাস শিখেছি।",
+    "meaning_en": "I learned about Japanese history at the museum.",
+    "target": "歴史",
+    "target_reading": "れきし",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n2_0096": {
+    "japanese": "この川は幅がとても広いです。",
+    "reading": "この かわは はばが とても ひろいです。",
+    "romaji": "Kono kawa wa haba ga totemo hiroi desu.",
+    "meaning_bn": "এই নদীর প্রস্থ খুব চওড়া।",
+    "meaning_en": "This river is very wide.",
+    "target": "幅",
+    "target_reading": "はば",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n2_0098": {
+    "japanese": "兄は貿易の会社で働いています。",
+    "reading": "あには ぼうえきの かいしゃで はたらいています。",
+    "romaji": "Ani wa bōeki no kaisha de hataraite imasu.",
+    "meaning_bn": "আমার ভাই একটি বাণিজ্য কোম্পানিতে কাজ করে।",
+    "meaning_en": "My older brother works at a trading company.",
+    "target": "貿易",
+    "target_reading": "ぼうえき",
+    "situation_bn": "কাজ"
+  },
+  "k_n2_0102": {
+    "japanese": "あの先生は諸外国を旅しました。",
+    "reading": "あの せんせいは しょがいこくを たびしました。",
+    "romaji": "Ano sensei wa sho-gaikoku o tabi shimashita.",
+    "meaning_bn": "সেই শিক্ষক বিভিন্ন দেশ ভ্রমণ করেছেন।",
+    "meaning_en": "That teacher traveled to various foreign countries.",
+    "target": "諸",
+    "target_reading": "しょ",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n2_0105": {
+    "japanese": "彼は航空会社で働いています。",
+    "reading": "かれは こうくうがいしゃで はたらいています。",
+    "romaji": "Kare wa kōkū gaisha de hataraite imasu.",
+    "meaning_bn": "তিনি একটি এয়ারলাইন কোম্পানিতে কাজ করেন।",
+    "meaning_en": "He works at an airline company.",
+    "target": "航空",
+    "target_reading": "こうくう",
+    "situation_bn": "কাজ"
+  },
+  "k_n2_0108": {
+    "japanese": "この公園では喫煙が禁止です。",
+    "reading": "この こうえんでは きつえんが きんしです。",
+    "romaji": "Kono kōen de wa kitsuen ga kinshi desu.",
+    "meaning_bn": "এই পার্কে ধূমপান নিষিদ্ধ।",
+    "meaning_en": "Smoking is prohibited in this park.",
+    "target": "禁止",
+    "target_reading": "きんし",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n2_0112": {
+    "japanese": "田中さんと久しぶりに会いました。",
+    "reading": "たなかさんと ひさしぶりに あいました。",
+    "romaji": "Tanaka-san to hisashiburi ni aimashita.",
+    "meaning_bn": "অনেকদিন পর তানাকা সানের সাথে দেখা হলো।",
+    "meaning_en": "I met Mr. Tanaka after a long time.",
+    "target": "久",
+    "target_reading": "ひさ",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n2_0120": {
+    "japanese": "この店の値段は普通の二倍です。",
+    "reading": "この みせの ねだんは ふつうの にばいです。",
+    "romaji": "Kono mise no nedan wa futsū no nibai desu.",
+    "meaning_bn": "এই দোকানের দাম সাধারণের দ্বিগুণ।",
+    "meaning_en": "This shop's prices are double the normal.",
+    "target": "倍",
+    "target_reading": "ばい",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n2_0121": {
+    "japanese": "この学校の学生の平均年齢は二十歳です。",
+    "reading": "この がっこうのがくせいの へいきんねんれいは はたちです。",
+    "romaji": "Kono gakkō no gakusei no heikin nenrei wa hatachi desu.",
+    "meaning_bn": "এই স্কুলের শিক্ষার্থীদের গড় বয়স বিশ।",
+    "meaning_en": "The average age of students at this school is twenty.",
+    "target": "平均",
+    "target_reading": "へいきん",
+    "situation_bn": "পড়ালেখা"
+  }
+}
