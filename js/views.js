@@ -5353,6 +5353,14 @@ function sheetMarkup(k) {
 
     ${k.usageBn ? `<p class="usage-note">${escapeHtml(k.usageBn)}</p>` : ""}
 
+    ${examples.length ? `
+      <section class="detail-panel">
+        <span class="eyebrow">Example sentences</span>
+        <div class="sentence-list">
+          ${examples.map((ex) => sentenceMarkup(ex)).join("")}
+        </div>
+      </section>` : ""}
+
     ${vocab.length ? `
       <section class="detail-panel">
         <div class="panel-head">
@@ -5375,14 +5383,6 @@ function sheetMarkup(k) {
               </div>
               ${renderJukugoEquationMarkup(v.word, k.char)}
             </div>`).join("")}
-        </div>
-      </section>` : ""}
-
-    ${examples.length ? `
-      <section class="detail-panel">
-        <span class="eyebrow">Example sentences</span>
-        <div class="sentence-list">
-          ${examples.map((ex) => sentenceMarkup(ex)).join("")}
         </div>
       </section>` : ""}
 
