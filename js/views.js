@@ -5035,7 +5035,9 @@ function sheetMarkup(k) {
       </button>
     </div>
 
-    <div class="reading-grid">
+    <details class="advanced-readings">
+      <summary>সব উচ্চারণ দেখুন (Show all readings)</summary>
+      <div class="reading-grid">
       <div class="reading-card">
         <div class="reading-card-head">
           <div class="reading-card-title-row">
@@ -5064,7 +5066,8 @@ function sheetMarkup(k) {
         </div>
         <div class="reading-values" lang="ja">${formatKunReadings(kunList)}</div>
       </div>
-    </div>
+      </div>
+    </details>
     <div class="reading-pedagogy-tip">
       ${icon("info", 14)}
       <span><strong>সহজ নিয়ম:</strong> কাঞ্জি যখন অন্য কাঞ্জির সাথে জোড় বাঁধে (যেমন 休日) তখন সাধারণত <strong>On'yomi</strong> হয়; আর কাঞ্জি একা থাকলে বা সাথে ওকুরিগানা (হিরাগানা লেজ) থাকলে <strong>Kun'yomi</strong> হয়। ডটের পরের অংশটি (যেমন <code>.つ</code>) কাঞ্জির বাইরে ওকুরিগানা হিসেবে বসে।</span>
