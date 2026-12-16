@@ -4869,6 +4869,9 @@ function sheetMarkup(k) {
           <button class="stage-pill-btn danger" data-action="canvas-clear" title="পুরো বোর্ড পরিষ্কার করুন">
             ${icon("trash", 13)} সব মুছুন
           </button>
+          <button class="stage-pill-btn primary" data-action="canvas-check-strokes" id="canvas-check-btn" title="লেখা দাগগুলো সঠিক স্ট্রোক অর্ডারের সাথে মিলিয়ে দেখুন">
+            ${icon("check", 13)} মিলিয়ে দেখুন
+          </button>
           <button class="stage-pill-btn active" data-action="canvas-toggle-guide" id="canvas-guide-btn" title="পেছনের ছায়া গাইড অন/অফ">
             ${icon("eye", 13)} গাইড
           </button>

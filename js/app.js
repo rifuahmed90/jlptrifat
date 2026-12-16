@@ -1515,6 +1515,7 @@ function undoPracticeStroke() {
   }
   drawnStrokes.pop();
   redrawPracticeCanvas();
+  clearStrokeCheckOverlay();
   syncPracticeStrokeCoach();
 }
 
@@ -1522,6 +1523,7 @@ function clearPracticeCanvas() {
   drawnStrokes = [];
   currentStrokePoints = [];
   redrawPracticeCanvas();
+  clearStrokeCheckOverlay();
   syncPracticeStrokeCoach();
 }
 
@@ -1537,6 +1539,149 @@ function togglePracticeGuide() {
   if (memBtn) {
     memBtn.classList.toggle("active", !canvasGuide);
     memBtn.textContent = canvasGuide ? "🧠 না দেখে লিখুন" : "👁️ মিলিয়ে দেখুন";
+  }
+}
+
+/* ---------- Heuristic stroke validation (Change 4) ---------- */
+
+const STROKE_VIEWBOX = 109; // SVG viewBox hardcoded in stage markup ("0 0 109 109")
+const STROKE_POS_TOLERANCE = STROKE_VIEWBOX * 0.15; // 15% of viewBox ≈ 16 units
+const STROKE_DIR_TOLERANCE_DEG = 45;
+
+function pathStartPoint(d) {
+  const m = d.match(/M\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/i);
+  return m ? { x: parseFloat(m[1]), y: parseFloat(m[2]) } : null;
+}
+
+function pathEndPoint(d) {
+  const nums = d.match(/-?\d+(?:\.\d+)?/g);
+  if (!nums || nums.length < 2) return null;
+  return { x: parseFloat(nums[nums.length - 2]), y: parseFloat(nums[nums.length - 1]) };
+}
+
+function angleBetweenDeg(x1, y1, x2, y2) {
+  return Math.atan2(y2 - y1, x2 - x1) * (180 / Math.PI);
+}
+
+function angleDiffDeg(a, b) {
+  let diff = Math.abs(a - b) % 360;
+  if (diff > 180) diff = 360 - diff;
+  return diff;
+}
+
+function validateStrokes(drawnStrokes, expectedPaths) {
+  const expected = expectedPaths.length;
+  const drawn = drawnStrokes.length;
+
+  // 1. Stroke count score
+  const strokeCountScore = Math.max(0, 1 - Math.abs(drawn - expected) / expected);
+
+  // 2 & 3. Start/end position + direction per stroke (pair drawn stroke i with expected path i)
+  const compareN = Math.min(drawn, expected);
+  let matchingPositions = 0;
+  let correctDirections = 0;
+  const perStroke = []; // { pos: bool, dir: bool } for visual highlighting
+
+  for (let i = 0; i < compareN; i++) {
+    const dStroke = drawnStrokes[i];
+    const expStart = pathStartPoint(expectedPaths[i]);
+    const expEnd = pathEndPoint(expectedPaths[i]);
+    if (!dStroke.length || !expStart || !expEnd) {
+      perStroke.push({ pos: false, dir: false });
+      continue;
+    }
+    const drStart = { x: dStroke[0].nx * STROKE_VIEWBOX, y: dStroke[0].ny * STROKE_VIEWBOX };
+    const drEndPt = dStroke[dStroke.length - 1];
+    const drEnd = { x: drEndPt.nx * STROKE_VIEWBOX, y: drEndPt.ny * STROKE_VIEWBOX };
+
+    const distStart = Math.hypot(drStart.x - expStart.x, drStart.y - expStart.y);
+    const distEnd = Math.hypot(drEnd.x - expEnd.x, drEnd.y - expEnd.y);
+    const posOk = distStart < STROKE_POS_TOLERANCE && distEnd < STROKE_POS_TOLERANCE;
+    if (posOk) matchingPositions++;
+
+    const drawnAngle = angleBetweenDeg(drStart.x, drStart.y, drEnd.x, drEnd.y);
+    const expectedAngle = angleBetweenDeg(expStart.x, expStart.y, expEnd.x, expEnd.y);
+    const dirOk = angleDiffDeg(drawnAngle, expectedAngle) < STROKE_DIR_TOLERANCE_DEG;
+    if (dirOk) correctDirections++;
+
+    perStroke.push({ pos: posOk, dir: dirOk });
+  }
+
+  const positionScore = expected > 0 ? matchingPositions / expected : 0;
+  const directionScore = expected > 0 ? correctDirections / expected : 0;
+  const finalScore = strokeCountScore * 0.3 + positionScore * 0.5 + directionScore * 0.2;
+
+  let feedback;
+  if (finalScore > 0.7) feedback = "চমৎকার! (Excellent!)";
+  else if (finalScore > 0.5) feedback = "ভালো! কিছু স্ট্রোক উন্নত করো (Good! Improve some strokes)";
+  else feedback = "আবার চেষ্টা করো (Try again)";
+
+  return { strokeCountScore, positionScore, directionScore, finalScore, feedback, perStroke };
+}
+
+function checkPracticeStrokes() {
+  const kanji = sheetChar && byChar[sheetChar];
+  const paths = kanji && kanji.strokeOrder && kanji.strokeOrder.paths;
+  if (!paths || !paths.length) {
+    snackbar("এই কাঞ্জির স্ট্রোক ডেটা নেই, যাচাই করা যাবে না", "info");
+    return;
+  }
+  if (!drawnStrokes.length) {
+    snackbar("আগে ক্যানভাসে কাঞ্জিটি লিখুন, তারপর মিলিয়ে দেখুন", "info");
+    return;
+  }
+
+  const result = validateStrokes(drawnStrokes, paths);
+  const pct = Math.round(result.finalScore * 100);
+
+  const coachText = document.getElementById("practice-coach-text");
+  if (coachText) {
+    const emoji = result.finalScore > 0.7 ? "🎉" : result.finalScore > 0.5 ? "👍" : "💪";
+    coachText.innerHTML = `${emoji} <strong>${result.feedback}</strong> — স্কোর: <strong>${pct}%</strong> <span style="opacity:.75">(দাগ ${drawnStrokes.length}/${paths.length} • অবস্থান ${Math.round(result.positionScore * 100)}% • দিক ${Math.round(result.directionScore * 100)}%)</span>`;
+  }
+  snackbar(`${result.feedback} (${pct}%)`, result.finalScore > 0.7 ? "sparkles" : result.finalScore > 0.5 ? "info" : "error");
+
+  // Visual feedback: show expected paths as semi-transparent overlay, highlight deviating strokes
+  if (result.finalScore <= 0.7) showStrokeCheckOverlay(result);
+}
+
+let strokeCheckOverlayActive = false;
+
+function showStrokeCheckOverlay(result) {
+  const svg = document.getElementById("stage-stroke-svg");
+  if (!svg) return;
+  canvasGuide = true;
+  svg.style.display = "block";
+  const staticChar = document.getElementById("stage-static-char");
+  if (staticChar) staticChar.style.opacity = "0.18";
+  const guideBtn = document.getElementById("canvas-guide-btn");
+  if (guideBtn) guideBtn.classList.add("active");
+
+  // Dim expected paths to a semi-transparent overlay
+  svg.querySelectorAll(".stage-stroke-path").forEach((p) => {
+    p.style.opacity = "0.3";
+    p.style.stroke = "#7aa7ff";
+  });
+  // Highlight strokes that deviated most (position mismatch) in red
+  svg.querySelectorAll(".stage-stroke-path").forEach((p, i) => {
+    const info = result.perStroke[i];
+    if (info && !info.pos) {
+      p.style.opacity = "0.85";
+      p.style.stroke = "#ff6b7a";
+    }
+  });
+  strokeCheckOverlayActive = true;
+}
+
+function clearStrokeCheckOverlay() {
+  if (!strokeCheckOverlayActive) return;
+  strokeCheckOverlayActive = false;
+  const svg = document.getElementById("stage-stroke-svg");
+  if (svg) {
+    svg.querySelectorAll(".stage-stroke-path").forEach((p) => {
+      p.style.opacity = "";
+      p.style.stroke = "";
+    });
   }
 }
 
@@ -3938,6 +4083,9 @@ function handleAction(event) {
       break;
     case "canvas-clear":
       clearPracticeCanvas();
+      break;
+    case "canvas-check-strokes":
+      checkPracticeStrokes();
       break;
     case "canvas-toggle-guide":
       togglePracticeGuide();
