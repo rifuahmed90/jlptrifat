@@ -1,0 +1,992 @@
+[
+ {
+  "id": "w_n3_0648",
+  "word": "支出",
+  "reading": "ししゅつ",
+  "en": "expenditure, expenses"
+ },
+ {
+  "id": "w_n3_0649",
+  "word": "事情",
+  "reading": "じじょう",
+  "en": "circumstances, consideration, conditions, situation, reasons"
+ },
+ {
+  "id": "w_n3_0650",
+  "word": "詩人",
+  "reading": "しじん",
+  "en": "poet"
+ },
+ {
+  "id": "w_n3_0651",
+  "word": "自身",
+  "reading": "じしん",
+  "en": "by oneself, personally"
+ },
+ {
+  "id": "w_n3_0652",
+  "word": "沈む",
+  "reading": "しずむ",
+  "en": "to sink, to feel depressed"
+ },
+ {
+  "id": "w_n3_0654",
+  "word": "思想",
+  "reading": "しそう",
+  "en": "thought, idea"
+ },
+ {
+  "id": "w_n3_0655",
+  "word": "舌",
+  "reading": "した",
+  "en": "tongue"
+ },
+ {
+  "id": "w_n3_0656",
+  "word": "次第",
+  "reading": "しだい",
+  "en": "order, precedence, circumstances, immediate(ly)"
+ },
+ {
+  "id": "w_n3_0657",
+  "word": "事態",
+  "reading": "じたい",
+  "en": "situation, present state of affairs"
+ },
+ {
+  "id": "w_n3_0658",
+  "word": "従う",
+  "reading": "したがう",
+  "en": "to abide (by the rules), to obey, to follow, to accompany"
+ },
+ {
+  "id": "w_n3_0659",
+  "word": "したがって",
+  "reading": "したがって",
+  "en": "therefore, consequently, in accordance with"
+ },
+ {
+  "id": "w_n3_0660",
+  "word": "親しい",
+  "reading": "したしい",
+  "en": "intimate, close (e.g. friend)"
+ },
+ {
+  "id": "w_n3_0662",
+  "word": "失業",
+  "reading": "しつぎょう",
+  "en": "unemployment"
+ },
+ {
+  "id": "w_n3_0663",
+  "word": "実験",
+  "reading": "じっけん",
+  "en": "experiment"
+ },
+ {
+  "id": "w_n3_0664",
+  "word": "実現",
+  "reading": "じつげん",
+  "en": "implementation, materialization, realization"
+ },
+ {
+  "id": "w_n3_0666",
+  "word": "実際",
+  "reading": "じっさい",
+  "en": "practical, actual condition, status quo"
+ },
+ {
+  "id": "w_n3_0668",
+  "word": "じっと",
+  "reading": "じっと",
+  "en": "fixedly, firmly, patiently, quietly"
+ },
+ {
+  "id": "w_n3_0669",
+  "word": "実に",
+  "reading": "じつに",
+  "en": "indeed, truly, surely"
+ },
+ {
+  "id": "w_n3_0670",
+  "word": "実は",
+  "reading": "じつは",
+  "en": "as a matter of fact, by the way"
+ },
+ {
+  "id": "w_n3_0671",
+  "word": "失望",
+  "reading": "しつぼう",
+  "en": "disappointment, despair"
+ },
+ {
+  "id": "w_n3_0674",
+  "word": "自動",
+  "reading": "じどう",
+  "en": "automatic, self-motion"
+ },
+ {
+  "id": "w_n3_0675",
+  "word": "品",
+  "reading": "しな",
+  "en": "thing, article, goods, dignity, article (goods), counter for meal courses"
+ },
+ {
+  "id": "w_n3_0677",
+  "word": "芝居",
+  "reading": "しばい",
+  "en": "play, drama"
+ },
+ {
+  "id": "w_n3_0678",
+  "word": "しばしば",
+  "reading": "しばしば",
+  "en": "often, again and again, frequently"
+ },
+ {
+  "id": "w_n3_0679",
+  "word": "芝生",
+  "reading": "しばふ",
+  "en": "lawn"
+ },
+ {
+  "id": "w_n3_0680",
+  "word": "支払",
+  "reading": "しはらい",
+  "en": "payment"
+ },
+ {
+  "id": "w_n3_0682",
+  "word": "死亡",
+  "reading": "しぼう",
+  "en": "death, mortality"
+ },
+ {
+  "id": "w_n3_0683",
+  "word": "資本",
+  "reading": "しほん",
+  "en": "funds, capital"
+ },
+ {
+  "id": "w_n3_0684",
+  "word": "しまい",
+  "reading": "しまい",
+  "en": "sisters"
+ },
+ {
+  "id": "w_n3_0685",
+  "word": "しまう",
+  "reading": "しまう",
+  "en": "to finish, to close, to do something completely"
+ },
+ {
+  "id": "w_n3_0686",
+  "word": "しまった",
+  "reading": "しまった",
+  "en": "Damn it!"
+ },
+ {
+  "id": "w_n3_0687",
+  "word": "自慢",
+  "reading": "じまん",
+  "en": "pride, boast"
+ },
+ {
+  "id": "w_n3_0690",
+  "word": "占める",
+  "reading": "しめる",
+  "en": "to comprise, to account for, to make up (of), to hold, to occupy"
+ },
+ {
+  "id": "w_n3_0691",
+  "word": "霜",
+  "reading": "しも",
+  "en": "frost"
+ },
+ {
+  "id": "w_n3_0692",
+  "word": "じゃあ",
+  "reading": "じゃあ",
+  "en": "well, well then"
+ },
+ {
+  "id": "w_n3_0693",
+  "word": "借金",
+  "reading": "しゃっきん",
+  "en": "debt, loan, liabilities"
+ },
+ {
+  "id": "w_n3_0694",
+  "word": "しゃべる",
+  "reading": "しゃべる",
+  "en": "to talk, to chat, to chatter"
+ },
+ {
+  "id": "w_n3_0695",
+  "word": "州",
+  "reading": "しゅう",
+  "en": "state (of the US, Australia, India, Germany, etc.), province (e.g. of Canada), county (e.g. of the UK), region (e.g. of Italy)"
+ },
+ {
+  "id": "w_n3_0696",
+  "word": "週",
+  "reading": "しゅう",
+  "en": "week"
+ },
+ {
+  "id": "w_n3_0697",
+  "word": "銃",
+  "reading": "じゅう",
+  "en": "gun"
+ },
+ {
+  "id": "w_n3_0698",
+  "word": "周囲",
+  "reading": "しゅうい",
+  "en": "surroundings, circumference, environs"
+ },
+ {
+  "id": "w_n3_0699",
+  "word": "収穫",
+  "reading": "しゅうかく",
+  "en": "harvest, crop, ingathering"
+ },
+ {
+  "id": "w_n3_0700",
+  "word": "週間",
+  "reading": "しゅうかん",
+  "en": "week, weekly"
+ },
+ {
+  "id": "w_n3_0701",
+  "word": "宗教",
+  "reading": "しゅうきょう",
+  "en": "religion"
+ },
+ {
+  "id": "w_n3_0702",
+  "word": "重視",
+  "reading": "じゅうし",
+  "en": "importance, stress, serious consideration"
+ },
+ {
+  "id": "w_n3_0703",
+  "word": "就職",
+  "reading": "しゅうしょく",
+  "en": "finding employment, inauguration"
+ },
+ {
+  "id": "w_n3_0704",
+  "word": "ジュース",
+  "reading": "ジュース",
+  "en": "juice, soft drink, deuce"
+ },
+ {
+  "id": "w_n3_0705",
+  "word": "修正",
+  "reading": "しゅうせい",
+  "en": "amendment, correction, revision, modification"
+ },
+ {
+  "id": "w_n3_0706",
+  "word": "渋滞",
+  "reading": "じゅうたい",
+  "en": "congestion (e.g. traffic), delay, stagnation"
+ },
+ {
+  "id": "w_n3_0708",
+  "word": "住宅",
+  "reading": "じゅうたく",
+  "en": "resident, housing"
+ },
+ {
+  "id": "w_n3_0709",
+  "word": "集団",
+  "reading": "しゅうだん",
+  "en": "group, mass"
+ },
+ {
+  "id": "w_n3_0711",
+  "word": "収入",
+  "reading": "しゅうにゅう",
+  "en": "income, receipts, revenue"
+ },
+ {
+  "id": "w_n3_0712",
+  "word": "住民",
+  "reading": "じゅうみん",
+  "en": "citizens, inhabitants, residents, population"
+ },
+ {
+  "id": "w_n3_0714",
+  "word": "修理",
+  "reading": "しゅうり",
+  "en": "repairing, mending"
+ },
+ {
+  "id": "w_n3_0716",
+  "word": "宿泊",
+  "reading": "しゅくはく",
+  "en": "lodging"
+ },
+ {
+  "id": "w_n3_0717",
+  "word": "手術",
+  "reading": "しゅじゅつ",
+  "en": "surgical operation"
+ },
+ {
+  "id": "w_n3_0718",
+  "word": "首相",
+  "reading": "しゅしょう",
+  "en": "Prime Minister"
+ },
+ {
+  "id": "w_n3_0719",
+  "word": "手段",
+  "reading": "しゅだん",
+  "en": "means, way, measure"
+ },
+ {
+  "id": "w_n3_0720",
+  "word": "主張",
+  "reading": "しゅちょう",
+  "en": "claim, request, insistence, assertion"
+ },
+ {
+  "id": "w_n3_0721",
+  "word": "出身",
+  "reading": "しゅっしん",
+  "en": "graduate from, come from"
+ },
+ {
+  "id": "w_n3_0722",
+  "word": "出版",
+  "reading": "しゅっぱん",
+  "en": "publication"
+ },
+ {
+  "id": "w_n3_0723",
+  "word": "首都",
+  "reading": "しゅと",
+  "en": "capital city"
+ },
+ {
+  "id": "w_n3_0724",
+  "word": "主婦",
+  "reading": "しゅふ",
+  "en": "housewife, mistress"
+ },
+ {
+  "id": "w_n3_0725",
+  "word": "主要",
+  "reading": "しゅよう",
+  "en": "chief, main, principal, major"
+ },
+ {
+  "id": "w_n3_0726",
+  "word": "需要",
+  "reading": "じゅよう",
+  "en": "demand, request"
+ },
+ {
+  "id": "w_n3_0727",
+  "word": "種類",
+  "reading": "しゅるい",
+  "en": "variety, kind, type"
+ },
+ {
+  "id": "w_n3_0728",
+  "word": "順",
+  "reading": "じゅん",
+  "en": "order, turn"
+ },
+ {
+  "id": "w_n3_0729",
+  "word": "瞬間",
+  "reading": "しゅんかん",
+  "en": "moment, second, instant"
+ },
+ {
+  "id": "w_n3_0730",
+  "word": "順調",
+  "reading": "じゅんちょう",
+  "en": "favourable, doing well, O.K., all right"
+ },
+ {
+  "id": "w_n3_0731",
+  "word": "順番",
+  "reading": "じゅんばん",
+  "en": "turn (in line), order of things"
+ },
+ {
+  "id": "w_n3_0733",
+  "word": "章",
+  "reading": "しょう",
+  "en": "chapter, section, medal"
+ },
+ {
+  "id": "w_n3_0734",
+  "word": "賞",
+  "reading": "しょう",
+  "en": "prize, award"
+ },
+ {
+  "id": "w_n3_0735",
+  "word": "使用",
+  "reading": "しよう",
+  "en": "use, application, employment, utilization"
+ },
+ {
+  "id": "w_n3_0736",
+  "word": "障害",
+  "reading": "しょうがい",
+  "en": "obstacle, impediment (fault), damage"
+ },
+ {
+  "id": "w_n3_0737",
+  "word": "奨学金",
+  "reading": "しょうがくきん",
+  "en": "scholarship"
+ },
+ {
+  "id": "w_n3_0738",
+  "word": "乗客",
+  "reading": "じょうきゃく",
+  "en": "passenger"
+ },
+ {
+  "id": "w_n3_0739",
+  "word": "上京",
+  "reading": "じょうきょう",
+  "en": "proceeding to the capital (Tokyo)"
+ },
+ {
+  "id": "w_n3_0740",
+  "word": "状況",
+  "reading": "じょうきょう",
+  "en": "state of affairs, situation, circumstances"
+ },
+ {
+  "id": "w_n3_0741",
+  "word": "条件",
+  "reading": "じょうけん",
+  "en": "conditions, terms"
+ },
+ {
+  "id": "w_n3_0742",
+  "word": "正午",
+  "reading": "しょうご",
+  "en": "noon, mid-day"
+ },
+ {
+  "id": "w_n3_0743",
+  "word": "正直",
+  "reading": "しょうじき",
+  "en": "honesty, integrity, frankness"
+ },
+ {
+  "id": "w_n3_0744",
+  "word": "常識",
+  "reading": "じょうしき",
+  "en": "common sense"
+ },
+ {
+  "id": "w_n3_0747",
+  "word": "症状",
+  "reading": "しょうじょう",
+  "en": "symptoms, condition"
+ },
+ {
+  "id": "w_n3_0748",
+  "word": "生じる",
+  "reading": "しょうじる",
+  "en": "to produce, to yield, to result from, to arise, to be generated"
+ },
+ {
+  "id": "w_n3_0749",
+  "word": "状態",
+  "reading": "じょうたい",
+  "en": "condition, situation, circumstances, state"
+ },
+ {
+  "id": "w_n3_0750",
+  "word": "上達",
+  "reading": "じょうたつ",
+  "en": "improvement, advance, progress"
+ },
+ {
+  "id": "w_n3_0751",
+  "word": "冗談",
+  "reading": "じょうだん",
+  "en": "jest, joke"
+ },
+ {
+  "id": "w_n3_0752",
+  "word": "上等",
+  "reading": "じょうとう",
+  "en": "superiority, first class, very good"
+ },
+ {
+  "id": "w_n3_0753",
+  "word": "衝突",
+  "reading": "しょうとつ",
+  "en": "collision, conflict"
+ },
+ {
+  "id": "w_n3_0754",
+  "word": "商人",
+  "reading": "しょうにん",
+  "en": "trader, shopkeeper, merchant"
+ },
+ {
+  "id": "w_n3_0755",
+  "word": "承認",
+  "reading": "しょうにん",
+  "en": "recognition, acknowledgement, approval, consent, agreement"
+ },
+ {
+  "id": "w_n3_0756",
+  "word": "少年",
+  "reading": "しょうねん",
+  "en": "boys, juveniles"
+ },
+ {
+  "id": "w_n3_0758",
+  "word": "消費",
+  "reading": "しょうひ",
+  "en": "consumption, expenditure"
+ },
+ {
+  "id": "w_n3_0759",
+  "word": "商品",
+  "reading": "しょうひん",
+  "en": "commodity, article of commerce, goods, stock, merchandise"
+ },
+ {
+  "id": "w_n3_0760",
+  "word": "消防",
+  "reading": "しょうぼう",
+  "en": "fire fighting, fire department"
+ },
+ {
+  "id": "w_n3_0761",
+  "word": "情報",
+  "reading": "じょうほう",
+  "en": "information, (military) intelligence"
+ },
+ {
+  "id": "w_n3_0762",
+  "word": "証明",
+  "reading": "しょうめい",
+  "en": "proof, verification"
+ },
+ {
+  "id": "w_n3_0763",
+  "word": "女王",
+  "reading": "じょおう",
+  "en": "queen"
+ },
+ {
+  "id": "w_n3_0764",
+  "word": "職",
+  "reading": "しょく",
+  "en": "employment"
+ },
+ {
+  "id": "w_n3_0766",
+  "word": "食卓",
+  "reading": "しょくたく",
+  "en": "dining table"
+ },
+ {
+  "id": "w_n3_0767",
+  "word": "食品",
+  "reading": "しょくひん",
+  "en": "commodity, foodstuff"
+ },
+ {
+  "id": "w_n3_0768",
+  "word": "植物",
+  "reading": "しょくぶつ",
+  "en": "plant, vegetation"
+ },
+ {
+  "id": "w_n3_0769",
+  "word": "食物",
+  "reading": "しょくもつ",
+  "en": "food, foodstuff"
+ },
+ {
+  "id": "w_n3_0770",
+  "word": "食欲",
+  "reading": "しょくよく",
+  "en": "appetite (for food)"
+ },
+ {
+  "id": "w_n3_0771",
+  "word": "食料",
+  "reading": "しょくりょう",
+  "en": "food"
+ },
+ {
+  "id": "w_n3_0772",
+  "word": "食糧",
+  "reading": "しょくりょう",
+  "en": "provisions, rations"
+ },
+ {
+  "id": "w_n3_0774",
+  "word": "女子",
+  "reading": "じょし",
+  "en": "woman, girl"
+ },
+ {
+  "id": "w_n3_0775",
+  "word": "助手",
+  "reading": "じょしゅ",
+  "en": "helper, helpmeet, assistant, tutor"
+ },
+ {
+  "id": "w_n3_0776",
+  "word": "徐々に",
+  "reading": "じょじょに",
+  "en": "slowly, little by little, gradually, steadily, quietly"
+ },
+ {
+  "id": "w_n3_0777",
+  "word": "署名",
+  "reading": "しょめい",
+  "en": "signature"
+ },
+ {
+  "id": "w_n3_0778",
+  "word": "書物",
+  "reading": "しょもつ",
+  "en": "books"
+ },
+ {
+  "id": "w_n3_0779",
+  "word": "女優",
+  "reading": "じょゆう",
+  "en": "actress"
+ },
+ {
+  "id": "w_n3_0780",
+  "word": "処理",
+  "reading": "しょり",
+  "en": "processing, dealing with, treatment, disposition, disposal"
+ },
+ {
+  "id": "w_n3_0781",
+  "word": "書類",
+  "reading": "しょるい",
+  "en": "documents, official papers"
+ },
+ {
+  "id": "w_n3_0782",
+  "word": "知らせ",
+  "reading": "しらせ",
+  "en": "notice"
+ },
+ {
+  "id": "w_n3_0783",
+  "word": "尻",
+  "reading": "しり",
+  "en": "buttocks, bottom"
+ },
+ {
+  "id": "w_n3_0784",
+  "word": "印",
+  "reading": "しるし",
+  "en": "mark, symbol, evidence"
+ },
+ {
+  "id": "w_n3_0785",
+  "word": "城",
+  "reading": "しろ",
+  "en": "castle"
+ },
+ {
+  "id": "w_n3_0787",
+  "word": "神経",
+  "reading": "しんけい",
+  "en": "nerve, sensitivity"
+ },
+ {
+  "id": "w_n3_0788",
+  "word": "真剣",
+  "reading": "しんけん",
+  "en": "seriousness, earnestness"
+ },
+ {
+  "id": "w_n3_0789",
+  "word": "信仰",
+  "reading": "しんこう",
+  "en": "(religious) faith, belief, creed"
+ },
+ {
+  "id": "w_n3_0792",
+  "word": "深刻",
+  "reading": "しんこく",
+  "en": "serious"
+ },
+ {
+  "id": "w_n3_0794",
+  "word": "人種",
+  "reading": "じんしゅ",
+  "en": "race (of people)"
+ },
+ {
+  "id": "w_n3_0795",
+  "word": "信じる",
+  "reading": "しんじる",
+  "en": "to believe, to place trust in"
+ },
+ {
+  "id": "w_n3_0798",
+  "word": "新鮮",
+  "reading": "しんせん",
+  "en": "fresh"
+ },
+ {
+  "id": "w_n3_0801",
+  "word": "慎重",
+  "reading": "しんちょう",
+  "en": "discretion, prudence"
+ },
+ {
+  "id": "w_n3_0803",
+  "word": "審判",
+  "reading": "しんぱん",
+  "en": "refereeing, trial, judgement, umpire, referee"
+ },
+ {
+  "id": "w_n3_0804",
+  "word": "人物",
+  "reading": "じんぶつ",
+  "en": "character, personality, person, man, personage, talented man"
+ },
+ {
+  "id": "w_n3_0805",
+  "word": "進歩",
+  "reading": "しんぽ",
+  "en": "progress, development"
+ },
+ {
+  "id": "w_n3_0806",
+  "word": "親友",
+  "reading": "しんゆう",
+  "en": "close friend, buddy"
+ },
+ {
+  "id": "w_n3_0807",
+  "word": "信用",
+  "reading": "しんよう",
+  "en": "confidence, dependence, credit, faith"
+ },
+ {
+  "id": "w_n3_0808",
+  "word": "信頼",
+  "reading": "しんらい",
+  "en": "reliance, trust, confidence"
+ },
+ {
+  "id": "w_n3_0809",
+  "word": "心理",
+  "reading": "しんり",
+  "en": "mentality"
+ },
+ {
+  "id": "w_n3_0810",
+  "word": "人類",
+  "reading": "じんるい",
+  "en": "mankind, humanity"
+ },
+ {
+  "id": "w_n3_0811",
+  "word": "巣",
+  "reading": "す",
+  "en": "nest, rookery, breeding place, beehive, cobweb"
+ },
+ {
+  "id": "w_n3_0814",
+  "word": "推薦",
+  "reading": "すいせん",
+  "en": "recommendation"
+ },
+ {
+  "id": "w_n3_0815",
+  "word": "スイッチ",
+  "reading": "スイッチ",
+  "en": "switch"
+ },
+ {
+  "id": "w_n3_0816",
+  "word": "睡眠",
+  "reading": "すいみん",
+  "en": "sleep"
+ },
+ {
+  "id": "w_n3_0817",
+  "word": "数字",
+  "reading": "すうじ",
+  "en": "numeral, figure"
+ },
+ {
+  "id": "w_n3_0818",
+  "word": "スープ",
+  "reading": "スープ",
+  "en": "(Western) soup"
+ },
+ {
+  "id": "w_n3_0819",
+  "word": "末",
+  "reading": "すえ",
+  "en": "the end of, powder"
+ },
+ {
+  "id": "w_n3_0820",
+  "word": "姿",
+  "reading": "すがた",
+  "en": "figure, shape, appearance"
+ },
+ {
+  "id": "w_n3_0821",
+  "word": "スキー",
+  "reading": "スキー",
+  "en": "skiing"
+ },
+ {
+  "id": "w_n3_0822",
+  "word": "救う",
+  "reading": "すくう",
+  "en": "to rescue from, to help out of"
+ },
+ {
+  "id": "w_n3_0823",
+  "word": "優れる",
+  "reading": "すぐれる",
+  "en": "to surpass, to outstrip, to excel"
+ },
+ {
+  "id": "w_n3_0824",
+  "word": "スケート",
+  "reading": "スケート",
+  "en": "skate(s), skating"
+ },
+ {
+  "id": "w_n3_0825",
+  "word": "少しも",
+  "reading": "すこしも",
+  "en": "anything of, not one bit"
+ },
+ {
+  "id": "w_n3_0826",
+  "word": "過ごす",
+  "reading": "すごす",
+  "en": "to pass, to spend, to go through, to tide over"
+ },
+ {
+  "id": "w_n3_0827",
+  "word": "筋",
+  "reading": "すじ",
+  "en": "muscle, string, line"
+ },
+ {
+  "id": "w_n3_0828",
+  "word": "勧める",
+  "reading": "すすめる",
+  "en": "to recommend, to advise, to encourage, to offer (wine)"
+ },
+ {
+  "id": "w_n3_0829",
+  "word": "進める",
+  "reading": "すすめる",
+  "en": "to advance, to promote, to hasten"
+ },
+ {
+  "id": "w_n3_0830",
+  "word": "スター",
+  "reading": "スター",
+  "en": "star"
+ },
+ {
+  "id": "w_n3_0831",
+  "word": "スタイル",
+  "reading": "スタイル",
+  "en": "style"
+ },
+ {
+  "id": "w_n3_0832",
+  "word": "スタンド",
+  "reading": "スタンド",
+  "en": "stand"
+ },
+ {
+  "id": "w_n3_0833",
+  "word": "頭痛",
+  "reading": "ずつう",
+  "en": "headache"
+ },
+ {
+  "id": "w_n3_0834",
+  "word": "ずっと",
+  "reading": "ずっと",
+  "en": "consecutively, throughout, a lot"
+ },
+ {
+  "id": "w_n3_0835",
+  "word": "すてき",
+  "reading": "すてき",
+  "en": "lovely, dreamy, beautiful, great"
+ },
+ {
+  "id": "w_n3_0837",
+  "word": "すなわち",
+  "reading": "すなわち",
+  "en": "that is, namely (i.e.)"
+ },
+ {
+  "id": "w_n3_0839",
+  "word": "全て",
+  "reading": "すべて",
+  "en": "all, the whole, entirely, in general, wholly"
+ },
+ {
+  "id": "w_n3_0840",
+  "word": "済ませる",
+  "reading": "すませる",
+  "en": "to be finished"
+ },
+ {
+  "id": "w_n3_0841",
+  "word": "鋭い",
+  "reading": "するどい",
+  "en": "pointed, sharp"
+ },
+ {
+  "id": "w_n3_0842",
+  "word": "せい",
+  "reading": "せい",
+  "en": "cause, reason, fault"
+ },
+ {
+  "id": "w_n3_0843",
+  "word": "性",
+  "reading": "せい",
+  "en": "sex, gender"
+ },
+ {
+  "id": "w_n3_0844",
+  "word": "正",
+  "reading": "せい",
+  "en": "(logical) true, regular"
+ },
+ {
+  "id": "w_n3_0845",
+  "word": "背",
+  "reading": "せい",
+  "en": "height, stature"
+ }
+]

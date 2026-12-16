@@ -1,0 +1,1757 @@
+{
+ "k_n1_0301": {
+  "components": [
+   {
+    "component": "中",
+    "meaning_bn": "মাঝ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "মনের (心) মাঝখানে (中) সোজা আনুগত্য — 'আনুগত্য/নিষ্ঠা' (忠)।"
+ },
+ "k_n1_0302": {
+  "components": [
+   {
+    "component": "人",
+    "meaning_bn": "মানুষ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "匕",
+    "meaning_bn": "কম্বল",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "卩",
+    "meaning_bn": "মোহর",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "মানুষ (人) ঘরের (匕) ভিতরে মোহর (卩) লাগিয়ে আটকে রাখা — 'গুদাম/ভান্ডার' (倉)।"
+ },
+ "k_n1_0303": {
+  "components": [
+   {
+    "component": "厶",
+    "meaning_bn": "ছোট",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "彡",
+    "meaning_bn": "চুলের রেখা",
+    "role_bn": "ডানে"
+   },
+   {
+    "component": "丷",
+    "meaning_bn": "দুই ভাগ",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "ছোট্ট (厶) যত্নের চুল (彡) দুই ভাগে (丷) কামড় — সুদর্শন ছেলে — 'ছেলে/সুন্দর' (彦)।"
+ },
+ "k_n1_0304": {
+  "components": [
+   {
+    "component": "干",
+    "meaning_bn": "কাণ্ড",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "月",
+    "meaning_bn": "মাংস",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "কাণ্ডের (干) মতো মাংসের (月) অঙ্গ — রক্ত জোগায় — 'যকৃত/নিষ্ঠা' (肝)।"
+ },
+ "k_n1_0305": {
+  "components": [
+   {
+    "component": "昆",
+    "meaning_bn": "গোত্র",
+    "role_bn": "ডান অংশ"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "বাম অংশ"
+   }
+  ],
+  "story_bn": "গোত্রের (昆) মুখ দিয়ে (口) ডাক দেওয়া — 'চিৎকার/আহ্বান' (喚)।"
+ },
+ "k_n1_0306": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "亡",
+    "meaning_bn": "লোপ",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পানি (氵) নদীর ধারে চলে, লোপ (亡) পায় না — 'পাশাপাশি চলা' (沿)।"
+ },
+ "k_n1_0307": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "少",
+    "meaning_bn": "কম",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "নারীর (女) কম (少) কথাতেও আকর্ষণ — 'চমৎকার/সুন্দর' (妙)।"
+ },
+ "k_n1_0308": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "昌",
+    "meaning_bn": "উজ্জ্বল",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "মুখ দিয়ে (口) উজ্জ্বল (昌) গলায় তান লেগে গান — 'পাঠ/গান' (唱)।"
+ },
+ "k_n1_0309": {
+  "components": [
+   {
+    "component": "阝",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "可",
+    "meaning_bn": "সম্ভব",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (阝) কোণে (可) ভরা স্থান — 'নিকারি/কোণ' (阿)।"
+ },
+ "k_n1_0310": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "নিচে"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "উপরে"
+   }
+  ],
+  "story_bn": "মুখের (口) মতো দশ (十) ফাঁক, নিচে সুতা (糸) বেঁধে টেনে — 'অনুসন্ধান/দড়ি' (索)।"
+ },
+ "k_n1_0311": {
+  "components": [
+   {
+    "component": "讠",
+    "meaning_bn": "কথা",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "成",
+    "meaning_bn": "সাধনা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "কথা (讠) দিয়ে কাজ সাধন (成) — 'আন্তরিকতা/সত্য' (誠)।"
+ },
+ "k_n1_0312": {
+  "components": [
+   {
+    "component": "衣",
+    "meaning_bn": "পোশাক",
+    "role_bn": "বাইরে"
+   },
+   {
+    "component": "襄",
+    "meaning_bn": "সহায়",
+    "role_bn": "ভিতরে"
+   }
+  ],
+  "story_bn": "পোশাক (衣) পরে সহায় (襄) নিয়ে হামলা — 'আক্রমণ/বিরসি' (襲)।"
+ },
+ "k_n1_0313": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "堇",
+    "meaning_bn": "জট",
+    "role_bn": "ডান-উপর"
+   },
+   {
+    "component": "力",
+    "meaning_bn": "শক্তি",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "মনের (忄) জট (堇) শক্তি (力) দিয়ে ভাঙা — 'সৌহার্দ্য/পরিশ্রম' (懇)।"
+ },
+ "k_n1_0314": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "拜",
+    "meaning_bn": "প্রণাম",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "মানুষ (亻) প্রণাম (拜) দিয়ে দরশন — 'নায়ক/ভাবনা' (俳)।"
+ },
+ "k_n1_0315": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "京",
+    "meaning_bn": "রাজধানী",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "গাছের (木) রাজধানীর (京) মতো সোজা কাণ্ড — 'নকশা/কাঠি' (柄)।"
+ },
+ "k_n1_0316": {
+  "components": [
+   {
+    "component": "敬",
+    "meaning_bn": "বিনয়",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "馬",
+    "meaning_bn": "গোড়া",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "বিনয় (敬) দেখে গোড়ার (馬) চিৎকার — 'বিস্ময়/সংকট' (驚)।"
+ },
+ "k_n1_0317": {
+  "components": [
+   {
+    "component": "广",
+    "meaning_bn": "ছাদ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "林",
+    "meaning_bn": "বন",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "ছাদের (广) নিচে বনের (林) মতো পাটের আঁশ গজায় — 'পাট/আঁশ' (麻)।"
+ },
+ "k_n1_0318": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "子",
+    "meaning_bn": "পলাশ",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "গাছে (木) পলাশ (子) ঝুলে — 'আলুবোকা' (李)।"
+ },
+ "k_n1_0319": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "告",
+    "meaning_bn": "সংবাদ",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পানির (氵) ভাষায় সংবাদ (告) ছড়ানো — 'বিশাল/প্রবাহ' (浩)।"
+ },
+ "k_n1_0320": {
+  "components": [
+   {
+    "component": "齐",
+    "meaning_bn": "সম",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "刂",
+    "meaning_bn": "খাঁটি",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "সম (齐) মাপে খাঁটি দিয়ে (刂) কেটে ফেলা — 'ওষুধের মাত্রা' (剤)।"
+ },
+ "k_n1_0321": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "世",
+    "meaning_bn": "পৃথিবী",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পানি (氵) পৃথিবীর (世) ঢাল ধরে দৌড় — 'স্রোত/প্রবল ধারা' (瀬)।"
+ },
+ "k_n1_0322": {
+  "components": [
+   {
+    "component": "取",
+    "meaning_bn": "নদা",
+    "role_bn": "ভিতরে"
+   },
+   {
+    "component": "辶",
+    "meaning_bn": "চলা",
+    "role_bn": "বাইরে"
+   }
+  ],
+  "story_bn": "নদা (取) করে চলা (辶) পাশাধারে — 'আগ্রহ/গতি' (趣)।"
+ },
+ "k_n1_0323": {
+  "components": [
+   {
+    "component": "阝",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "冂",
+    "meaning_bn": "গেট",
+    "role_bn": "ডান-উপর"
+   },
+   {
+    "component": "人",
+    "meaning_bn": "মানুষ",
+    "role_bn": "ডান-মাঝ"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "পাহাড়ে (阝) গেট (冂) ভেতর মানুষ (人) দশ (十) পড়ে — 'পতন/আছড়ে থাকা' (陥)।"
+ },
+ "k_n1_0324": {
+  "components": [
+   {
+    "component": "冖",
+    "meaning_bn": "আচ্ছাদন",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "不",
+    "meaning_bn": "না",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "আচ্ছাদনের (冖) নিচে 'না' (不) দশ (十) — বিশুদ্ধ স্থান — 'উপবৃত্তি/সম্পর্ক' (斎)।"
+ },
+ "k_n1_0325": {
+  "components": [
+   {
+    "component": "毌",
+    "meaning_bn": "জড়ানো",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "貝",
+    "meaning_bn": "সিউল",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "জড়ানো (毌) সুতা দিয়ে সিউলের (貝) ছিদ্র ভেদ করা — 'নিজস্ব/যা' (貫)।"
+ },
+ "k_n1_0326": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "山",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পাহাড়ে (山) মানুষ (亻) একাই — 'সন্ন্যাসী/উন্নত' (仙)।"
+ },
+ "k_n1_0327": {
+  "components": [
+   {
+    "component": "尸",
+    "meaning_bn": "শুভ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "中",
+    "meaning_bn": "মাঝ",
+    "role_bn": "মাঝ-বাম"
+   },
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "মাঝ-ডান"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "শুভ (尸) চিত্রে নারী (女) মাঝখানে (中), নিচে মন (心) — 'আশ্বাস/উদ্ভাবন' (慰)।"
+ },
+ "k_n1_0328": {
+  "components": [
+   {
+    "component": "广",
+    "meaning_bn": "ছাদ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "予",
+    "meaning_bn": "প্রদান",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "ছাদের (广) ভিতরে প্রদান (予) করা — 'ভূমিকা/শুরু' (序)।"
+ },
+ "k_n1_0329": {
+  "components": [
+   {
+    "component": "勹",
+    "meaning_bn": "জড়ানো",
+    "role_bn": "বাইরে"
+   },
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "ভিতরে"
+   }
+  ],
+  "story_bn": "জড়ানো (勹) সুয়ে সূর্য (日) — 'দশ দিন/শেষ' (旬)।"
+ },
+ "k_n1_0330": {
+  "components": [
+   {
+    "component": "䒑",
+    "meaning_bn": "দুই পাতা",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "并",
+    "meaning_bn": "সম",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "এক",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "দুই পাতা (䒑) সম (并) করে এক (一) হাত দিয়ে ধরা — 'একইসাথে/উভয়' (兼)।"
+ },
+ "k_n1_0331": {
+  "components": [
+   {
+    "component": "耳",
+    "meaning_bn": "কান",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "王",
+    "meaning_bn": "রাজা",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "কান (耳) দিয়ে শুনে মুখে (口) রাজা (王) — 'পবিত্র/গু' (聖)।"
+ },
+ "k_n1_0332": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "সূর্যের (日) দশ (十) আলো পড়ে স্বাদ জাগে — 'স্বাদ/প্রসাদ' (旨)।"
+ },
+ "k_n1_0333": {
+  "components": [
+   {
+    "component": "艮",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "卩",
+    "meaning_bn": "মোহর",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (艮) পেছনে মোহর (卩) দিয়ে বসে — 'তাৎক্ষণিক/ইতিমধ্যে' (即)।"
+ },
+ "k_n1_0334": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "卯",
+    "meaning_bn": "পাঁচটা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "গাছের (木) পাঁচ (卯) ডালে ঝুলে — 'উইলো/কাঠ' (柳)।"
+ },
+ "k_n1_0335": {
+  "components": [
+   {
+    "component": "人",
+    "meaning_bn": "মানুষ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "舌",
+    "meaning_bn": "জিহ্বা",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "মানুষের (人) জিহ্বায় (舌) বাসের ঘর — 'ঘর/আশ্রয়' (舎)।"
+ },
+ "k_n1_0336": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "為",
+    "meaning_bn": "করা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "মানুষ (亻) করে দেখায় (為) — 'মিথ্যা/বঞ্চনা' (偽)।"
+ },
+ "k_n1_0337": {
+  "components": [
+   {
+    "component": "車",
+    "meaning_bn": "গাড়ি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "交",
+    "meaning_bn": "সম",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "গাড়ির (車) চাকা সম (交) করে তুলনা — 'তুলনা/সামঞ্জস্য' (較)।"
+ },
+ "k_n1_0338": {
+  "components": [
+   {
+    "component": "雨",
+    "meaning_bn": "বর্ষণ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "革",
+    "meaning_bn": "চামড়া",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "月",
+    "meaning_bn": "চন্দ্র",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "বর্ষার (雨) চামড়ার (革) তেড়ে চন্দ্র (月) দেখে — 'আধিপত্য/স্বয়ং' (覇)।"
+ },
+ "k_n1_0339": {
+  "components": [
+   {
+    "component": "讠",
+    "meaning_bn": "কথা",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "荊",
+    "meaning_bn": "জাওলা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "কথা (讠) জাওলার (荊) মতো খোলা — 'বিস্তারিত/সুস্পষ্ট' (詳)।"
+ },
+ "k_n1_0340": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "氏",
+    "meaning_bn": "গোত্র",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "হাত দিয়ে (扌) গোত্রের (氏) সীমানা আটকে — 'প্রতিরোধ/স্পর্শ' (抵)।"
+ },
+ "k_n1_0341": {
+  "components": [
+   {
+    "component": "井",
+    "meaning_bn": "কূপ",
+    "role_bn": "বাম-উপর"
+   },
+   {
+    "component": "刂",
+    "meaning_bn": "ছুরি",
+    "role_bn": "বাম-নিচ"
+   },
+   {
+    "component": "月",
+    "meaning_bn": "মাংস",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "কূপ (井) কেটে ছুরি (刂) দিয়ে শাস্তি — মাংস (月) ভাঙার মতো — 'হুমকি/ভয়' (脅)।"
+ },
+ "k_n1_0342": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "戊",
+    "meaning_bn": "খণ্ড",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) খণ্ড (戊) দিয়ে গজানো — 'ঘন/উপজীবিক' (茂)।"
+ },
+ "k_n1_0343": {
+  "components": [
+   {
+    "component": "羊",
+    "meaning_bn": "ভেড়া",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "乂",
+    "meaning_bn": "কাটা",
+    "role_bn": "ডান-উপর"
+   },
+   {
+    "component": "巾",
+    "meaning_bn": "কাপড়",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "ভেড়া (羊) কাটা (乂) করে কাপড়ে (巾) মুড়ে দেওয়া — 'উৎসর্গ/জерт' (犠)।"
+ },
+ "k_n1_0344": {
+  "components": [
+   {
+    "component": "方",
+    "meaning_bn": "দিক",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "其",
+    "meaning_bn": "তিনি",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "দিক নির্দেশকারী (方) তাঁর (其) দণ্ডে টাঙ্গানো — 'পতাকা/নম্বার' (旗)।"
+ },
+ "k_n1_0345": {
+  "components": [
+   {
+    "component": "足",
+    "meaning_bn": "পা",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "巨",
+    "meaning_bn": "গiant",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পা (足) দিয়ে গigan্ট (巨) দূরত্ব পূরণ — 'দূরত্ব/খাঁচা' (距)।"
+ },
+ "k_n1_0346": {
+  "components": [
+   {
+    "component": "牙",
+    "meaning_bn": "দন্ত",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "隹",
+    "meaning_bn": "পক্ষী",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "দন্তের (牙) দাগ পক্ষীর (隹) পালকে — 'মার্জিত/রং' (雅)।"
+ },
+ "k_n1_0347": {
+  "components": [
+   {
+    "component": "食",
+    "meaning_bn": "খাওয়া",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "亠",
+    "meaning_bn": "সূচ",
+    "role_bn": "ডান-উপর"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "ডান-মাঝ"
+   },
+   {
+    "component": "大",
+    "meaning_bn": "বড়",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "খাওয়ার (食) সামনে সূচ (亠) দিয়ে মুখ (口) বড় (大) করে — 'সজ্জা/অলংকার' (飾)।"
+ },
+ "k_n1_0348": {
+  "components": [
+   {
+    "component": "冂",
+    "meaning_bn": "গেট",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "মাঝ-বাম"
+   },
+   {
+    "component": "冂",
+    "meaning_bn": "গেট",
+    "role_bn": "মাঝ-ডান"
+   },
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "দুটি গেট (冂) দুই সুতা (糸) দিয়ে জোড়া — 'জাল/পা' (網)।"
+ },
+ "k_n1_0349": {
+  "components": [
+   {
+    "component": "立",
+    "meaning_bn": "দাঁড়ানো",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "丷",
+    "meaning_bn": "দুই ভাগ",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "এক",
+    "role_bn": "মাঝনিচ"
+   },
+   {
+    "component": "乚",
+    "meaning_bn": "মাথা",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "দাঁড়িয়ে (立) দুই ভাগ (丷) করে এক (一) দাগ, মাথা (乚) ঘুরিয়ে — 'ড্র্যাগন/দ্রুত' (竜)।"
+ },
+ "k_n1_0350": {
+  "components": [
+   {
+    "component": "讠",
+    "meaning_bn": "কথা",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "ডান-উপর"
+   },
+   {
+    "component": "寸",
+    "meaning_bn": "ইঞ্চি",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "কথা (讠) মাটির (土) মাপে ইঞ্চি (寸) দিয়ে গুটি — 'কবিতা/রসকল্যা' (詩)।"
+ },
+ "k_n1_0351": {
+  "components": [
+   {
+    "component": "敏",
+    "meaning_bn": "তীব্র",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "তীব্র (敏) ভাবের নিচে সুতা (糸) জড়িয়ে — 'ঘন/জটিল' (繁)।"
+ },
+ "k_n1_0352": {
+  "components": [
+   {
+    "component": "立",
+    "meaning_bn": "দাঁড়ানো",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "田",
+    "meaning_bn": "খালি",
+    "role_bn": "মাঝ-বাম"
+   },
+   {
+    "component": "共",
+    "meaning_bn": "সাধারণ",
+    "role_bn": "মাঝ-ডান"
+   },
+   {
+    "component": "羽",
+    "meaning_bn": "পালক",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "দাঁড়িয়ে (立) খালির (田) সাথে সাধারণ (共) ভাব, নিচে পালক (羽) — 'ডানা/সহায়' (翼)।"
+ },
+ "k_n1_0353": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "次",
+    "meaning_bn": "পর্যায়",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) নিচে পর্যায় (次) ক্রমে কাঁটা বের হয় — 'কাঁটা/শক্ত ঘাস' (茨)।"
+ },
+ "k_n1_0354": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "羊",
+    "meaning_bn": "ভেড়া",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "白",
+    "meaning_bn": "শ্বেত",
+    "role_bn": "ডান-মাঝ"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "ডান-নিচে"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "এক",
+    "role_bn": "ডান-নিচ"
+   }
+  ],
+  "story_bn": "পানির (氵) ময়লা ভেড়া (羊), সাদা (白) দশ (十) এক (一) ভাগে — 'জলজ/ভিড়' (潟)।"
+ },
+ "k_n1_0355": {
+  "components": [
+   {
+    "component": "戈",
+    "meaning_bn": "দাঁড়ি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "亠",
+    "meaning_bn": "সূচ",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "ডান-মাঝে"
+   },
+   {
+    "component": "大",
+    "meaning_bn": "বড়",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "দাঁড়ির (戈) সূচ (亠) দিয়ে মুখ (口) বড় (大) করে লড়াই — 'শত্রু/সবিনয়' (敵)।"
+ },
+ "k_n1_0356": {
+  "components": [
+   {
+    "component": "鬼",
+    "meaning_bn": "ভূত",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "未",
+    "meaning_bn": "পূর্বের",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "ভূতের (鬼) পূর্বের (未) ছায়াতে আকর্ষণ — 'আকর্ষণ/পরিপাচ' (魅)।"
+ },
+ "k_n1_0357": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "舌",
+    "meaning_bn": "জিহ্বা",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "নারীর (女) জিহ্বা (舌) দিয়ে মন (心) দেখানো — 'অপছন্দ/ভেদাভিবেদন' (嫌)।"
+ },
+ "k_n1_0358": {
+  "components": [
+   {
+    "component": "文",
+    "meaning_bn": "লিখা",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "丷",
+    "meaning_bn": "দুই ভাগ",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "三",
+    "meaning_bn": "তিন",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "লিখার (文) মাঝে দুই ভাগ (丷), নিচে তিন (三) রেখা — 'সমান/বিরতি' (斉)।"
+ },
+ "k_n1_0359": {
+  "components": [
+   {
+    "component": "甫",
+    "meaning_bn": "চাল",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "方",
+    "meaning_bn": "দিক",
+    "role_bn": "মাঝ-বাম"
+   },
+   {
+    "component": "攵",
+    "meaning_bn": "হারানো",
+    "role_bn": "মাঝ-ডান"
+   }
+  ],
+  "story_bn": "চালের (甫) দিকে (方) হারিয়ে (攵) ছড়ানো — 'বিস্তার/প্রচুর' (敷)।"
+ },
+ "k_n1_0360": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "用",
+    "meaning_bn": "পরিবহন",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "ডান-মাঝ"
+   },
+   {
+    "component": "冖",
+    "meaning_bn": "আচ্ছাদন",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "হাত দিয়ে (扌) পরিবহন (用) করে মানুষকে (亻) আচ্ছাদনে (冖) জড়িয়ে — 'আলিঙ্গন/আঁচল' (擁)।"
+ },
+ "k_n1_0361": {
+  "components": [
+   {
+    "component": "囗",
+    "meaning_bn": "ঘেরা",
+    "role_bn": "বাইরে"
+   },
+   {
+    "component": "卷",
+    "meaning_bn": "মুড়ানো",
+    "role_bn": "ভিতরে"
+   }
+  ],
+  "story_bn": "ঘেরার (囗) ভিতরে মুড়ানো (卷) রুল — 'সীমা/সকল' (圏)।"
+ },
+ "k_n1_0362": {
+  "components": [
+   {
+    "component": "酉",
+    "meaning_bn": "মদ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "夋",
+    "meaning_bn": "খাঁটি",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "মদের (酉) খাঁটি (夋) টান — 'অম্ল/টেক' (酸)।"
+ },
+ "k_n1_0363": {
+  "components": [
+   {
+    "component": "言",
+    "meaning_bn": "কথা",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "非",
+    "meaning_bn": "ভুল",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "刀",
+    "meaning_bn": "খাণ্ড",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "কথা দিয়ে (言) ভুল (非) খণ্ডে (刀) কাটা — 'শাস্তি/নির্জাত' (罰)।"
+ },
+ "k_n1_0364": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "黄",
+    "meaning_bn": "সংসার",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "火",
+    "meaning_bn": "আগুন",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "পানি (氵) দিয়ে সংসার (黄) আগুন (火) জ্বলে — 'ধ্বংস/নির্গত' (滅)।"
+ },
+ "k_n1_0365": {
+  "components": [
+   {
+    "component": "石",
+    "meaning_bn": "পাথর",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "齒",
+    "meaning_bn": "দাঁত",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "পাথরের (石) দাঁতের (齒) মতো মাটির (土) উপর দাঁড়ানো — 'ভিত্তি/মূলা' (礎)।"
+ },
+ "k_n1_0366": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "মাঝ-বাম"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "মাঝ-ডান"
+   },
+   {
+    "component": "肉",
+    "meaning_bn": "মাংস",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) নিচে সূর্যের (日) দশ (十) দিন, মাংস (肉) পচে — 'পচা/ভ্রাতৃ' (腐)।"
+ },
+ "k_n1_0367": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "মাংস",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "去",
+    "meaning_bn": "যাওয়া",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "卩",
+    "meaning_bn": "মোহর",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "মাংসের (月) যাওয়া (去) মোহর (卩) লাগানো — 'পা/চামড়া' (脚)।"
+ },
+ "k_n1_0368": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "朝",
+    "meaning_bn": "সকাল",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পানি (氵) সকালে (朝) ভরাট — 'জোয়ার/উদ্দীপ্ত' (潮)।"
+ },
+ "k_n1_0369": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "母",
+    "meaning_bn": "মাতা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "গাছের (木) মায়ের (母) মতো গায়ে ফুল — 'পাম/পলাশ' (梅)।"
+ },
+ "k_n1_0370": {
+  "components": [
+   {
+    "component": "尸",
+    "meaning_bn": "শুভ",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "এক",
+    "role_bn": "মাঝে"
+   },
+   {
+    "component": "皿",
+    "meaning_bn": "কুপ",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "শুভ (尸) মনে এক (一)টি কুপ (皿) — 'শেষ/সকল' (尽)।"
+ },
+ "k_n1_0371": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "甫",
+    "meaning_bn": "চাল",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "攵",
+    "meaning_bn": "হারানো",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "মানুষ (亻) চালে (甫) হারিয়ে (攵) সেবা — 'আমি/দাস' (僕)।"
+ },
+ "k_n1_0372": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "央",
+    "meaning_bn": "মাঝ",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "冖",
+    "meaning_bn": "আচ্ছাদন",
+    "role_bn": "ডান-মাঝ"
+   },
+   {
+    "component": "寸",
+    "meaning_bn": "ইঞ্চি",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "গাছের (木) মাঝে (央) আচ্ছাদন (冖) ইঞ্চি (寸) মাপে — 'চেরি/সংকীর্ণ' (桜)।"
+ },
+ "k_n1_0373": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "骨",
+    "meaning_bn": "হাড়",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পানি (氵) দিয়ে হাড় (骨) ঘষা — 'পিচ্ছিল/স্বাধীন' (滑)।"
+ },
+ "k_n1_0374": {
+  "components": [
+   {
+    "component": "子",
+    "meaning_bn": "শিশু",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "瓜",
+    "meaning_bn": "ফল",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "শিশু (子) ফলের (瓜) মতো একা — 'একাকী/বান্ধব' (孤)।"
+ },
+ "k_n1_0375": {
+  "components": [
+   {
+    "component": "火",
+    "meaning_bn": "আগুন",
+    "role_bn": "উপরে"
+   },
+   {
+    "component": "火",
+    "meaning_bn": "আগুন",
+    "role_bn": "নিচে"
+   }
+  ],
+  "story_bn": "আগুন (火) উপরে, নিচেও আগুন (火) — 'শিখা/দ্রুত' (炎)।"
+ },
+ "k_n1_0376": {
+  "components": [
+   {
+    "component": "貝",
+    "meaning_bn": "সিউল",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "合",
+    "meaning_bn": "যোগ",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "সিউলের (貝) যোগ (合) করে মুখ (口) দিয়ে দিল — 'ক্ষতিপূরণ/বিরক্তি' (賠)।"
+ },
+ "k_n1_0377": {
+  "components": [
+   {
+    "component": "勹",
+    "meaning_bn": "জড়ানো",
+    "role_bn": "বাইরে"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "ভিতরে"
+   }
+  ],
+  "story_bn": "জড়ানো (勹) সুয়ে মুখ (口) দিয়ে ছোট করল — 'বাক্যাংশ/চিঠি' (句)।"
+ },
+ "k_n1_0378": {
+  "components": [
+   {
+    "component": "釒",
+    "meaning_bn": "ধাতু",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "岡",
+    "meaning_bn": "খাত",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "刂",
+    "meaning_bn": "ছুরি",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "ধাতুর (釒) খাত (岡) ছুরিতে (刂) কেটে — 'ইস্পাত/কঠোর' (鋼)।"
+ },
+ "k_n1_0379": {
+  "components": [
+   {
+    "component": "頁",
+    "meaning_bn": "পাতা",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "元",
+    "meaning_bn": "মূলা",
+    "role_bn": "ডান অংশ"
+   }
+  ],
+  "story_bn": "পাতার (頁) মূলা (元) দিয়ে ধরে একগুঁয়ে — 'একগুঁয়ে/শক্ত' (頑)।"
+ },
+ "k_n1_0380": {
+  "components": [
+   {
+    "component": "釒",
+    "meaning_bn": "ধাতু",
+    "role_bn": "বাম অংশ"
+   },
+   {
+    "component": "夋",
+    "meaning_bn": "খাঁটি",
+    "role_bn": "ডান-উপরে"
+   },
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "ডান-নিচে"
+   }
+  ],
+  "story_bn": "ধাতুর (釒) খাঁটি (夋) সুতায় (糸) বাঁধা — 'শিকল/তালি' (鎖)।"
+ },
+ "k_n1_0381": {
+  "components": [
+   {
+    "component": "采",
+    "meaning_bn": "রঙ নেওয়ার হাত",
+    "role_bn": "মূল অংশ"
+   },
+   {
+    "component": "彡",
+    "meaning_bn": "সজ্জার রেখা",
+    "role_bn": "আভূষণ"
+   }
+  ],
+  "story_bn": "হাত (采) দিয়ে রঙ নিয়ে সুন্দর রেখা (彡) আঁকা — সেটাই 'রঙ' (彩)।"
+ },
+ "k_n1_0382": {
+  "components": [
+   {
+    "component": "麻",
+    "meaning_bn": "পাট/আঁশ",
+    "role_bn": "শব্দ ও অর্থ"
+   },
+   {
+    "component": "手",
+    "meaning_bn": "হাত",
+    "role_bn": "কাজ"
+   }
+  ],
+  "story_bn": "হাত (手) দিয়ে আঁশ (麻) ঘষা ঘষা করা — 'ঘষা/মর্দন' (摩)।"
+ },
+ "k_n1_0383": {
+  "components": [
+   {
+    "component": "厂",
+    "meaning_bn": "চটের ঘর",
+    "role_bn": "আবরণ"
+   },
+   {
+    "component": "力",
+    "meaning_bn": "শক্তি",
+    "role_bn": "মূল অর্থ"
+   },
+   {
+    "component": "力",
+    "meaning_bn": "দ্বিতীয় শক্তি",
+    "role_bn": "দ্বিগুণ উদ্যম"
+   }
+  ],
+  "story_bn": "চটের ঘরের (厂) ভেতর দুই শক্তি (力) মিলে একে অন্যকে উদ্বুদ্ধ করে — 'উৎসাহ' (励)।"
+ },
+ "k_n1_0384": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "雔",
+    "meaning_bn": "দুই পাখি সোজা সারিতে",
+    "role_bn": "লম্বালম্বির ইঙ্গিত"
+   }
+  ],
+  "story_bn": "সুতা (糸) টান টান করে খাড়া করে ধরলে দুই পাখি (雔) সোজা লাইনে দাঁড়ায় — 'উল্লম্ব/লম্বালম্বি' (縦)।"
+ },
+ "k_n1_0385": {
+  "components": [
+   {
+    "component": "光",
+    "meaning_bn": "আলো",
+    "role_bn": "শব্দ ও অর্থ"
+   },
+   {
+    "component": "軍",
+    "meaning_bn": "সেনা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "আলো (光) ঝলকিয়ে ওঠার মতো সেনাদল (軍) ঝকঝকে — 'উজ্জ্বল' (輝)।"
+ },
+ "k_n1_0386": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "畜",
+    "meaning_bn": "পশু পুষা",
+    "role_bn": "শব্দ ও অর্থ"
+   }
+  ],
+  "story_bn": "ঘাস (艹) জমিয়ে রেখে পশু (畜) দিনে দিনে পুষে রাখা — 'সঞ্চয়' (蓄)।"
+ },
+ "k_n1_0387": {
+  "components": [
+   {
+    "component": "車",
+    "meaning_bn": "গাড়ি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "由",
+    "meaning_bn": "কেন্দ্র থেকে বেরোনো লাইন",
+    "role_bn": "অক্ষরেখা"
+   }
+  ],
+  "story_bn": "গাড়ির (車) মাঝ দিয়ে উঠে যাওয়া লাইন (由) — চাকা ঘোরে যে মেরুকণ্ডে — 'অক্ষ' (軸)।"
+ },
+ "k_n1_0388": {
+  "components": [
+   {
+    "component": "巛",
+    "meaning_bn": "নদীর স্রোত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "辶",
+    "meaning_bn": "চলা",
+    "role_bn": "গতি"
+   }
+  ],
+  "story_bn": "নদীর স্রোতের পথ (巛) বেয়ে হেঁটে ঘুরে আসা — 'টহল/পরিক্রমা' (巡)।"
+ },
+ "k_n1_0389": {
+  "components": [
+   {
+    "component": "禾",
+    "meaning_bn": "শস্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "家",
+    "meaning_bn": "ঘর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শস্য (禾) দিয়ে ঘর (家) ভরে ফেলা — যা থেকে জীবিকা আসে — 'উপার্জন' (稼)।"
+ },
+ "k_n1_0390": {
+  "components": [
+   {
+    "component": "目",
+    "meaning_bn": "চোখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "舜",
+    "meaning_bn": "চুলকানো হাত",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "চোখ (目) এক পলক চুলকে চুলকে নিমেষে বন্ধ হয় — 'পলক/মুহূর্ত' (瞬)।"
+ },
+ "k_n1_0391": {
+  "components": [
+   {
+    "component": "石",
+    "meaning_bn": "পাথর",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "包",
+    "meaning_bn": "মুড়িয়ে ফেলা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাথর (石) ভরা মুড়ি (包) ছোঁড়ার বন্দুক — 'কামান' (砲)।"
+ },
+ "k_n1_0392": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "賁",
+    "meaning_bn": "সাজানো বাঘ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখ (口) থেকে ফ্যাসফ্যাস করে ফোঁটা ছিটকে বেরোনো — 'উদ্গীরণ/ফোয়ারা' (噴)।"
+ },
+ "k_n1_0393": {
+  "components": [
+   {
+    "component": "言",
+    "meaning_bn": "কথা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夸",
+    "meaning_bn": "বাড়িয়ে বলা",
+    "role_bn": "শব্দ ও অর্থ"
+   }
+  ],
+  "story_bn": "বাড়িয়ে বলা (夸) কথা (言) দিয়ে নিজের গুণগান — 'গর্ব' (誇)।"
+ },
+ "k_n1_0394": {
+  "components": [
+   {
+    "component": "礻",
+    "meaning_bn": "পূজার বেদি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "羊",
+    "meaning_bn": "ভেড়া",
+    "role_bn": "শব্দ ও অর্থ"
+   }
+  ],
+  "story_bn": "বেদিতে (礻) ভেড়া (羊) উৎসর্গ করে শুভকামনা — 'শুভ/সৌভাগ্য' (祥)।"
+ },
+ "k_n1_0395": {
+  "components": [
+   {
+    "component": "牛",
+    "meaning_bn": "গরু",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "生",
+    "meaning_bn": "জন্ম/জীবন্ত",
+    "role_bn": "শব্দ ও অর্থ"
+   }
+  ],
+  "story_bn": "গরুর (牛) জন্ম (生) উপলক্ষে উৎসর্গের পশু — 'উৎসর্গের পশু' (牲)।"
+ },
+ "k_n1_0396": {
+  "components": [
+   {
+    "component": "禾",
+    "meaning_bn": "শস্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "失",
+    "meaning_bn": "হারানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শস্য (禾) একটাও হারিয়ে (失) যায় না, যদি ফসল সারি সারিতে থাকে — 'শৃঙ্খলা' (秩)।"
+ },
+ "k_n1_0397": {
+  "components": [
+   {
+    "component": "立",
+    "meaning_bn": "দাঁড়ানো",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "冖",
+    "meaning_bn": "ঢাকনা",
+    "role_bn": "আচ্ছাদন"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "আঞ্চলিক"
+   },
+   {
+    "component": "巾",
+    "meaning_bn": "কাপড়",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "দাঁড়িয়ে (立) ঢাকনা (冖) আর কাপড়ের (巾) মাথায় মুকুট চাপিয়ে সিংহাসনে বসা — 'সম্রাট' (帝)।"
+ },
+ "k_n1_0398": {
+  "components": [
+   {
+    "component": "宀",
+    "meaning_bn": "ছাদ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "এক",
+    "role_bn": "সংখ্যা"
+   },
+   {
+    "component": "丿",
+    "meaning_bn": "সরু হেলান",
+    "role_bn": "ইঙ্গিত"
+   }
+  ],
+  "story_bn": "ছাদের (宀) নিচে একটা (一) বিশাল হলঘর সরু হেলানে (丿) দূর পর্যন্ত চলে গেছে — 'বিশাল' (宏)।"
+ },
+ "k_n1_0399": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夂",
+    "meaning_bn": "নিচে নামা পা",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "八",
+    "meaning_bn": "আলাদা হওয়া",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখ (口) দিয়ে বলা কথায় পা (夂) আলাদা (八) দিকে চলে যায় — 'প্ররোচনা/উসকানি' (唆)।"
+ },
+ "k_n1_0400": {
+  "components": [
+   {
+    "component": "阝",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "且",
+    "meaning_bn": "পাথরের দেয়াল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (阝) রাস্তায় পাথরের দেয়াল (且) দাঁড়িয়ে পথ আটকে দেয় — 'বাধা' (阻)।"
+ }
+}

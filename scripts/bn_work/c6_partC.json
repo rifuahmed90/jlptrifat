@@ -1,0 +1,148 @@
+{
+  "k_n1_0581": {
+    "components": [
+      {"component": "犭", "meaning_bn": "কুকুর", "role_bn": "শব্দ"},
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "শব্দ"},
+      {"component": "犬", "meaning_bn": "কুকুর", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "দুই কুকুরের (犬 犭) মাঝে কথার (言) লড়াইয়ে বন্দি — 'কারাগার' (獄)।"
+  },
+  "k_n1_0582": {
+    "components": [
+      {"component": "小", "meaning_bn": "ছোট", "role_bn": "অর্থ"},
+      {"component": "冂", "meaning_bn": "উঁচু জানালা", "role_bn": "আকৃতি"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "ছোট (小) জানালা দিয়ে উঁচুতে উঠে মুখ (口) খোলা — 'তবুও/আরও উপরে' (尚)।"
+  },
+  "k_n1_0583": {
+    "components": [
+      {"component": "十", "meaning_bn": "সিঁড়ি", "role_bn": "আকৃতি"},
+      {"component": "廾", "meaning_bn": "ভিত", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "সিঁড়ির (十) মতো উপরে উঠা মাটির স্তূপ — 'পাহাড়/টিলা' (阜)।"
+  },
+  "k_n1_0584": {
+    "components": [
+      {"component": "彡", "meaning_bn": "চুলের রেখা/খোদাই দাগ", "role_bn": "অর্থ"},
+      {"component": "周", "meaning_bn": "চারপাশ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "চারপাশে (周) খোদাই করা দাগের (彡) নকশা — 'খোদাই' (彫)।"
+  },
+  "k_n1_0585": {
+    "components": [
+      {"component": "禾", "meaning_bn": "শস্য", "role_bn": "শব্দ"},
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "অর্থ"},
+      {"component": "彐", "meaning_bn": "স্থির হাত", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "শস্য (禾) পাকা মাঠে শান্ত মন (忄) — 'শান্ত/মৃদু' (穏)।"
+  },
+  "k_n1_0586": {
+    "components": [
+      {"component": "日", "meaning_bn": "সূর্য", "role_bn": "অর্থ"},
+      {"component": "音", "meaning_bn": "শব্দ/সুর", "role_bn": "শব্দ"},
+      {"component": "頁", "meaning_bn": "মাথা", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "সূর্যের (日) আলোয় মাথার (頁) ওপর সুর (音) স্পষ্ট — 'স্পষ্ট/প্রকাশিত' (顕)।"
+  },
+  "k_n1_0587": {
+    "components": [
+      {"component": "工", "meaning_bn": "কাজ", "role_bn": "অর্থ"},
+      {"component": "丂", "meaning_bn": "হাতের চাল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কাজের (工) মধ্যে চালাক হাতের চাল — 'দক্ষ/কুশলী' (巧)।"
+  },
+  "k_n1_0588": {
+    "components": [
+      {"component": "予", "meaning_bn": "মাথার সূচ", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "মাথায় (予) সূচের মতো শার্প বিন দেওয়া হাতের অস্ত্র — 'বর্শা/হালবার্দ' (矛)।"
+  },
+  "k_n1_0589": {
+    "components": [
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "অর্থ"},
+      {"component": "亘", "meaning_bn": "দীর্ঘ বিস্তার", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মাটির (土) লম্বা লম্বা প্রাচীর বিস্তার — 'বেড়া/প্রাচীর' (垣)।"
+  },
+  "k_n1_0590": {
+    "components": [
+      {"component": "其", "meaning_bn": "তার/সেটা", "role_bn": "শব্দ"},
+      {"component": "欠", "meaning_bn": "হাই তোলা", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "হাই তুলে (欠) মিথ্যা গল্প বলা — 'প্রতারণা' (欺)।"
+  },
+  "k_n1_0591": {
+    "components": [
+      {"component": "金", "meaning_bn": "ধাতু", "role_bn": "অর্থ"},
+      {"component": "勺", "meaning_bn": "চামচ/ফাঁদ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ধাতুর (金) ফাঁদের (勺) মতো বাঁকা শিক — 'মাছ ধরা/প্রলুব্ধ করা' (釣)।"
+  },
+  "k_n1_0592": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "অর্থ"},
+      {"component": "秋", "meaning_bn": "শরৎ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "শরৎকালে (秋) ফোটা ঘাসের (艹) ফুল — 'ক্লোভার/হাগি' (萩)।"
+  },
+  "k_n1_0593": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "অর্থ"},
+      {"component": "曷", "meaning_bn": "কখন", "role_bn": "শব্দ"},
+      {"component": "匃", "meaning_bn": "লতার আঁকড়ে", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ঘাসের (艹) লতা যেন কখনো (曷) থামে না, সব জায়গায় আঁকড়ে (匃) যায় — 'লতা/কুদজু' (葛)।"
+  },
+  "k_n1_0594": {
+    "components": [
+      {"component": "肀", "meaning_bn": "হাতে ধরা কলম", "role_bn": "শব্দ"},
+      {"component": "米", "meaning_bn": "শস্যদানা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাতে ধরা কলমে (肀) ধীরে ধীরে শস্যদানা (米) বিছানো মার্শাল স্থিরতা — 'গাম্ভীর্য/মার্জিত' (粛)।"
+  },
+  "k_n1_0595": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "অর্থ"},
+      {"component": "覀", "meaning_bn": "ফলের মুকুট", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "গাছের (木) মুকুটে (覀) লাগা কাঁটাওয়ালা ফল — 'চেস্টনাট' (栗)।"
+  },
+  "k_n1_0596": {
+    "components": [
+      {"component": "禹", "meaning_bn": "পোকা", "role_bn": "শব্দ"},
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "মন (忄) পোকার (禹) মতো সরু গর্তে আটকে থাকা — 'মূর্খ' (愚)।"
+  },
+  "k_n1_0597": {
+    "components": [
+      {"component": "壴", "meaning_bn": "ঢোল", "role_bn": "শব্দ"},
+      {"component": "加", "meaning_bn": "যোগ করা", "role_bn": "শব্দ"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "মুখ (口) দিয়ে যোগ (加) করা ঢোলের (壴) সুরে প্রশংসা — 'প্রশংসা/সাধুবাদ' (嘉)।"
+  },
+  "k_n1_0598": {
+    "components": [
+      {"component": "辶", "meaning_bn": "হাঁটা", "role_bn": "অর্থ"},
+      {"component": "曹", "meaning_bn": "দল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পথে (辶) হাঁটতে হাঁটতে দলের (曹) সঙ্গে সাক্ষাৎ — 'সাক্ষাৎ/মুখোমুখি' (遭)।"
+  },
+  "k_n1_0599": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "অর্থ"},
+      {"component": "加", "meaning_bn": "যোগ করা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "গাছের (木) কাঠে যোগ (加) করে তোলা কাঠামো — 'নির্মাণ/তোরণ' (架)।"
+  },
+  "k_n1_0600": {
+    "components": [
+      {"component": "甶", "meaning_bn": "মুখোশ", "role_bn": "অর্থ"},
+      {"component": "儿", "meaning_bn": "লেজ", "role_bn": "আকৃতি"},
+      {"component": "厶", "meaning_bn": "গোপন আত্মা", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "মুখোশ (甶) পরা লেজ (儿) ও গোপন আত্মার (厶) ভয়ংকর অবয়ব — 'ভূত/শয়তান' (鬼)।"
+  }
+}

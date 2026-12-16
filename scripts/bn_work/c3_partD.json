@@ -1,0 +1,122 @@
+{
+  "k_n1_0285": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "বাম অংশ"},
+      {"component": "云", "meaning_bn": "মেঘ", "role_bn": "ডান-উপর"},
+      {"component": "彐", "meaning_bn": "হাতের পিঠ", "role_bn": "ডান-মাঝ"},
+      {"component": "寸", "meaning_bn": "ইঞ্চি", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "পাহাড়ের (阝) পেছনে মেঘের (云) মতো হাতের পিঠ (彐) ছুঁয়ে ইঞ্চি (寸) ভাঙা — 'লুকানো/গোপন' (隠)।"
+  },
+  "k_n1_0286": {
+    "components": [
+      {"component": "彳", "meaning_bn": "ছোট পা", "role_bn": "বাম অংশ"},
+      {"component": "十", "meaning_bn": "দশ", "role_bn": "মাঝ-উপর"},
+      {"component": "目", "meaning_bn": "চোখ", "role_bn": "মাঝ-মাঝে"},
+      {"component": "心", "meaning_bn": "মন", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ছোট পায়ে (彳) চলে, দশ (十) চোখ (目) দিয়ে দেখা, মন (心) দিয়ে বুঝা — 'সদ্গুণ/নিপুণতা' (徳)।"
+  },
+  "k_n1_0287": {
+    "components": [
+      {"component": "折", "meaning_bn": "ভাঙা", "role_bn": "বাম অংশ"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "হাত-কুড়ালে (折) ভাঙা জ্ঞান, মুখ দিয়ে (口) ব্যাখ্যা — 'জ্ঞান/দর্শন' (哲)।"
+  },
+  "k_n1_0288": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "বাম অংশ"},
+      {"component": "参", "meaning_bn": "পাহাড়", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "গাছ (木) পাহাড়ের (参) মতো ঝুঁকি — 'সিডার/গাছ' (杉)।"
+  },
+  "k_n1_0289": {
+    "components": [
+      {"component": "田", "meaning_bn": "খালি", "role_bn": "উপরে"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "নিচে"}
+    ],
+    "story_bn": "খালি (田) মাটির (土) ওপরে ছড়িয়ে — দূরত্বের মাপ — 'গ্রাম/দূরত্ব' (里)।"
+  },
+  "k_n1_0290": {
+    "components": [
+      {"component": "釒", "meaning_bn": "ধাতু", "role_bn": "বাম অংশ"},
+      {"component": "斥", "meaning_bn": "প্রত্যাখ্যান", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "ধাতুর (釒) টুকরো ছিঁড়ে ফেলা (斥) — বাধা ভাঙা — 'ব্যাখ্যা/মুক্তি' (釈)।"
+  },
+  "k_n1_0291": {
+    "components": [
+      {"component": "己", "meaning_bn": "নিজ", "role_bn": "সম্পূর্ণ অক্ষর"}
+    ],
+    "story_bn": "নিজের (己) সূত্রের মতো মনের ঝোঁক — 'নিজ/আপনি' (己)।"
+  },
+  "k_n1_0292": {
+    "components": [
+      {"component": "爪", "meaning_bn": "নখ", "role_bn": "উপরে"},
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "নিচে"}
+    ],
+    "story_bn": "নারীর (女) নখ (爪) দিয়ে ধরে শান্ত করা — 'শান্ত/সুন্দর' (妥)।"
+  },
+  "k_n1_0293": {
+    "components": [
+      {"component": "戌", "meaning_bn": "দশম রাবি", "role_bn": "উপরে"},
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "নিচে"}
+    ],
+    "story_bn": "শক্ত (戌) নারী (女) দাঁড়িয়ে — 'মর্যাদা/শক্তি' (威)।"
+  },
+  "k_n1_0294": {
+    "components": [
+      {"component": "亠", "meaning_bn": "মাথার ছাদ", "role_bn": "উপরে"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "মাঝে"},
+      {"component": "豕", "meaning_bn": "সুয়ার", "role_bn": "নিচে"}
+    ],
+    "story_bn": "রাজার (亠) মুখ (口) খালি করে খুরের (豕) মতো গর্জন — 'অসাধারণ/বিভু' (豪)।"
+  },
+  "k_n1_0295": {
+    "components": [
+      {"component": "能", "meaning_bn": "ক্ষমতা", "role_bn": "উপরে"},
+      {"component": "灬", "meaning_bn": "আগুন", "role_bn": "নিচে"}
+    ],
+    "story_bn": "শক্ত (能) ভাল্লুকের শরীরে আগুনের (灬) মতো উষ্ণতা — 'ভাল্লুক' (熊)।"
+  },
+  "k_n1_0296": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "বাম অংশ"},
+      {"component": "田", "meaning_bn": "খালি", "role_bn": "মাঝে"},
+      {"component": "大", "meaning_bn": "বড়", "role_bn": "ডানে"}
+    ],
+    "story_bn": "পানি (氵) খালির (田) মতো আটকে, বড় (大) বিলম্ব — 'বিলম্ব/আটকে থাকা' (滞)।"
+  },
+  "k_n1_0297": {
+    "components": [
+      {"component": "彳", "meaning_bn": "ছোট পা", "role_bn": "বাম অংশ"},
+      {"component": "山", "meaning_bn": "পাহাড়", "role_bn": "মাঝ-উপর"},
+      {"component": "冫", "meaning_bn": "হিম", "role_bn": "মাঝ-মাঝ"},
+      {"component": "几", "meaning_bn": "আসন", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ছোট পায়ে (彳) পাহাড়ের (山) পিঠে হিম (冫) আসন (几) — সূক্ষ্ম স্পন্দন — 'সূক্ষ্ম/স্বল্প' (微)।"
+  },
+  "k_n1_0298": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "ডান অংশ"},
+      {"component": "生", "meaning_bn": "জন্ম", "role_bn": "বাম-উপর"},
+      {"component": "八", "meaning_bn": "আট", "role_bn": "বাম-নিচ"}
+    ],
+    "story_bn": "পাহাড়ে (阝) জন্মে (生) আট (八) স্তরে উচ্চতা — 'সমৃদ্ধি/উচ্চতা' (隆)।"
+  },
+  "k_n1_0299": {
+    "components": [
+      {"component": "疒", "meaning_bn": "রোগ", "role_bn": "বাইরে"},
+      {"component": "正", "meaning_bn": "সঠিক", "role_bn": "ভিতরে"}
+    ],
+    "story_bn": "রোগের (疒) ভিতরে সঠিক (正) লক্ষণ ধরা — 'লক্ষণ/রোগ' (症)।"
+  },
+  "k_n1_0300": {
+    "components": [
+      {"component": "斩", "meaning_bn": "কাটা", "role_bn": "উপরে"},
+      {"component": "日", "meaning_bn": "সূর্য", "role_bn": "নিচে"}
+    ],
+    "story_bn": "সূর্যের (日) আলো তুলনায় সময় কাটা (斩) — 'সাময়িক/অস্থায়ী' (暫)।"
+  }
+}

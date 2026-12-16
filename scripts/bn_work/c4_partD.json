@@ -1,0 +1,76 @@
+{
+  "k_n1_0391": {
+    "components": [
+      {"component": "石", "meaning_bn": "পাথর", "role_bn": "অর্থ"},
+      {"component": "包", "meaning_bn": "মুড়িয়ে ফেলা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাথর (石) ভরা মুড়ি (包) ছোঁড়ার বন্দুক — 'কামান' (砲)।"
+  },
+  "k_n1_0392": {
+    "components": [
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "অর্থ"},
+      {"component": "賁", "meaning_bn": "সাজানো বাঘ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মুখ (口) থেকে ফ্যাসফ্যাস করে ফোঁটা ছিটকে বেরোনো — 'উদ্গীরণ/ফোয়ারা' (噴)।"
+  },
+  "k_n1_0393": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "অর্থ"},
+      {"component": "夸", "meaning_bn": "বাড়িয়ে বলা", "role_bn": "শব্দ ও অর্থ"}
+    ],
+    "story_bn": "বাড়িয়ে বলা (夸) কথা (言) দিয়ে নিজের গুণগান — 'গর্ব' (誇)।"
+  },
+  "k_n1_0394": {
+    "components": [
+      {"component": "礻", "meaning_bn": "পূজার বেদি", "role_bn": "অর্থ"},
+      {"component": "羊", "meaning_bn": "ভেড়া", "role_bn": "শব্দ ও অর্থ"}
+    ],
+    "story_bn": "বেদিতে (礻) ভেড়া (羊) উৎসর্গ করে শুভকামনা — 'শুভ/সৌভাগ্য' (祥)।"
+  },
+  "k_n1_0395": {
+    "components": [
+      {"component": "牛", "meaning_bn": "গরু", "role_bn": "অর্থ"},
+      {"component": "生", "meaning_bn": "জন্ম/জীবন্ত", "role_bn": "শব্দ ও অর্থ"}
+    ],
+    "story_bn": "গরুর (牛) জন্ম (生) উপলক্ষে উৎসর্গের পশু — 'উৎসর্গের পশু' (牲)।"
+  },
+  "k_n1_0396": {
+    "components": [
+      {"component": "禾", "meaning_bn": "শস্য", "role_bn": "অর্থ"},
+      {"component": "失", "meaning_bn": "হারানো", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "শস্য (禾) একটাও হারিয়ে (失) যায় না, যদি ফসল সারি সারিতে থাকে — 'শৃঙ্খলা' (秩)।"
+  },
+  "k_n1_0397": {
+    "components": [
+      {"component": "立", "meaning_bn": "দাঁড়ানো", "role_bn": "অর্থ"},
+      {"component": "冖", "meaning_bn": "ঢাকনা", "role_bn": "আচ্ছাদন"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "আঞ্চলিক"},
+      {"component": "巾", "meaning_bn": "কাপড়", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "দাঁড়িয়ে (立) ঢাকনা (冖) আর কাপড়ের (巾) মাথায় মুকুট চাপিয়ে সিংহাসনে বসা — 'সম্রাট' (帝)।"
+  },
+  "k_n1_0398": {
+    "components": [
+      {"component": "宀", "meaning_bn": "ছাদ", "role_bn": "অর্থ"},
+      {"component": "一", "meaning_bn": "এক", "role_bn": "সংখ্যা"},
+      {"component": "丿", "meaning_bn": "সরু হেলান", "role_bn": "ইঙ্গিত"}
+    ],
+    "story_bn": "ছাদের (宀) নিচে একটা (一) বিশাল হলঘর সরু হেলানে (丿) দূর পর্যন্ত চলে গেছে — 'বিশাল' (宏)।"
+  },
+  "k_n1_0399": {
+    "components": [
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "অর্থ"},
+      {"component": "夂", "meaning_bn": "নিচে নামা পা", "role_bn": "শব্দ"},
+      {"component": "八", "meaning_bn": "আলাদা হওয়া", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মুখ (口) দিয়ে বলা কথায় পা (夂) আলাদা (八) দিকে চলে যায় — 'প্ররোচনা/উসকানি' (唆)।"
+  },
+  "k_n1_0400": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "অর্থ"},
+      {"component": "且", "meaning_bn": "পাথরের দেয়াল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাহাড়ের (阝) রাস্তায় পাথরের দেয়াল (且) দাঁড়িয়ে পথ আটকে দেয় — 'বাধা' (阻)।"
+  }
+}

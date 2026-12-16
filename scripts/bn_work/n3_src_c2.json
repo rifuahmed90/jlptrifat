@@ -1,0 +1,992 @@
+[
+ {
+  "id": "w_n3_0230",
+  "word": "飼う",
+  "reading": "かう",
+  "en": "to keep, to raise, to feed"
+ },
+ {
+  "id": "w_n3_0231",
+  "word": "換える",
+  "reading": "かえる",
+  "en": "to exchange, to interchange, to substitute, to replace"
+ },
+ {
+  "id": "w_n3_0232",
+  "word": "替える",
+  "reading": "かえる",
+  "en": "to exchange, to interchange, to substitute, to replace"
+ },
+ {
+  "id": "w_n3_0233",
+  "word": "香り",
+  "reading": "かおり",
+  "en": "aroma, fragrance, scent, smell"
+ },
+ {
+  "id": "w_n3_0234",
+  "word": "画家",
+  "reading": "がか",
+  "en": "painter, artist"
+ },
+ {
+  "id": "w_n3_0235",
+  "word": "抱える",
+  "reading": "かかえる",
+  "en": "to hold or carry under or in the arms"
+ },
+ {
+  "id": "w_n3_0237",
+  "word": "化学",
+  "reading": "かがく",
+  "en": "chemistry"
+ },
+ {
+  "id": "w_n3_0238",
+  "word": "輝く",
+  "reading": "かがやく",
+  "en": "to shine, to glitter, to sparkle"
+ },
+ {
+  "id": "w_n3_0239",
+  "word": "係",
+  "reading": "かかり",
+  "en": "official, duty, person in charge"
+ },
+ {
+  "id": "w_n3_0240",
+  "word": "罹る",
+  "reading": "かかる",
+  "en": "to suffer from"
+ },
+ {
+  "id": "w_n3_0241",
+  "word": "限る",
+  "reading": "かぎる",
+  "en": "to restrict, to limit, to confine"
+ },
+ {
+  "id": "w_n3_0242",
+  "word": "家具",
+  "reading": "かぐ",
+  "en": "furniture"
+ },
+ {
+  "id": "w_n3_0243",
+  "word": "学",
+  "reading": "がく",
+  "en": "learning, scholarship, erudition, knowledge"
+ },
+ {
+  "id": "w_n3_0245",
+  "word": "覚悟",
+  "reading": "かくご",
+  "en": "resolution, resignation, readiness, preparedness"
+ },
+ {
+  "id": "w_n3_0246",
+  "word": "確実",
+  "reading": "かくじつ",
+  "en": "certainty, reliability, soundness"
+ },
+ {
+  "id": "w_n3_0247",
+  "word": "学者",
+  "reading": "がくしゃ",
+  "en": "scholar"
+ },
+ {
+  "id": "w_n3_0249",
+  "word": "隠す",
+  "reading": "かくす",
+  "en": "to hide, to conceal"
+ },
+ {
+  "id": "w_n3_0250",
+  "word": "拡大",
+  "reading": "かくだい",
+  "en": "magnification, enlargement"
+ },
+ {
+  "id": "w_n3_0251",
+  "word": "確認",
+  "reading": "かくにん",
+  "en": "affirmation, confirmation"
+ },
+ {
+  "id": "w_n3_0253",
+  "word": "隠れる",
+  "reading": "かくれる",
+  "en": "to hide, to be hidden, to conceal oneself, to disappear"
+ },
+ {
+  "id": "w_n3_0254",
+  "word": "陰",
+  "reading": "かげ",
+  "en": "shade, shadow, other side"
+ },
+ {
+  "id": "w_n3_0255",
+  "word": "影",
+  "reading": "かげ",
+  "en": "shade, shadow, other side"
+ },
+ {
+  "id": "w_n3_0256",
+  "word": "欠ける",
+  "reading": "かける",
+  "en": "to be lacking"
+ },
+ {
+  "id": "w_n3_0257",
+  "word": "加減",
+  "reading": "かげん",
+  "en": "addition and subtraction, allowance for"
+ },
+ {
+  "id": "w_n3_0258",
+  "word": "過去",
+  "reading": "かこ",
+  "en": "the past, bygone days, the previous"
+ },
+ {
+  "id": "w_n3_0259",
+  "word": "籠",
+  "reading": "かご",
+  "en": "basket, cage"
+ },
+ {
+  "id": "w_n3_0260",
+  "word": "囲む",
+  "reading": "かこむ",
+  "en": "to surround, to encircle"
+ },
+ {
+  "id": "w_n3_0261",
+  "word": "火災",
+  "reading": "かさい",
+  "en": "conflagration, fire"
+ },
+ {
+  "id": "w_n3_0262",
+  "word": "菓子",
+  "reading": "かし",
+  "en": "pastry"
+ },
+ {
+  "id": "w_n3_0263",
+  "word": "貸し",
+  "reading": "かし",
+  "en": "loan, lending"
+ },
+ {
+  "id": "w_n3_0264",
+  "word": "家事",
+  "reading": "かじ",
+  "en": "housework, domestic chores"
+ },
+ {
+  "id": "w_n3_0265",
+  "word": "賢い",
+  "reading": "かしこい",
+  "en": "wise, clever, smart"
+ },
+ {
+  "id": "w_n3_0266",
+  "word": "歌手",
+  "reading": "かしゅ",
+  "en": "singer"
+ },
+ {
+  "id": "w_n3_0267",
+  "word": "数",
+  "reading": "かず",
+  "en": "number, figure"
+ },
+ {
+  "id": "w_n3_0268",
+  "word": "稼ぐ",
+  "reading": "かせぐ",
+  "en": "to earn income, to labor"
+ },
+ {
+  "id": "w_n3_0269",
+  "word": "数える",
+  "reading": "かぞえる",
+  "en": "to count"
+ },
+ {
+  "id": "w_n3_0270",
+  "word": "型",
+  "reading": "かた",
+  "en": "mold, model, style, shape, data-type"
+ },
+ {
+  "id": "w_n3_0271",
+  "word": "肩",
+  "reading": "かた",
+  "en": "shoulder"
+ },
+ {
+  "id": "w_n3_0273",
+  "word": "方々",
+  "reading": "かたがた",
+  "en": "persons, this and that, here and there, everywhere"
+ },
+ {
+  "id": "w_n3_0274",
+  "word": "刀",
+  "reading": "かたな",
+  "en": "sword, saber, knife, engraving tool"
+ },
+ {
+  "id": "w_n3_0275",
+  "word": "語る",
+  "reading": "かたる",
+  "en": "to talk, to tell, to recite"
+ },
+ {
+  "id": "w_n3_0276",
+  "word": "価値",
+  "reading": "かち",
+  "en": "value, worth, merit"
+ },
+ {
+  "id": "w_n3_0279",
+  "word": "活気",
+  "reading": "かっき",
+  "en": "energy, liveliness"
+ },
+ {
+  "id": "w_n3_0281",
+  "word": "活動",
+  "reading": "かつどう",
+  "en": "action, activity"
+ },
+ {
+  "id": "w_n3_0282",
+  "word": "活用",
+  "reading": "かつよう",
+  "en": "conjugation, practical use"
+ },
+ {
+  "id": "w_n3_0284",
+  "word": "必ずしも",
+  "reading": "かならずしも",
+  "en": "(not) always, (not) necessarily, (not) all, (not) entirely"
+ },
+ {
+  "id": "w_n3_0285",
+  "word": "かなり",
+  "reading": "かなり",
+  "en": "considerably, fairly, quite"
+ },
+ {
+  "id": "w_n3_0288",
+  "word": "可能",
+  "reading": "かのう",
+  "en": "possible, practicable, feasible"
+ },
+ {
+  "id": "w_n3_0291",
+  "word": "我慢",
+  "reading": "がまん",
+  "en": "patience, endurance, perseverance"
+ },
+ {
+  "id": "w_n3_0292",
+  "word": "神",
+  "reading": "かみ",
+  "en": "god"
+ },
+ {
+  "id": "w_n3_0293",
+  "word": "雷",
+  "reading": "かみなり",
+  "en": "thunder"
+ },
+ {
+  "id": "w_n3_0296",
+  "word": "かもしれない",
+  "reading": "かもしれない",
+  "en": "may, might, perhaps, may be, possibly"
+ },
+ {
+  "id": "w_n3_0297",
+  "word": "火曜",
+  "reading": "かよう",
+  "en": "(abbreviation) Tuesday"
+ },
+ {
+  "id": "w_n3_0301",
+  "word": "革",
+  "reading": "かわ",
+  "en": "leather"
+ },
+ {
+  "id": "w_n3_0302",
+  "word": "皮",
+  "reading": "かわ",
+  "en": "skin, hide, leather, fur, pelt, bark, shell"
+ },
+ {
+  "id": "w_n3_0305",
+  "word": "勘",
+  "reading": "かん",
+  "en": "perception, intuition, the sixth sense"
+ },
+ {
+  "id": "w_n3_0306",
+  "word": "缶",
+  "reading": "かん",
+  "en": "can, tin"
+ },
+ {
+  "id": "w_n3_0307",
+  "word": "考え",
+  "reading": "かんがえ",
+  "en": "thinking, thought, ideas, intention"
+ },
+ {
+  "id": "w_n3_0308",
+  "word": "感覚",
+  "reading": "かんかく",
+  "en": "sense, sensation"
+ },
+ {
+  "id": "w_n3_0309",
+  "word": "観客",
+  "reading": "かんきゃく",
+  "en": "audience, spectator(s)"
+ },
+ {
+  "id": "w_n3_0310",
+  "word": "環境",
+  "reading": "かんきょう",
+  "en": "environment, circumstance"
+ },
+ {
+  "id": "w_n3_0311",
+  "word": "歓迎",
+  "reading": "かんげい",
+  "en": "welcome, reception"
+ },
+ {
+  "id": "w_n3_0312",
+  "word": "観光",
+  "reading": "かんこう",
+  "en": "sightseeing"
+ },
+ {
+  "id": "w_n3_0313",
+  "word": "観察",
+  "reading": "かんさつ",
+  "en": "observation, survey"
+ },
+ {
+  "id": "w_n3_0314",
+  "word": "感じ",
+  "reading": "かんじ",
+  "en": "feeling, sense, impression"
+ },
+ {
+  "id": "w_n3_0315",
+  "word": "感謝",
+  "reading": "かんしゃ",
+  "en": "thanks, gratitude"
+ },
+ {
+  "id": "w_n3_0316",
+  "word": "患者",
+  "reading": "かんじゃ",
+  "en": "a patient"
+ },
+ {
+  "id": "w_n3_0317",
+  "word": "勘定",
+  "reading": "かんじょう",
+  "en": "calculation, counting, consideration"
+ },
+ {
+  "id": "w_n3_0318",
+  "word": "感情",
+  "reading": "かんじょう",
+  "en": "emotion(s), feeling(s), sentiment"
+ },
+ {
+  "id": "w_n3_0319",
+  "word": "感じる",
+  "reading": "かんじる",
+  "en": "to feel, to sense, to experience"
+ },
+ {
+  "id": "w_n3_0321",
+  "word": "関心",
+  "reading": "かんしん",
+  "en": "concern, interest"
+ },
+ {
+  "id": "w_n3_0322",
+  "word": "関する",
+  "reading": "かんする",
+  "en": "to concern, to be related"
+ },
+ {
+  "id": "w_n3_0323",
+  "word": "完成",
+  "reading": "かんせい",
+  "en": "complete, completion, perfection, accomplishment"
+ },
+ {
+  "id": "w_n3_0324",
+  "word": "完全",
+  "reading": "かんぜん",
+  "en": "perfection, completeness"
+ },
+ {
+  "id": "w_n3_0325",
+  "word": "感動",
+  "reading": "かんどう",
+  "en": "being deeply moved, excitement, impression, deep emotion"
+ },
+ {
+  "id": "w_n3_0326",
+  "word": "監督",
+  "reading": "かんとく",
+  "en": "supervision, control, superintendence"
+ },
+ {
+  "id": "w_n3_0328",
+  "word": "完了",
+  "reading": "かんりょう",
+  "en": "completion, conclusion"
+ },
+ {
+  "id": "w_n3_0329",
+  "word": "関連",
+  "reading": "かんれん",
+  "en": "relation, connection, relevance"
+ },
+ {
+  "id": "w_n3_0330",
+  "word": "議員",
+  "reading": "ぎいん",
+  "en": "member of the Diet, congress or parliament"
+ },
+ {
+  "id": "w_n3_0333",
+  "word": "機械",
+  "reading": "きかい",
+  "en": "machine, mechanism"
+ },
+ {
+  "id": "w_n3_0334",
+  "word": "議会",
+  "reading": "ぎかい",
+  "en": "Diet, congress, parliament"
+ },
+ {
+  "id": "w_n3_0335",
+  "word": "期間",
+  "reading": "きかん",
+  "en": "period, term"
+ },
+ {
+  "id": "w_n3_0336",
+  "word": "機関",
+  "reading": "きかん",
+  "en": "organ, mechanism, facility, engine"
+ },
+ {
+  "id": "w_n3_0337",
+  "word": "企業",
+  "reading": "きぎょう",
+  "en": "enterprise, undertaking"
+ },
+ {
+  "id": "w_n3_0338",
+  "word": "効く",
+  "reading": "きく",
+  "en": "to be effective"
+ },
+ {
+  "id": "w_n3_0339",
+  "word": "機嫌",
+  "reading": "きげん",
+  "en": "humour, temper, mood"
+ },
+ {
+  "id": "w_n3_0342",
+  "word": "記事",
+  "reading": "きじ",
+  "en": "article, news story, report, account"
+ },
+ {
+  "id": "w_n3_0343",
+  "word": "生地",
+  "reading": "きじ",
+  "en": "cloth, fabric, material, texture"
+ },
+ {
+  "id": "w_n3_0344",
+  "word": "技師",
+  "reading": "ぎし",
+  "en": "engineer, technician"
+ },
+ {
+  "id": "w_n3_0345",
+  "word": "記者",
+  "reading": "きしゃ",
+  "en": "reporter"
+ },
+ {
+  "id": "w_n3_0346",
+  "word": "傷",
+  "reading": "きず",
+  "en": "wound, injury, hurt, cut"
+ },
+ {
+  "id": "w_n3_0347",
+  "word": "期待",
+  "reading": "きたい",
+  "en": "expectation, anticipation, hope"
+ },
+ {
+  "id": "w_n3_0348",
+  "word": "帰宅",
+  "reading": "きたく",
+  "en": "returning home"
+ },
+ {
+  "id": "w_n3_0349",
+  "word": "貴重",
+  "reading": "きちょう",
+  "en": "precious, valuable"
+ },
+ {
+  "id": "w_n3_0350",
+  "word": "議長",
+  "reading": "ぎちょう",
+  "en": "chairman"
+ },
+ {
+  "id": "w_n3_0351",
+  "word": "きちんと",
+  "reading": "きちんと",
+  "en": "precisely, accurately"
+ },
+ {
+  "id": "w_n3_0352",
+  "word": "きつい",
+  "reading": "きつい",
+  "en": "tight, close, intense"
+ },
+ {
+  "id": "w_n3_0353",
+  "word": "気付く",
+  "reading": "きづく",
+  "en": "to notice, to recognize, to become aware of"
+ },
+ {
+  "id": "w_n3_0354",
+  "word": "気に入る",
+  "reading": "きにいる",
+  "en": "to be pleased with, to suit"
+ },
+ {
+  "id": "w_n3_0355",
+  "word": "記入",
+  "reading": "きにゅう",
+  "en": "entry, filling in of forms"
+ },
+ {
+  "id": "w_n3_0357",
+  "word": "機能",
+  "reading": "きのう",
+  "en": "function, faculty"
+ },
+ {
+  "id": "w_n3_0358",
+  "word": "気の毒",
+  "reading": "きのどく",
+  "en": "pitiful, a pity"
+ },
+ {
+  "id": "w_n3_0359",
+  "word": "寄付",
+  "reading": "きふ",
+  "en": "contribution, donation"
+ },
+ {
+  "id": "w_n3_0360",
+  "word": "希望",
+  "reading": "きぼう",
+  "en": "hope, wish, aspiration"
+ },
+ {
+  "id": "w_n3_0361",
+  "word": "基本",
+  "reading": "きほん",
+  "en": "foundation, basis, standard"
+ },
+ {
+  "id": "w_n3_0363",
+  "word": "気味",
+  "reading": "きみ",
+  "en": "sensation, feeling"
+ },
+ {
+  "id": "w_n3_0364",
+  "word": "奇妙",
+  "reading": "きみょう",
+  "en": "strange, queer, curious"
+ },
+ {
+  "id": "w_n3_0365",
+  "word": "義務",
+  "reading": "ぎむ",
+  "en": "duty, obligation, responsibility"
+ },
+ {
+  "id": "w_n3_0367",
+  "word": "逆",
+  "reading": "ぎゃく",
+  "en": "reverse, opposite"
+ },
+ {
+  "id": "w_n3_0368",
+  "word": "キャプテン",
+  "reading": "キャプテン",
+  "en": "captain"
+ },
+ {
+  "id": "w_n3_0369",
+  "word": "キャンプ",
+  "reading": "キャンプ",
+  "en": "camp"
+ },
+ {
+  "id": "w_n3_0370",
+  "word": "球",
+  "reading": "きゅう",
+  "en": "globe, sphere, ball"
+ },
+ {
+  "id": "w_n3_0372",
+  "word": "旧",
+  "reading": "きゅう",
+  "en": "ex-"
+ },
+ {
+  "id": "w_n3_0373",
+  "word": "休暇",
+  "reading": "きゅうか",
+  "en": "holiday, day off, furlough"
+ },
+ {
+  "id": "w_n3_0374",
+  "word": "休憩",
+  "reading": "きゅうけい",
+  "en": "rest, break, recess, intermission"
+ },
+ {
+  "id": "w_n3_0375",
+  "word": "急激",
+  "reading": "きゅうげき",
+  "en": "sudden, precipitous, radical"
+ },
+ {
+  "id": "w_n3_0376",
+  "word": "吸収",
+  "reading": "きゅうしゅう",
+  "en": "absorption, suction, attraction"
+ },
+ {
+  "id": "w_n3_0377",
+  "word": "救助",
+  "reading": "きゅうじょ",
+  "en": "relief, aid, rescue"
+ },
+ {
+  "id": "w_n3_0378",
+  "word": "急速",
+  "reading": "きゅうそく",
+  "en": "rapid (e.g. progress)"
+ },
+ {
+  "id": "w_n3_0379",
+  "word": "急に",
+  "reading": "きゅうに",
+  "en": "swiftly, rapidly, quickly, immediately"
+ },
+ {
+  "id": "w_n3_0381",
+  "word": "器用",
+  "reading": "きよう",
+  "en": "skillful, handy"
+ },
+ {
+  "id": "w_n3_0384",
+  "word": "行儀",
+  "reading": "ぎょうぎ",
+  "en": "manners"
+ },
+ {
+  "id": "w_n3_0385",
+  "word": "供給",
+  "reading": "きょうきゅう",
+  "en": "supply, provision"
+ },
+ {
+  "id": "w_n3_0387",
+  "word": "教授",
+  "reading": "きょうじゅ",
+  "en": "teaching, instruction, professor"
+ },
+ {
+  "id": "w_n3_0388",
+  "word": "強調",
+  "reading": "きょうちょう",
+  "en": "emphasis, stress, stressed point"
+ },
+ {
+  "id": "w_n3_0389",
+  "word": "共通",
+  "reading": "きょうつう",
+  "en": "commonness, community"
+ },
+ {
+  "id": "w_n3_0390",
+  "word": "共同",
+  "reading": "きょうどう",
+  "en": "cooperation, association, collaboration, joint"
+ },
+ {
+  "id": "w_n3_0391",
+  "word": "恐怖",
+  "reading": "きょうふ",
+  "en": "be afraid, dread, dismay, terror"
+ },
+ {
+  "id": "w_n3_0392",
+  "word": "協力",
+  "reading": "きょうりょく",
+  "en": "cooperation, collaboration"
+ },
+ {
+  "id": "w_n3_0394",
+  "word": "許可",
+  "reading": "きょか",
+  "en": "permission, approval"
+ },
+ {
+  "id": "w_n3_0395",
+  "word": "局",
+  "reading": "きょく",
+  "en": "bureau, department"
+ },
+ {
+  "id": "w_n3_0396",
+  "word": "巨大",
+  "reading": "きょだい",
+  "en": "huge, gigantic, enormous"
+ },
+ {
+  "id": "w_n3_0397",
+  "word": "嫌う",
+  "reading": "きらう",
+  "en": "to hate, to dislike, to loathe"
+ },
+ {
+  "id": "w_n3_0398",
+  "word": "霧",
+  "reading": "きり",
+  "en": "fog, mist"
+ },
+ {
+  "id": "w_n3_0399",
+  "word": "切れ",
+  "reading": "きれ",
+  "en": "cloth, piece, cut, chop"
+ },
+ {
+  "id": "w_n3_0400",
+  "word": "切れる",
+  "reading": "きれる",
+  "en": "to cut well, to be sharp, to break (off)"
+ },
+ {
+  "id": "w_n3_0401",
+  "word": "記録",
+  "reading": "きろく",
+  "en": "record, minutes, document"
+ },
+ {
+  "id": "w_n3_0402",
+  "word": "議論",
+  "reading": "ぎろん",
+  "en": "argument, discussion, dispute"
+ },
+ {
+  "id": "w_n3_0403",
+  "word": "銀",
+  "reading": "ぎん",
+  "en": "silver, silver coin, silver paint"
+ },
+ {
+  "id": "w_n3_0404",
+  "word": "禁煙",
+  "reading": "きんえん",
+  "en": "No Smoking!"
+ },
+ {
+  "id": "w_n3_0406",
+  "word": "金庫",
+  "reading": "きんこ",
+  "en": "safe, vault, treasury, provider of funds"
+ },
+ {
+  "id": "w_n3_0407",
+  "word": "禁止",
+  "reading": "きんし",
+  "en": "prohibition, ban"
+ },
+ {
+  "id": "w_n3_0409",
+  "word": "金属",
+  "reading": "きんぞく",
+  "en": "metal"
+ },
+ {
+  "id": "w_n3_0410",
+  "word": "近代",
+  "reading": "きんだい",
+  "en": "present day"
+ },
+ {
+  "id": "w_n3_0411",
+  "word": "緊張",
+  "reading": "きんちょう",
+  "en": "tension, mental strain, nervousness"
+ },
+ {
+  "id": "w_n3_0412",
+  "word": "筋肉",
+  "reading": "きんにく",
+  "en": "muscle, sinew"
+ },
+ {
+  "id": "w_n3_0413",
+  "word": "金融",
+  "reading": "きんゆう",
+  "en": "monetary circulation, credit situation"
+ },
+ {
+  "id": "w_n3_0414",
+  "word": "金曜",
+  "reading": "きんよう",
+  "en": "(abbreviation) Friday"
+ },
+ {
+  "id": "w_n3_0415",
+  "word": "句",
+  "reading": "く",
+  "en": "sentence"
+ },
+ {
+  "id": "w_n3_0416",
+  "word": "食う",
+  "reading": "くう",
+  "en": "(male) (vulgar) to eat"
+ },
+ {
+  "id": "w_n3_0417",
+  "word": "偶然",
+  "reading": "ぐうぜん",
+  "en": "(by) chance, unexpectedly, suddenly"
+ },
+ {
+  "id": "w_n3_0418",
+  "word": "臭い",
+  "reading": "くさい",
+  "en": "odour, scent, smell, stench"
+ },
+ {
+  "id": "w_n3_0419",
+  "word": "鎖",
+  "reading": "くさり",
+  "en": "chain"
+ },
+ {
+  "id": "w_n3_0420",
+  "word": "腐る",
+  "reading": "くさる",
+  "en": "to rot, to go bad"
+ },
+ {
+  "id": "w_n3_0421",
+  "word": "癖",
+  "reading": "くせ",
+  "en": "a habit (often a bad habit), peculiarity"
+ },
+ {
+  "id": "w_n3_0422",
+  "word": "管",
+  "reading": "くだ",
+  "en": "pipe, tube"
+ },
+ {
+  "id": "w_n3_0423",
+  "word": "具体",
+  "reading": "ぐたい",
+  "en": "concrete, tangible, material"
+ },
+ {
+  "id": "w_n3_0424",
+  "word": "下す",
+  "reading": "くだす",
+  "en": "to lower, to let go down"
+ },
+ {
+  "id": "w_n3_0425",
+  "word": "下り",
+  "reading": "くだり",
+  "en": "down-train (going away from Tokyo)"
+ },
+ {
+  "id": "w_n3_0428",
+  "word": "区別",
+  "reading": "くべつ",
+  "en": "distinction, differentiation, classification"
+ },
+ {
+  "id": "w_n3_0429",
+  "word": "組",
+  "reading": "くみ",
+  "en": "class, group, team, set"
+ },
+ {
+  "id": "w_n3_0430",
+  "word": "組合",
+  "reading": "くみあい",
+  "en": "association, union"
+ },
+ {
+  "id": "w_n3_0431",
+  "word": "組む",
+  "reading": "くむ",
+  "en": "to put together"
+ },
+ {
+  "id": "w_n3_0432",
+  "word": "位",
+  "reading": "くらい",
+  "en": "grade, rank, about"
+ },
+ {
+  "id": "w_n3_0434",
+  "word": "クラシック",
+  "reading": "クラシック",
+  "en": "classic(s)"
+ }
+]

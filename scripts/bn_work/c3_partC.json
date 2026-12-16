@@ -1,0 +1,130 @@
+{
+  "k_n1_0268": {
+    "components": [
+      {"component": "礻", "meaning_bn": "পূজার বেদি", "role_bn": "বাম অংশ"},
+      {"component": "示", "meaning_bn": "দেখানো", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "পূজার বেদিতে (礻) দেবতার দত্ত (示) — 'কল্যাণ/মঙ্গল' (祉)।"
+  },
+  "k_n1_0269": {
+    "components": [
+      {"component": "興", "meaning_bn": "উদযাপন", "role_bn": "উপরে"},
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "নিচে"}
+    ],
+    "story_bn": "উদযাপন (興) কথা দিয়ে (言) ছড়ানো — 'সম্মান/প্রশংসা' (誉)।"
+  },
+  "k_n1_0270": {
+    "components": [
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "বাম-বাইরে"},
+      {"component": "欠", "meaning_bn": "ভিক্ষা", "role_bn": "ডান"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "মাঝে"}
+    ],
+    "story_bn": "মনের (忄) ভিক্ষা (欠) পুরে, মুখ (口) খুলে 'খুশি' চিৎকার — 'আনন্দ' (歓)।"
+  },
+  "k_n1_0271": {
+    "components": [
+      {"component": "竹", "meaning_bn": "বন", "role_bn": "উপরে"},
+      {"component": "夭", "meaning_bn": "ফুল", "role_bn": "মাঝে"},
+      {"component": "一", "meaning_bn": "এক", "role_bn": "নিচে"}
+    ],
+    "story_bn": "বন (竹) ফুল (夭) একসঙ্গে (一) — বাজনার ছন্দ — 'বাজানো/পেশা' (奏)।"
+  },
+  "k_n1_0272": {
+    "components": [
+      {"component": "力", "meaning_bn": "শক্তি", "role_bn": "বাম অংশ"},
+      {"component": "雔", "meaning_bn": "প্রশংসা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "শক্তি (力) দিয়ে প্রশংসা (雔) করে পরামর্শ দেওয়া — 'পরামর্শ দেওয়া/প্ররোচনা' (勧)।"
+  },
+  "k_n1_0273": {
+    "components": [
+      {"component": "馬", "meaning_bn": "গোড়া", "role_bn": "বাম অংশ"},
+      {"component": "聿", "meaning_bn": "শোনা", "role_bn": "ডান-উপর"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "গোড়ার (馬) শব্দ শোনা (聿) — মুখে (口) গোলমাল — 'গোলমাল/শব্দ' (騒)।"
+  },
+  "k_n1_0274": {
+    "components": [
+      {"component": "門", "meaning_bn": "দরজা", "role_bn": "বাইরে"},
+      {"component": "畍", "meaning_bn": "মাটি", "role_bn": "ভিতরে"}
+    ],
+    "story_bn": "দরজার (門) ভিতরে মাটির (畍) ভিত্তি — বিশেষ গোষ্ঠীর সমাজ — 'গোষ্ঠী/ক্লাস' (閥)।"
+  },
+  "k_n1_0275": {
+    "components": [
+      {"component": "十", "meaning_bn": "দশ", "role_bn": "উপরে"},
+      {"component": "田", "meaning_bn": "খালি", "role_bn": "মাঝে"}
+    ],
+    "story_bn": "দশ (十) উপরে খালি (田) ভিতরে — স্তরবিশেষ চিত্র — 'বর্ম/প্রথম' (甲)।"
+  },
+  "k_n1_0276": {
+    "components": [
+      {"component": "糸", "meaning_bn": "সুতা", "role_bn": "বাম অংশ"},
+      {"component": "糸", "meaning_bn": "সুতা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "দুই সুতা (糸+糸) একসাথে বাঁধা — 'দড়ি/গোলা' (縄)।"
+  },
+  "k_n1_0277": {
+    "components": [
+      {"component": "郎", "meaning_bn": "দাস", "role_bn": "বাম অংশ"},
+      {"component": "阝", "meaning_bn": "শহর", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "দাসের (郎) শহর (阝) — 'গ্রাম/দর্শন' (郷)।"
+  },
+  "k_n1_0278": {
+    "components": [
+      {"component": "扌", "meaning_bn": "হাত", "role_bn": "বাম অংশ"},
+      {"component": "䍌", "meaning_bn": "দুই পা", "role_bn": "ডান-উপর"},
+      {"component": "本", "meaning_bn": "মূল", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "হাত (扌) দিয়ে দুই পা (䍌) মূল থেকে (本) নাড়া — 'নাড়া/হিলানো' (揺)।"
+  },
+  "k_n1_0279": {
+    "components": [
+      {"component": "⺈", "meaning_bn": "দাঁত", "role_bn": "বাম অংশ"},
+      {"component": "兔", "meaning_bn": "খরগোশ", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "দাঁত (⺈) খরগোশের (兔) পিঠে ফাঁক — মুক্তির চিহ্ন — 'মুক্তি/বাতিল' (免)।"
+  },
+  "k_n1_0280": {
+    "components": [
+      {"component": "食", "meaning_bn": "খাওয়া", "role_bn": "বাম অংশ"},
+      {"component": "巳", "meaning_bn": "সর্প", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "খাওয়া (食) শেষে সর্পের (巳) মতো বসা — 'ইতিমধ্যে/অন্যান্য' (既)।"
+  },
+  "k_n1_0281": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "উপরে"},
+      {"component": "見", "meaning_bn": "দেখা", "role_bn": "মাঝে"},
+      {"component": "王", "meaning_bn": "রাজা", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ঘাসের (艹) মাঠে দেখা (見) রাজার (王) সামনে পেশ করা — 'পরিপাট/উপহার' (薦)।"
+  },
+  "k_n1_0282": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "বাম অংশ"},
+      {"component": "粦", "meaning_bn": "মিছরি", "role_bn": "ডান-উপর"},
+      {"component": "頁", "meaning_bn": "মাথা", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "পাহাড়ের (阝) ঝাড়ে মিছুরি (粦) মাথা (頁) দিয়ে দেখা — 'সম্পর্ক/প্রতিবেশী' (隣)।"
+  },
+  "k_n1_0283": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "উপরে"},
+      {"component": "⺌", "meaning_bn": "ছোট", "role_bn": "মাঝে"},
+      {"component": "十", "meaning_bn": "দশ", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ঘাসের (艹) ছোট (⺌) ডালে দশ (十) ফুল — 'জমকালো/সংগীত' (華)।"
+  },
+  "k_n1_0284": {
+    "components": [
+      {"component": "⺮", "meaning_bn": "বাঁশ", "role_bn": "উপরে"},
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "মাঝ-বাম"},
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "মাঝ-ডান"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "নিচে"}
+    ],
+    "story_bn": "বাঁশ (⺮) পানি (氵) ঘাস (艹) মাটি (土) — সবকিছুর নমুনা — 'নমুনা/মডেল' (範)।"
+  }
+}

@@ -1,0 +1,1934 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-11-03T11:55:15.718Z"
+  },
+  "radicals": [
+    {
+      "number": 1,
+      "char": "一",
+      "variant": "",
+      "strokes": 1,
+      "reading": "いち",
+      "romaji": "ichi",
+      "meaningBn": "এক"
+    },
+    {
+      "number": 2,
+      "char": "丨",
+      "variant": "",
+      "strokes": 1,
+      "reading": "こん",
+      "romaji": "kon",
+      "meaningBn": "খাড়া রেখা"
+    },
+    {
+      "number": 3,
+      "char": "丶",
+      "variant": "",
+      "strokes": 1,
+      "reading": "てん",
+      "romaji": "ten",
+      "meaningBn": "বিন্দু"
+    },
+    {
+      "number": 4,
+      "char": "丿",
+      "variant": "",
+      "strokes": 1,
+      "reading": "の",
+      "romaji": "no",
+      "meaningBn": "বাঁকা রেখা"
+    },
+    {
+      "number": 5,
+      "char": "乙",
+      "variant": "",
+      "strokes": 1,
+      "reading": "おつ",
+      "romaji": "otsu",
+      "meaningBn": "দ্বিতীয়"
+    },
+    {
+      "number": 6,
+      "char": "亅",
+      "variant": "",
+      "strokes": 1,
+      "reading": "けつ",
+      "romaji": "ketsu",
+      "meaningBn": "হুক"
+    },
+    {
+      "number": 7,
+      "char": "二",
+      "variant": "",
+      "strokes": 2,
+      "reading": "に",
+      "romaji": "ni",
+      "meaningBn": "দুই"
+    },
+    {
+      "number": 8,
+      "char": "亠",
+      "variant": "",
+      "strokes": 2,
+      "reading": "なべぶた",
+      "romaji": "nabebuta",
+      "meaningBn": "ঢাকনা"
+    },
+    {
+      "number": 9,
+      "char": "人",
+      "variant": "亻",
+      "strokes": 2,
+      "reading": "ひと",
+      "romaji": "hito",
+      "meaningBn": "মানুষ"
+    },
+    {
+      "number": 10,
+      "char": "儿",
+      "variant": "",
+      "strokes": 2,
+      "reading": "にんにょう",
+      "romaji": "ninnyō",
+      "meaningBn": "পা"
+    },
+    {
+      "number": 11,
+      "char": "入",
+      "variant": "",
+      "strokes": 2,
+      "reading": "いる",
+      "romaji": "iru",
+      "meaningBn": "ঢোকা, প্রবেশ"
+    },
+    {
+      "number": 12,
+      "char": "八",
+      "variant": "",
+      "strokes": 2,
+      "reading": "はち",
+      "romaji": "hachi",
+      "meaningBn": "আট"
+    },
+    {
+      "number": 13,
+      "char": "冂",
+      "variant": "",
+      "strokes": 2,
+      "reading": "けいがまえ",
+      "romaji": "keigamae",
+      "meaningBn": "উল্টো খোলা বাক্স"
+    },
+    {
+      "number": 14,
+      "char": "冖",
+      "variant": "",
+      "strokes": 2,
+      "reading": "わかんむり",
+      "romaji": "wakanmuri",
+      "meaningBn": "ঢাকনা"
+    },
+    {
+      "number": 15,
+      "char": "冫",
+      "variant": "",
+      "strokes": 2,
+      "reading": "にすい",
+      "romaji": "nisui",
+      "meaningBn": "বরফ"
+    },
+    {
+      "number": 16,
+      "char": "几",
+      "variant": "",
+      "strokes": 2,
+      "reading": "つくえ",
+      "romaji": "tsukue",
+      "meaningBn": "টেবিল"
+    },
+    {
+      "number": 17,
+      "char": "凵",
+      "variant": "",
+      "strokes": 2,
+      "reading": "かんにょう",
+      "romaji": "kannyō",
+      "meaningBn": "বাক্স"
+    },
+    {
+      "number": 18,
+      "char": "刀",
+      "variant": "刂",
+      "strokes": 2,
+      "reading": "かたな",
+      "romaji": "katana",
+      "meaningBn": "ছুরি"
+    },
+    {
+      "number": 19,
+      "char": "力",
+      "variant": "",
+      "strokes": 2,
+      "reading": "ちから",
+      "romaji": "chikara",
+      "meaningBn": "শক্তি"
+    },
+    {
+      "number": 20,
+      "char": "勹",
+      "variant": "",
+      "strokes": 2,
+      "reading": "つつみがまえ",
+      "romaji": "tsutsumigamae",
+      "meaningBn": "মোড়ানো"
+    },
+    {
+      "number": 21,
+      "char": "匕",
+      "variant": "",
+      "strokes": 2,
+      "reading": "さじ",
+      "romaji": "saji",
+      "meaningBn": "চামচ"
+    },
+    {
+      "number": 22,
+      "char": "匚",
+      "variant": "",
+      "strokes": 2,
+      "reading": "はこがまえ",
+      "romaji": "hakogamae",
+      "meaningBn": "বাক্স"
+    },
+    {
+      "number": 23,
+      "char": "匸",
+      "variant": "",
+      "strokes": 2,
+      "reading": "かくしがまえ",
+      "romaji": "kakushigamae",
+      "meaningBn": "লুকানো"
+    },
+    {
+      "number": 24,
+      "char": "十",
+      "variant": "",
+      "strokes": 2,
+      "reading": "じゅう",
+      "romaji": "jū",
+      "meaningBn": "দশ"
+    },
+    {
+      "number": 25,
+      "char": "卜",
+      "variant": "",
+      "strokes": 2,
+      "reading": "ぼく",
+      "romaji": "boku",
+      "meaningBn": "ভবিষ্যদ্বাণী"
+    },
+    {
+      "number": 26,
+      "char": "卩",
+      "variant": "",
+      "strokes": 2,
+      "reading": "ふしづくり",
+      "romaji": "fushizukuri",
+      "meaningBn": "হাঁটু"
+    },
+    {
+      "number": 27,
+      "char": "厂",
+      "variant": "",
+      "strokes": 2,
+      "reading": "がんだれ",
+      "romaji": "gandare",
+      "meaningBn": "পাহাড়ের ঢাল"
+    },
+    {
+      "number": 28,
+      "char": "厶",
+      "variant": "",
+      "strokes": 2,
+      "reading": "む",
+      "romaji": "mu",
+      "meaningBn": "ব্যক্তিগত"
+    },
+    {
+      "number": 29,
+      "char": "又",
+      "variant": "",
+      "strokes": 2,
+      "reading": "また",
+      "romaji": "mata",
+      "meaningBn": "আবার"
+    },
+    {
+      "number": 30,
+      "char": "口",
+      "variant": "",
+      "strokes": 3,
+      "reading": "くち",
+      "romaji": "kuchi",
+      "meaningBn": "মুখ"
+    },
+    {
+      "number": 31,
+      "char": "囗",
+      "variant": "",
+      "strokes": 3,
+      "reading": "くにがまえ",
+      "romaji": "kunigamae",
+      "meaningBn": "ঘেরা"
+    },
+    {
+      "number": 32,
+      "char": "土",
+      "variant": "",
+      "strokes": 3,
+      "reading": "つち",
+      "romaji": "tsuchi",
+      "meaningBn": "মাটি"
+    },
+    {
+      "number": 33,
+      "char": "士",
+      "variant": "",
+      "strokes": 3,
+      "reading": "さむらい",
+      "romaji": "samurai",
+      "meaningBn": "পণ্ডিত"
+    },
+    {
+      "number": 34,
+      "char": "夂",
+      "variant": "",
+      "strokes": 3,
+      "reading": "すいにょう",
+      "romaji": "suinyō",
+      "meaningBn": "ধীরে আসা"
+    },
+    {
+      "number": 35,
+      "char": "夊",
+      "variant": "",
+      "strokes": 3,
+      "reading": "すいにょう",
+      "romaji": "suinyō",
+      "meaningBn": "ধীরে যাওয়া"
+    },
+    {
+      "number": 36,
+      "char": "夕",
+      "variant": "",
+      "strokes": 3,
+      "reading": "ゆう",
+      "romaji": "yū",
+      "meaningBn": "সন্ধ্যা"
+    },
+    {
+      "number": 37,
+      "char": "大",
+      "variant": "",
+      "strokes": 3,
+      "reading": "だい",
+      "romaji": "dai",
+      "meaningBn": "বড়"
+    },
+    {
+      "number": 38,
+      "char": "女",
+      "variant": "",
+      "strokes": 3,
+      "reading": "おんな",
+      "romaji": "onna",
+      "meaningBn": "নারী"
+    },
+    {
+      "number": 39,
+      "char": "子",
+      "variant": "",
+      "strokes": 3,
+      "reading": "こ",
+      "romaji": "ko",
+      "meaningBn": "শিশু"
+    },
+    {
+      "number": 40,
+      "char": "宀",
+      "variant": "",
+      "strokes": 3,
+      "reading": "うかんむり",
+      "romaji": "ukanmuri",
+      "meaningBn": "ছাদ"
+    },
+    {
+      "number": 41,
+      "char": "寸",
+      "variant": "",
+      "strokes": 3,
+      "reading": "すん",
+      "romaji": "sun",
+      "meaningBn": "ইঞ্চি (মাপ)"
+    },
+    {
+      "number": 42,
+      "char": "小",
+      "variant": "",
+      "strokes": 3,
+      "reading": "ちいさい",
+      "romaji": "chiisai",
+      "meaningBn": "ছোট"
+    },
+    {
+      "number": 43,
+      "char": "尢",
+      "variant": "",
+      "strokes": 3,
+      "reading": "まげあし",
+      "romaji": "mageashi",
+      "meaningBn": "বাঁকা পা"
+    },
+    {
+      "number": 44,
+      "char": "尸",
+      "variant": "",
+      "strokes": 3,
+      "reading": "かばね",
+      "romaji": "kabane",
+      "meaningBn": "মৃতদেহ"
+    },
+    {
+      "number": 45,
+      "char": "屮",
+      "variant": "",
+      "strokes": 3,
+      "reading": "てつ",
+      "romaji": "tetsu",
+      "meaningBn": "অঙ্কুর"
+    },
+    {
+      "number": 46,
+      "char": "山",
+      "variant": "",
+      "strokes": 3,
+      "reading": "やま",
+      "romaji": "yama",
+      "meaningBn": "পাহাড়"
+    },
+    {
+      "number": 47,
+      "char": "巛",
+      "variant": "",
+      "strokes": 3,
+      "reading": "かわ",
+      "romaji": "kawa",
+      "meaningBn": "নদী"
+    },
+    {
+      "number": 48,
+      "char": "工",
+      "variant": "",
+      "strokes": 3,
+      "reading": "こう",
+      "romaji": "kō",
+      "meaningBn": "কাজ"
+    },
+    {
+      "number": 49,
+      "char": "己",
+      "variant": "",
+      "strokes": 3,
+      "reading": "おのれ",
+      "romaji": "onore",
+      "meaningBn": "নিজে"
+    },
+    {
+      "number": 50,
+      "char": "巾",
+      "variant": "",
+      "strokes": 3,
+      "reading": "はば",
+      "romaji": "haba",
+      "meaningBn": "কাপড়"
+    },
+    {
+      "number": 51,
+      "char": "干",
+      "variant": "",
+      "strokes": 3,
+      "reading": "ほす",
+      "romaji": "hosu",
+      "meaningBn": "শুকানো"
+    },
+    {
+      "number": 52,
+      "char": "幺",
+      "variant": "",
+      "strokes": 3,
+      "reading": "いとがしら",
+      "romaji": "itogashira",
+      "meaningBn": "ক্ষুদ্র"
+    },
+    {
+      "number": 53,
+      "char": "广",
+      "variant": "",
+      "strokes": 3,
+      "reading": "まだれ",
+      "romaji": "madare",
+      "meaningBn": "আশ্রয়"
+    },
+    {
+      "number": 54,
+      "char": "廴",
+      "variant": "",
+      "strokes": 3,
+      "reading": "えんにょう",
+      "romaji": "ennyō",
+      "meaningBn": "দীর্ঘ পদক্ষেপ"
+    },
+    {
+      "number": 55,
+      "char": "廾",
+      "variant": "",
+      "strokes": 3,
+      "reading": "にじゅうあし",
+      "romaji": "nijūashi",
+      "meaningBn": "দুই হাত"
+    },
+    {
+      "number": 56,
+      "char": "弋",
+      "variant": "",
+      "strokes": 3,
+      "reading": "よく",
+      "romaji": "yoku",
+      "meaningBn": "দণ্ড"
+    },
+    {
+      "number": 57,
+      "char": "弓",
+      "variant": "",
+      "strokes": 3,
+      "reading": "ゆみ",
+      "romaji": "yumi",
+      "meaningBn": "ধনুক"
+    },
+    {
+      "number": 58,
+      "char": "彐",
+      "variant": "",
+      "strokes": 3,
+      "reading": "けいがしら",
+      "romaji": "keigashira",
+      "meaningBn": "শূকরের মাথা"
+    },
+    {
+      "number": 59,
+      "char": "彡",
+      "variant": "",
+      "strokes": 3,
+      "reading": "さんづくり",
+      "romaji": "sanzukuri",
+      "meaningBn": "চুলের রেখা"
+    },
+    {
+      "number": 60,
+      "char": "彳",
+      "variant": "",
+      "strokes": 3,
+      "reading": "ぎょうにんべん",
+      "romaji": "gyōninben",
+      "meaningBn": "ছোট পদক্ষেপ"
+    },
+    {
+      "number": 61,
+      "char": "心",
+      "variant": "忄",
+      "strokes": 4,
+      "reading": "こころ",
+      "romaji": "kokoro",
+      "meaningBn": "মন"
+    },
+    {
+      "number": 62,
+      "char": "戈",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ほこ",
+      "romaji": "hoko",
+      "meaningBn": "বর্শা"
+    },
+    {
+      "number": 63,
+      "char": "戸",
+      "variant": "",
+      "strokes": 4,
+      "reading": "とだれ",
+      "romaji": "todare",
+      "meaningBn": "দরজা"
+    },
+    {
+      "number": 64,
+      "char": "手",
+      "variant": "扌",
+      "strokes": 4,
+      "reading": "て",
+      "romaji": "te",
+      "meaningBn": "হাত"
+    },
+    {
+      "number": 65,
+      "char": "支",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ささえる",
+      "romaji": "sasaeru",
+      "meaningBn": "সমর্থন"
+    },
+    {
+      "number": 66,
+      "char": "攴",
+      "variant": "攵",
+      "strokes": 4,
+      "reading": "ぼくにょう",
+      "romaji": "bokunyō",
+      "meaningBn": "লাঠি"
+    },
+    {
+      "number": 67,
+      "char": "文",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ふみ",
+      "romaji": "fumi",
+      "meaningBn": "লেখা"
+    },
+    {
+      "number": 68,
+      "char": "斗",
+      "variant": "",
+      "strokes": 4,
+      "reading": "と",
+      "romaji": "to",
+      "meaningBn": "পরিমাপ"
+    },
+    {
+      "number": 69,
+      "char": "斤",
+      "variant": "",
+      "strokes": 4,
+      "reading": "おのづくり",
+      "romaji": "onozukuri",
+      "meaningBn": "কুড়াল"
+    },
+    {
+      "number": 70,
+      "char": "方",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ほう",
+      "romaji": "hō",
+      "meaningBn": "দিক"
+    },
+    {
+      "number": 71,
+      "char": "无",
+      "variant": "",
+      "strokes": 4,
+      "reading": "なし",
+      "romaji": "nashi",
+      "meaningBn": "নেই"
+    },
+    {
+      "number": 72,
+      "char": "日",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ひ",
+      "romaji": "hi",
+      "meaningBn": "সূর্য"
+    },
+    {
+      "number": 73,
+      "char": "曰",
+      "variant": "",
+      "strokes": 4,
+      "reading": "いわく",
+      "romaji": "iwaku",
+      "meaningBn": "বলা"
+    },
+    {
+      "number": 74,
+      "char": "月",
+      "variant": "",
+      "strokes": 4,
+      "reading": "つき",
+      "romaji": "tsuki",
+      "meaningBn": "চাঁদ"
+    },
+    {
+      "number": 75,
+      "char": "木",
+      "variant": "",
+      "strokes": 4,
+      "reading": "き",
+      "romaji": "ki",
+      "meaningBn": "গাছ"
+    },
+    {
+      "number": 76,
+      "char": "欠",
+      "variant": "",
+      "strokes": 4,
+      "reading": "あくび",
+      "romaji": "akubi",
+      "meaningBn": "হাই তোলা"
+    },
+    {
+      "number": 77,
+      "char": "止",
+      "variant": "",
+      "strokes": 4,
+      "reading": "とめる",
+      "romaji": "tomeru",
+      "meaningBn": "থামানো"
+    },
+    {
+      "number": 78,
+      "char": "歹",
+      "variant": "",
+      "strokes": 4,
+      "reading": "かばねへん",
+      "romaji": "kabanehen",
+      "meaningBn": "বিপদ"
+    },
+    {
+      "number": 79,
+      "char": "殳",
+      "variant": "",
+      "strokes": 4,
+      "reading": "るまた",
+      "romaji": "rumata",
+      "meaningBn": "অস্ত্র"
+    },
+    {
+      "number": 80,
+      "char": "毋",
+      "variant": "",
+      "strokes": 4,
+      "reading": "なかれ",
+      "romaji": "nakare",
+      "meaningBn": "না করা"
+    },
+    {
+      "number": 81,
+      "char": "比",
+      "variant": "",
+      "strokes": 4,
+      "reading": "くらべる",
+      "romaji": "kuraberu",
+      "meaningBn": "তুলনা"
+    },
+    {
+      "number": 82,
+      "char": "毛",
+      "variant": "",
+      "strokes": 4,
+      "reading": "け",
+      "romaji": "ke",
+      "meaningBn": "চুল"
+    },
+    {
+      "number": 83,
+      "char": "氏",
+      "variant": "",
+      "strokes": 4,
+      "reading": "うじ",
+      "romaji": "uji",
+      "meaningBn": "বংশ"
+    },
+    {
+      "number": 84,
+      "char": "气",
+      "variant": "",
+      "strokes": 4,
+      "reading": "きがまえ",
+      "romaji": "kigamae",
+      "meaningBn": "বায়ু"
+    },
+    {
+      "number": 85,
+      "char": "水",
+      "variant": "氵",
+      "strokes": 4,
+      "reading": "みず",
+      "romaji": "mizu",
+      "meaningBn": "পানি"
+    },
+    {
+      "number": 86,
+      "char": "火",
+      "variant": "灬",
+      "strokes": 4,
+      "reading": "ひ",
+      "romaji": "hi",
+      "meaningBn": "আগুন"
+    },
+    {
+      "number": 87,
+      "char": "爪",
+      "variant": "爫",
+      "strokes": 4,
+      "reading": "つめ",
+      "romaji": "tsume",
+      "meaningBn": "নখ"
+    },
+    {
+      "number": 88,
+      "char": "父",
+      "variant": "",
+      "strokes": 4,
+      "reading": "ちち",
+      "romaji": "chichi",
+      "meaningBn": "বাবা"
+    },
+    {
+      "number": 89,
+      "char": "爻",
+      "variant": "",
+      "strokes": 4,
+      "reading": "こう",
+      "romaji": "kō",
+      "meaningBn": "আড়াআড়ি"
+    },
+    {
+      "number": 90,
+      "char": "爿",
+      "variant": "",
+      "strokes": 4,
+      "reading": "しょうへん",
+      "romaji": "shōhen",
+      "meaningBn": "তক্তা"
+    },
+    {
+      "number": 91,
+      "char": "片",
+      "variant": "",
+      "strokes": 4,
+      "reading": "かた",
+      "romaji": "kata",
+      "meaningBn": "টুকরা"
+    },
+    {
+      "number": 92,
+      "char": "牙",
+      "variant": "",
+      "strokes": 4,
+      "reading": "きば",
+      "romaji": "kiba",
+      "meaningBn": "দাঁত"
+    },
+    {
+      "number": 93,
+      "char": "牛",
+      "variant": "",
+      "strokes": 4,
+      "reading": "うし",
+      "romaji": "ushi",
+      "meaningBn": "গরু"
+    },
+    {
+      "number": 94,
+      "char": "犬",
+      "variant": "犭",
+      "strokes": 4,
+      "reading": "いぬ",
+      "romaji": "inu",
+      "meaningBn": "কুকুর"
+    },
+    {
+      "number": 95,
+      "char": "玄",
+      "variant": "",
+      "strokes": 5,
+      "reading": "くろ",
+      "romaji": "kuro",
+      "meaningBn": "রহস্যময়"
+    },
+    {
+      "number": 96,
+      "char": "玉",
+      "variant": "王",
+      "strokes": 5,
+      "reading": "たま",
+      "romaji": "tama",
+      "meaningBn": "রত্ন, মণি"
+    },
+    {
+      "number": 97,
+      "char": "瓜",
+      "variant": "",
+      "strokes": 5,
+      "reading": "うり",
+      "romaji": "uri",
+      "meaningBn": "তরমুজ"
+    },
+    {
+      "number": 98,
+      "char": "瓦",
+      "variant": "",
+      "strokes": 5,
+      "reading": "かわら",
+      "romaji": "kawara",
+      "meaningBn": "টালি (টাইল)"
+    },
+    {
+      "number": 99,
+      "char": "甘",
+      "variant": "",
+      "strokes": 5,
+      "reading": "あまい",
+      "romaji": "amai",
+      "meaningBn": "মিষ্টি"
+    },
+    {
+      "number": 100,
+      "char": "生",
+      "variant": "",
+      "strokes": 5,
+      "reading": "うまれる",
+      "romaji": "umareru",
+      "meaningBn": "জীবন"
+    },
+    {
+      "number": 101,
+      "char": "用",
+      "variant": "",
+      "strokes": 5,
+      "reading": "もちいる",
+      "romaji": "mochiiru",
+      "meaningBn": "ব্যবহার"
+    },
+    {
+      "number": 102,
+      "char": "田",
+      "variant": "",
+      "strokes": 5,
+      "reading": "た",
+      "romaji": "ta",
+      "meaningBn": "মাঠ, ধানক্ষেত"
+    },
+    {
+      "number": 103,
+      "char": "疋",
+      "variant": "",
+      "strokes": 5,
+      "reading": "ひき",
+      "romaji": "hiki",
+      "meaningBn": "কাপড় গোনার একক"
+    },
+    {
+      "number": 104,
+      "char": "疒",
+      "variant": "",
+      "strokes": 5,
+      "reading": "やまいだれ",
+      "romaji": "yamaidare",
+      "meaningBn": "অসুস্থতা"
+    },
+    {
+      "number": 105,
+      "char": "癶",
+      "variant": "",
+      "strokes": 5,
+      "reading": "はつがしら",
+      "romaji": "hatsugashira",
+      "meaningBn": "দুই পায়ের চিহ্ন"
+    },
+    {
+      "number": 106,
+      "char": "白",
+      "variant": "",
+      "strokes": 5,
+      "reading": "しろ",
+      "romaji": "shiro",
+      "meaningBn": "সাদা"
+    },
+    {
+      "number": 107,
+      "char": "皮",
+      "variant": "",
+      "strokes": 5,
+      "reading": "かわ",
+      "romaji": "kawa",
+      "meaningBn": "চামড়া"
+    },
+    {
+      "number": 108,
+      "char": "皿",
+      "variant": "",
+      "strokes": 5,
+      "reading": "さら",
+      "romaji": "sara",
+      "meaningBn": "থালা"
+    },
+    {
+      "number": 109,
+      "char": "目",
+      "variant": "",
+      "strokes": 5,
+      "reading": "め",
+      "romaji": "me",
+      "meaningBn": "চোখ"
+    },
+    {
+      "number": 110,
+      "char": "矛",
+      "variant": "",
+      "strokes": 5,
+      "reading": "ほこ",
+      "romaji": "hoko",
+      "meaningBn": "বর্শা"
+    },
+    {
+      "number": 111,
+      "char": "矢",
+      "variant": "",
+      "strokes": 5,
+      "reading": "や",
+      "romaji": "ya",
+      "meaningBn": "তীর"
+    },
+    {
+      "number": 112,
+      "char": "石",
+      "variant": "",
+      "strokes": 5,
+      "reading": "いし",
+      "romaji": "ishi",
+      "meaningBn": "পাথর"
+    },
+    {
+      "number": 113,
+      "char": "示",
+      "variant": "礻",
+      "strokes": 5,
+      "reading": "しめす",
+      "romaji": "shimesu",
+      "meaningBn": "দেখানো"
+    },
+    {
+      "number": 114,
+      "char": "禸",
+      "variant": "",
+      "strokes": 5,
+      "reading": "ぐうのあし",
+      "romaji": "gūnoashi",
+      "meaningBn": "পায়ের ছাপ"
+    },
+    {
+      "number": 115,
+      "char": "禾",
+      "variant": "",
+      "strokes": 5,
+      "reading": "のぎへん",
+      "romaji": "nogihen",
+      "meaningBn": "শস্য"
+    },
+    {
+      "number": 116,
+      "char": "穴",
+      "variant": "",
+      "strokes": 5,
+      "reading": "あな",
+      "romaji": "ana",
+      "meaningBn": "গর্ত"
+    },
+    {
+      "number": 117,
+      "char": "立",
+      "variant": "",
+      "strokes": 5,
+      "reading": "たつ",
+      "romaji": "tatsu",
+      "meaningBn": "দাঁড়ানো"
+    },
+    {
+      "number": 118,
+      "char": "竹",
+      "variant": "",
+      "strokes": 6,
+      "reading": "たけ",
+      "romaji": "take",
+      "meaningBn": "বাঁশ"
+    },
+    {
+      "number": 119,
+      "char": "米",
+      "variant": "",
+      "strokes": 6,
+      "reading": "こめ",
+      "romaji": "kome",
+      "meaningBn": "চাল"
+    },
+    {
+      "number": 120,
+      "char": "糸",
+      "variant": "纟",
+      "strokes": 6,
+      "reading": "いと",
+      "romaji": "ito",
+      "meaningBn": "সুতা"
+    },
+    {
+      "number": 121,
+      "char": "缶",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ほとぎ",
+      "romaji": "hotogi",
+      "meaningBn": "কলস"
+    },
+    {
+      "number": 122,
+      "char": "网",
+      "variant": "罒",
+      "strokes": 6,
+      "reading": "あみがしら",
+      "romaji": "amigashira",
+      "meaningBn": "জাল"
+    },
+    {
+      "number": 123,
+      "char": "羊",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ひつじ",
+      "romaji": "hitsuji",
+      "meaningBn": "ভেড়া"
+    },
+    {
+      "number": 124,
+      "char": "羽",
+      "variant": "",
+      "strokes": 6,
+      "reading": "はね",
+      "romaji": "hane",
+      "meaningBn": "পালক"
+    },
+    {
+      "number": 125,
+      "char": "老",
+      "variant": "耂",
+      "strokes": 6,
+      "reading": "おいる",
+      "romaji": "oiru",
+      "meaningBn": "বৃদ্ধ"
+    },
+    {
+      "number": 126,
+      "char": "而",
+      "variant": "",
+      "strokes": 6,
+      "reading": "しかして",
+      "romaji": "shikashite",
+      "meaningBn": "কিন্তু"
+    },
+    {
+      "number": 127,
+      "char": "耒",
+      "variant": "",
+      "strokes": 6,
+      "reading": "すきへん",
+      "romaji": "sukihen",
+      "meaningBn": "লাঙ্গল"
+    },
+    {
+      "number": 128,
+      "char": "耳",
+      "variant": "",
+      "strokes": 6,
+      "reading": "みみ",
+      "romaji": "mimi",
+      "meaningBn": "কান"
+    },
+    {
+      "number": 129,
+      "char": "聿",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ふで",
+      "romaji": "fude",
+      "meaningBn": "তুলি"
+    },
+    {
+      "number": 130,
+      "char": "肉",
+      "variant": "月",
+      "strokes": 6,
+      "reading": "にく",
+      "romaji": "niku",
+      "meaningBn": "মাংস"
+    },
+    {
+      "number": 131,
+      "char": "臣",
+      "variant": "",
+      "strokes": 6,
+      "reading": "しん",
+      "romaji": "shin",
+      "meaningBn": "মন্ত্রী"
+    },
+    {
+      "number": 132,
+      "char": "自",
+      "variant": "",
+      "strokes": 6,
+      "reading": "みずから",
+      "romaji": "mizukara",
+      "meaningBn": "নিজ"
+    },
+    {
+      "number": 133,
+      "char": "至",
+      "variant": "",
+      "strokes": 6,
+      "reading": "いたる",
+      "romaji": "itaru",
+      "meaningBn": "পৌঁছানো"
+    },
+    {
+      "number": 134,
+      "char": "臼",
+      "variant": "",
+      "strokes": 6,
+      "reading": "うす",
+      "romaji": "usu",
+      "meaningBn": "হামানদিস্তা"
+    },
+    {
+      "number": 135,
+      "char": "舌",
+      "variant": "",
+      "strokes": 6,
+      "reading": "した",
+      "romaji": "shita",
+      "meaningBn": "জিভ"
+    },
+    {
+      "number": 136,
+      "char": "舛",
+      "variant": "",
+      "strokes": 6,
+      "reading": "まいあし",
+      "romaji": "maiashi",
+      "meaningBn": "বিপরীত পা"
+    },
+    {
+      "number": 137,
+      "char": "舟",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ふね",
+      "romaji": "fune",
+      "meaningBn": "নৌকা"
+    },
+    {
+      "number": 138,
+      "char": "艮",
+      "variant": "",
+      "strokes": 6,
+      "reading": "こん",
+      "romaji": "kon",
+      "meaningBn": "থামানো"
+    },
+    {
+      "number": 139,
+      "char": "色",
+      "variant": "",
+      "strokes": 6,
+      "reading": "いろ",
+      "romaji": "iro",
+      "meaningBn": "রং"
+    },
+    {
+      "number": 140,
+      "char": "艸",
+      "variant": "艹",
+      "strokes": 6,
+      "reading": "くさ",
+      "romaji": "kusa",
+      "meaningBn": "ঘাস"
+    },
+    {
+      "number": 141,
+      "char": "虍",
+      "variant": "",
+      "strokes": 6,
+      "reading": "とらがしら",
+      "romaji": "toragashira",
+      "meaningBn": "বাঘ"
+    },
+    {
+      "number": 142,
+      "char": "虫",
+      "variant": "",
+      "strokes": 6,
+      "reading": "むし",
+      "romaji": "mushi",
+      "meaningBn": "পোকা"
+    },
+    {
+      "number": 143,
+      "char": "血",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ち",
+      "romaji": "chi",
+      "meaningBn": "রক্ত"
+    },
+    {
+      "number": 144,
+      "char": "行",
+      "variant": "",
+      "strokes": 6,
+      "reading": "ぎょう",
+      "romaji": "gyō",
+      "meaningBn": "যাওয়া"
+    },
+    {
+      "number": 145,
+      "char": "衣",
+      "variant": "衤",
+      "strokes": 6,
+      "reading": "ころも",
+      "romaji": "koromo",
+      "meaningBn": "পোশাক"
+    },
+    {
+      "number": 146,
+      "char": "襾",
+      "variant": "",
+      "strokes": 6,
+      "reading": "にしがしら",
+      "romaji": "nishigashira",
+      "meaningBn": "ঢাকনা"
+    },
+    {
+      "number": 147,
+      "char": "見",
+      "variant": "",
+      "strokes": 7,
+      "reading": "みる",
+      "romaji": "miru",
+      "meaningBn": "দেখা"
+    },
+    {
+      "number": 148,
+      "char": "角",
+      "variant": "",
+      "strokes": 7,
+      "reading": "かど",
+      "romaji": "kado",
+      "meaningBn": "কোণ, শিং"
+    },
+    {
+      "number": 149,
+      "char": "言",
+      "variant": "訁",
+      "strokes": 7,
+      "reading": "ことば",
+      "romaji": "kotoba",
+      "meaningBn": "কথা"
+    },
+    {
+      "number": 150,
+      "char": "谷",
+      "variant": "",
+      "strokes": 7,
+      "reading": "たに",
+      "romaji": "tani",
+      "meaningBn": "উপত্যকা"
+    },
+    {
+      "number": 151,
+      "char": "豆",
+      "variant": "",
+      "strokes": 7,
+      "reading": "まめ",
+      "romaji": "mame",
+      "meaningBn": "মটরশুঁটি"
+    },
+    {
+      "number": 152,
+      "char": "豕",
+      "variant": "",
+      "strokes": 7,
+      "reading": "いのこ",
+      "romaji": "inoko",
+      "meaningBn": "শূকর"
+    },
+    {
+      "number": 153,
+      "char": "豸",
+      "variant": "",
+      "strokes": 7,
+      "reading": "むじな",
+      "romaji": "mujina",
+      "meaningBn": "বিড়ালজাতীয় জন্তু"
+    },
+    {
+      "number": 154,
+      "char": "貝",
+      "variant": "",
+      "strokes": 7,
+      "reading": "かい",
+      "romaji": "kai",
+      "meaningBn": "শঙ্খ, কড়ি"
+    },
+    {
+      "number": 155,
+      "char": "赤",
+      "variant": "",
+      "strokes": 7,
+      "reading": "あかい",
+      "romaji": "akai",
+      "meaningBn": "লাল"
+    },
+    {
+      "number": 156,
+      "char": "走",
+      "variant": "",
+      "strokes": 7,
+      "reading": "はしる",
+      "romaji": "hashiru",
+      "meaningBn": "দৌড়ানো"
+    },
+    {
+      "number": 157,
+      "char": "足",
+      "variant": "⻊",
+      "strokes": 7,
+      "reading": "あし",
+      "romaji": "ashi",
+      "meaningBn": "পা"
+    },
+    {
+      "number": 158,
+      "char": "身",
+      "variant": "",
+      "strokes": 7,
+      "reading": "み",
+      "romaji": "mi",
+      "meaningBn": "শরীর"
+    },
+    {
+      "number": 159,
+      "char": "車",
+      "variant": "",
+      "strokes": 7,
+      "reading": "くるま",
+      "romaji": "kuruma",
+      "meaningBn": "গাড়ি"
+    },
+    {
+      "number": 160,
+      "char": "辛",
+      "variant": "",
+      "strokes": 7,
+      "reading": "からい",
+      "romaji": "karai",
+      "meaningBn": "তিতা, ঝাল"
+    },
+    {
+      "number": 161,
+      "char": "辰",
+      "variant": "",
+      "strokes": 7,
+      "reading": "しん",
+      "romaji": "shin",
+      "meaningBn": "সময়"
+    },
+    {
+      "number": 162,
+      "char": "辵",
+      "variant": "辶",
+      "strokes": 7,
+      "reading": "しんにょう",
+      "romaji": "shinnyō",
+      "meaningBn": "হাঁটা"
+    },
+    {
+      "number": 163,
+      "char": "邑",
+      "variant": "阝",
+      "strokes": 7,
+      "reading": "むら",
+      "romaji": "mura",
+      "meaningBn": "শহর"
+    },
+    {
+      "number": 164,
+      "char": "酉",
+      "variant": "",
+      "strokes": 7,
+      "reading": "とりへん",
+      "romaji": "torihen",
+      "meaningBn": "মদ"
+    },
+    {
+      "number": 165,
+      "char": "釆",
+      "variant": "",
+      "strokes": 7,
+      "reading": "のごめ",
+      "romaji": "nogome",
+      "meaningBn": "বাছাই"
+    },
+    {
+      "number": 166,
+      "char": "里",
+      "variant": "",
+      "strokes": 7,
+      "reading": "さと",
+      "romaji": "sato",
+      "meaningBn": "গ্রাম"
+    },
+    {
+      "number": 167,
+      "char": "金",
+      "variant": "钅",
+      "strokes": 8,
+      "reading": "かね",
+      "romaji": "kane",
+      "meaningBn": "ধাতু"
+    },
+    {
+      "number": 168,
+      "char": "長",
+      "variant": "",
+      "strokes": 8,
+      "reading": "ながい",
+      "romaji": "nagai",
+      "meaningBn": "লম্বা"
+    },
+    {
+      "number": 169,
+      "char": "門",
+      "variant": "",
+      "strokes": 8,
+      "reading": "もん",
+      "romaji": "mon",
+      "meaningBn": "দরজা"
+    },
+    {
+      "number": 170,
+      "char": "阜",
+      "variant": "阝",
+      "strokes": 8,
+      "reading": "こざとへん",
+      "romaji": "kozatohen",
+      "meaningBn": "পাহাড়"
+    },
+    {
+      "number": 171,
+      "char": "隶",
+      "variant": "",
+      "strokes": 8,
+      "reading": "れいづくり",
+      "romaji": "reizukuri",
+      "meaningBn": "দাস"
+    },
+    {
+      "number": 172,
+      "char": "隹",
+      "variant": "",
+      "strokes": 8,
+      "reading": "ふるとり",
+      "romaji": "furutori",
+      "meaningBn": "পাখি"
+    },
+    {
+      "number": 173,
+      "char": "雨",
+      "variant": "",
+      "strokes": 8,
+      "reading": "あめ",
+      "romaji": "ame",
+      "meaningBn": "বৃষ্টি"
+    },
+    {
+      "number": 174,
+      "char": "青",
+      "variant": "靑",
+      "strokes": 8,
+      "reading": "あおい",
+      "romaji": "aoi",
+      "meaningBn": "নীল"
+    },
+    {
+      "number": 175,
+      "char": "非",
+      "variant": "",
+      "strokes": 8,
+      "reading": "ひ",
+      "romaji": "hi",
+      "meaningBn": "ভুল, বিরোধী"
+    },
+    {
+      "number": 176,
+      "char": "面",
+      "variant": "",
+      "strokes": 9,
+      "reading": "おも",
+      "romaji": "omo",
+      "meaningBn": "মুখ"
+    },
+    {
+      "number": 177,
+      "char": "革",
+      "variant": "",
+      "strokes": 9,
+      "reading": "かわ",
+      "romaji": "kawa",
+      "meaningBn": "চামড়া"
+    },
+    {
+      "number": 178,
+      "char": "韋",
+      "variant": "",
+      "strokes": 9,
+      "reading": "なめしがわ",
+      "romaji": "nameshigawa",
+      "meaningBn": "নরম চামড়া"
+    },
+    {
+      "number": 179,
+      "char": "韭",
+      "variant": "",
+      "strokes": 9,
+      "reading": "にら",
+      "romaji": "nira",
+      "meaningBn": "লিক (পেঁয়াজজাতীয় সবজি)"
+    },
+    {
+      "number": 180,
+      "char": "音",
+      "variant": "",
+      "strokes": 9,
+      "reading": "おと",
+      "romaji": "oto",
+      "meaningBn": "শব্দ"
+    },
+    {
+      "number": 181,
+      "char": "頁",
+      "variant": "",
+      "strokes": 9,
+      "reading": "ページ",
+      "romaji": "pēji",
+      "meaningBn": "পাতা"
+    },
+    {
+      "number": 182,
+      "char": "風",
+      "variant": "",
+      "strokes": 9,
+      "reading": "かぜ",
+      "romaji": "kaze",
+      "meaningBn": "বাতাস"
+    },
+    {
+      "number": 183,
+      "char": "飛",
+      "variant": "",
+      "strokes": 9,
+      "reading": "とぶ",
+      "romaji": "tobu",
+      "meaningBn": "উড়া"
+    },
+    {
+      "number": 184,
+      "char": "食",
+      "variant": "飠",
+      "strokes": 9,
+      "reading": "たべる",
+      "romaji": "taberu",
+      "meaningBn": "খাওয়া"
+    },
+    {
+      "number": 185,
+      "char": "首",
+      "variant": "",
+      "strokes": 9,
+      "reading": "くび",
+      "romaji": "kubi",
+      "meaningBn": "ঘাড়"
+    },
+    {
+      "number": 186,
+      "char": "香",
+      "variant": "",
+      "strokes": 9,
+      "reading": "かおり",
+      "romaji": "kaori",
+      "meaningBn": "সুগন্ধ"
+    },
+    {
+      "number": 187,
+      "char": "馬",
+      "variant": "",
+      "strokes": 10,
+      "reading": "うま",
+      "romaji": "uma",
+      "meaningBn": "ঘোড়া"
+    },
+    {
+      "number": 188,
+      "char": "骨",
+      "variant": "",
+      "strokes": 10,
+      "reading": "ほね",
+      "romaji": "hone",
+      "meaningBn": "হাড়"
+    },
+    {
+      "number": 189,
+      "char": "高",
+      "variant": "",
+      "strokes": 10,
+      "reading": "たかい",
+      "romaji": "takai",
+      "meaningBn": "উঁচু"
+    },
+    {
+      "number": 190,
+      "char": "髟",
+      "variant": "",
+      "strokes": 10,
+      "reading": "かみかんむり",
+      "romaji": "kamikanmuri",
+      "meaningBn": "চুল"
+    },
+    {
+      "number": 191,
+      "char": "鬥",
+      "variant": "",
+      "strokes": 10,
+      "reading": "たたかう",
+      "romaji": "tatakau",
+      "meaningBn": "যুদ্ধ"
+    },
+    {
+      "number": 192,
+      "char": "鬯",
+      "variant": "",
+      "strokes": 10,
+      "reading": "ちょう",
+      "romaji": "chō",
+      "meaningBn": "সুগন্ধি মদ"
+    },
+    {
+      "number": 193,
+      "char": "鬲",
+      "variant": "",
+      "strokes": 10,
+      "reading": "れき",
+      "romaji": "reki",
+      "meaningBn": "রান্নার পাত্র"
+    },
+    {
+      "number": 194,
+      "char": "鬼",
+      "variant": "",
+      "strokes": 10,
+      "reading": "おに",
+      "romaji": "oni",
+      "meaningBn": "ভূত"
+    },
+    {
+      "number": 195,
+      "char": "魚",
+      "variant": "",
+      "strokes": 11,
+      "reading": "さかな",
+      "romaji": "sakana",
+      "meaningBn": "মাছ"
+    },
+    {
+      "number": 196,
+      "char": "鳥",
+      "variant": "",
+      "strokes": 11,
+      "reading": "とり",
+      "romaji": "tori",
+      "meaningBn": "পাখি"
+    },
+    {
+      "number": 197,
+      "char": "鹵",
+      "variant": "",
+      "strokes": 11,
+      "reading": "しお",
+      "romaji": "shio",
+      "meaningBn": "লবণ"
+    },
+    {
+      "number": 198,
+      "char": "鹿",
+      "variant": "",
+      "strokes": 11,
+      "reading": "しか",
+      "romaji": "shika",
+      "meaningBn": "হরিণ"
+    },
+    {
+      "number": 199,
+      "char": "麦",
+      "variant": "",
+      "strokes": 11,
+      "reading": "むぎ",
+      "romaji": "mugi",
+      "meaningBn": "গম"
+    },
+    {
+      "number": 200,
+      "char": "麻",
+      "variant": "",
+      "strokes": 11,
+      "reading": "あさ",
+      "romaji": "asa",
+      "meaningBn": "শণ"
+    },
+    {
+      "number": 201,
+      "char": "黄",
+      "variant": "黃",
+      "strokes": 12,
+      "reading": "きいろ",
+      "romaji": "kiiro",
+      "meaningBn": "হলুদ"
+    },
+    {
+      "number": 202,
+      "char": "黍",
+      "variant": "",
+      "strokes": 12,
+      "reading": "きび",
+      "romaji": "kibi",
+      "meaningBn": "বাজরা"
+    },
+    {
+      "number": 203,
+      "char": "黒",
+      "variant": "黑",
+      "strokes": 12,
+      "reading": "くろ",
+      "romaji": "kuro",
+      "meaningBn": "কালো"
+    },
+    {
+      "number": 204,
+      "char": "黹",
+      "variant": "",
+      "strokes": 12,
+      "reading": "ぬいとり",
+      "romaji": "nuitori",
+      "meaningBn": "সূচিকর্ম"
+    },
+    {
+      "number": 205,
+      "char": "黽",
+      "variant": "",
+      "strokes": 13,
+      "reading": "かえる",
+      "romaji": "kaeru",
+      "meaningBn": "ব্যাঙ"
+    },
+    {
+      "number": 206,
+      "char": "鼎",
+      "variant": "",
+      "strokes": 13,
+      "reading": "かなえ",
+      "romaji": "kanae",
+      "meaningBn": "তিন-পায়া রান্নার পাত্র"
+    },
+    {
+      "number": 207,
+      "char": "鼓",
+      "variant": "",
+      "strokes": 13,
+      "reading": "つづみ",
+      "romaji": "tsuzumi",
+      "meaningBn": "ঢোল"
+    },
+    {
+      "number": 208,
+      "char": "鼠",
+      "variant": "",
+      "strokes": 13,
+      "reading": "ねずみ",
+      "romaji": "nezumi",
+      "meaningBn": "ইঁদুর"
+    },
+    {
+      "number": 209,
+      "char": "鼻",
+      "variant": "",
+      "strokes": 14,
+      "reading": "はな",
+      "romaji": "hana",
+      "meaningBn": "নাক"
+    },
+    {
+      "number": 210,
+      "char": "齊",
+      "variant": "斉",
+      "strokes": 14,
+      "reading": "せい",
+      "romaji": "sei",
+      "meaningBn": "সমান"
+    },
+    {
+      "number": 211,
+      "char": "歯",
+      "variant": "齒",
+      "strokes": 15,
+      "reading": "は",
+      "romaji": "ha",
+      "meaningBn": "দাঁত"
+    },
+    {
+      "number": 212,
+      "char": "龍",
+      "variant": "竜",
+      "strokes": 16,
+      "reading": "りゅう",
+      "romaji": "ryū",
+      "meaningBn": "ড্রাগন"
+    },
+    {
+      "number": 213,
+      "char": "龜",
+      "variant": "亀",
+      "strokes": 16,
+      "reading": "かめ",
+      "romaji": "kame",
+      "meaningBn": "কচ্ছপ"
+    },
+    {
+      "number": 214,
+      "char": "龠",
+      "variant": "",
+      "strokes": 17,
+      "reading": "やく",
+      "romaji": "yaku",
+      "meaningBn": "বাঁশি"
+    }
+  ]
+}

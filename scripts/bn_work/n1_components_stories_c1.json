@@ -1,0 +1,1447 @@
+{
+  "k_n1_0001": {
+    "components": [
+      {
+        "component": "氏",
+        "meaning_bn": "বংশ",
+        "role_bn": "পরিবারের নাম"
+      }
+    ],
+    "story_bn": "বংশের (氏) নাম — 'পরিবার' (氏)।"
+  },
+  "k_n1_0002": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সামঞ্জস্যের সুতা"
+      },
+      {
+        "component": "虫",
+        "meaning_bn": "জীব",
+        "role_bn": "সামগ্রিক জীব"
+      }
+    ],
+    "story_bn": "সুতো (糸) দিয়ে জীব (虫) জড়ালে — 'সামগ্রিক' (統)।"
+  },
+  "k_n1_0003": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "রক্ষকের মানুষ"
+      },
+      {
+        "component": "呆",
+        "meaning_bn": "কঠোর",
+        "role_bn": "সুরক্ষার কঠোরত্ব"
+      }
+    ],
+    "story_bn": "মানুষ (亻) কঠোর (呆) হয়ে সুরক্ষা — 'সুরক্ষা' (保)।"
+  },
+  "k_n1_0004": {
+    "components": [
+      {
+        "component": "竹",
+        "meaning_bn": "বাঁশ",
+        "role_bn": "বাঁশের ক্রম"
+      },
+      {
+        "component": "弟",
+        "meaning_bn": "ভ্রাতা / ক্রম",
+        "role_bn": "ক্রমের ভাষা"
+      }
+    ],
+    "story_bn": "বাঁশের (竹) ক্রম (弟) — 'ক্রম' (第)।"
+  },
+  "k_n1_0005": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতো"
+      },
+      {
+        "component": "才",
+        "meaning_bn": "দক্ষতা",
+        "role_bn": "দক্ষতায় বন্ধন"
+      }
+    ],
+    "story_bn": "সুতো (糸) দিয়ে দক্ষতায় (才) বন্ধন — 'বন্ধন' (結)।"
+  },
+  "k_n1_0006": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানির ধারা"
+      },
+      {
+        "component": "厶",
+        "meaning_bn": "নিজস্ব",
+        "role_bn": "নিজস্ব দল"
+      }
+    ],
+    "story_bn": "পানির (氵) ধারায় নিজস্ব (厶) দল — 'দল' (派)।"
+  },
+  "k_n1_0007": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "টেবিলের গাছ"
+      },
+      {
+        "component": "安",
+        "meaning_bn": "নিরাপত্তা",
+        "role_bn": "পরিকল্পনার নিরাপত্তা"
+      }
+    ],
+    "story_bn": "গাছের (木) নিরাপদ টেবিল (安) — 'পরিকল্পনা' (案)।"
+  },
+  "k_n1_0008": {
+    "components": [
+      {
+        "component": "竹",
+        "meaning_bn": "বাঁশ",
+        "role_bn": "বাঁশের কৌশল"
+      },
+      {
+        "component": "束",
+        "meaning_bn": "জড়ানো",
+        "role_bn": "জড়ানো কৌশল"
+      }
+    ],
+    "story_bn": "বাঁশ (竹) জড়ালে কৌশল (束) — 'কৌশল' (策)।"
+  },
+  "k_n1_0009": {
+    "components": [
+      {
+        "component": "土",
+        "meaning_bn": "মাটি",
+        "role_bn": "ভিত্তির মাটি"
+      },
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "ভিত্তির মুখ"
+      }
+    ],
+    "story_bn": "মাটির (土) মুখ (口) — 'ভিত্তি' (基)।"
+  },
+  "k_n1_0010": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "মানুষের মূল্য"
+      },
+      {
+        "component": "合",
+        "meaning_bn": "মিল",
+        "role_bn": "মিলিত মূল্য"
+      }
+    ],
+    "story_bn": "মানুষের (亻) মিলিত (合) মূল্য — 'মূল্য' (価)।"
+  },
+  "k_n1_0011": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "হাতে প্রস্তাব"
+      },
+      {
+        "component": "是",
+        "meaning_bn": "সত্য",
+        "role_bn": "সত্য প্রস্তাব"
+      }
+    ],
+    "story_bn": "হাতে (扌) সত্য (是) প্রস্তাব — 'প্রস্তাব' (提)।"
+  },
+  "k_n1_0012": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "হাতে তোলা"
+      },
+      {
+        "component": "興",
+        "meaning_bn": "উত্থান",
+        "role_bn": "উত্থাপনের ইঙ্গিত"
+      }
+    ],
+    "story_bn": "হাতে (扌) উত্থান (興) — 'উত্থাপন' (挙)।"
+  },
+  "k_n1_0013": {
+    "components": [
+      {
+        "component": "广",
+        "meaning_bn": "ছাদ",
+        "role_bn": "ছাদের নিচে"
+      },
+      {
+        "component": "尤",
+        "meaning_bn": "বিশেষ",
+        "role_bn": "বিশেষ সাড়া"
+      }
+    ],
+    "story_bn": "ছাদের (广) নিচে বিশেষ (尤) সাড়া — 'সাড়া' (応)।"
+  },
+  "k_n1_0014": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "মানুষের উদ্যোগ"
+      },
+      {
+        "component": "止",
+        "meaning_bn": "রোখে",
+        "role_bn": "উদ্যোগ রোধ"
+      }
+    ],
+    "story_bn": "মানুষ (亻) উদ্যোগ (止) রোখে — 'উদ্যোগ' (企)।"
+  },
+  "k_n1_0015": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "পরীক্ষার গাছ"
+      },
+      {
+        "component": "佥",
+        "meaning_bn": "সবার / মিলিত",
+        "role_bn": "মিলিত পরীক্ষা"
+      }
+    ],
+    "story_bn": "গাছ (木) মিলিত (佥) — \"পরীক্ষা\" (検)।"
+  },
+  "k_n1_0016": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "উইস্টেরিয়ার ঘাস"
+      },
+      {
+        "component": "夝",
+        "meaning_bn": "উইস্টেরিয়া",
+        "role_bn": "উইস্টেরিয়ার ডান"
+      }
+    ],
+    "story_bn": "ঘাসের (艹) উইস্টেরিয়া (藤) — 'উইস্টেরিয়া' (藤)।"
+  },
+  "k_n1_0017": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "জলাভূমির পানি"
+      },
+      {
+        "component": "泽",
+        "meaning_bn": "জলাভূমি",
+        "role_bn": "জলাভূমি"
+      }
+    ],
+    "story_bn": "পানির (氵) জলাভূমি — 'জলাভূমি' (沢)।"
+  },
+  "k_n1_0018": {
+    "components": [
+      {
+        "component": "衣",
+        "meaning_bn": "পোশাক",
+        "role_bn": "পোশাক কাটা"
+      },
+      {
+        "component": "裁",
+        "meaning_bn": "কাটা / বিচার",
+        "role_bn": "বিচার"
+      }
+    ],
+    "story_bn": "পোশাক (衣) কাটলে বিচার — 'বিচার' (裁)।"
+  },
+  "k_n1_0019": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "প্রমাণের কথা"
+      },
+      {
+        "component": "正",
+        "meaning_bn": "সত্য",
+        "role_bn": "সত্য প্রমাণ"
+      }
+    ],
+    "story_bn": "কথার (讠) সত্য (正) — 'প্রমাণ' (証)।"
+  },
+  "k_n1_0020": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "হাতে সাহায্য"
+      },
+      {
+        "component": "爰",
+        "meaning_bn": "বিকাশ",
+        "role_bn": "সাহায্যের বিকাশ"
+      }
+    ],
+    "story_bn": "হাতে (扌) বিকাশ (爰) — 'সাহায্য' (援)।"
+  },
+  "k_n1_0021": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "মানুষের প্রদান"
+      },
+      {
+        "component": "彔",
+        "meaning_bn": "প্রদান",
+        "role_bn": "প্রদান"
+      }
+    ],
+    "story_bn": "মানুষ (亻) প্রদান (施) — 'প্রয়োগ' (施)।"
+  },
+  "k_n1_0022": {
+    "components": [
+      {
+        "component": "井",
+        "meaning_bn": "কুয়া",
+        "role_bn": "কুয়ার চিহ্ন"
+      }
+    ],
+    "story_bn": "কুয়ার চিহ্ন — 'কুয়া' (井)।"
+  },
+  "k_n1_0023": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "রক্ষার কথা"
+      },
+      {
+        "component": "護",
+        "meaning_bn": "রক্ষা",
+        "role_bn": "রক্ষা"
+      }
+    ],
+    "story_bn": "কথা দিয়ে (讠) রক্ষা — 'রক্ষা' (護)।"
+  },
+  "k_n1_0024": {
+    "components": [
+      {
+        "component": "尸",
+        "meaning_bn": "মৃতদেহ",
+        "role_bn": "দেখার মৃতদেহ"
+      },
+      {
+        "component": "疋",
+        "meaning_bn": "উত্থান",
+        "role_bn": "প্রসারণ"
+      }
+    ],
+    "story_bn": "মৃতদেহ (尸) দেখলে প্রসারণ (展) — 'প্রসারণ' (展)।"
+  },
+  "k_n1_0025": {
+    "components": [
+      {
+        "component": "心",
+        "meaning_bn": "মন",
+        "role_bn": "অবস্থার মন"
+      },
+      {
+        "component": "太",
+        "meaning_bn": "বৃদ্ধ",
+        "role_bn": "বৃদ্ধ অবস্থা"
+      }
+    ],
+    "story_bn": "মনের (心) বৃদ্ধ (太) অবস্থা — 'অবস্থা' (態)।"
+  },
+  "k_n1_0026": {
+    "components": [
+      {
+        "component": "魚",
+        "meaning_bn": "মাছ",
+        "role_bn": "তাজা মাছ"
+      },
+      {
+        "component": "山",
+        "meaning_bn": "পাহাড়",
+        "role_bn": "পাহাড়ের রং"
+      }
+    ],
+    "story_bn": "মাছের (魚) পাহাড়ের রং — 'তাজা' (鮮)।"
+  },
+  "k_n1_0027": {
+    "components": [
+      {
+        "component": "見",
+        "meaning_bn": "দেখা",
+        "role_bn": "দেখার চিহ্ন"
+      },
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতো"
+      }
+    ],
+    "story_bn": "দেখা (見) সুতো (糸) — 'দৃষ্টি' (視)।"
+  },
+  "k_n1_0028": {
+    "components": [
+      {
+        "component": "夲",
+        "meaning_bn": "গাছ",
+        "role_bn": "গাছের শিকড়"
+      },
+      {
+        "component": "小",
+        "meaning_bn": "ছোট",
+        "role_bn": "ছোট শাখা"
+      }
+    ],
+    "story_bn": "গাছের (夲) ছোট শাখা — 'ধারা' (条)।"
+  },
+  "k_n1_0029": {
+    "components": [
+      {
+        "component": "十",
+        "meaning_bn": "দশ",
+        "role_bn": "কাণ্ডের মাত্রা"
+      },
+      {
+        "component": "冏",
+        "meaning_bn": "কাণ্ড",
+        "role_bn": "কাণ্ড"
+      }
+    ],
+    "story_bn": "দশ (十) কাণ্ড (幹) — 'কাণ্ড' (幹)।"
+  },
+  "k_n1_0030": {
+    "components": [
+      {
+        "component": "犭",
+        "meaning_bn": "কুকুর",
+        "role_bn": "কুকুরের একক"
+      },
+      {
+        "component": "虫",
+        "meaning_bn": "জীব",
+        "role_bn": "একক জীব"
+      }
+    ],
+    "story_bn": "কুকুরের (犭) একক জীব — 'একক' (独)।"
+  },
+  "k_n1_0031": {
+    "components": [
+      {
+        "component": "宀",
+        "meaning_bn": "ছাদ",
+        "role_bn": "প্রাসাদের ছাদ"
+      },
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "প্রাসাদের মুখ"
+      }
+    ],
+    "story_bn": "ছাদের (宀) মুখ (口) — 'প্রাসাদ' (宮)।"
+  },
+  "k_n1_0032": {
+    "components": [
+      {
+        "component": "玄",
+        "meaning_bn": "গাঢ়",
+        "role_bn": "হারের গাঢ়তা"
+      },
+      {
+        "component": "十",
+        "meaning_bn": "দশ",
+        "role_bn": "হারের মাত্রা"
+      }
+    ],
+    "story_bn": "গাঢ় (玄) হার (率) — 'হার' (率)।"
+  },
+  "k_n1_0033": {
+    "components": [
+      {
+        "component": "辶",
+        "meaning_bn": "হাঁটা",
+        "role_bn": "প্রতিরক্ষার হাঁটা"
+      },
+      {
+        "component": "韋",
+        "meaning_bn": "চামড়া",
+        "role_bn": "প্রতিরক্ষার চামড়া"
+      }
+    ],
+    "story_bn": "হেঁটে (辶) চামড়া (韋) দিয়ে প্রতিরক্ষা — 'প্রতিরক্ষা' (衛)।"
+  },
+  "k_n1_0034": {
+    "components": [
+      {
+        "component": "弓",
+        "meaning_bn": "ধনুক",
+        "role_bn": "ধনুকের প্রসারণ"
+      },
+      {
+        "component": "長",
+        "meaning_bn": "দীর্ঘ",
+        "role_bn": "দীর্ঘ প্রসারণ"
+      }
+    ],
+    "story_bn": "ধনুকের (弓) দীর্ঘ প্রসারণ — 'প্রসারণ' (張)।"
+  },
+  "k_n1_0035": {
+    "components": [
+      {
+        "component": "臣",
+        "meaning_bn": "মন্ত্রী / চোখ",
+        "role_bn": "তদারকির চোখ"
+      },
+      {
+        "component": "皿",
+        "meaning_bn": "থালা",
+        "role_bn": "তদারকির থালা"
+      }
+    ],
+    "story_bn": "মন্ত্রীর চোখে (臣) থালায় (皿) তদারকি — \"তদারকি\" (監)।"
+  },
+  "k_n1_0036": {
+    "components": [
+      {
+        "component": "王",
+        "meaning_bn": "রত্ন",
+        "role_bn": "বৃত্তের রত্ন"
+      },
+      {
+        "component": "不",
+        "meaning_bn": "না",
+        "role_bn": "বৃত্তের অখণ্ডতা"
+      }
+    ],
+    "story_bn": "রত্নের (王) অখণ্ড (不) বৃত্ত — 'বৃত্ত' (環)।"
+  },
+  "k_n1_0037": {
+    "components": [
+      {
+        "component": "宀",
+        "meaning_bn": "ছাদ",
+        "role_bn": "বিচারের ছাদ"
+      },
+      {
+        "component": "申",
+        "meaning_bn": "আবেদন",
+        "role_bn": "বিচারের আবেদন"
+      }
+    ],
+    "story_bn": "ছাদের (宀) নিচে আবেদন (申) — 'বিচার' (審)।"
+  },
+  "k_n1_0038": {
+    "components": [
+      {
+        "component": "羊",
+        "meaning_bn": "ভেড়া",
+        "role_bn": "ন্যায়ের ভেড়া"
+      },
+      {
+        "component": "我",
+        "meaning_bn": "নিজ",
+        "role_bn": "ন্যায়ের নিজ"
+      }
+    ],
+    "story_bn": "ভেড়ার (羊) নিজ (我) — 'ন্যায়' (義)।"
+  },
+  "k_n1_0039": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "অভিযোগের কথা"
+      },
+      {
+        "component": "倝",
+        "meaning_bn": "উভয়",
+        "role_bn": "উভয় দিক"
+      }
+    ],
+    "story_bn": "কথায় (讠) অভিযোগ — 'অভিযোগ' (訴)।"
+  },
+  "k_n1_0040": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "শেয়ারের গাছ"
+      },
+      {
+        "component": "朱",
+        "meaning_bn": "লাল",
+        "role_bn": "লাল শেয়ার"
+      }
+    ],
+    "story_bn": "গাছের (木) লাল (朱) শেয়ার — 'শেয়ার' (株)।"
+  },
+  "k_n1_0041": {
+    "components": [
+      {
+        "component": "女",
+        "meaning_bn": "নারী",
+        "role_bn": "আকৃতির নারী"
+      },
+      {
+        "component": "次",
+        "meaning_bn": "পরবর্তী",
+        "role_bn": "পরবর্তী আকৃতি"
+      }
+    ],
+    "story_bn": "নারীর (女) পরবর্তী আকৃতি — 'আকৃতি' (姿)।"
+  },
+  "k_n1_0042": {
+    "components": [
+      {
+        "component": "門",
+        "meaning_bn": "দরজা",
+        "role_bn": "ভবনের দরজা"
+      },
+      {
+        "component": "各",
+        "meaning_bn": "প্রত্যেক",
+        "role_bn": "প্রত্যেক ভবন"
+      }
+    ],
+    "story_bn": "দরজার (門) ভবন — 'ভবন' (閣)।"
+  },
+  "k_n1_0043": {
+    "components": [
+      {
+        "component": "革",
+        "meaning_bn": "চামড়া",
+        "role_bn": "কোরিয়ার চামড়া"
+      },
+      {
+        "component": "翰",
+        "meaning_bn": "কোরিয়া",
+        "role_bn": "কোরিয়ার লেখা"
+      }
+    ],
+    "story_bn": "চামড়া (革) দিয়ে কোরিয়া — 'কোরিয়া' (韓)।"
+  },
+  "k_n1_0044": {
+    "components": [
+      {
+        "component": "血",
+        "meaning_bn": "রক্ত",
+        "role_bn": "জনতার রক্ত"
+      },
+      {
+        "component": "一",
+        "meaning_bn": "এক",
+        "role_bn": "এক জনতা"
+      }
+    ],
+    "story_bn": "রক্ত (血) এক (一) — 'জনতা' (衆)।"
+  },
+  "k_n1_0045": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "মূল্যায়নের কথা"
+      },
+      {
+        "component": "平",
+        "meaning_bn": "সম",
+        "role_bn": "সম মূল্যায়ন"
+      }
+    ],
+    "story_bn": "কথায় (讠) সম (平) মূল্যায়ন — 'মূল্যায়ন' (評)।"
+  },
+  "k_n1_0046": {
+    "components": [
+      {
+        "component": "山",
+        "meaning_bn": "পাহাড়",
+        "role_bn": "পাহাড়ের ঢাল"
+      },
+      {
+        "component": "土",
+        "meaning_bn": "মাটি",
+        "role_bn": "মাটির ঢাল"
+      }
+    ],
+    "story_bn": "পাহাড়ের (山) মাটি (土) — 'পাহাড়' (岡)।"
+  },
+  "k_n1_0047": {
+    "components": [
+      {
+        "component": "彡",
+        "meaning_bn": "ছায়া",
+        "role_bn": "ছায়ার রেখা"
+      },
+      {
+        "component": "景",
+        "meaning_bn": "দৃশ্য",
+        "role_bn": "দৃশ্য"
+      }
+    ],
+    "story_bn": "ছায়ার (彡) দৃশ্য (景) — 'ছায়া' (影)।"
+  },
+  "k_n1_0048": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "পাইনের গাছ"
+      },
+      {
+        "component": "公",
+        "meaning_bn": "সাধারণ",
+        "role_bn": "সাধারণ পাইন"
+      }
+    ],
+    "story_bn": "গাছ (木) সাধারণ পাইন — 'পাইন' (松)।"
+  },
+  "k_n1_0049": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "হাতে আক্রমণ"
+      },
+      {
+        "component": "戋",
+        "meaning_bn": "সংঘাত",
+        "role_bn": "আক্রমণের সংঘাত"
+      }
+    ],
+    "story_bn": "হাতে (扌) সংঘাত (戋) — 'আক্রমণ' (撃)।"
+  },
+  "k_n1_0050": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "সহায়তার মানুষ"
+      },
+      {
+        "component": "左",
+        "meaning_bn": "বাম",
+        "role_bn": "বাম সহায়"
+      }
+    ],
+    "story_bn": "মানুষ (亻) বাম (左) সহায়তা — 'সহায়তা' (佐)।"
+  },
+  "k_n1_0051": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "কেন্দ্রের গাছ"
+      },
+      {
+        "component": "合",
+        "meaning_bn": "মিল",
+        "role_bn": "কেন্দ্রের মিল"
+      }
+    ],
+    "story_bn": "গাছের (木) কেন্দ্র (核) — 'কেন্দ্র' (核)।"
+  },
+  "k_n1_0052": {
+    "components": [
+      {
+        "component": "攵",
+        "meaning_bn": "লাঠি",
+        "role_bn": "ব্যবস্থাপনার লাঠি"
+      },
+      {
+        "component": "束",
+        "meaning_bn": "জড়ানো",
+        "role_bn": "জড়ানো ব্যবস্থা"
+      }
+    ],
+    "story_bn": "লাঠি (攵) দিয়ে জড়ানো (束) ব্যবস্থাপনা — 'ব্যবস্থাপনা' (整)।"
+  },
+  "k_n1_0053": {
+    "components": [
+      {
+        "component": "虫",
+        "meaning_bn": "পোকা",
+        "role_bn": "দ্রবীভূতের পোকা"
+      },
+      {
+        "component": "융",
+        "meaning_bn": "গলে যাওয়া",
+        "role_bn": "গলে যাওয়া"
+      }
+    ],
+    "story_bn": "পোকা (虫) গলে গেলে — 'দ্রবীভূত' (融)।"
+  },
+  "k_n1_0054": {
+    "components": [
+      {
+        "component": "衣",
+        "meaning_bn": "পোশাক",
+        "role_bn": "উৎপাদনের পোশাক"
+      },
+      {
+        "component": "制",
+        "meaning_bn": "নির্দিষ্ট",
+        "role_bn": "নির্দিষ্ট উৎপাদন"
+      }
+    ],
+    "story_bn": "পোশাকের (衣) নির্দিষ্ট (制) উৎপাদন — 'উৎপাদন' (製)।"
+  },
+  "k_n1_0055": {
+    "components": [
+      {
+        "component": "示",
+        "meaning_bn": "দেখানো",
+        "role_bn": "ব্যালটের দেখানো"
+      },
+      {
+        "component": "西",
+        "meaning_bn": "পশ্চিম",
+        "role_bn": "ব্যালটের পশ্চিম"
+      }
+    ],
+    "story_bn": "দেখানো (示) পশ্চিম (西) — 'ব্যালট' (票)।"
+  },
+  "k_n1_0056": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "লেনদেনের পানি"
+      },
+      {
+        "component": "又",
+        "meaning_bn": "আবার",
+        "role_bn": "আবার লেনদেন"
+      }
+    ],
+    "story_bn": "পানি (氵) দিয়ে আবার (又) লেনদেন — 'লেনদেন' (渉)।"
+  },
+  "k_n1_0057": {
+    "components": [
+      {
+        "component": "音",
+        "meaning_bn": "শব্দ",
+        "role_bn": "প্রতিধ্বনির শব্দ"
+      },
+      {
+        "component": "堇",
+        "meaning_bn": "স্বর (উচ্চারণ)",
+        "role_bn": "প্রতিধ্বনির স্বর"
+      }
+    ],
+    "story_bn": "শব্দ (音) এর প্রতিধ্বনির স্বর (堇) — \"প্রতিধ্বনি\" (響)।"
+  },
+  "k_n1_0058": {
+    "components": [
+      {
+        "component": "阝",
+        "meaning_bn": "পাহাড়ের ঢাল",
+        "role_bn": "ঢালের পাহাড়"
+      },
+      {
+        "component": "又",
+        "meaning_bn": "আবার",
+        "role_bn": "ঢাল"
+      }
+    ],
+    "story_bn": "পাহাড়ের ঢালে (阝) ঢাল — 'ঢাল' (阪)।"
+  },
+  "k_n1_0059": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "অনুমানে পাঠানো হাত"
+      },
+      {
+        "component": "隹",
+        "meaning_bn": "জামরা (পাখি)",
+        "role_bn": "দ্রুত পাঠানো"
+      }
+    ],
+    "story_bn": "হাতে (扌) জামরার মতো দ্রুত পাঠানো — \"অনুমান\" (推)।"
+  },
+  "k_n1_0060": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "অনুরোধের কথা"
+      },
+      {
+        "component": "青",
+        "meaning_bn": "নীল",
+        "role_bn": "অনুরোধের নীল"
+      }
+    ],
+    "story_bn": "কথায় (讠) অনুরোধ (請) — 'অনুরোধ' (請)।"
+  },
+  "k_n1_0061": {
+    "components": [
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "পাত্রের চার দিকের মুখ"
+      },
+      {
+        "component": "犬",
+        "meaning_bn": "কুকুর",
+        "role_bn": "মাঝের কুকুর"
+      }
+    ],
+    "story_bn": "চার দিকের মুখ (口) আর মাঝের কুকুর (犬) — \"পাত্র\" (器)।"
+  },
+  "k_n1_0062": {
+    "components": [
+      {
+        "component": "士",
+        "meaning_bn": "পণ্ডিত",
+        "role_bn": "ব্যক্তির পণ্ডিত"
+      }
+    ],
+    "story_bn": "পণ্ডিত (士) ব্যক্তি — 'ব্যক্তি' (士)।"
+  },
+  "k_n1_0063": {
+    "components": [
+      {
+        "component": "讠",
+        "meaning_bn": "কথা",
+        "role_bn": "আলোচনার কথা"
+      },
+      {
+        "component": "寸",
+        "meaning_bn": "মাপ",
+        "role_bn": "আলোচনার মাপ"
+      }
+    ],
+    "story_bn": "কথা (讠) আলোচনা (討) — 'আলোচনা' (討)।"
+  },
+  "k_n1_0064": {
+    "components": [
+      {
+        "component": "工",
+        "meaning_bn": "কর্ম / কল",
+        "role_bn": "আক্রমণের কল"
+      },
+      {
+        "component": "攵",
+        "meaning_bn": "লাঠি",
+        "role_bn": "আক্রমণের লাঠি"
+      }
+    ],
+    "story_bn": "কল (工) লাঠি দিয়ে আক্রমণ — \"আক্রমণ\" (攻)।"
+  },
+  "k_n1_0065": {
+    "components": [
+      {
+        "component": "阝",
+        "meaning_bn": "পাহাড়ের ঢাল",
+        "role_bn": "অন্তরীপের ঢাল"
+      },
+      {
+        "component": "止",
+        "meaning_bn": "রোখে",
+        "role_bn": "অন্তরীপ"
+      }
+    ],
+    "story_bn": "পাহাড়ের ঢালে (阝) অন্তরীপ — 'অন্তরীপ' (崎)।"
+  },
+  "k_n1_0066": {
+    "components": [
+      {
+        "component": "叔",
+        "meaning_bn": "কাঁধ / চাচা",
+        "role_bn": "নেতৃত্বের চাচা"
+      },
+      {
+        "component": "目",
+        "meaning_bn": "চোখ",
+        "role_bn": "নেতৃত্বের চোখ"
+      }
+    ],
+    "story_bn": "চাচা (叔) চোখে (目) নেতৃত্ব — \"নেতৃত্ব\" (督)।"
+  },
+  "k_n1_0067": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "প্রদানের হাত"
+      },
+      {
+        "component": "受",
+        "meaning_bn": "গ্রহণ",
+        "role_bn": "প্রদানের গ্রহণ"
+      }
+    ],
+    "story_bn": "হাতে (扌) গ্রহণ (受) করে প্রদান — \"প্রদান\" (授)।"
+  },
+  "k_n1_0068": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "আয়োজনের মানুষ"
+      },
+      {
+        "component": "崔",
+        "meaning_bn": "আয়োজন",
+        "role_bn": "আয়োজন"
+      }
+    ],
+    "story_bn": "মানুষ (亻) আয়োজন (催) — 'আয়োজন' (催)।"
+  },
+  "k_n1_0069": {
+    "components": [
+      {
+        "component": "及",
+        "meaning_bn": "পৌঁছানো",
+        "role_bn": "পৌঁছানোর চিহ্ন"
+      }
+    ],
+    "story_bn": "পৌঁছানো (及) — 'পৌঁছানো' (及)।"
+  },
+  "k_n1_0070": {
+    "components": [
+      {
+        "component": "宀",
+        "meaning_bn": "ছাদ",
+        "role_bn": "সংবিধানের ছাদ"
+      },
+      {
+        "component": "目",
+        "meaning_bn": "চোখ",
+        "role_bn": "নির্দেশের চোখ"
+      }
+    ],
+    "story_bn": "ছাদের (宀) নিচে চোখে (目) সংবিধান — \"সংবিধান\" (憲)।"
+  },
+  "k_n1_0071": {
+    "components": [
+      {
+        "component": "隹",
+        "meaning_bn": "পাখি",
+        "role_bn": "বিচ্ছেদের পাখি"
+      },
+      {
+        "component": "離",
+        "meaning_bn": "বিচ্ছেদ",
+        "role_bn": "বিচ্ছেদ"
+      }
+    ],
+    "story_bn": "পাখি (隹) বিচ্ছেদ — 'বিচ্ছেদ' (離)।"
+  },
+  "k_n1_0072": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "তীব্র পানি"
+      },
+      {
+        "component": "敫",
+        "meaning_bn": "উৎকণ্ঠা",
+        "role_bn": "তীব্র উৎকণ্ঠা"
+      }
+    ],
+    "story_bn": "পানি (氵) উৎকণ্ঠা (敫) — \"তীব্র\" (激)।"
+  },
+  "k_n1_0073": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "সংগ্রহের হাত"
+      },
+      {
+        "component": "啇",
+        "meaning_bn": "সংগ্রহ",
+        "role_bn": "সংগ্রহ"
+      }
+    ],
+    "story_bn": "হাতে (扌) সংগ্রহ — 'সংগ্রহ' (摘)।"
+  },
+  "k_n1_0074": {
+    "components": [
+      {
+        "component": "系",
+        "meaning_bn": "ধারা / সুতো",
+        "role_bn": "ধারার সুতো"
+      }
+    ],
+    "story_bn": "ধারার সুতো — \"ধারা\" (系)।"
+  },
+  "k_n1_0075": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "সমালোচনার হাত"
+      },
+      {
+        "component": "比",
+        "meaning_bn": "তুলনা",
+        "role_bn": "তুলনা"
+      }
+    ],
+    "story_bn": "হাতে (扌) তুলনা (比) — 'সমালোচনা' (批)।"
+  },
+  "k_n1_0076": {
+    "components": [
+      {
+        "component": "良",
+        "meaning_bn": "ভাল / মঙ্গল",
+        "role_bn": "পুত্রের মঙ্গল"
+      },
+      {
+        "component": "阝",
+        "meaning_bn": "শহরের ঢাল",
+        "role_bn": "পুত্রের শহর"
+      }
+    ],
+    "story_bn": "ভাল (良) শহরে (阝) পুত্র — \"পুত্র\" (郎)।"
+  },
+  "k_n1_0077": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "সুস্থ মানুষ"
+      },
+      {
+        "component": "建",
+        "meaning_bn": "নির্মাণ",
+        "role_bn": "সুস্থ নির্মাণ"
+      }
+    ],
+    "story_bn": "মানুষ (亻) নির্মাণ (建) — \"সুস্থ\" (健)।"
+  },
+  "k_n1_0078": {
+    "components": [
+      {
+        "component": "皿",
+        "meaning_bn": "থালা",
+        "role_bn": "জোটের থালা"
+      },
+      {
+        "component": "明",
+        "meaning_bn": "স্পষ্ট",
+        "role_bn": "স্পষ্ট জোট"
+      }
+    ],
+    "story_bn": "থালায় (皿) স্পষ্ট (明) জোট — 'জোট' (盟)।"
+  },
+  "k_n1_0079": {
+    "components": [
+      {
+        "component": "辶",
+        "meaning_bn": "হাঁটা",
+        "role_bn": "অনুসরণের হাঁটা"
+      },
+      {
+        "component": "从",
+        "meaning_bn": "দুই মানুষ",
+        "role_bn": "অনুসরণ"
+      }
+    ],
+    "story_bn": "হেঁটে (辶) অনুসরণ (従) — 'অনুসরণ' (従)।"
+  },
+  "k_n1_0080": {
+    "components": [
+      {
+        "component": "亻",
+        "meaning_bn": "মানুষ",
+        "role_bn": "অধ্যয়নের মানুষ"
+      },
+      {
+        "component": "攸",
+        "meaning_bn": "অধ্যয়ন",
+        "role_bn": "অধ্যয়ন"
+      }
+    ],
+    "story_bn": "মানুষ (亻) অধ্যয়ন — 'অধ্যয়ন' (修)।"
+  },
+  "k_n1_0081": {
+    "components": [
+      {
+        "component": "阝",
+        "meaning_bn": "পাহাড়ের ঢাল",
+        "role_bn": "দলের ঢাল"
+      },
+      {
+        "component": "隊",
+        "meaning_bn": "দল",
+        "role_bn": "দল"
+      }
+    ],
+    "story_bn": "পাহাড়ের ঢালে (阝) দল — \"দল\" (隊)।"
+  },
+  "k_n1_0082": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "বয়নের সুতা"
+      },
+      {
+        "component": "戠",
+        "meaning_bn": "লক্ষ্য / নিশানা",
+        "role_bn": "বয়নের লক্ষ্য"
+      }
+    ],
+    "story_bn": "সুতো (糸) নিশানা (戠) বয়ন — \"বয়ন\" (織)।"
+  },
+  "k_n1_0083": {
+    "components": [
+      {
+        "component": "拡",
+        "meaning_bn": "বিস্তৃত",
+        "role_bn": "বিস্তৃত"
+      }
+    ],
+    "story_bn": "বিস্তৃত — \"বিস্তৃত\" (拡)।"
+  },
+  "k_n1_0084": {
+    "components": [
+      {
+        "component": "攵",
+        "meaning_bn": "লাঠি",
+        "role_bn": "কারণের লাঠি"
+      },
+      {
+        "component": "古",
+        "meaning_bn": "প্রাচীন",
+        "role_bn": "প্রাচীন কারণ"
+      }
+    ],
+    "story_bn": "লাঠি (攵) প্রাচীন (古) কারণ — 'কারণ' (故)।"
+  },
+  "k_n1_0085": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "ঝাঁকুনির হাত"
+      },
+      {
+        "component": "辰",
+        "meaning_bn": "সময় / মঙ্গল",
+        "role_bn": "ঝাঁকুনির সময়"
+      }
+    ],
+    "story_bn": "হাতে (扌) ঝাঁকুনির সময় (辰) — \"ঝাঁকুনি\" (振)।"
+  },
+  "k_n1_0086": {
+    "components": [
+      {
+        "component": "弁",
+        "meaning_bn": "ভাষণ / দুই হাত",
+        "role_bn": "ভাষণের দুই হাত"
+      }
+    ],
+    "story_bn": "দুই হাতের (弁) ভাষণ — \"ভাষণ\" (弁)।"
+  },
+  "k_n1_0087": {
+    "components": [
+      {
+        "component": "就",
+        "meaning_bn": "অধিষ্ঠিত",
+        "role_bn": "অধিষ্ঠিত"
+      }
+    ],
+    "story_bn": "পায়ে অধিষ্ঠিত — \"অধিষ্ঠিত\" (就)।"
+  },
+  "k_n1_0088": {
+    "components": [
+      {
+        "component": "田",
+        "meaning_bn": "মাঠ",
+        "role_bn": "ভিন্নের মাঠ"
+      },
+      {
+        "component": "巳",
+        "meaning_bn": "জমিন / সৃষ্টি",
+        "role_bn": "ভিন্নের জমিন"
+      }
+    ],
+    "story_bn": "মাঠ (田) জমিন (巳) — \"ভিন্ন\" (異)।"
+  },
+  "k_n1_0089": {
+    "components": [
+      {
+        "component": "圭",
+        "meaning_bn": "রত্ন (দুই পাঠ)",
+        "role_bn": "উৎসর্গের রত্ন"
+      },
+      {
+        "component": "羊",
+        "meaning_bn": "ভেড়া",
+        "role_bn": "উৎসর্গের ভেড়া"
+      }
+    ],
+    "story_bn": "রত্ন (圭) ভেড়া দিয়ে উৎসর্গ — \"উৎসর্গ\" (献)।"
+  },
+  "k_n1_0090": {
+    "components": [
+      {
+        "component": "广",
+        "meaning_bn": "ছাদ",
+        "role_bn": "কঠোর ছাদ"
+      },
+      {
+        "component": "页",
+        "meaning_bn": "মাথা",
+        "role_bn": "কঠোর মাথা"
+      }
+    ],
+    "story_bn": "ছাদের (广) নিচে কঠোর মাথা (页) — \"কঠোর\" (厳)।"
+  },
+  "k_n1_0091": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "তন্তুর সুতা"
+      },
+      {
+        "component": "隹",
+        "meaning_bn": "জামরা (পাখি)",
+        "role_bn": "তন্তুর পাখি"
+      }
+    ],
+    "story_bn": "সুতো (糸) পাখির তন্তু — \"তন্তু\" (維)।"
+  },
+  "k_n1_0092": {
+    "components": [
+      {
+        "component": "浜",
+        "meaning_bn": "সমুদ্রতট",
+        "role_bn": "সমুদ্রতট"
+      }
+    ],
+    "story_bn": "সমুদ্রতট — \"সমুদ্রতট\" (浜)।"
+  },
+  "k_n1_0093": {
+    "components": [
+      {
+        "component": "辶",
+        "meaning_bn": "হাঁটা",
+        "role_bn": "উত্তরাধিকারের হাঁটা"
+      },
+      {
+        "component": "貴",
+        "meaning_bn": "মূল্য",
+        "role_bn": "উত্তরাধিকারের মূল্য"
+      }
+    ],
+    "story_bn": "হেঁটে (辶) মূল্য (貴) উত্তরাধিকার — \"উত্তরাধিকার\" (遺)।"
+  },
+  "k_n1_0094": {
+    "components": [
+      {
+        "component": "土",
+        "meaning_bn": "মাটি",
+        "role_bn": "ঘাঁটির মাটি"
+      },
+      {
+        "component": "畾",
+        "meaning_bn": "জমাট (তিন পাটি)",
+        "role_bn": "ঘাঁটির জমাট"
+      }
+    ],
+    "story_bn": "মাটি (土) জমাট (畾) — \"ঘাঁটি\" (塁)।"
+  },
+  "k_n1_0095": {
+    "components": [
+      {
+        "component": "丰",
+        "meaning_bn": "সমৃদ্ধ / প্রাচীর",
+        "role_bn": "দেশের সমৃদ্ধি"
+      }
+    ],
+    "story_bn": "সমৃদ্ধ (丰) দেশ — \"দেশ\" (邦)।"
+  },
+  "k_n1_0096": {
+    "components": [
+      {
+        "component": "素",
+        "meaning_bn": "মৌলিক",
+        "role_bn": "মৌলিক"
+      }
+    ],
+    "story_bn": "মৌলিক — \"মৌলিক\" (素)।"
+  },
+  "k_n1_0097": {
+    "components": [
+      {
+        "component": "辶",
+        "meaning_bn": "হাঁটা",
+        "role_bn": "প্রেরণের হাঁটা"
+      },
+      {
+        "component": "遣",
+        "meaning_bn": "প্রেরিত",
+        "role_bn": "প্রেরণের প্রেরিত"
+      }
+    ],
+    "story_bn": "হেঁটে (辶) প্রেরিত (遣) — \"প্রেরণ\" (遣)।"
+  },
+  "k_n1_0098": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "প্রতিরোধের হাত"
+      },
+      {
+        "component": "亢",
+        "meaning_bn": "দীর্ঘ / উঁচু",
+        "role_bn": "প্রতিরোধের উঁচু"
+      }
+    ],
+    "story_bn": "হাতে (扌) উঁচু (亢) প্রতিরোধ — \"প্রতিরোধ\" (抗)।"
+  },
+  "k_n1_0099": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "গাছ",
+        "role_bn": "অনুকরণের গাছ"
+      },
+      {
+        "component": "莫",
+        "meaning_bn": "না / বড়",
+        "role_bn": "অনুকরণের বড়"
+      }
+    ],
+    "story_bn": "গাছ (木) বড় (莫) অনুকরণ — \"অনুকরণ\" (模)।"
+  },
+  "k_n1_0100": {
+    "components": [
+      {
+        "component": "厷",
+        "meaning_bn": "কাঁধ",
+        "role_bn": "পুরুষের কাঁধ"
+      },
+      {
+        "component": "隹",
+        "meaning_bn": "জামরা (পাখি)",
+        "role_bn": "পুরুষের পাখি"
+      }
+    ],
+    "story_bn": "কাঁধ (厷) পাখি (隹) — \"পুরুষ\" (雄)।"
+  }
+}

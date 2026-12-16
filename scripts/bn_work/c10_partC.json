@@ -1,0 +1,138 @@
+{
+  "k_n1_0981": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "就", "meaning_bn": "হাতের কাছে", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানি (氵) দিয়ে ঘষা (就) — 'মুখ কুলানো' (漱)।"
+  },
+  "k_n1_0982": {
+    "components": [
+      {"component": "口", "meaning_bn": "মুখ/দুটি", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "দুটি বেলার (口) মাংস — 'মেরুদণ্ড/হাড়' (呂)।"
+  },
+  "k_n1_0983": {
+    "components": [
+      {"component": "扌", "meaning_bn": "হাত", "role_bn": "অর্থ"},
+      {"component": "考", "meaning_bn": "পুরনো/পরীক্ষা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাত (扌) দিয়ে জিজ্ঞাসা (考) — 'নির্যাতন/পেরেশানা' (拷)।"
+  },
+  "k_n1_0984": {
+    "components": [
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "অর্থ"},
+      {"component": "长", "meaning_bn": "দীর্ঘ/বড়", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "নারীর (女) দীর্ঘ চুল (长) — 'লিঙ্গ/মেয়ে' (嬢)।"
+  },
+  "k_n1_0985": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "অর্থ"},
+      {"component": "宛", "meaning_bn": "স্পষ্ট/মাঝামাঝি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ঘাসের (艹) মাঝামাঝি স্থান (宛) — 'বাগান/উদ্যান' (苑)।"
+  },
+  "k_n1_0986": {
+    "components": [
+      {"component": "巳", "meaning_bn": "সর্পার শার্ক/সম্পন্ন", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "তিন সর্পার (巳) মাথা — 'দক্ষিণ-পূর্ব/শুকুনি' (巽)।"
+  },
+  "k_n1_0987": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "অর্থ"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "গাছ (木) মাটির (土) ওপর — 'বন/উদ্যান' (杜)।"
+  },
+  "k_n1_0988": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "奚", "meaning_bn": "কে/আসামি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানির (氵) গর্ত (奚) — 'উপত্যকা/নদীর খাওড়া' (渓)।"
+  },
+  "k_n1_0989": {
+    "components": [
+      {"component": "羽", "meaning_bn": "পালক", "role_bn": "অর্থ"},
+      {"component": "昷", "meaning_bn": "সূর্যের আলো", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পালকের (羽) ভিতর সূর্য (昷) — 'বৃদ্ধ/গুরু' (翁)।"
+  },
+  "k_n1_0990": {
+    "components": [
+      {"component": "广", "meaning_bn": "আশ্রয়", "role_bn": "অর্থ"},
+      {"component": "兼", "meaning_bn": "দুটি একসাথে", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "আশ্রয়ের (广) দুই দিক (兼) — 'দর/পরিষ্কার' (廉)।"
+  },
+  "k_n1_0991": {
+    "components": [
+      {"component": "牙", "meaning_bn": "দাঁত", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "দাঁতের (牙) চোয়াল — 'তুঁটি/দাঁত' (牙)।"
+  },
+  "k_n1_0992": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "অর্থ"},
+      {"component": "堇", "meaning_bn": "শ্বাসরোধ/শব্দ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কথায় (言) নিয়ন্ত্রণ (堇) — 'সতর্কতা/শিষ্ট' (謹)।"
+  },
+  "k_n1_0993": {
+    "components": [
+      {"component": "目", "meaning_bn": "চোখ", "role_bn": "অর্থ"},
+      {"component": "童", "meaning_bn": "শিশু", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "চোখের (目) ভিতর শিশু (童) — 'পুপিল/নীর' (瞳)।"
+  },
+  "k_n1_0994": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "甬", "meaning_bn": "উপরে/শব্দ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানি (氵) উপরে উঠে (甬) — 'স্ফীত/উদ্বায়' (湧)।"
+  },
+  "k_n1_0995": {
+    "components": [
+      {"component": "欠", "meaning_bn": "হাই তোলা", "role_bn": "অর্থ"},
+      {"component": "斤", "meaning_bn": "মাপ/ওজন", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাই (欠) ও ওজনের (斤) আনন্দ — 'সুখ/আনন্দ' (欣)।"
+  },
+  "k_n1_0996": {
+    "components": [
+      {"component": "穴", "meaning_bn": "গর্ত", "role_bn": "অর্থ"},
+      {"component": "昫", "meaning_bn": "উপরের ভিতর", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "গর্তের (穴) ভিতরে জ্বলন (昫) — 'চুল্লি/ফার্নেস' (窯)।"
+  },
+  "k_n1_0997": {
+    "components": [
+      {"component": "衣", "meaning_bn": "পোশাক", "role_bn": "অর্থ"},
+      {"component": "保", "meaning_bn": "সম্পন্ন/সুরক্ষা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পোশাকের (衣) সম্মান (保) — 'প্রশংসা/মহিমা' (褒)।"
+  },
+  "k_n1_0998": {
+    "components": [
+      {"component": "酉", "meaning_bn": "মদ/দানা", "role_bn": "অর্থ"},
+      {"component": "鬼", "meaning_bn": "প্রেত/প্রাচীন", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মদের (酉) প্রাচীন (鬼) দান — 'কুৎসিত/বিকৃত' (醜)।"
+  },
+  "k_n1_0999": {
+    "components": [
+      {"component": "升", "meaning_bn": "উত্থিত", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "দুই হাতের (升) তুলনামূলক পরিমাপ — 'পরিমাপ/শেং' (升)।"
+  },
+  "k_n1_1000": {
+    "components": [
+      {"component": "歹", "meaning_bn": "বিপদ/মৃত্যু", "role_bn": "অর্থ"},
+      {"component": "旬", "meaning_bn": "দশ দিন", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "বিপদের (歹) দশ দিন (旬) — 'আত্মত্যাগ/শাহাদাত' (殉)।"
+  }
+}

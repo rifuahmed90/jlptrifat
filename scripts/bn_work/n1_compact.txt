@@ -1,0 +1,1345 @@
+k_n1_0001 氏 পরিবার | family name, surname, clan | rad:বংশ
+k_n1_0002 統 সামগ্রিক | overall, relationship, ruling, governing | rad:সুতা
+k_n1_0003 保 সুরক্ষা | protect, guarantee, keep, preserve, sustain, support | rad:মানুষ
+k_n1_0004 第 ক্রম | No., residence | rad:বাঁশ
+k_n1_0005 結 বন্ধন | tie, bind, contract, join, organize, do up hair, fasten | rad:সুতা
+k_n1_0006 派 দল | faction, group, party, clique, sect, school | rad:পানি
+k_n1_0007 案 পরিকল্পনা | plan, suggestion, draft, ponder, fear, proposition, idea, expectation, worry, table, bench | rad:গাছ
+k_n1_0008 策 কৌশল | scheme, plan, policy, step, means | rad:বাঁশ
+k_n1_0009 基 ভিত্তি | fundamentals, radical (chem), counter for machines, foundation | rad:মাটি
+k_n1_0010 価 মূল্য | value, price | rad:মানুষ
+k_n1_0011 提 প্রস্তাব | propose, take along, carry in hand | rad:হাত
+k_n1_0012 挙 উত্থাপন | raise, plan, project, behavior, actions | rad:হাত
+k_n1_0013 応 সাড়া | apply, answer, yes, OK, reply, accept | rad:মন
+k_n1_0014 企 উদ্যোগ | undertake, scheme, design, attempt, plan | rad:মানুষ
+k_n1_0015 検 পরীক্ষা | examination, investigate | rad:গাছ
+k_n1_0016 藤 উইস্টেরিয়া | wisteria | rad:ঘাস
+k_n1_0017 沢 জলাভূমি | swamp, marsh, brilliance, grace | rad:পানি
+k_n1_0018 裁 বিচার | tailor, judge, decision, cut out (pattern) | rad:পোশাক
+k_n1_0019 証 প্রমাণ | evidence, proof, certificate | rad:কথা
+k_n1_0020 援 সাহায্য | abet, help, save | rad:হাত
+k_n1_0021 施 প্রয়োগ | give, bestow, perform, alms | rad:দিক
+k_n1_0022 井 কুয়া | well, well crib, town, community | rad:দুই
+k_n1_0023 護 রক্ষা | safeguard, protect | rad:কথা
+k_n1_0024 展 প্রসারণ | unfold, expand | rad:মৃতদেহ
+k_n1_0025 態 অবস্থা | attitude, condition, figure, appearance, voice (of verbs) | rad:মন
+k_n1_0026 鮮 তাজা | fresh, vivid, clear, brilliant, Korea | rad:মাছ
+k_n1_0027 視 দৃষ্টি | inspection, regard as, see, look at | rad:দেখা
+k_n1_0028 条 ধারা | article, clause, counter for articles, clauses, paragraphs, etc., twig, item, stripe, streak | rad:গাছ
+k_n1_0029 幹 কাণ্ড | tree trunk, main part, talent, capability | rad:শুকানো
+k_n1_0030 独 একক | single, alone, spontaneously, Germany | rad:কুকুর
+k_n1_0031 宮 প্রাসাদ | Shinto shrine, constellations, palace, princess | rad:ছাদ
+k_n1_0032 率 হার | ratio, rate, proportion, %, factor, lead, spearhead, command | rad:গাঢ় রহস্যময় রং
+k_n1_0033 衛 প্রতিরক্ষা | defense, protection | rad:যাওয়া
+k_n1_0034 張 প্রসারণ | counter for bows & stringed instruments, stretch, spread, put up (tent) | rad:ধনুক
+k_n1_0035 監 তদারকি | oversee, official, govt office, rule, administer | rad:থালা
+k_n1_0036 環 বৃত্ত | ring, circle, loop | rad:রত্ন, মণি
+k_n1_0037 審 বিচার | hearing, judge, trial | rad:ছাদ
+k_n1_0038 義 ন্যায় | righteousness, justice, morality, honor, loyalty, meaning | rad:ভেড়া
+k_n1_0039 訴 অভিযোগ | accusation, sue, complain of pain, appeal to | rad:কথা
+k_n1_0040 株 শেয়ার | stocks, stump, shares, stock, counter for small plants | rad:গাছ
+k_n1_0041 姿 আকৃতি | figure, form, shape | rad:নারী
+k_n1_0042 閣 ভবন | tower, tall building, palace | rad:দরজা
+k_n1_0043 韓 কোরিয়া | Korea | rad:নরম চামড়া
+k_n1_0044 衆 জনতা | masses, great numbers, multitude, populace | rad:রক্তপাতের পাত্র
+k_n1_0045 評 মূল্যায়ন | evaluate, criticism, comment | rad:কথা
+k_n1_0046 岡 পাহাড় | mount, hill, knoll | rad:দুই পাশ
+k_n1_0047 影 ছায়া | shadow, silhouette, phantom | rad:চুলের রেখা
+k_n1_0048 松 পাইন | pine tree | rad:গাছ
+k_n1_0049 撃 আক্রমণ | beat, attack, defeat, conquer | rad:হাত
+k_n1_0050 佐 সহায়তা | assistant, help | rad:মানুষ
+k_n1_0051 核 কেন্দ্র | nucleus, core, kernel | rad:গাছ
+k_n1_0052 整 ব্যবস্থাপনা | organize, arranging, tune, tone, meter, key (music) | rad:লাঠি
+k_n1_0053 融 দ্রবীভূত | dissolve, melt | rad:পোকা
+k_n1_0054 製 উৎপাদন | made in..., manufacture | rad:পোশাক
+k_n1_0055 票 ব্যালট | ballot, label, ticket, sign | rad:দেখানো
+k_n1_0056 渉 লেনদেন | ford, go cross, transit, ferry, import, involve | rad:পানি
+k_n1_0057 響 প্রতিধ্বনি | echo, sound, resound, ring, vibrate | rad:শব্দ
+k_n1_0058 阪 ঢাল | heights, slope | rad:পাহাড়
+k_n1_0059 推 অনুমান | conjecture, infer, guess, suppose, support, push (for) | rad:হাত
+k_n1_0060 請 অনুরোধ | solicit, invite, ask | rad:কথা
+k_n1_0061 器 পাত্র | utensil, vessel, receptacle, implement, instrument, ability, container, tool, set | rad:মুখ
+k_n1_0062 士 ব্যক্তি | gentleman, scholar, samurai, samurai radical (no. 33) | rad:পণ্ডিত
+k_n1_0063 討 আলোচনা | chastise, attack, defeat, destroy, conquer | rad:কথা
+k_n1_0064 攻 আক্রমণ | aggression, attack, criticize, polish | rad:লাঠি
+k_n1_0065 崎 অন্তরীপ | promontory, cape, spit | rad:দুই পাশ
+k_n1_0066 督 নেতৃত্ব | coach, command, urge, lead, supervise | rad:চোখ
+k_n1_0067 授 প্রদান | impart, instruct, grant, confer | rad:হাত
+k_n1_0068 催 আয়োজন | sponsor, hold (a meeting), give (a dinner) | rad:মানুষ
+k_n1_0069 及 পৌঁছানো | reach out, exert, exercise, cause | rad:আবার
+k_n1_0070 憲 সংবিধান | constitution, law | rad:মন
+k_n1_0071 離 বিচ্ছেদ | detach, separation, disjoin, digress | rad:পাখি
+k_n1_0072 激 তীব্র | violent, get excited, enraged, chafe, incite | rad:পানি
+k_n1_0073 摘 সংগ্রহ | pinch, pick, pluck, trim, clip, summarize | rad:হাত
+k_n1_0074 系 ধারা | lineage, system | rad:সুতা
+k_n1_0075 批 সমালোচনা | criticism, strike | rad:হাত
+k_n1_0076 郎 পুত্র | son, counter for sons | rad:শহর
+k_n1_0077 健 সুস্থ | healthy, health, strength, persistence | rad:মানুষ
+k_n1_0078 盟 জোট | alliance, oath | rad:থালা
+k_n1_0079 従 অনুসরণ | accompany, obey, submit to, comply, follow, secondary, incidental, subordinate | rad:ছোট পদক্ষেপ
+k_n1_0080 修 অধ্যয়ন | discipline, conduct oneself well, study, master | rad:মানুষ
+k_n1_0081 隊 দল | regiment, party, company, squad | rad:পাহাড়
+k_n1_0082 織 বয়ন | weave, fabric | rad:সুতা
+k_n1_0083 拡 বিস্তৃত | broaden, extend, expand, enlarge | rad:হাত
+k_n1_0084 故 কারণ | happenstance, especially, intentionally, reason, cause, circumstances, the late, therefore, consequently | rad:লাঠি
+k_n1_0085 振 ঝাঁকুনি | shake, wave, wag, swing | rad:হাত
+k_n1_0086 弁 ভাষণ | valve, petal, braid, speech, dialect, discrimination, dispose of, distinguish, conical cap | rad:দুই হাত তোলা
+k_n1_0087 就 অধিষ্ঠিত | concerning, settle, take position, depart, study, per | rad:পঙ্গু পা
+k_n1_0088 異 ভিন্ন | uncommon, different, queerness, strangeness, wonderful, curious, unusual | rad:মাঠ, ধানক্ষেত
+k_n1_0089 献 উৎসর্গ | offering, counter for drinks, present, offer | rad:কুকুর
+k_n1_0090 厳 কঠোর | stern, strictness, severity, rigidity | rad:পাহাড়ের ঢাল
+k_n1_0091 維 তন্তু | fiber, tie, rope | rad:সুতা
+k_n1_0092 浜 সমুদ্রতট | seacoast, beach, seashore | rad:পানি
+k_n1_0093 遺 উত্তরাধিকার | bequeath, leave behind, reserve | rad:হাঁটা
+k_n1_0094 塁 ঘাঁটি | bases, fort, rampart, walls, base(ball) | rad:মাটি
+k_n1_0095 邦 দেশ | home country, country, Japan | rad:শহর
+k_n1_0096 素 মৌলিক | elementary, principle, naked, uncovered | rad:সুতা
+k_n1_0097 遣 প্রেরণ | dispatch, despatch, send, give, donate, do, undertake | rad:হাঁটা
+k_n1_0098 抗 প্রতিরোধ | confront, resist, defy, oppose | rad:হাত
+k_n1_0099 模 অনুকরণ | imitation, copy, mock | rad:গাছ
+k_n1_0100 雄 পুরুষ | masculine, male, hero, leader, superiority, excellence | rad:পাখি
+k_n1_0101 益 লাভ | benefit, gain, profit, advantage | rad:থালা
+k_n1_0102 緊 টানটান | tense, solid, hard, reliable, tight | rad:সুতা
+k_n1_0103 標 চিহ্ন | signpost, seal, mark, stamp, imprint, symbol, emblem, trademark, evidence, souvenir, target | rad:গাছ
+k_n1_0104 宣 ঘোষণা | proclaim, say, announce | rad:ছাদ
+k_n1_0105 昭 উজ্জ্বল | shining, bright | rad:সূর্য
+k_n1_0106 廃 বাতিল | abolish, obsolete, cessation, discarding, abandon | rad:আশ্রয়
+k_n1_0107 伊 ইতালি | Italy, that one | rad:মানুষ
+k_n1_0108 江 উপসাগর | creek, inlet, bay | rad:পানি
+k_n1_0109 僚 সহকর্মী | colleague, official, companion | rad:মানুষ
+k_n1_0110 吉 সৌভাগ্য | good luck, joy, congratulations | rad:মুখ
+k_n1_0111 盛 সমৃদ্ধি | boom, prosper, copulate | rad:থালা
+k_n1_0112 皇 সম্রাট | emperor | rad:সাদা
+k_n1_0113 臨 মুখোমুখি | look to, face, meet, confront, attend, call on | rad:রাজার চাকর, আমাত্য
+k_n1_0114 踏 পদচিহ্ন | step, trample, carry through, appraise, evade payment | rad:পা
+k_n1_0115 壊 ধ্বংস | demolition, break, destroy | rad:মাটি
+k_n1_0116 債 ঋণ | bond, loan, debt | rad:মানুষ
+k_n1_0117 興 আগ্রহ | entertain, revive, retrieve, interest, pleasure | rad:ধান ভাঙার উখল
+k_n1_0118 源 উৎস | source, origin | rad:পানি
+k_n1_0119 儀 অনুষ্ঠান | ceremony, rule, affair, case, a matter | rad:মানুষ
+k_n1_0120 創 সৃষ্টি | genesis, wound, injury, hurt, start, originate | rad:ছুরি
+k_n1_0121 障 বাধা | hinder, hurt, harm | rad:পাহাড়
+k_n1_0122 継 উত্তরাধিকার | inherit, succeed, continue, patch, graft (tree) | rad:সুতা
+k_n1_0123 筋 পেশী | muscle, sinew, tendon, fiber, plot, plan, descent | rad:বাঁশ
+k_n1_0124 闘 লড়াই | fight, war | rad:দরজা
+k_n1_0125 葬 সমাহিত | interment, bury, shelve | rad:ঘাস
+k_n1_0126 避 এড়ানো | evade, avoid, avert, ward off, shirk, shun | rad:হাঁটা
+k_n1_0127 司 পরিচালক | director, official, govt office, rule, administer | rad:মুখ
+k_n1_0128 康 শান্তি | ease, peace | rad:আশ্রয়
+k_n1_0129 善 ভালো | virtuous, good, goodness | rad:মুখ
+k_n1_0130 逮 গ্রেপ্তার | apprehend, chase | rad:হাঁটা
+k_n1_0131 迫 চাপ | urge, force, imminent, spur on | rad:হাঁটা
+k_n1_0132 惑 বিভ্রান্তি | beguile, delusion, perplexity | rad:মন
+k_n1_0133 崩 ধস | crumble, die, demolish, level | rad:দুই পাশ
+k_n1_0134 紀 ইতিহাস | chronicle, account, narrative, history, annals, geologic period | rad:সুতা
+k_n1_0135 聴 শ্রবণ | listen, headstrong, naughty, careful inquiry | rad:কান
+k_n1_0136 脱 ত্যাগ | undress, removing, escape from, get rid of, be left out, take off | rad:মাংস
+k_n1_0137 級 শ্রেণী | class, rank, grade | rad:সুতা
+k_n1_0138 博 বিস্তৃত | Dr., command, esteem, win acclaim, Ph.D., exposition, fair | rad:দশ
+k_n1_0139 締 আটকে | tighten, tie, shut, lock, fasten | rad:সুতা
+k_n1_0140 救 ত্রাণ | salvation, save, help, rescue, reclaim | rad:লাঠি
+k_n1_0141 執 আঁকড়ে | tenacious, take hold, grasp, take to heart | rad:মাটি
+k_n1_0142 房 গুচ্ছ | tassel, tuft, fringe, bunch, lock (hair), segment (orange), house, room | rad:মূল রেডিক্যাল
+k_n1_0143 撤 প্রত্যাহার | remove, withdraw, disarm, dismantle, reject, exclude | rad:হাত
+k_n1_0144 削 কাটা | plane, sharpen, whittle, pare, shave | rad:ছুরি
+k_n1_0145 密 গোপন | secrecy, density (pop), minuteness, carefulness | rad:ছাদ
+k_n1_0146 措 বিন্যাস | set aside, give up, suspend, discontinue, lay aside, except | rad:হাত
+k_n1_0147 志 উদ্দেশ্য | intention, plan, resolve, aspire, motive, hopes, shilling | rad:মন
+k_n1_0148 載 রেকর্ড | ride, board, get on, place, spread, 10**44, record, publish | rad:গাড়ি / চাকা
+k_n1_0149 陣 শিবির | camp, battle array, ranks, position, sudden, brief time | rad:পাহাড়
+k_n1_0150 我 আমি | ego, I, selfish, our, oneself | rad:বর্শা
+k_n1_0151 為 কাজ | do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a result of | rad:আগুন
+k_n1_0152 抑 দমন | repress, well, now, in the first place, push, shove, press, seal, do in spite of | rad:হাত
+k_n1_0153 幕 পর্দা | curtain, bunting, act of play | rad:কাপড়
+k_n1_0154 染 রঙ | dye, color, paint, stain, print | rad:গাছ
+k_n1_0155 奈 নারা | Nara, what? | rad:বড়
+k_n1_0156 傷 আঘাত | wound, hurt, injure, impair, pain, injury, cut, gash, scar, weak point | rad:মানুষ
+k_n1_0157 択 নির্বাচন | choose, select, elect, prefer | rad:হাত
+k_n1_0158 秀 সেরা | excel, excellence, beauty, surpass | rad:শস্য
+k_n1_0159 徴 লক্ষণ | indications, sign, omen, symptom, collect, seek, refer to, question | rad:ছোট পদক্ষেপ
+k_n1_0160 弾 বুলেট | bullet, twang, flip, snap | rad:ধনুক
+k_n1_0161 償 ক্ষতিপূরণ | reparation, make up for, recompense, redeem | rad:মানুষ
+k_n1_0162 功 অর্জন | achievement, merits, success, honor, credit | rad:শক্তি
+k_n1_0163 拠 ভিত্তি | foothold, based on, follow, therefore | rad:হাত
+k_n1_0164 秘 গোপন | secret, conceal | rad:শস্য
+k_n1_0165 拒 প্রত্যাখ্যান | repel, refuse, reject, decline | rad:হাত
+k_n1_0166 刑 শাস্তি | punish, penalty, sentence, punishment | rad:ছুরি
+k_n1_0167 塚 ঢিবি | hillock, mound | rad:মাটি
+k_n1_0168 致 কারণ | doth, do, send, forward, cause, exert, incur, engage | rad:পৌঁছানো
+k_n1_0169 繰 ঘোরানো | winding, reel, spin, turn (pages), look up, refer to | rad:সুতা
+k_n1_0170 尾 লেজ | tail, end, counter for fish, lower slope of mountain | rad:মৃতদেহ
+k_n1_0171 描 চিত্র | sketch, compose, write, draw, paint | rad:হাত
+k_n1_0172 鈴 ঘণ্টা | small bell, buzzer | rad:ধাতু
+k_n1_0173 盤 বোর্ড | tray, shallow bowl, platter, tub, board, phonograph record | rad:থালা
+k_n1_0174 項 অনুচ্ছেদ | paragraph, nape of neck, clause, item, term (expression) | rad:পাতা
+k_n1_0175 喪 শোক | miss, mourning | rad:মুখ
+k_n1_0176 伴 সঙ্গী | consort, accompany, bring with, companion | rad:মানুষ
+k_n1_0177 養 পালন | foster, bring up, rear, develop, nurture | rad:খাওয়া
+k_n1_0178 懸 ঝুলন্ত | state of suspension, hang, depend, consult, distant, far apart | rad:মন
+k_n1_0179 街 রাস্তা | boulevard, street, town | rad:যাওয়া
+k_n1_0180 契 প্রতিজ্ঞা | pledge, promise, vow | rad:বড়
+k_n1_0181 掲 প্রকাশ | put up (a notice), put up, hoist, display, hang out, publish, describe | rad:হাত
+k_n1_0182 躍 লাফ | leap, dance, skip | rad:পা
+k_n1_0183 棄 পরিত্যাগ | abandon, throw away, discard, resign, reject, sacrifice | rad:গাছ
+k_n1_0184 邸 বাসভবন | residence, mansion | rad:শহর
+k_n1_0185 縮 সংকোচন | shrink, contract, shrivel, wrinkle, reduce | rad:সুতা
+k_n1_0186 還 ফিরে | send back, return | rad:হাঁটা
+k_n1_0187 属 অধিভুক্ত | belong, genus, subordinate official, affiliated | rad:মৃতদেহ
+k_n1_0188 慮 বিবেচনা | prudence, thought, concern, consider, deliberate, fear | rad:মন
+k_n1_0189 枠 ফ্রেম | frame, framework, spindle, spool, bounding-box, (kokuji) | rad:গাছ
+k_n1_0190 恵 আশীর্বাদ | favor, blessing, grace, kindness | rad:মন
+k_n1_0191 露 শিশির | dew, tears, expose, Russia | rad:বৃষ্টি
+k_n1_0192 沖 সমুদ্র | open sea, offing, rise high into sky | rad:পানি
+k_n1_0193 緩 শিথিল | slacken, loosen, relax, lessen, be moderate, ease | rad:সুতা
+k_n1_0194 節 পর্ব | node, season, period, occasion, verse, clause, stanza, honor, joint, knuckle, knob, knot, tune, melody | rad:বাঁশ
+k_n1_0195 需 চাহিদা | demand, request, need | rad:বৃষ্টি
+k_n1_0196 射 শুটিং | shoot, shine into, onto, archery | rad:ইঞ্চি (মাপ)
+k_n1_0197 購 ক্রয় | subscription, buy | rad:শঙ্খ, কড়ি
+k_n1_0198 揮 প্রয়োগ | brandish, wave, wag, swing, shake | rad:হাত
+k_n1_0199 充 পূর্ণ | allot, fill | rad:পা
+k_n1_0200 貢 অবদান | tribute, support, finance | rad:শঙ্খ, কড়ি
+k_n1_0201 鹿 হরিণ | deer | rad:হরিণ
+k_n1_0202 却 উল্টো | instead, on the contrary, rather, step back, withdraw, retreat | rad:হাঁটু
+k_n1_0203 端 প্রান্ত | edge, origin, end, point, border, verge, cape | rad:দাঁড়ানো
+k_n1_0204 賃 ভাড়া | fare, fee, hire, rent, wages, charge | rad:শঙ্খ, কড়ি
+k_n1_0205 獲 অর্জন | seize, get, find, earn, acquire, can, may, able to | rad:কুকুর
+k_n1_0206 郡 জেলা | county, district | rad:শহর
+k_n1_0207 併 একত্র | join, get together, unite, collective | rad:মানুষ
+k_n1_0208 徹 贯 | penetrate, clear, pierce, strike home, sit up (all night) | rad:ছোট পদক্ষেপ
+k_n1_0209 貴 মূল্যবান | precious, value, prize, esteem, honor | rad:শঙ্খ, কড়ি
+k_n1_0210 埼 উপকূল | cape, spit, promontory | rad:মাটি
+k_n1_0211 衝 সংঘর্ষ | collide, brunt, highway, opposition (astronomy), thrust, pierce, stab, prick | rad:যাওয়া
+k_n1_0212 焦 পুড়া | char, hurry, impatient, irritate, burn, scorch, singe | rad:আগুন
+k_n1_0213 奪 লুণ্ঠন | rob, take by force, snatch away, dispossess, plunder, usurp | rad:বড়
+k_n1_0214 災 দুর্যোগ | disaster, calamity, woe, curse, evil | rad:আগুন
+k_n1_0215 浦 উপসাগর | bay, creek, inlet, gulf, beach, seacoast | rad:পানি
+k_n1_0216 析 বিশ্লেষণ | chop, divide, tear, analyze | rad:গাছ
+k_n1_0217 譲 স্থানান্তর | defer, turnover, transfer, convey | rad:কথা
+k_n1_0218 称 নাম | appellation, praise, admire, name, title, fame | rad:শস্য
+k_n1_0219 納 পরিশোধ | settlement, obtain, reap, pay, supply, store | rad:সুতা
+k_n1_0220 樹 গাছ | timber, trees, wood, establish, set up | rad:গাছ
+k_n1_0221 挑 চ্যালেঞ্জ | challenge, contend for, make love to | rad:হাত
+k_n1_0222 誘 প্রলুব্ধ | entice, lead, tempt, invite, ask, call for, seduce, allure | rad:কথা
+k_n1_0223 紛 বিভ্রান্ত | distract, be mistaken for, go astray, divert | rad:সুতা
+k_n1_0224 至 পৌঁছানো | climax, arrive, proceed, reach, attain, result in | rad:পৌঁছানো
+k_n1_0225 宗 ধর্ম | religion, sect, denomination, main point, origin, essence | rad:ছাদ
+k_n1_0226 促 উত্সাহিত | stimulate, urge, press, demand, incite | rad:মানুষ
+k_n1_0227 慎 সতর্ক | humility, be careful, discreet, prudent | rad:মন
+k_n1_0228 控 সংরক্ষণ | withdraw, draw in, hold back, refrain from, be moderate | rad:হাত
+k_n1_0229 智 জ্ঞান | wisdom, intellect, reason | rad:সূর্য
+k_n1_0230 握 ধরা | grip, hold, mould sushi, bribe | rad:হাত
+k_n1_0231 宙 মহাকাশ | mid-air, air, space, sky, memorization, interval of time | rad:ছাদ
+k_n1_0232 俊 প্রতিভা | sagacious, genius, excellence | rad:মানুষ
+k_n1_0233 銭 মুদ্রা | coin, .01 yen, money | rad:ধাতু
+k_n1_0234 渋 অনিচ্ছা | astringent, hesitate, reluctant, have diarrhea | rad:পানি
+k_n1_0235 銃 বন্দুক | gun, arms | rad:ধাতু
+k_n1_0236 操 পরিচালনা | maneuver, manipulate, operate, steer, chastity, virginity, fidelity | rad:হাত
+k_n1_0237 携 বহন | portable, carry (in hand), armed with, bring along | rad:হাত
+k_n1_0238 診 পরীক্ষা | checkup, seeing, diagnose, examine | rad:কথা
+k_n1_0239 託 আমানত | consign, requesting, entrusting with, pretend, hint | rad:কথা
+k_n1_0240 撮 ছবি | snapshot, take pictures | rad:হাত
+k_n1_0241 誕 জন্ম | nativity, be born, declension, lie, be arbitrary | rad:কথা
+k_n1_0242 侵 আক্রমণ | encroach, invade, raid, trespass, violate | rad:মানুষ
+k_n1_0243 括 বেঁধে | fasten, tie up, arrest, constrict | rad:হাত
+k_n1_0244 謝 ক্ষমা | apologize, thank, refuse | rad:কথা
+k_n1_0245 駆 চালনা | drive, run, gallop, advance, inspire, impel | rad:ঘোড়া
+k_n1_0246 透 স্বচ্ছ | transparent, permeate, filter, penetrate | rad:হাঁটা
+k_n1_0247 津 বন্দর | haven, port, harbor, ferry | rad:পানি
+k_n1_0248 壁 দেয়াল | wall, lining (stomach), fence | rad:মাটি
+k_n1_0249 稲 ধান | rice plant | rad:শস্য
+k_n1_0250 仮 সাময়িক | sham, temporary, interim, assumed (name), informal | rad:মানুষ
+k_n1_0251 裂 ছিঁড়ে | split, rend, tear | rad:পোশাক
+k_n1_0252 敏 তীক্ষ্ণ | cleverness, agile, alert | rad:লাঠি
+k_n1_0253 是 এটি | just so, this, right, justice | rad:সূর্য
+k_n1_0254 排 বর্জন | repudiate, exclude, expel, reject, line up, arrange | rad:হাত
+k_n1_0255 裕 প্রচুর | abundant, rich, fertile | rad:পোশাক
+k_n1_0256 堅 শক্ত | strict, hard, solid, tough, tight, reliable | rad:মাটি
+k_n1_0257 訳 অনুবাদ | translate, reason, circumstance, case | rad:কথা
+k_n1_0258 芝 ঘাস | turf, lawn | rad:ঘাস
+k_n1_0259 綱 দড়ি | hawser, class (genus), rope, cord, cable | rad:সুতা
+k_n1_0260 典 কোড | code, ceremony, law, rule | rad:আট
+k_n1_0261 賀 অভিনন্দন | congratulations, joy | rad:শঙ্খ, কড়ি
+k_n1_0262 扱 হ্যান্ডেল | handle, entertain, thresh, strip | rad:হাত
+k_n1_0263 顧 পর্যালোচনা | look back, review, examine oneself, turn around | rad:পাতা
+k_n1_0264 弘 বিস্তৃত | vast, broad, wide | rad:ধনুক
+k_n1_0265 看 দেখা | watch over, see | rad:চোখ
+k_n1_0266 訟 মামলা | sue, accuse | rad:কথা
+k_n1_0267 戒 সতর্কতা | commandment | rad:বর্শা
+k_n1_0268 祉 কল্যাণ | welfare, happiness | rad:দেখানো
+k_n1_0269 誉 সম্মান | reputation, praise, honor, glory | rad:কথা
+k_n1_0270 歓 আনন্দ | delight, joy | rad:হাই তোলা
+k_n1_0271 奏 বাজনা | play music, speak to a ruler, complete | rad:বড়
+k_n1_0272 勧 পরামর্শ | persuade, recommend, advise, encourage, offer | rad:শক্তি
+k_n1_0273 騒 গোলমাল | boisterous, make noise, clamor, disturb, excite | rad:ঘোড়া
+k_n1_0274 閥 গোষ্ঠী | clique, lineage, pedigree, faction, clan | rad:দরজা
+k_n1_0275 甲 বর্ম | armor, high (voice), A grade, first class, former, instep, carapace | rad:মাঠ, ধানক্ষেত
+k_n1_0276 縄 দড়ি | straw rope, cord | rad:সুতা
+k_n1_0277 郷 গ্রাম | home town, village, native place, district | rad:শহর
+k_n1_0278 揺 নাড়া | swing, shake, sway, rock, tremble, vibrate | rad:হাত
+k_n1_0279 免 ছাড় | excuse, dismissal | rad:পা
+k_n1_0280 既 ইতিমধ্যে | previously, already, long ago | rad:নেই এমন চিহ্ন
+k_n1_0281 薦 সুপারিশ | recommend, mat, advise, encourage, offer | rad:ঘাস
+k_n1_0282 隣 পাশ | neighboring | rad:পাহাড়
+k_n1_0283 華 জমকালো | splendor, flower, petal, shine, luster, ostentatious, showy, gay, gorgeous | rad:ঘাস
+k_n1_0284 範 নমুনা | pattern, example, model | rad:বাঁশ
+k_n1_0285 隠 লুকানো | conceal, hide, cover | rad:পাহাড়
+k_n1_0286 徳 সদ্গুণ | benevolence, virtue, goodness, commanding respect | rad:ছোট পদক্ষেপ
+k_n1_0287 哲 দর্শন | philosophy, clear | rad:মুখ
+k_n1_0288 杉 সিডার | cedar, cryptomeria | rad:গাছ
+k_n1_0289 里 গ্রাম | ri, village, parent's home, league | rad:গ্রাম, দূরত্ব
+k_n1_0290 釈 ব্যাখ্যা | explanation | rad:দানা আলাদা করা
+k_n1_0291 己 নিজ | self | rad:নিজস্ব
+k_n1_0292 妥 শান্তি | gentle, peace, satisfactory, appropriate | rad:নারী
+k_n1_0293 威 মর্যাদা | intimidate, dignity, majesty, menace, threaten | rad:নারী
+k_n1_0294 豪 অসাধারণ | overpowering, great, powerful, excelling, Australia | rad:শূকর
+k_n1_0295 熊 ভাল্লুক | bear | rad:আগুন
+k_n1_0296 滞 বিলম্ব | stagnate, be delayed, overdue, arrears | rad:পানি
+k_n1_0297 微 সূক্ষ্ম | delicate, minuteness, insignificance | rad:ছোট পদক্ষেপ
+k_n1_0298 隆 সমৃদ্ধি | hump, high, noble, prosperity | rad:পাহাড়
+k_n1_0299 症 লক্ষণ | symptoms, illness | rad:অসুস্থতা
+k_n1_0300 暫 সাময়িক | temporarily, a while, moment, long time | rad:সূর্য
+k_n1_0301 忠 আনুগত্য | loyalty, fidelity, faithfulness | rad:মন
+k_n1_0302 倉 গুদাম | godown, warehouse, storehouse, cellar, treasury | rad:মানুষ
+k_n1_0303 彦 ছেলে | lad, boy, fine young man | rad:চুলের রেখা
+k_n1_0304 肝 যকৃত | liver, pluck, nerve, chutzpah | rad:মাংস
+k_n1_0305 喚 চিৎকার | yell, cry, call, scream, summon | rad:মুখ
+k_n1_0306 沿 পাশাপাশি | run alongside, follow along, run along, lie along | rad:পানি
+k_n1_0307 妙 চমৎকার | exquisite, strange, queer, mystery, miracle, excellent, delicate, charming | rad:নারী
+k_n1_0308 唱 পাঠ | chant, recite, call upon, yell | rad:মুখ
+k_n1_0309 阿 আফ্রিকা | Africa, flatter, fawn upon, corner, nook, recess | rad:পাহাড়
+k_n1_0310 索 অনুসন্ধান | cord, rope, searching, inquiring | rad:সুতা
+k_n1_0311 誠 আন্তরিকতা | sincerity, admonish, warn, prohibit, truth, fidelity | rad:কথা
+k_n1_0312 襲 আক্রমণ | attack, advance on, succeed to, pile, heap | rad:পোশাক
+k_n1_0313 懇 সৌহার্দ্য | sociable, kind, courteous, hospitable, cordial | rad:মন
+k_n1_0314 俳 হাইকু | haiku, actor | rad:মানুষ
+k_n1_0315 柄 নকশা | design, pattern, build, nature, character, handle, crank, grip, knob, shaft | rad:গাছ
+k_n1_0316 驚 বিস্ময় | wonder, be surprised, frightened, amazed | rad:ঘোড়া
+k_n1_0317 麻 পাট | hemp, flax, numb | rad:আঁশ গাছ
+k_n1_0318 李 আলুবোখারা | plum | rad:গাছ
+k_n1_0319 浩 বিশাল | wide expanse, abundance, vigorous | rad:পানি
+k_n1_0320 剤 ওষুধ | dose, medicine, drug | rad:ছুরি
+k_n1_0321 瀬 স্রোত | rapids, current, torrent, shallows, shoal | rad:পানি
+k_n1_0322 趣 আগ্রহ | purport, gist, elegance, interest, proceed to, tend, become | rad:দৌড়ানো
+k_n1_0323 陥 পতন | collapse, fall into, cave in, fall (castle), slide into | rad:পাহাড়
+k_n1_0324 斎 ঘর | purification, Buddhist food, room, worship, avoid, alike | rad:চিহ্ন / অবস্থান
+k_n1_0325 貫 ভেদ | pierce, 8 1/3lbs, penetrate, brace | rad:শঙ্খ, কড়ি
+k_n1_0326 仙 সন্ন্যাসী | hermit, wizard, cent | rad:মানুষ
+k_n1_0327 慰 আশ্বাস | consolation, amusement, seduce, cheer, make sport of, comfort, console | rad:মন
+k_n1_0328 序 ভূমিকা | preface, beginning, order, precedence, occasion, chance, incidentally | rad:আশ্রয়
+k_n1_0329 旬 দশক | decameron, ten-day period, season (for specific products) | rad:সূর্য
+k_n1_0330 兼 একইসাথে | concurrently, and, beforehand, in advance | rad:আট
+k_n1_0331 聖 পবিত্র | holy, saint, sage, master, priest | rad:কান
+k_n1_0332 旨 স্বাদ | delicious, relish, show a liking for, purport, will, clever, expert | rad:সূর্য
+k_n1_0333 即 তাত্ক্ষণিক | instant, namely, as is, conform, agree, adapt | rad:হাঁটু
+k_n1_0334 柳 উইলো | willow | rad:গাছ
+k_n1_0335 舎 ঘর | cottage, inn, hut, house, mansion | rad:মানুষ
+k_n1_0336 偽 মিথ্যা | falsehood, lie, deceive, pretend, counterfeit, forgery | rad:মানুষ
+k_n1_0337 較 তুলনা | contrast, compare | rad:গাড়ি / চাকা
+k_n1_0338 覇 আধিপত্য | hegemony, supremacy, leadership, champion | rad:ঢাকনা
+k_n1_0339 詳 বিস্তারিত | detailed, full, minute, accurate, well-informed | rad:কথা
+k_n1_0340 抵 প্রতিরোধ | resist, reach, touch | rad:হাত
+k_n1_0341 脅 হুমকি | threaten, coerce | rad:মাংস
+k_n1_0342 茂 ঘন | overgrown, grow thick, be luxuriant | rad:ঘাস
+k_n1_0343 犠 উৎসর্গ | sacrifice | rad:ষাঁড়
+k_n1_0344 旗 পতাকা | flag, banner, standard | rad:দিক
+k_n1_0345 距 দূরত্ব | long-distance, spur, fetlock | rad:পা
+k_n1_0346 雅 মার্জিত | gracious, elegant, graceful, refined | rad:পাখি
+k_n1_0347 飾 সজ্জা | decorate, ornament, adorn, embellish | rad:খাওয়া
+k_n1_0348 網 জাল | netting, network | rad:সুতা
+k_n1_0349 竜 ড্রাগন | dragon, imperial | rad:দাঁড়ানো
+k_n1_0350 詩 কবিতা | poem, poetry | rad:কথা
+k_n1_0351 繁 ঘন | luxuriant, thick, overgrown, frequency, complexity, trouble | rad:সুতা
+k_n1_0352 翼 ডানা | wing, plane, flank | rad:পালক
+k_n1_0353 茨 কাঁটা | briar, thorn | rad:ঘাস
+k_n1_0354 潟 হ্রদ | lagoon | rad:পানি
+k_n1_0355 敵 শত্রু | enemy, foe, opponent | rad:লাঠি
+k_n1_0356 魅 আকর্ষণ | fascination, charm, bewitch | rad:ভূত
+k_n1_0357 嫌 অপছন্দ | dislike, detest, hate | rad:নারী
+k_n1_0358 斉 সমান | adjusted, alike, equal, similar variety of | rad:চিহ্ন / অবস্থান
+k_n1_0359 敷 বিস্তার | spread, pave, sit, promulgate | rad:লাঠি
+k_n1_0360 擁 আলিঙ্গন | hug, embrace, possess, protect, lead | rad:হাত
+k_n1_0361 圏 সীমা | sphere, circle, radius, range | rad:ঘেরা
+k_n1_0362 酸 অম্ল | acid, bitterness, sour, tart | rad:মদ
+k_n1_0363 罰 শাস্তি | penalty, punishment | rad:জাল
+k_n1_0364 滅 ধ্বংস | destroy, ruin, overthrow, perish | rad:পানি
+k_n1_0365 礎 ভিত্তি | cornerstone, foundation stone | rad:পাথর
+k_n1_0366 腐 পচা | rot, decay, sour | rad:মাংস
+k_n1_0367 脚 পা | skids, leg, undercarriage, lower part, base | rad:মাংস
+k_n1_0368 潮 জোয়ার | tide, salt water, opportunity | rad:পানি
+k_n1_0369 梅 পাম | plum | rad:গাছ
+k_n1_0370 尽 শেষ | exhaust, use up, run out of, deplete, befriend, serve | rad:মৃতদেহ
+k_n1_0371 僕 আমি | me, I (male), servant, manservant | rad:মানুষ
+k_n1_0372 桜 চেরি | cherry | rad:গাছ
+k_n1_0373 滑 পিচ্ছিল | slippery, slide, slip, fail exam | rad:পানি
+k_n1_0374 孤 একাকী | orphan, alone | rad:শিশু
+k_n1_0375 炎 শিখা | inflammation, flame, blaze | rad:আগুন
+k_n1_0376 賠 ক্ষতিপূরণ | compensation, indemnify | rad:শঙ্খ, কড়ি
+k_n1_0377 句 বাক্যাংশ | phrase, clause, sentence, passage, paragraph, counter for haiku | rad:মুখ
+k_n1_0378 鋼 ইস্পাত | steel | rad:ধাতু
+k_n1_0379 頑 একগুঁয়ে | stubborn, foolish, firmly | rad:পাতা
+k_n1_0380 鎖 শিকল | chain, irons, connection | rad:ধাতু
+k_n1_0381 彩 রঙ | coloring, paint, makeup | rad:চুলের রেখা
+k_n1_0382 摩 ঘষা | chafe, rub, polish, grind, scrape | rad:হাত
+k_n1_0383 励 উত্সাহিত | encourage, be diligent, inspire | rad:শক্তি
+k_n1_0384 縦 উল্লম্ব | vertical, length, height, self-indulgent, wayward | rad:সুতা
+k_n1_0385 輝 উজ্জ্বল | radiance, shine, sparkle, gleam, twinkle | rad:গাড়ি / চাকা
+k_n1_0386 蓄 সঞ্চয় | amass, raise, hoard, store | rad:ঘাস
+k_n1_0387 軸 অক্ষ | axis, pivot, stem, stalk, counter for book scrolls | rad:গাড়ি / চাকা
+k_n1_0388 巡 টহল | patrol, go around, circumference | rad:বয়ে চলা নদী
+k_n1_0389 稼 উপার্জন | earnings, work, earn money | rad:শস্য
+k_n1_0390 瞬 পলক | wink, blink, twinkle | rad:চোখ
+k_n1_0391 砲 কামান | cannon, gun | rad:পাথর
+k_n1_0392 噴 উদ্গীরণ | erupt, spout, emit, flush out | rad:মুখ
+k_n1_0393 誇 গর্ব | boast, be proud, pride, triumphantly | rad:কথা
+k_n1_0394 祥 শুভ | auspicious, happiness, blessedness, good omen, good fortune | rad:দেখানো
+k_n1_0395 牲 উৎসর্গ | animal sacrifice, offering | rad:ষাঁড়
+k_n1_0396 秩 শৃঙ্খলা | regularity, salary, order | rad:শস্য
+k_n1_0397 帝 সম্রাট | sovereign, the emperor, god, creator | rad:কাপড়
+k_n1_0398 宏 বিশাল | wide, large | rad:ছাদ
+k_n1_0399 唆 প্ররোচনা | tempt, seduce, instigate, promote | rad:মুখ
+k_n1_0400 阻 বাধা | thwart, separate from, prevent, obstruct, deter, impede | rad:পাহাড়
+k_n1_0401 泰 শান্ত | peaceful, calm, peace, easy, Thailand, extreme, excessive, great | rad:পানি
+k_n1_0402 賄 ঘুষ | bribe, board, supply, finance | rad:শঙ্খ, কড়ি
+k_n1_0403 撲 আঘাত | slap, strike, hit, beat, tell, speak | rad:হাত
+k_n1_0404 堀 খাত | ditch, moat, canal | rad:মাটি
+k_n1_0405 菊 ক্রিস্যান্থেমাম | chrysanthemum | rad:ঘাস
+k_n1_0406 絞 চাপ | strangle, constrict, wring | rad:সুতা
+k_n1_0407 縁 সংযোগ | affinity, relation, connection, edge, border, verge, brink | rad:সুতা
+k_n1_0408 唯 কেবল | solely, only, merely, simply | rad:মুখ
+k_n1_0409 膨 ফোলা | swell, get fat, thick | rad:মাংস
+k_n1_0410 矢 তীর | dart, arrow | rad:তীর
+k_n1_0411 耐 স্থায়িত্ব | -proof, enduring | rad:গালের লোম
+k_n1_0412 塾 কোচিং | cram school, private school | rad:মাটি
+k_n1_0413 漏 ফাঁস | leak, escape, time | rad:পানি
+k_n1_0414 慶 আনন্দ | jubilation, congratulate, rejoice, be happy | rad:মন
+k_n1_0415 猛 তীব্র | fierce, rave, rush, become furious, wildness, strength | rad:কুকুর
+k_n1_0416 芳 সুগন্ধ | perfume, balmy, favorable, fragrant | rad:ঘাস
+k_n1_0417 懲 শাস্তি | penal, chastise, punish, discipline | rad:মন
+k_n1_0418 剣 তলোয়ার | sabre, sword, blade, clock hand | rad:ছুরি
+k_n1_0419 彰 স্পষ্ট | patent, clear | rad:চুলের রেখা
+k_n1_0420 棋 দাবা | chess piece, Japanese chess, shogi | rad:গাছ
+k_n1_0421 丁 রাস্তা | street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sign | rad:এক
+k_n1_0422 恒 স্থায়িত্ব | constancy, always | rad:মন
+k_n1_0423 揚 উত্তোলন | raise, elevate, hoist, praise, extol, fry in deep fat | rad:হাত
+k_n1_0424 冒 ঝুঁকি | risk, face, defy, dare, damage, assume (a name) | rad:উল্টো খোলা বাক্স
+k_n1_0425 之 এটি | of, this | rad:বাঁকা রেখা
+k_n1_0426 曽 পূর্বে | formerly, once, before, ever, never, ex- | rad:বলা
+k_n1_0427 倫 নীতি | ethics, companion | rad:মানুষ
+k_n1_0428 陳 প্রদর্শন | exhibit, state, relate, explain | rad:পাহাড়
+k_n1_0429 憶 স্মৃতি | recollection, think, remember | rad:মন
+k_n1_0430 潜 নিমজ্জন | submerge, conceal, hide, lower (voice), hush | rad:পানি
+k_n1_0431 梨 নাশপাতি | pear tree | rad:গাছ
+k_n1_0432 仁 মানবিকতা | humanity, virtue, benevolence, charity, man, kernel | rad:মানুষ
+k_n1_0433 克 জয় | overcome, kindly, skillfully | rad:পা
+k_n1_0434 岳 পর্বত | point, peak, mountain | rad:দুই পাশ
+k_n1_0435 概 রূপরেখা | outline, condition, approximation, generally | rad:গাছ
+k_n1_0436 拘 আটক | arrest, seize, concerned, adhere to, despite | rad:হাত
+k_n1_0437 墓 কবর | grave, tomb | rad:মাটি
+k_n1_0438 黙 নীরবতা | silence, become silent, stop speaking, leave as is | rad:কালো রং
+k_n1_0439 須 অপরিহার্য | ought, by all means, necessarily | rad:পাতা
+k_n1_0440 偏 পক্ষপাতী | partial, side, left-side radical, inclining, biased | rad:মানুষ
+k_n1_0441 雰 পরিবেশ | atmosphere, fog | rad:বৃষ্টি
+k_n1_0442 遇 সাক্ষাৎ | meet, encounter, interview, treat, entertain, receive, deal with | rad:হাঁটা
+k_n1_0443 諮 পরামর্শ | consult with | rad:কথা
+k_n1_0444 狭 সংকীর্ণ | cramped, narrow, contract, tight | rad:কুকুর
+k_n1_0445 卓 টেবিল | eminent, table, desk, high | rad:দশ
+k_n1_0446 亀 কচ্ছপ | tortoise, turtle | rad:বাঁকা রেখা
+k_n1_0447 糧 খাদ্য | provisions, food, bread | rad:চাল
+k_n1_0448 簿 রেজিস্টার | register, record book | rad:বাঁশ
+k_n1_0449 炉 চুল্লি | hearth, furnace, kiln, reactor | rad:আগুন
+k_n1_0450 牧 পালন | breed, care for, shepherd, feed, pasture | rad:ষাঁড়
+k_n1_0451 殊 বিশেষভাবে | particularly, especially, exceptionally | rad:বিপদ
+k_n1_0452 殖 বৃদ্ধি | augment, increase, multiply, raise | rad:বিপদ
+k_n1_0453 艦 যুদ্ধজাহাজ | warship | rad:নৌকা
+k_n1_0454 輩 সহকর্মী | comrade, fellow, people, companions | rad:গাড়ি / চাকা
+k_n1_0455 穴 গর্ত | hole, aperture, slit, cave, den | rad:গর্ত
+k_n1_0456 奇 বিচিত্র | strange, strangeness, curiosity | rad:বড়
+k_n1_0457 慢 অলসতা | ridicule, laziness | rad:মন
+k_n1_0458 鶴 ক্রেন | crane, stork | rad:পাখি
+k_n1_0459 謀 ষড়যন্ত্র | conspire, cheat, impose on, plan, devise, scheme, have in mind, deceive | rad:কথা
+k_n1_0460 暖 উষ্ণ | warmth | rad:সূর্য
+k_n1_0461 昌 সমৃদ্ধ | prosperous, bright, clear | rad:সূর্য
+k_n1_0462 拍 তালি | clap, beat (music) | rad:হাত
+k_n1_0463 朗 উজ্জ্বল | melodious, clear, bright, serene, cheerful | rad:মাংস
+k_n1_0464 寛 সহনশীল | tolerant, leniency, generosity, relax, feel at home, be at ease, broadminded | rad:ছাদ
+k_n1_0465 覆 আবরণ | capsize, cover, shade, mantle, be ruined | rad:ঢাকনা
+k_n1_0466 胞 কোষ | placenta, sac, sheath | rad:মাংস
+k_n1_0467 泣 কান্না | cry, weep, moan | rad:পানি
+k_n1_0468 隔 আলাদা | isolate, alternate, distance, separate, gulf | rad:পাহাড়
+k_n1_0469 浄 পরিষ্কার | clean, purify, cleanse, exorcise, Manchu Dynasty | rad:পানি
+k_n1_0470 没 ডুব | drown, sink, hide, fall into, disappear, die | rad:পানি
+k_n1_0471 暇 অবসর | spare time, rest, leisure, time, leave of absence | rad:সূর্য
+k_n1_0472 肺 ফুসফুস | lungs | rad:মাংস
+k_n1_0473 貞 সততা | upright, chastity, constancy, righteousness | rad:শঙ্খ, কড়ি
+k_n1_0474 靖 শান্তি | peaceful | rad:নীল
+k_n1_0475 鑑 নমুনা | specimen, take warning from, learn from | rad:ধাতু
+k_n1_0476 飼 পালন | domesticate, raise, keep, feed | rad:খাওয়া
+k_n1_0477 陰 ছায়া | shade, yin, negative, sex organs, secret, shadow | rad:পাহাড়
+k_n1_0478 銘 লিপি | inscription, signature (of artisan) | rad:ধাতু
+k_n1_0479 随 অনুসরণ | follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the waves) | rad:পাহাড়
+k_n1_0480 烈 তীব্র | ardent, violent, vehement, furious, severe, extreme | rad:আগুন
+k_n1_0481 尋 অনুসন্ধান | inquire, fathom, look for | rad:ইঞ্চি (মাপ)
+k_n1_0482 稿 খসড়া | draft, copy, manuscript, straw | rad:শস্য
+k_n1_0483 丹 লাল | rust-colored, red, red lead, pills, sincerity | rad:বিন্দু
+k_n1_0484 啓 প্রকাশ | disclose, open, say | rad:মুখ
+k_n1_0485 也 হওয়া | to be (classical) | rad:বাঁকা রেখা
+k_n1_0486 丘 পাহাড় | hill, knoll | rad:এক
+k_n1_0487 棟 খুঁটি | ridgepole, ridge | rad:গাছ
+k_n1_0488 壌 মাটি | lot, earth, soil | rad:মাটি
+k_n1_0489 漫 কার্টুন | cartoon, involuntarily, unrestrained, in spite of oneself, corrupt | rad:পানি
+k_n1_0490 玄 রহস্য | mysterious, occultness, black, deep, profound | rad:গাঢ় রহস্যময় রং
+k_n1_0491 粘 আঠালো | sticky, glutinous, greasy, persevere | rad:চাল
+k_n1_0492 悟 উপলব্ধি | enlightenment, perceive, discern, realize, understand | rad:মন
+k_n1_0493 舗 দোকান | shop, store, pave | rad:মানুষ
+k_n1_0494 妊 গর্ভাবস্থা | pregnancy | rad:নারী
+k_n1_0495 熟 পরিণত | mellow, ripen, mature, acquire skill | rad:আগুন
+k_n1_0496 旭 সূর্য | rising sun, morning sun | rad:সূর্য
+k_n1_0497 恩 অনুগ্রহ | grace, kindness, goodness, favor, mercy, blessing, benefit | rad:মন
+k_n1_0498 騰 উত্থান | leaping up, jumping up, rising, advancing, going | rad:ঘোড়া
+k_n1_0499 往 যাত্রা | journey, travel, chase away, let go, going, before, formerly | rad:ছোট পদক্ষেপ
+k_n1_0500 豆 মটরশুঁটি | beans, pea, midget | rad:মটরশুটির পাত্র
+k_n1_0501 遂 সম্পাদন | consummate, accomplish, attain, commit (suicide) | rad:হাঁটা
+k_n1_0502 狂 পাগল | lunatic, insane, crazy, confuse | rad:কুকুর
+k_n1_0503 栃 চেস্টনাট | horse chestnut, (kokuji) | rad:গাছ
+k_n1_0504 岐 শাখা | branch off, fork in road, scene, arena, theater | rad:দুই পাশ
+k_n1_0505 陛 মহামান্য | highness, steps (of throne) | rad:পাহাড়
+k_n1_0506 緯 অক্ষাংশ | horizontal, woof, left & right, (parallels of) latitude, prediction | rad:সুতা
+k_n1_0507 培 চাষ | cultivate, foster | rad:মাটি
+k_n1_0508 衰 পতন | decline, wane, weaken | rad:পোশাক
+k_n1_0509 艇 নৌকা | rowboat, small boat | rad:নৌকা
+k_n1_0510 屈 নমন | yield, bend, flinch, submit | rad:মৃতদেহ
+k_n1_0511 径 ব্যাস | diameter, path, method | rad:ছোট পদক্ষেপ
+k_n1_0512 淡 হালকা | thin, faint, pale, fleeting | rad:পানি
+k_n1_0513 抽 নিষ্কাশন | pluck, pull, extract, excel | rad:হাত
+k_n1_0514 披 উন্মুক্ত | expose, open | rad:হাত
+k_n1_0515 廷 আদালত | courts, imperial court, government office | rad:লম্বা পা ফেলে হাঁটা
+k_n1_0516 錦 ব্রোকেড | brocade, fine dress, honors | rad:ধাতু
+k_n1_0517 准 সহযোগী | quasi-, semi-, associate | rad:বরফ
+k_n1_0518 暑 গরম | sultry, hot, summer heat | rad:সূর্য
+k_n1_0519 磯 উপকূল | seashore, beach | rad:পাথর
+k_n1_0520 奨 উত্সাহিত | exhort, urge, encourage | rad:বড়
+k_n1_0521 浸 ভিজানো | immersed, soak, dip, steep, moisten, wet, dunk | rad:পানি
+k_n1_0522 剰 উদ্বৃত্ত | surplus, besides | rad:ছুরি
+k_n1_0523 胆 সাহস | gall bladder, courage, pluck, nerve | rad:মাংস
+k_n1_0524 繊 সূক্ষ্ম | slender, fine, thin kimono | rad:সুতা
+k_n1_0525 駒 পোনি | pony, horse, colt | rad:ঘোড়া
+k_n1_0526 虚 শূন্যতা | void, emptiness, unpreparedness, crack, fissure, untruth | rad:বাঘের মাথার দাগ
+k_n1_0527 霊 আত্মা | spirits, soul | rad:বৃষ্টি
+k_n1_0528 帳 নোটবুক | notebook, account book, album, curtain, veil, net, tent | rad:কাপড়
+k_n1_0529 悔 অনুশোচনা | repent, regret | rad:মন
+k_n1_0530 諭 উপদেশ | rebuke, admonish, charge, warn, persuade | rad:কথা
+k_n1_0531 惨 দুঃখজনক | wretched, disaster, cruelty, harsh | rad:মন
+k_n1_0532 虐 অত্যাচার | tyrannize, oppress | rad:বাঘের মাথার দাগ
+k_n1_0533 翻 উল্টানো | flip, turn over, wave, flutter, change (mind) | rad:পালক
+k_n1_0534 墜 পতন | crash, fall (down) | rad:মাটি
+k_n1_0535 沼 জলাভূমি | marsh, lake, bog, swamp, pond | rad:পানি
+k_n1_0536 据 স্থাপন | set, lay a foundation, install, equip, squat down, sit down | rad:হাত
+k_n1_0537 肥 সার | fertilizer, get fat, fertile, manure, pamper | rad:মাংস
+k_n1_0538 徐 ধীরে | gradually, slowly, deliberately, gently | rad:ছোট পদক্ষেপ
+k_n1_0539 糖 চিনি | sugar | rad:চাল
+k_n1_0540 搭 আরোহণ | board, load (a vehicle), ride | rad:হাত
+k_n1_0541 盾 ঢাল | shield, escutcheon, pretext | rad:চোখ
+k_n1_0542 脈 নাড়ি | vein, pulse, hope | rad:মাংস
+k_n1_0543 滝 জলপ্রপাত | waterfall, rapids, cascade | rad:পানি
+k_n1_0544 軌 ট্র্যাক | rut, wheel, track, model, way of doing | rad:গাড়ি / চাকা
+k_n1_0545 俵 ব্যাগ | bag, bale, sack, counter for bags | rad:মানুষ
+k_n1_0546 妨 বাধা | disturb, prevent, hamper, obstruct | rad:নারী
+k_n1_0547 擦 ঘষা | grate, rub, scratch, scrape, chafe, scour | rad:হাত
+k_n1_0548 鯨 তিমি | whale | rad:মাছ
+k_n1_0549 荘 ভিলা | villa, inn, cottage, feudal manor, solemn, dignified | rad:ঘাস
+k_n1_0550 諾 সম্মতি | consent, assent, agreement | rad:কথা
+k_n1_0551 雷 বজ্রপাত | thunder, lightning bolt | rad:বৃষ্টি
+k_n1_0552 漂 ভাসা | drift, float (on liquid) | rad:পানি
+k_n1_0553 懐 বুক | feelings, heart, yearn, miss someone, become attached to, bosom, breast, pocket | rad:মন
+k_n1_0554 勘 অন্তর্দৃষ্টি | intuition, perception, check, compare, sixth sense | rad:শক্তি
+k_n1_0555 栽 রোপণ | plantation, planting | rad:গাছ
+k_n1_0556 拐 অপহরণ | kidnap, falsify | rad:হাত
+k_n1_0557 駄 মূল্যহীন | burdensome, pack horse, horse load, send by horse, trivial, worthless | rad:ঘোড়া
+k_n1_0558 添 সংযুক্ত | annexed, accompany, marry, suit, meet, satisfy, attach, append, garnish, imitate | rad:পানি
+k_n1_0559 冠 মুকুট | crown, best, peerless | rad:ঢাকার কাপড়
+k_n1_0560 斜 তির্যক | diagonal, slanting, oblique | rad:দানা মাপার পাত্র
+k_n1_0561 鏡 আয়না | mirror, speculum, barrel-head, round rice-cake offering | rad:ধাতু
+k_n1_0562 聡 জ্ঞানী | wise, fast learner | rad:কান
+k_n1_0563 浪 ঢেউ | wandering, waves, billows, reckless, unrestrained | rad:পানি
+k_n1_0564 亜 এশিয়া | Asia, rank next, come after, -ous | rad:দুই
+k_n1_0565 覧 পর্যবেক্ষণ | perusal, see | rad:দেখা
+k_n1_0566 詐 প্রতারণা | lie, falsehood, deceive, pretend | rad:কথা
+k_n1_0567 壇 মঞ্চ | podium, stage, rostrum, terrace | rad:মাটি
+k_n1_0568 勲 মেরিট | meritorious deed, merit | rad:শক্তি
+k_n1_0569 魔 ভূত | witch, demon, evil spirit | rad:ভূত
+k_n1_0570 酬 পুরস্কার | repay, reward, retribution | rad:মদ
+k_n1_0571 紫 বেগুনি | purple, violet | rad:সুতা
+k_n1_0572 曙 ভোর | dawn, daybreak | rad:সূর্য
+k_n1_0573 紋 নকশা | family crest, figures | rad:সুতা
+k_n1_0574 卸 পাইকারি | wholesale | rad:হাঁটু
+k_n1_0575 奮 উত্সাহিত | stirred up, be invigorated, flourish | rad:বড়
+k_n1_0576 欄 কলাম | column, handrail, blank, space | rad:গাছ
+k_n1_0577 逸 বিচ্যুতি | deviate, idleness, leisure, miss the mark, evade, elude, parry, diverge | rad:হাঁটা
+k_n1_0578 涯 সীমা | horizon, shore, limit, bound | rad:পানি
+k_n1_0579 拓 পরিষ্কার | clear (the land), open, break up (land) | rad:হাত
+k_n1_0580 眼 চোখ | eyeball | rad:চোখ
+k_n1_0581 獄 কারাগার | prison, jail | rad:কুকুর
+k_n1_0582 尚 তবুও | esteem, furthermore, still, yet | rad:ছোট
+k_n1_0583 阜 পাহাড় | hill, mound, left village radical (no. 170) | rad:পাহাড়
+k_n1_0584 彫 খোদাই | carve, engrave, chisel | rad:চুলের রেখা
+k_n1_0585 穏 শান্ত | calm, quiet, moderation | rad:শস্য
+k_n1_0586 顕 স্পষ্ট | appear, existing | rad:পাতা
+k_n1_0587 巧 দক্ষ | adroit, skilled, ingenuity | rad:কাজ
+k_n1_0588 矛 বর্শা | halberd, arms, festival float | rad:বর্শা
+k_n1_0589 垣 বেড়া | hedge, fence, wall | rad:মাটি
+k_n1_0590 欺 প্রতারণা | deceit, cheat, delude | rad:হাই তোলা
+k_n1_0591 釣 মাছ | angling, fish, catch, allure, ensnare | rad:ধাতু
+k_n1_0592 萩 ক্লোভার | bush clover | rad:ঘাস
+k_n1_0593 葛 লতা | arrowroot, kudzu | rad:ঘাস
+k_n1_0594 粛 গাম্ভীর্য | solemn, quietly, softly | rad:হাতে ধরা কলম
+k_n1_0595 栗 চেস্টনাট | chestnut | rad:গাছ
+k_n1_0596 愚 মূর্খ | foolish, folly, absurdity, stupid | rad:মন
+k_n1_0597 嘉 প্রশংসা | applaud, praise, esteem, happy, auspicious | rad:মুখ
+k_n1_0598 遭 সাক্ষাৎ | encounter, meet, party, association, interview, join | rad:হাঁটা
+k_n1_0599 架 নির্মাণ | erect, frame, mount, support, shelf, construct | rad:গাছ
+k_n1_0600 鬼 ভূত | ghost, devil | rad:ভূত
+k_n1_0601 庶 সাধারণ | commoner, all, bastard | rad:আশ্রয়
+k_n1_0602 稚 অপরিণত | immature, young | rad:শস্য
+k_n1_0603 滋 পুষ্টিকর | nourishing, more & more, be luxuriant, planting, turbidity | rad:পানি
+k_n1_0604 幻 ভ্রম | phantasm, vision, dream, illusion, apparition | rad:ক্ষুদ্র
+k_n1_0605 煮 রান্না | boil, cook | rad:আগুন
+k_n1_0606 姫 রাজকন্যা | princess | rad:নারী
+k_n1_0607 誓 শপথ | vow, swear, pledge | rad:কথা
+k_n1_0608 把 মুঠি | grasp, faggot, bunch, counter for bundles | rad:হাত
+k_n1_0609 践 অনুশীলন | tread, step on, trample, practice, carry through | rad:পা
+k_n1_0610 呈 প্রদর্শন | display, offer, present, send, exhibit | rad:মুখ
+k_n1_0611 疎 অবহেলা | alienate, rough, neglect, shun, sparse, penetrate | rad:কাপড় গোনার একক
+k_n1_0612 仰 সম্মান | face-up, look up, depend, seek, respect, revere, drink, take | rad:মানুষ
+k_n1_0613 剛 শক্ত | sturdy, strength | rad:ছুরি
+k_n1_0614 疾 দ্রুত | rapidly | rad:অসুস্থতা
+k_n1_0615 征 জয়, অভিযান | subjugate, attack the rebellious, collect taxes | rad:ছোট পদক্ষেপ
+k_n1_0616 砕 ভাঙ্গা | smash, break, crush, familiar, popular | rad:পাথর
+k_n1_0617 謡 গান | song, sing, ballad, noh chanting | rad:কথা
+k_n1_0618 嫁 বিবাহ | marry into, bride | rad:নারী
+k_n1_0619 謙 বিনয় | self-effacing, humble oneself, condescend, be modest | rad:কথা
+k_n1_0620 后 সম্রাজ্ঞী | empress, queen, after, behind, back, later | rad:মুখ
+k_n1_0621 嘆 দীর্ঘশ্বাস | sigh, lament, moan, grieve, sigh of admiration | rad:মুখ
+k_n1_0622 菌 ব্যাকটেরিয়া | germ, fungus, bacteria | rad:ঘাস
+k_n1_0623 鎌 কাস্তে | sickle, scythe, trick | rad:ধাতু
+k_n1_0624 巣 বাসা | nest, rookery, hive, cobweb, den | rad:বয়ে চলা নদী
+k_n1_0625 頻 ঘনঘন | repeatedly, recur | rad:পাতা
+k_n1_0626 琴 হার্প | harp, koto | rad:রত্ন, মণি
+k_n1_0627 班 দল | squad, corps, unit, group | rad:রত্ন, মণি
+k_n1_0628 棚 শেলফ | shelf, ledge, rack, mount, mantle, trellis | rad:গাছ
+k_n1_0629 潔 বিশুদ্ধ | undefiled, pure, clean, righteous, gallant | rad:পানি
+k_n1_0630 酷 নিষ্ঠুর | cruel, severe, atrocious, unjust | rad:মদ
+k_n1_0631 宰 ব্যবস্থাপনা | superintend, manager, rule | rad:ছাদ
+k_n1_0632 廊 করিডোর | corridor, hall, tower | rad:আশ্রয়
+k_n1_0633 寂 নিস্তব্ধতা | loneliness, quietly, mellow, mature, death of a priest | rad:ছাদ
+k_n1_0634 辰 ড্রাগন | sign of the dragon, 7-9AM, fifth sign of Chinese zodiac, shin dragon radical (no. 161) | rad:ড্রাগন-চিহ্ন (সময়)
+k_n1_0635 霞 কুয়াশা | be hazy, grow dim, blurred | rad:বৃষ্টি
+k_n1_0636 伏 ঝুঁকে | prostrated, bend down, bow, cover, lay (pipes) | rad:মানুষ
+k_n1_0637 碁 গো | Go | rad:পাথর
+k_n1_0638 俗 সাধারণ | vulgar, customs, manners, worldliness, mundane things | rad:মানুষ
+k_n1_0639 漠 বিস্তৃত | vague, obscure, desert, wide | rad:পানি
+k_n1_0640 邪 দুষ্ট | wicked, injustice, wrong | rad:শহর
+k_n1_0641 晶 স্ফটিক | sparkle, clear, crystal | rad:সূর্য
+k_n1_0642 墨 কালি | black ink, India ink, ink stick, Mexico | rad:মাটি
+k_n1_0643 鎮 শান্তি | tranquilize, ancient peace-preservation centers | rad:ধাতু
+k_n1_0644 洞 গুহা | den, cave, excavation | rad:পানি
+k_n1_0645 履 জুতা | perform, complete, footgear, shoes, boots, put on (the feet) | rad:মৃতদেহ
+k_n1_0646 劣 হীনতা | inferiority, be inferior to, be worse | rad:শক্তি
+k_n1_0647 那 কি | what? | rad:শহর
+k_n1_0648 殴 প্রহার | assault, hit, beat, thrash | rad:অস্ত্র
+k_n1_0649 娠 গর্ভাবস্থা | with child, pregnancy | rad:নারী
+k_n1_0650 奉 উৎসর্গ | observance, offer, present, dedicate | rad:বড়
+k_n1_0651 憂 বিষাদ | melancholy, grieve, lament, be anxious, sad, unhappy | rad:মন
+k_n1_0652 朴 সহজ | crude, simple, plain, docile | rad:গাছ
+k_n1_0653 亭 প্যাভিলিয়ন | pavilion, restaurant, mansion, arbor, cottage, vaudeville, music hall, stage name | rad:ঢাকনা
+k_n1_0654 淳 বিশুদ্ধ | pure | rad:পানি
+k_n1_0655 怪 রহস্য | suspicious, mystery, apparition | rad:মন
+k_n1_0656 鳩 কবুতর | pigeon, dove | rad:পাখি
+k_n1_0657 酔 মাতাল | drunk, feel sick, poisoned, elated, spellbound | rad:মদ
+k_n1_0658 惜 অনুতাপ | pity, be sparing of, frugal, stingy, regret | rad:মন
+k_n1_0659 穫 ফসল | harvest, reap | rad:শস্য
+k_n1_0660 佳 চমৎকার | excellent, beautiful, good, pleasing, skilled | rad:মানুষ
+k_n1_0661 潤 আর্দ্র | wet, be watered, profit by, receive benefits, favor, charm, steep | rad:পানি
+k_n1_0662 悼 শোক | lament, grieve over | rad:মন
+k_n1_0663 乏 অভাব | destitution, scarce, limited | rad:বাঁকা রেখা
+k_n1_0664 該 নির্দিষ্ট | above-stated, the said, that specific | rad:কথা
+k_n1_0665 赴 অগ্রসর | proceed, get, become, tend | rad:দৌড়ানো
+k_n1_0666 桑 তুঁত | mulberry | rad:গাছ
+k_n1_0667 桂 দারুচিনি | Japanese Judas-tree, cinnamon tree | rad:গাছ
+k_n1_0668 髄 মজ্জা | marrow, pith, essence | rad:হাড়
+k_n1_0669 虎 বাঘ | tiger, drunkard | rad:বাঘের মাথার দাগ
+k_n1_0670 盆 বেসিন | basin, lantern festival, tray | rad:থালা
+k_n1_0671 晋 অগ্রগতি | advance | rad:সূর্য
+k_n1_0672 穂 শীর্ষ | ear, ear (grain), head, crest (wave) | rad:শস্য
+k_n1_0673 壮 শক্ত | robust, manhood, prosperity | rad:পণ্ডিত
+k_n1_0674 堤 বাঁধ | dike, bank, embankment | rad:মাটি
+k_n1_0675 飢 ক্ষুধা | hungry, starve | rad:খাওয়া
+k_n1_0676 傍 পাশ | bystander, side, besides, while, nearby, third person | rad:মানুষ
+k_n1_0677 疫 মহামারী | epidemic | rad:অসুস্থতা
+k_n1_0678 累 পুঞ্জীভূত | accumulate, involvement, trouble, tie up, continually | rad:সুতা
+k_n1_0679 痴 মূর্খ | stupid, foolish | rad:অসুস্থতা
+k_n1_0680 搬 পরিবহন | conveyor, carry, transport | rad:হাত
+k_n1_0681 晃 পরিষ্কার | clear | rad:সূর্য
+k_n1_0682 癒 নিরাময় | healing, cure, quench (thirst), wreak | rad:অসুস্থতা
+k_n1_0683 桐 পলওনিয়া | paulownia | rad:গাছ
+k_n1_0684 寸 পরিমাপ | measurement, tenth of a shaku, a little, small | rad:ইঞ্চি (মাপ)
+k_n1_0685 郭 ঘের | enclosure, quarters, fortification, red-light district | rad:শহর
+k_n1_0686 尿 প্রস্রাব | urine | rad:মৃতদেহ
+k_n1_0687 凶 মন্দ | villain, evil, bad luck, disaster | rad:খোলা বাটি
+k_n1_0688 吐 বমি | spit, vomit, belch, confess, tell (lies) | rad:মুখ
+k_n1_0689 宴 ভোজ | banquet, feast, party | rad:ছাদ
+k_n1_0690 鷹 বাজ | hawk | rad:পাখি
+k_n1_0691 賓 অতিথি | V.I.P., guest | rad:শঙ্খ, কড়ি
+k_n1_0692 虜 বন্দী | captive, barbarian, low epithet for the enemy | rad:বাঘের মাথার দাগ
+k_n1_0693 陶 মৃৎশিল্প | pottery, porcelain | rad:পাহাড়
+k_n1_0694 鐘 ঘণ্টা | bell, gong, chimes | rad:ধাতু
+k_n1_0695 憾 অনুতাপ | remorse, regret, be sorry | rad:মন
+k_n1_0696 畿 রাজধানী | capital, suburbs of capital | rad:মাঠ, ধানক্ষেত
+k_n1_0697 猪 বুনো | boar | rad:কুকুর
+k_n1_0698 紘 বিশাল | large | rad:সুতা
+k_n1_0699 磁 চুম্বক | magnet, porcelain | rad:পাথর
+k_n1_0700 弥 আরও | all the more, increasingly | rad:ধনুক
+k_n1_0701 昆 পতঙ্গ | descendants, elder brother, insect | rad:সূর্য
+k_n1_0702 粗 অমসৃণ | coarse, rough, rugged | rad:চাল
+k_n1_0703 訂 সংশোধন | revise, correct, decide | rad:কথা
+k_n1_0704 芽 অঙ্কুর | bud, sprout, spear, germ | rad:ঘাস
+k_n1_0705 庄 গ্রাম | level, in the country, manor, village, hamlet | rad:আশ্রয়
+k_n1_0706 傘 ছাতা | umbrella | rad:মানুষ
+k_n1_0707 敦 দয়া | industry, kindliness | rad:লাঠি
+k_n1_0708 騎 আরোহী | equestrian, riding on horses, counter for equestrians | rad:ঘোড়া
+k_n1_0709 寧 শান্তি | rather, preferably, peaceful, quiet, tranquility | rad:ছাদ
+k_n1_0710 循 ক্রম | sequential, follow | rad:ছোট পদক্ষেপ
+k_n1_0711 忍 সহন | endure, bear, put up with, conceal, secrete, spy, sneak | rad:মন
+k_n1_0712 怠 অলসতা | neglect, laziness | rad:মন
+k_n1_0713 如 সদৃশ | likeness, like, such as, as if, better, best, equal | rad:নারী
+k_n1_0714 寮 ডরমিটরি | dormitory, hostel, villa, tea pavillion | rad:ছাদ
+k_n1_0715 祐 সাহায্য | help | rad:দেখানো
+k_n1_0716 鵬 ফিনিক্স | phoenix | rad:পাখি
+k_n1_0717 鉛 সীসা | lead | rad:ধাতু
+k_n1_0718 珠 রত্ন | pearl, gem, jewel | rad:রত্ন, মণি
+k_n1_0719 凝 জমাট | congeal, freeze, stiff, be absorbed in | rad:বরফ
+k_n1_0720 苗 চারা | seedling, sapling, shoot | rad:ঘাস
+k_n1_0721 獣 পশু | animal, beast | rad:কুকুর
+k_n1_0722 哀 দুঃখ | pathetic, grief, sorrow, pathos, pity, sympathize | rad:মুখ
+k_n1_0723 跳 লাফ | hop, leap up, spring, jerk, prance, buck, splash, sputter, snap | rad:পা
+k_n1_0724 匠 কারিগরি | artisan, workman, carpenter | rad:খোলা বাক্স
+k_n1_0725 垂 ঝুলন্ত | droop, suspend, hang, slouch | rad:মাটি
+k_n1_0726 蛇 সাপ | snake, serpent, hard drinker | rad:পোকা
+k_n1_0727 澄 স্পষ্ট | lucidity, be clear, clear, clarify, settle, strain, look grave | rad:পানি
+k_n1_0728 縫 সেলাই | sew, stitch, embroider | rad:সুতা
+k_n1_0729 僧 সন্ন্যাসী | Buddhist priest, monk | rad:মানুষ
+k_n1_0730 眺 দেখা | stare, watch, look at, see, scrutinize | rad:চোখ
+k_n1_0731 唐 চীন | T'ang, China, foreign | rad:মুখ
+k_n1_0732 亘 বিস্তৃত | span, range, extend over | rad:দুই
+k_n1_0733 呉 দেওয়া | give, do something for, kingdom of Wu | rad:মুখ
+k_n1_0734 凡 সাধারণ | commonplace, ordinary, mediocre | rad:টেবিল
+k_n1_0735 憩 বিশ্রাম | recess, rest, relax, repose | rad:মন
+k_n1_0736 媛 সুন্দরী | beautiful woman, princess | rad:নারী
+k_n1_0737 溝 নালা | gutter, ditch, sewer, drain, 10**32 | rad:পানি
+k_n1_0738 恭 শ্রদ্ধা | respect, reverent | rad:মন
+k_n1_0739 刈 কাটা | reap, cut, clip, trim, prune | rad:ছুরি
+k_n1_0740 睡 ঘুম | drowsy, sleep, die | rad:চোখ
+k_n1_0741 錯 বিভ্রান্ত | confused, mix, be in disorder | rad:ধাতু
+k_n1_0742 伯 প্রধান | chief, count, earl, uncle, Brazil | rad:মানুষ
+k_n1_0743 笹 বাঁশ | bamboo grass, (kokuji) | rad:বাঁশ
+k_n1_0744 穀 শস্য | cereals, grain | rad:শস্য
+k_n1_0745 柿 পার্সিমন | persimmon | rad:গাছ
+k_n1_0746 陵 মাজার | mausoleum, imperial tomb, mound, hill | rad:পাহাড়
+k_n1_0747 霧 কুয়াশা | fog, mist | rad:বৃষ্টি
+k_n1_0748 魂 আত্মা | soul, spirit | rad:ভূত
+k_n1_0749 弊 অপব্যবহার | abuse, evil, vice, breakage | rad:দুই হাত তোলা
+k_n1_0750 妃 রানী | queen, princess | rad:নারী
+k_n1_0751 舶 জাহাজ | liner, ship | rad:নৌকা
+k_n1_0752 餓 ক্ষুধা | starve, hungry, thirst | rad:খাওয়া
+k_n1_0753 腎 কিডনি | kidney | rad:মাংস
+k_n1_0754 窮 কষ্ট | hard up, destitute, suffer, perplexed, cornered | rad:গর্ত
+k_n1_0755 掌 তালু | palm of hand, rule, administer, conduct | rad:হাত
+k_n1_0756 麗 সুন্দর | lovely, beautiful, graceful, resplendent | rad:হরিণ
+k_n1_0757 綾 ডিজাইন | design, figured cloth, twill | rad:সুতা
+k_n1_0758 臭 গন্ধ | stinking, ill-smelling, suspicious looking, odor, savor, fragrance, be fragrant, stink, glow, be bright | rad:নিজের নাক
+k_n1_0759 悦 আনন্দ | ecstasy, joy, rapture | rad:মন
+k_n1_0760 刃 ফলক | blade, sword, edge | rad:ছুরি
+k_n1_0761 縛 বাঁধা | truss, arrest, bind, tie, restrain | rad:সুতা
+k_n1_0762 暦 ক্যালেন্ডার | calendar, almanac | rad:সূর্য
+k_n1_0763 宜 অভিবাদন | best regards, good | rad:ছাদ
+k_n1_0764 盲 অন্ধ | blind, blind man, ignoramus | rad:চোখ
+k_n1_0765 粋 শৈলী | chic, style, purity, essence, pith, cream, elite, choice | rad:চাল
+k_n1_0766 辱 অপমান | embarrass, humiliate, shame | rad:ড্রাগন-চিহ্ন (সময়)
+k_n1_0767 毅 শক্তিশালী | strong | rad:অস্ত্র
+k_n1_0768 轄 নিয়ন্ত্রণ | control, wedge | rad:গাড়ি / চাকা
+k_n1_0769 猿 বানর | monkey | rad:কুকুর
+k_n1_0770 弦 তন্তুর | bowstring, chord, hypotenuse | rad:ধনুক
+k_n1_0771 稔 ফসল | harvest, ripen | rad:শস্য
+k_n1_0772 窒 বাধা | plug up, obstruct | rad:গর্ত
+k_n1_0773 炊 রান্না | cook, boil | rad:আগুন
+k_n1_0774 洪 বন্যা | deluge, flood, vast | rad:পানি
+k_n1_0775 摂 গ্রহণ | vicarious, surrogate, act in addition to, take in, absorb | rad:হাত
+k_n1_0776 飽 তৃপ্ত | sated, tired of, bored, satiate | rad:খাওয়া
+k_n1_0777 冗 অপ্রয়োজনীয় | superfluous, uselessness | rad:ঢাকার কাপড়
+k_n1_0778 桃 পিচ | peach | rad:গাছ
+k_n1_0779 狩 শিকার | hunt, raid, gather | rad:কুকুর
+k_n1_0780 朱 লাল | vermilion, cinnabar, scarlet, red, bloody | rad:গাছ
+k_n1_0781 渦 ঘূর্ণি | whirlpool, eddy, vortex | rad:পানি
+k_n1_0782 紳 ভদ্রলোক | sire, good belt, gentleman | rad:সুতা
+k_n1_0783 枢 কব্জা | hinge, pivot, door, center of things | rad:গাছ
+k_n1_0784 碑 স্মৃতিস্তম্ভ | tombstone, monument | rad:পাথর
+k_n1_0785 鍛 প্রশিক্ষণ | forge, discipline, train | rad:ধাতু
+k_n1_0786 刀 তলোয়ার | sword, saber, knife | rad:ছুরি
+k_n1_0787 鼓 ড্রাম | drum, beat, rouse, muster | rad:ঢোল
+k_n1_0788 裸 নগ্ন | naked, nude, uncovered, partially clothed | rad:পোশাক
+k_n1_0789 猶 তবুও | furthermore, still, yet | rad:কুকুর
+k_n1_0790 塊 পিণ্ড | clod, lump, chunk, clot, mass | rad:মাটি
+k_n1_0791 旋 ঘূর্ণন | rotation, go around | rad:দিক
+k_n1_0792 弓 ধনুক | bow, bow (archery, violin) | rad:ধনুক
+k_n1_0793 幣 অর্থ | cash, bad habit, humble prefix, gift, Shinto offerings of cloth, rope, cut paper | rad:কাপড়
+k_n1_0794 膜 ঝিল্লি | membrane | rad:মাংস
+k_n1_0795 扇 পাখা | fan, folding fan | rad:মূল রেডিক্যাল
+k_n1_0796 腸 অন্ত্র | intestines, guts, bowels, viscera | rad:মাংস
+k_n1_0797 槽 ট্যাঙ্ক | vat, tub, tank | rad:গাছ
+k_n1_0798 慈 দয়া | mercy | rad:মন
+k_n1_0799 楊 উইলো | willow | rad:গাছ
+k_n1_0800 伐 কাটা | fell, strike, attack, punish | rad:মানুষ
+k_n1_0801 駿 ঘোড়া | a good horse, speed, a fast person | rad:ঘোড়া
+k_n1_0802 漬 আচার | pickling, soak, moisten, steep | rad:পানি
+k_n1_0803 糾 তদন্ত | twist, ask, investigate, verify | rad:সুতা
+k_n1_0804 亮 পরিষ্কার | clear, help | rad:ঢাকনা
+k_n1_0805 墳 মাজার | tomb, mound | rad:মাটি
+k_n1_0806 坪 পরিমাপ | two-mat area, approx. thirty-six sq ft | rad:মাটি
+k_n1_0807 紺 গাঢ় | dark blue, navy | rad:সুতা
+k_n1_0808 慌 বিস্ময় | disconcerted, be confused, lose one's head | rad:মন
+k_n1_0809 娯 বিনোদন | recreation, pleasure | rad:নারী
+k_n1_0810 椿 ক্যামেলিয়া | camellia | rad:গাছ
+k_n1_0811 舌 জিহ্বা | tongue, reed, clapper | rad:জিভ
+k_n1_0812 羅 পাতলা | gauze, thin silk, Rome, arrange, spread out | rad:জাল
+k_n1_0813 峡 উপত্যকা | gorge, ravine | rad:দুই পাশ
+k_n1_0814 俸 বেতন | stipend, salary | rad:মানুষ
+k_n1_0815 厘 পরিমাপ | rin, 1/10 sen, 1/10 bu | rad:পাহাড়ের ঢাল
+k_n1_0816 峰 শীর্ষ | summit, peak | rad:দুই পাশ
+k_n1_0817 圭 বর্গ | square jewel, corner, angle, edge | rad:মাটি
+k_n1_0818 醸 মদ্যপান | brew, cause | rad:মদ
+k_n1_0819 蓮 পদ্ম | lotus | rad:ঘাস
+k_n1_0820 弔 শোক | condolences, mourning, funeral | rad:ধনুক
+k_n1_0821 乙 পরের | the latter, duplicate, strange, witty, fishhook radical (no. 5) | rad:বাঁকা রেখা
+k_n1_0822 汁 সুপ | soup, juice, broth, sap, gravy, pus | rad:পানি
+k_n1_0823 尼 নন | nun | rad:মৃতদেহ
+k_n1_0824 遍 সর্বত্র | everywhere, times, widely, generally | rad:হাঁটা
+k_n1_0825 衡 ভারসাম্য | equilibrium, measuring rod, scale | rad:যাওয়া
+k_n1_0826 薫 সুগন্ধ | send forth fragrance, fragrant, be scented, smoke (tobacco) | rad:ঘাস
+k_n1_0827 猟 শিকার | game-hunting, shooting, game, bag | rad:কুকুর
+k_n1_0828 羊 ভেড়া | sheep | rad:ভেড়া
+k_n1_0829 款 সহমর্মিতা | goodwill, article, section, friendship, collusion | rad:হাই তোলা
+k_n1_0830 閲 পর্যালোচনা | review, inspection, revision | rad:দরজা
+k_n1_0831 偵 গোয়েন্দা | spy | rad:মানুষ
+k_n1_0832 喝 চিৎকার | hoarse, scold | rad:মুখ
+k_n1_0833 敢 সাহসী | daring, brave, bold, sad, tragic, pitiful | rad:লাঠি
+k_n1_0834 胎 ভ্রূণ | womb, uterus | rad:মাংস
+k_n1_0835 酵 ফার্মেন্টেশন | fermentation | rad:মদ
+k_n1_0836 憤 ক্রোধ | aroused, resent, be indignant, anger | rad:মন
+k_n1_0837 豚 শূকর | pork, pig | rad:শূকর
+k_n1_0838 遮 বাধা | intercept, interrupt, obstruct | rad:হাঁটা
+k_n1_0839 扉 দরজা | front door, title page, front page | rad:মূল রেডিক্যাল
+k_n1_0840 硫 সালফার | sulphur | rad:পাথর
+k_n1_0841 赦 ক্ষমা | pardon, forgiveness | rad:লাল রং
+k_n1_0842 挫 ভাঙা | crush, break, sprain, discourage | rad:হাত
+k_n1_0843 窃 চুরি | stealth, steal, secret, private, hushed | rad:গর্ত
+k_n1_0844 泡 বুদবুদ | bubbles, foam, suds, froth | rad:পানি
+k_n1_0845 瑞 অভিনন্দন | congratulations | rad:রত্ন, মণি
+k_n1_0846 又 আবার | or again, furthermore, on the other hand | rad:আবার
+k_n1_0847 慨 অনুতাপ | rue, be sad, sigh, lament | rad:মন
+k_n1_0848 紡 স্পিনিং | spinning | rad:সুতা
+k_n1_0849 恨  resent | regret, bear a grudge, resentment, malice, hatred | rad:মন
+k_n1_0850 肪 চর্বি | obese, fat | rad:মাংস
+k_n1_0851 扶 সহায়তা | aid, help, assist | rad:হাত
+k_n1_0852 戯 খেলা | frolic, play, sport | rad:বর্শা
+k_n1_0853 伍 পাঁচ | five, five-man squad, file, line | rad:মানুষ
+k_n1_0854 忌 শোক | mourning, abhor, detestable, death anniversary | rad:মন
+k_n1_0855 濁 ঘোলা | voiced, uncleanness, wrong, nigori, impurity | rad:পানি
+k_n1_0856 奔 দৌড় | run, bustle | rad:বড়
+k_n1_0857 斗 পরিমাপ | Big Dipper, ten sho (vol), sake dipper, dots and cross radical (no. 68) | rad:দানা মাপার পাত্র
+k_n1_0858 蘭 অর্কিড | orchid, Holland | rad:ঘাস
+k_n1_0859 迅 দ্রুত | swift, fast | rad:হাঁটা
+k_n1_0860 肖 সাদৃশ্য | resemblance | rad:মাংস
+k_n1_0861 鉢 বাটি | bowl, rice tub, pot, crown | rad:ধাতু
+k_n1_0862 朽 ক্ষয় | decay, rot, remain in seclusion | rad:গাছ
+k_n1_0863 殻 খোলস | husk, nut shell | rad:অস্ত্র
+k_n1_0864 享 উপভোগ | enjoy, receive, undergo, answer (phone), take, get, catch | rad:ঢাকনা
+k_n1_0865 秦 চীন | Qin dynasty, name given to naturalized foreigners | rad:শস্য
+k_n1_0866 茅 খড় | miscanthus reed | rad:ঘাস
+k_n1_0867 藩 গোষ্ঠী | clan, enclosure | rad:ঘাস
+k_n1_0868 沙 বালি | sand | rad:পানি
+k_n1_0869 輔 সহায়তা | help | rad:গাড়ি / চাকা
+k_n1_0870 媒 মধ্যস্থতাকারী | mediator, go-between | rad:নারী
+k_n1_0871 鶏 মুরগি | chicken | rad:পাখি
+k_n1_0872 禅 ধ্যান | Zen, silent meditation | rad:দেখানো
+k_n1_0873 嘱 অনুরোধ | entrust, request, send a message | rad:মুখ
+k_n1_0874 胴 ধড় | trunk, torso, hull (ship), hub of wheel | rad:মাংস
+k_n1_0875 迭 বদল | transfer, alternation | rad:হাঁটা
+k_n1_0876 挿 ঢোকানো | insert, put in, graft, wear (sword) | rad:হাত
+k_n1_0877 嵐 ঝড় | storm, tempest | rad:দুই পাশ
+k_n1_0878 椎 স্পাইন | chinquapin, mallet, spine | rad:গাছ
+k_n1_0879 絹 রেশম | silk | rad:সুতা
+k_n1_0880 陪 সঙ্গী | obeisance, follow, accompany, attend on | rad:পাহাড়
+k_n1_0881 剖 বিভাজন | divide | rad:ছুরি
+k_n1_0882 譜 স্কোর | musical score, music, note, staff, table, genealogy | rad:কথা
+k_n1_0883 郁 সুগন্ধ | cultural progress, perfume | rad:শহর
+k_n1_0884 悠 স্থায়ী | permanence, distant, long time, leisure | rad:মন
+k_n1_0885 淑 মার্জিত | graceful, gentle, pure | rad:পানি
+k_n1_0886 帆 পাল | sail | rad:কাপড়
+k_n1_0887 暁 ভোর | daybreak, dawn, in the event | rad:সূর্য
+k_n1_0888 傑 শ্রেষ্ঠ | greatness, excellence | rad:মানুষ
+k_n1_0889 楠 কর্পূর | camphor tree | rad:গাছ
+k_n1_0890 笛 বাঁশি | flute, clarinet, pipe, whistle, bagpipe, piccolo | rad:বাঁশ
+k_n1_0891 玲 রত্ন | sound of jewels | rad:রত্ন, মণি
+k_n1_0892 奴 লোক | guy, slave, manservant, fellow | rad:নারী
+k_n1_0893 錠 লক | lock, fetters, shackles | rad:ধাতু
+k_n1_0894 拳 মুষ্টি | fist | rad:হাত
+k_n1_0895 翔 উড্ডয়ন | soar, fly | rad:পালক
+k_n1_0896 遷 পরিবর্তন | transition, move, change | rad:হাঁটা
+k_n1_0897 拙 অদক্ষ | bungling, clumsy, unskillful | rad:হাত
+k_n1_0898 侍 সামুরাই | waiter, samurai, wait upon, serve | rad:মানুষ
+k_n1_0899 尺 ফুট | shaku, Japanese foot, measure, scale, rule | rad:মৃতদেহ
+k_n1_0900 峠 পাস | mountain peak, mountain pass, climax, crest, (kokuji) | rad:দুই পাশ
+k_n1_0901 篤 আন্তরিক | fervent, kind, cordial, serious, deliberate | rad:বাঁশ
+k_n1_0902 肇 শুরু | beginning | rad:হাতে ধরা কলম
+k_n1_0903 渇 তৃষ্ণা | thirst, dry up, parch | rad:পানি
+k_n1_0904 俺 আমি | I, myself | rad:মানুষ
+k_n1_0905 叔 কাকা | uncle, youth | rad:আবার
+k_n1_0906 雌 মহিলা | feminine, female | rad:পাখি
+k_n1_0907 亨 প্রগতি | pass through, go smoothly | rad:ঢাকনা
+k_n1_0908 堪 সহন | withstand, endure, support, resist | rad:মাটি
+k_n1_0909 叙 বর্ণনা | confer, relate, narrate, describe | rad:আবার
+k_n1_0910 酢 ভিনেগার | vinegar, sour, acid, tart | rad:মদ
+k_n1_0911 吟 গান | versify, singing, recital | rad:মুখ
+k_n1_0912 逓 স্থানান্তর | relay, in turn, sending | rad:হাঁটা
+k_n1_0913 痕 দাগ | mark, foot print | rad:অসুস্থতা
+k_n1_0914 嶺 শীর্ষ | peak, summit | rad:দুই পাশ
+k_n1_0915 甚 খুব | tremendously, very, great, exceedingly | rad:মিষ্টি
+k_n1_0916 喬 উচ্চ | high, boasting | rad:মুখ
+k_n1_0917 妖 বিমোহিত | attractive, bewitching, calamity | rad:নারী
+k_n1_0918 闇 অন্ধকার | get dark, gloom, disorder | rad:দরজা
+k_n1_0919 崇 পূজা | adore, respect, revere, worship | rad:দুই পাশ
+k_n1_0920 漆 লাকার | lacquer, varnish, seven | rad:পানি
+k_n1_0921 岬 অন্তরীপ | headland, cape, spit, promontory | rad:দুই পাশ
+k_n1_0922 癖 অভ্যাস | mannerism, habit, vice, trait, fault, kink | rad:অসুস্থতা
+k_n1_0923 愉 আনন্দ | pleasure, happy, rejoice | rad:মন
+k_n1_0924 寅 বাঘ | sign of the tiger, 3-5AM, third sign of Chinese zodiac | rad:ছাদ
+k_n1_0925 捉 ধরা | catch, capture | rad:হাত
+k_n1_0926 礁 প্রবাল | reef, sunken rock | rad:পাথর
+k_n1_0927 乃 এর | from, possessive particle, whereupon, accordingly | rad:বাঁকা রেখা
+k_n1_0928 洲 মহাদেশ | continent, sandbar, island, country | rad:পানি
+k_n1_0929 屯 ক্যাম্প | barracks, police station, camp, ton | rad:উঠে আসা চারা
+k_n1_0930 樺 বার্চ | birch, dark red | rad:গাছ
+k_n1_0931 槙 গাছ | twig, ornamental evergreen | rad:গাছ
+k_n1_0932 姻 বিবাহ | matrimony, marry | rad:নারী
+k_n1_0933 巌 পাথর | rock, crag, boulder | rad:দুই পাশ
+k_n1_0934 賭 বাজি | gamble, wager, bet | rad:শঙ্খ, কড়ি
+k_n1_0935 擬 অনুকরণ | mimic, aim (a gun) at, nominate, imitate | rad:হাত
+k_n1_0936 塀 বেড়া | fence, wall, (kokuji) | rad:মাটি
+k_n1_0937 唇 ঠোঁট | lips | rad:মুখ
+k_n1_0938 睦 বন্ধুত্ব | intimate, friendly, harmonious | rad:চোখ
+k_n1_0939 閑 অবসর | leisure | rad:দরজা
+k_n1_0940 胡 বিদেশী | barbarian, foreign | rad:মাংস
+k_n1_0941 幽 নিভৃত | seclude, confine to a room, deep, profound, secluded, faint, dark, tranquil, calm | rad:ক্ষুদ্র
+k_n1_0942 峻 খাড়া | high, steep | rad:দুই পাশ
+k_n1_0943 曹 কার্যালয় | office, official, comrade, fellow | rad:বলা
+k_n1_0944 詠 আবৃত্তি | recitation, poem, song, composing | rad:কথা
+k_n1_0945 卑 অসৎ | lowly, base, vile, vulgar, despise | rad:দশ
+k_n1_0946 侮 অবজ্ঞা | scorn, despise, make light of, contempt | rad:মানুষ
+k_n1_0947 鋳 কাস্টিং | casting, mint | rad:ধাতু
+k_n1_0948 抹 ঘষা | rub, paint, erase | rad:হাত
+k_n1_0949 尉 কর্মকর্তা | military officer, jailer, old man, rank | rad:ইঞ্চি (মাপ)
+k_n1_0950 槻 গাছ | Zelkova tree | rad:গাছ
+k_n1_0951 隷 দাস | slave, servant, prisoner, criminal, follower | rad:ধরে আনা
+k_n1_0952 禍 দুর্ঘটনা | calamity, misfortune, evil, curse | rad:দেখানো
+k_n1_0953 蝶 প্রজাপতি | butterfly | rad:পোকা
+k_n1_0954 酪 দুগ্ধ | dairy products, whey, broth, fruit juice | rad:মদ
+k_n1_0955 茎 কাণ্ড | stalk, stem | rad:ঘাস
+k_n1_0956 汎 বিস্তৃত | pan- | rad:পানি
+k_n1_0957 帥 কমান্ডার | commander, leading troops, governor | rad:কাপড়
+k_n1_0958 逝 মৃত্যু | departed, die | rad:হাঁটা
+k_n1_0959 汽 বাষ্প | vapor, steam | rad:পানি
+k_n1_0960 琢 পালিশ | polish | rad:রত্ন, মণি
+k_n1_0961 匿 লুকানো | hide, shelter, shield | rad:লুকানোর জায়গা
+k_n1_0962 鍵 চাবি | key | rad:ধাতু
+k_n1_0963 襟 কলার | collar, neck, lapel, one's inner feelings | rad:পোশাক
+k_n1_0964 蛍 জোনাকি | lightning-bug, firefly | rad:পোকা
+k_n1_0965 蕉 কলা | banana, plantain | rad:ঘাস
+k_n1_0966 寡 বিধবা | widow, minority, few | rad:ছাদ
+k_n1_0967 琉 রত্ন | precious stone, gem, lapis lazuli | rad:রত্ন, মণি
+k_n1_0968 痢 ডায়রিয়া | diarrhea | rad:অসুস্থতা
+k_n1_0969 庸 সাধারণ | commonplace, ordinary, employment | rad:আশ্রয়
+k_n1_0970 朋 বন্ধু | companion, friend | rad:মাংস
+k_n1_0971 坑 গর্ত | pit, hole | rad:মাটি
+k_n1_0972 藍 নীল | indigo | rad:ঘাস
+k_n1_0973 賊 চোর | burglar, rebel, traitor, robber | rad:শঙ্খ, কড়ি
+k_n1_0974 搾 চাপ | squeeze | rad:হাত
+k_n1_0975 臼 মর্টার | mortar | rad:ধান ভাঙার উখল
+k_n1_0976 畔 বাঁধ | paddy ridge, levee | rad:মাঠ, ধানক্ষেত
+k_n1_0977 遼 দূরত্ব | distant | rad:হাঁটা
+k_n1_0978 唄 গান | song, ballad | rad:মুখ
+k_n1_0979 孔 ছিদ্র | cavity, hole, slit, very, great, exceedingly | rad:শিশু
+k_n1_0980 橘 কমলা | mandarin orange | rad:গাছ
+k_n1_0981 漱 কুলি | gargle, rinse mouth | rad:পানি
+k_n1_0982 呂 মেরুদণ্ড | spine, backbone | rad:মুখ
+k_n1_0983 拷 নির্যাতন | torture, beat | rad:হাত
+k_n1_0984 嬢 মেয়ে | lass, girl, Miss, daughter | rad:নারী
+k_n1_0985 苑 বাগান | garden, farm, park | rad:ঘাস
+k_n1_0986 巽 দক্ষিণ-পূর্ব | southeast | rad:নিজস্ব
+k_n1_0987 杜 বন | woods, grove | rad:গাছ
+k_n1_0988 渓 উপত্যকা | mountain stream, valley | rad:পানি
+k_n1_0989 翁 বৃদ্ধ | venerable old man | rad:পালক
+k_n1_0990 廉 দর | bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peaceful | rad:আশ্রয়
+k_n1_0991 牙 দাঁত | tusk, fang, tusk radical (no. 92) | rad:দাঁত, হাতির দাঁত
+k_n1_0992 謹 সতর্কতা | discreet, reverently, humbly | rad:কথা
+k_n1_0993 瞳 চোখ | pupil (of eye) | rad:চোখ
+k_n1_0994 湧 স্ফীত | boil, ferment, seethe, uproar, breed | rad:পানি
+k_n1_0995 欣 আনন্দ | take pleasure in, rejoice | rad:হাই তোলা
+k_n1_0996 窯 চুল্লি | kiln, oven, furnace | rad:গর্ত
+k_n1_0997 褒 প্রশংসা | praise, extol | rad:পোশাক
+k_n1_0998 醜 কুৎসিত | ugly, unclean, shame, bad looking | rad:মদ
+k_n1_0999 升 পরিমাপ | measuring box, 1.8 liter | rad:দশ
+k_n1_1000 殉 আত্মত্যাগ | martyrdom, follow by resigning | rad:বিপদ
+k_n1_1001 煩 চিন্তা | anxiety, trouble, worry, pain, ill, annoy, nuisance, irksome | rad:আগুন
+k_n1_1002 巴 ডিজাইন | comma-design | rad:নিজস্ব
+k_n1_1003 禎 সৌভাগ্য | happiness, blessed, good fortune, auspicious | rad:দেখানো
+k_n1_1004 劾 নিন্দা | censure, criminal investigation | rad:শক্তি
+k_n1_1005 堕 পতন | degenerate, descend to, lapse into | rad:মাটি
+k_n1_1006 租 শুল্ক | tariff, crop tax, borrowing | rad:শস্য
+k_n1_1007 稜 প্রান্ত | angle, edge, corner, power, majesty | rad:শস্য
+k_n1_1008 桟 ফ্রেম | scaffold, cleat, frame, jetty, bolt (door) | rad:গাছ
+k_n1_1009 惧 ভয় | fear, be afraid of, dread | rad:মন
+k_n1_1010 倭 জাপান | Yamato, ancient Japan | rad:মানুষ
+k_n1_1011 婿 জামাই | bridegroom, son-in-law | rad:নারী
+k_n1_1012 慕 আকাঙ্ক্ষা | pining, yearn for, love dearly, adore | rad:মন
+k_n1_1013 斐 সুন্দর | beautiful, patterned | rad:চিহ্ন / অবস্থান
+k_n1_1014 罷 ত্যাগ | quit, stop, leave, withdraw, go | rad:জাল
+k_n1_1015 矯 সংশোধন | rectify, straighten, correct, reform, cure, control, pretend, falsify | rad:তীর
+k_n1_1016 某 একটি | so-and-so, one, a certain, that person | rad:গাছ
+k_n1_1017 囚 বন্দী | captured, criminal, arrest, catch | rad:ঘেরা
+k_n1_1018 魁 নেতৃত্ব | charging ahead of others | rad:ভূত
+k_n1_1019 虹 রামধনু | rainbow | rad:পোকা
+k_n1_1020 鴻 বিশাল | large bird, wild goose, large, great, powerful, prosperous | rad:পাখি
+k_n1_1021 泌 নিঃসরণ | ooze, flow, soak in, penetrate, secrete | rad:পানি
+k_n1_1022 於 এ | at, in, on, as for | rad:দিক
+k_n1_1023 赳 শক্তিশালী | strong and brave | rad:দৌড়ানো
+k_n1_1024 漸 ধীরে | steadily, gradually advancing, finally, barely | rad:পানি
+k_n1_1025 膳 খাদ্য | small low table, tray | rad:মাংস
+k_n1_1026 蚊 মশা | mosquito | rad:পোকা
+k_n1_1027 葵 ফুল | hollyhock | rad:ঘাস
+k_n1_1028 厄 দুর্ভাগ্য | unlucky, misfortune, bad luck, disaster | rad:পাহাড়ের ঢাল
+k_n1_1029 藻 শ্যাওলা | seaweed, duckweed | rad:ঘাস
+k_n1_1030 禄 সুখ | fief, allowance, pension, grant, happiness | rad:দেখানো
+k_n1_1031 孟 প্রধান | chief, beginning | rad:শিশু
+k_n1_1032 嫡 বৈধ | legitimate wife, direct descent (non-bastard) | rad:নারী
+k_n1_1033 呪 অভিশাপ | spell, curse, charm, malediction | rad:মুখ
+k_n1_1034 尭 উচ্চ | high, far | rad:মাটি
+k_n1_1035 怨  resentment | grudge, show resentment, be jealous | rad:মন
+k_n1_1036 串 কাঠি | spit, skewer | rad:সোজা রেখা
+k_n1_1037 嚇 হুমকি | menacing, dignity, majesty, threaten | rad:মুখ
+k_n1_1038 巳 সাপ | sign of the snake or serpent, 9-11AM, sixth sign of Chinese zodiac | rad:নিজস্ব
+k_n1_1039 凸 উঁচু | convex, beetle brow, uneven | rad:খোলা বাটি
+k_n1_1040 暢 প্রসারণ | stretch | rad:সূর্য
+k_n1_1041 腫 ফোলা | tumor, swelling | rad:মাংস
+k_n1_1042 韻 তাল | rhyme, elegance, tone | rad:শব্দ
+k_n1_1043 霜 তুষার | frost | rad:বৃষ্টি
+k_n1_1044 硝 নাইট্রেট | nitrate, saltpeter | rad:পাথর
+k_n1_1045 箸 চপস্টিক | chopsticks | rad:বাঁশ
+k_n1_1046 勅 আদেশ | imperial order | rad:শক্তি
+k_n1_1047 芹 শাক | parsley | rad:ঘাস
+k_n1_1048 杏 এপ্রিকট | apricot | rad:গাছ
+k_n1_1049 棺 কফিন | coffin, casket | rad:গাছ
+k_n1_1050 儒 কনফুসীয় | Confucian | rad:মানুষ
+k_n1_1051 鳳 ফিনিক্স | male mythical bird | rad:পাখি
+k_n1_1052 馨 সুগন্ধ | fragrant, balmy, favourable | rad:সুগন্ধ
+k_n1_1053 斑 দাগ | spot, blemish, speck, patches | rad:চিহ্ন / অবস্থান
+k_n1_1054 慧 জ্ঞানী | wise | rad:মন
+k_n1_1055 摯 গুরুত্ব | gift, seriousness | rad:হাত
+k_n1_1056 愁 বিষাদ | distress, grieve, lament, be anxious | rad:মন
+k_n1_1057 楼 টাওয়ার | watchtower, lookout, high building | rad:গাছ
+k_n1_1058 彬 মার্জিত | refined, gentle | rad:চুলের রেখা
+k_n1_1059 匡 সংশোধন | correct, save, assist | rad:খোলা বাক্স
+k_n1_1060 眉 ভুরু | eyebrow | rad:চোখ
+k_n1_1061 欽 শ্রদ্ধা | respect, revere, long for | rad:হাই তোলা
+k_n1_1062 薪 জ্বালানি | fuel, firewood, kindling | rad:ঘাস
+k_n1_1063 堆 স্তূপ | piled high | rad:মাটি
+k_n1_1064 褐 বাদামী | brown, woollen kimono | rad:পোশাক
+k_n1_1065 賜 উপহার | grant, gift, boon, results | rad:শঙ্খ, কড়ি
+k_n1_1066 嵯 খাড়া | steep, craggy, rugged | rad:দুই পাশ
+k_n1_1067 綜 নিয়ম | rule, synthesize | rad:সুতা
+k_n1_1068 繕 মেরামত | darning, repair, mend, trim, tidy up, adjust | rad:সুতা
+k_n1_1069 栓 স্টপার | plug, bolt, cork, bung, stopper | rad:গাছ
+k_n1_1070 翠 সবুজ | green, kingfisher | rad:পালক
+k_n1_1071 鮎 মাছ | freshwater trout, smelt | rad:মাছ
+k_n1_1072 蜜 মধু | honey, nectar, molasses | rad:পোকা
+k_n1_1073 榛 বাদাম | hazelnut, filbert | rad:গাছ
+k_n1_1074 凹 অবতল | concave, hollow, sunken | rad:খোলা বাটি
+k_n1_1075 艶 চকচকে | glossy, luster, glaze, polish, charm, colorful, captivating | rad:রং, চেহারা
+k_n1_1076 惣 সব | all | rad:মন
+k_n1_1077 股 উরু | thigh, crotch | rad:মাংস
+k_n1_1078 蔦 লতা | vine, ivy | rad:ঘাস
+k_n1_1079 玩 খেলনা | play, take pleasure in, trifle with, make sport of | rad:রত্ন, মণি
+k_n1_1080 錬 পরিশোধন | tempering, refine, drill, train, polish | rad:ধাতু
+k_n1_1081 蜂 মৌমাছি | bee, wasp, hornet | rad:পোকা
+k_n1_1082 隼 বাজ | falcon | rad:পাখি
+k_n1_1083 渚 উপকূল | strand, beach, shore | rad:পানি
+k_n1_1084 衷 অন্তর | inmost, heart, mind, inside | rad:পোশাক
+k_n1_1085 逐 পিছু | pursue, drive away, chase, accomplish, attain, commit | rad:হাঁটা
+k_n1_1086 斥 প্রত্যাখ্যান | reject, retreat, recede, withdraw, repel, repulse | rad:কুড়াল
+k_n1_1087 稀 বিরল | rare, phenomenal, dilute (acid) | rad:শস্য
+k_n1_1088 芙 পদ্ম | lotus, Mt Fuji | rad:ঘাস
+k_n1_1089 詔 ঘোষণা | imperial edict | rad:কথা
+k_n1_1090 皐 উপকূল | swamp, shore, fifth month | rad:সাদা
+k_n1_1091 雛 ছানা | chick, squab, duckling, doll | rad:পাখি
+k_n1_1092 椅 চেয়ার | chair | rad:গাছ
+k_n1_1093 惟 বিবেচনা | consider, reflect, think | rad:মন
+k_n1_1094 佑 সাহায্য | help, assist | rad:মানুষ
+k_n1_1095 耀 উজ্জ্বল | shine, sparkle, gleam, twinkle | rad:পালক
+k_n1_1096 黛 আইল্যানার | blackened eyebrows | rad:কালো রং
+k_n1_1097 渥 অনুগ্রহ | kindness, moisten | rad:পানি
+k_n1_1098 憧 আকাঙ্ক্ষা | yearn after, long for, aspire to, admire, adore | rad:মন
+k_n1_1099 宵 সন্ধ্যা | wee hours, evening, early night | rad:ছাদ
+k_n1_1100 妄 বিভ্রান্তি | delusion, unnecessarily, without authority, reckless | rad:নারী
+k_n1_1101 惇 আন্তরিক | sincere, kind, considerate | rad:মন
+k_n1_1102 脩 মাংস | dried meat | rad:মাংস
+k_n1_1103 甫 প্রথম | for the first time, not until | rad:ব্যবহার
+k_n1_1104 酌 পরিবেশন | bar-tending, serving sake, the host, draw (water), ladle, scoop, pump | rad:মদ
+k_n1_1105 蚕 রেশম | silkworm | rad:পোকা
+k_n1_1106 嬉 আনন্দ | glad, pleased, rejoice | rad:নারী
+k_n1_1107 蒼 নীল | blue, pale | rad:ঘাস
+k_n1_1108 暉 উজ্জ্বল | shine, light | rad:সূর্য
+k_n1_1109 頒 বিতরণ | distribute, disseminate, partition, understand | rad:পাতা
+k_n1_1110 只 কেবল | only, free, in addition | rad:মুখ
+k_n1_1111 肢 অঙ্গ | limb, arms & legs | rad:মাংস
+k_n1_1112 檀 চন্দন | cedar, sandalwood, spindle tree | rad:গাছ
+k_n1_1113 凱 জয় | victory song | rad:টেবিল
+k_n1_1114 彗 ধূমকেতু | comet, broom | rad:শূকরের মাথা
+k_n1_1115 謄 কপি | mimeograph, copy | rad:কথা
+k_n1_1116 脊 মেরুদণ্ড | stature, height, spine | rad:মাংস
+k_n1_1117 梓 গাছ | catalpa tree, woodblock printing | rad:গাছ
+k_n1_1118 丑 গরু | sign of the ox or cow, 1-3AM, second sign of Chinese zodiac | rad:এক
+k_n1_1119 嗣 উত্তরাধিকার | heir, succeed | rad:মুখ
+k_n1_1120 叶 আশা | grant, answer | rad:মুখ
+k_n1_1121 汐 জোয়ার | eventide, tide, salt water, opportunity | rad:পানি
+k_n1_1122 絢 নকশা | brilliant fabric design | rad:সুতা
+k_n1_1123 嫉 হিংসা | jealous, envy | rad:নারী
+k_n1_1124 朔 নতুন | conjunction (astronomy), first day of month, north | rad:মাংস
+k_n1_1125 伽 শুশ্রূষা | nursing, attending, entertainer | rad:মানুষ
+k_n1_1126 恣 স্বেচ্ছাচারী | selfish, arbitrary | rad:মন
+k_n1_1127 畝 জমির | furrow, thirty tsubo, ridge, rib | rad:মাঠ, ধানক্ষেত
+k_n1_1128 抄 সারাংশ | extract, selection, summary, copy, spread thin | rad:হাত
+k_n1_1129 麺 নুডলস | noodles, wheat flour | rad:গম
+k_n1_1130 戴 গ্রহণ | be crowned with, live under (a ruler), receive | rad:বর্শা
+k_n1_1131 爽 সতেজ | refreshing, bracing, resonant, sweet, clear | rad:মিলিয়ে জোড়া দাগ
+k_n1_1132 裾 প্রান্ত | cuff, hem, foot of mountain | rad:পোশাক
+k_n1_1133 黎 অন্ধকার | dark, black, many | rad:বাজরা
+k_n1_1134 惰 অলসতা | lazy, laziness | rad:মন
+k_n1_1135 蛮 অসভ্য | barbarian | rad:পোকা
+k_n1_1136 冴 পরিষ্কার | be clear, serene, cold, skilful | rad:বরফ
+k_n1_1137 旺 সমৃদ্ধ | flourishing, successful, beautiful, vigorous | rad:সূর্য
+k_n1_1138 萌 অঙ্কুর | show symptoms of, sprout, bud, malt | rad:ঘাস
+k_n1_1139 冥 অন্ধকার | dark | rad:ঢাকার কাপড়
+k_n1_1140 偲 স্মরণ | recollect, remember | rad:মানুষ
+k_n1_1141 壱 এক | one (in documents) | rad:পণ্ডিত
+k_n1_1142 瑠 রত্ন | lapis lazuli | rad:রত্ন, মণি
+k_n1_1143 允 অনুমতি | license, sincerity, permit | rad:পা
+k_n1_1144 侯 প্রভু | marquis, lord, daimyo | rad:মানুষ
+k_n1_1145 蒔 বপন | sow (seeds) | rad:ঘাস
+k_n1_1146 鯉 কার্প | carp | rad:মাছ
+k_n1_1147 弧 বৃত্তচাপ | arc, arch, bow | rad:ধনুক
+k_n1_1148 遥 দূরত্ব | far off, distant, long ago | rad:হাঁটা
+k_n1_1149 訃 শোকবার্তা | obituary | rad:কথা
+k_n1_1150 舜 ফুল | type of morning glory, rose of Sharon, althea | rad:বিপরীত পা
+k_n1_1151 畏 ভয় | fear, majestic, graciously, be apprehensive | rad:মাঠ, ধানক্ষেত
+k_n1_1152 喉 গলা | throat, voice | rad:মুখ
+k_n1_1153 瑛 স্ফটিক | sparkle of jewelry, crystal | rad:রত্ন, মণি
+k_n1_1154 附 সংযুক্ত | affixed, attach, refer to, append | rad:পাহাড়
+k_n1_1155 彪 নকশা | spotted, mottled, patterned, small tiger | rad:চুলের রেখা
+k_n1_1156 卯 খরগোশ | sign of the hare or rabbit, fourth sign of Chinese zodiac, 5-7AM, east | rad:হাঁটু
+k_n1_1157 但 তবে | however, but | rad:মানুষ
+k_n1_1158 綺 সুন্দর | figured cloth, beautiful | rad:সুতা
+k_n1_1159 芋 আলু | taro, yam, tuber | rad:ঘাস
+k_n1_1160 茜 রঙ | madder, red dye, Turkey red | rad:ঘাস
+k_n1_1161 凌 সহ্য | endure, keep (rain)out, stave off, tide over, defy, slight, surpass | rad:বরফ
+k_n1_1162 皓 সাদা | white, clear | rad:সাদা
+k_n1_1163 洸 জল | sparkling water | rad:পানি
+k_n1_1164 毬 বল | burr, ball | rad:চুল, লোম
+k_n1_1165 婆 বুড়ি | old woman, grandma, wet nurse | rad:নারী
+k_n1_1166 緋 লাল | scarlet, cardinal | rad:সুতা
+k_n1_1167 鯛 মাছ | sea bream, red snapper | rad:মাছ
+k_n1_1168 怜 জ্ঞানী | wise | rad:মন
+k_n1_1169 邑 গ্রাম | village, rural community, right village radical (no. 163) | rad:শহর
+k_n1_1170 倣 অনুকরণ | emulate, imitate | rad:মানুষ
+k_n1_1171 碧 সবুজ | blue, green | rad:পাথর
+k_n1_1172 緻 সূক্ষ্ম | fine (i.e. not coarse) | rad:সুতা
+k_n1_1173 哺 স্তন্যপান | nurse, suckle | rad:মুখ
+k_n1_1174 啄 ঠোকর | peck, pick up | rad:মুখ
+k_n1_1175 穣 ফসল | good crops, prosperity, 10**28 | rad:শস্য
+k_n1_1176 罵 অপমান | abuse, insult | rad:জাল
+k_n1_1177 酉 পশ্চিম | west, bird, sign of the bird, 5-7PM, tenth sign of Chinese zodiac, sake radical (no. 164) | rad:মদ
+k_n1_1178 悌 ভক্তি | serving our elders | rad:মন
+k_n1_1179 乞 ভিক্ষা | beg, invite, ask | rad:বাঁকা রেখা
+k_n1_1180 倹 মিতব্যয়ী | frugal, economy, thrifty | rad:মানুষ
+k_n1_1181 蔑 অবজ্ঞা | ignore, despise, neglect, ridicule | rad:ঘাস
+k_n1_1182 柚 লেবু | citron | rad:গাছ
+k_n1_1183 繭 রেশম | cocoon | rad:সুতা
+k_n1_1184 且 তদুপরি | moreover, also, furthermore | rad:এক
+k_n1_1185 丙 তৃতীয় | third class, 3rd, 3rd calendar sign | rad:এক
+k_n1_1186 丞 সহায়তা | help | rad:এক
+k_n1_1187 亥 শূকর | sign of the hog, 9-11PM, twelfth sign of the Chinese zodiac | rad:ঢাকনা
+k_n1_1188 亦 এছাড়াও | also, again | rad:ঢাকনা
+k_n1_1189 伎 দক্ষতা | deed, skill | rad:মানুষ
+k_n1_1190 伶 অভিনেতা | actor | rad:মানুষ
+k_n1_1191 侃 দৃঢ় | strong, just, righteous, peace-loving | rad:মানুষ
+k_n1_1192 侑 খাবার | urge to eat | rad:মানুষ
+k_n1_1193 侶 সঙ্গী | companion, follower | rad:মানুষ
+k_n1_1194 倖 ভাগ্য | happiness, luck | rad:মানুষ
+k_n1_1195 傲 গর্ব | be proud | rad:মানুষ
+k_n1_1196 冶 ধাতু | melting, smelting | rad:বরফ
+k_n1_1197 凜 শীতল | cold, strict, severe | rad:বরফ
+k_n1_1198 凪 শান্ত | lull, calm, (kokuji) | rad:টেবিল
+k_n1_1199 刹 মন্দির | temple | rad:ছুরি
+k_n1_1200 剝 খোসা | come off, peel, fade, discolor | rad:ছুরি
+k_n1_1201 勁 দৃঢ় | strong | rad:শক্তি
+k_n1_1202 勃 হঠাৎ | suddenness, rise | rad:শক্তি
+k_n1_1203 勺 পরিমাপ | ladle, one tenth of a go, dip | rad:জড়িয়ে রাখা
+k_n1_1204 勾 বাঁক | be bent, slope, capture | rad:জড়িয়ে রাখা
+k_n1_1205 匁 ওজন | monme, 3.75 grams, (kokuji) | rad:জড়িয়ে রাখা
+k_n1_1206 叡 জ্ঞান | intelligence, imperial | rad:আবার
+k_n1_1207 吏 কর্মকর্তা | officer, an official | rad:মুখ
+k_n1_1208 咽 গলা | throat, choked, smothered, stuffy | rad:মুখ
+k_n1_1209 哉 কি | how, what, alas, question mark, exclamation mark | rad:মুখ
+k_n1_1210 唾 লালা | saliva, sputum | rad:মুখ
+k_n1_1211 喩 রূপক | metaphor, compare | rad:মুখ
+k_n1_1212 嘲 উপহাস | ridicule, insult | rad:মুখ
+k_n1_1213 塑 মডেল | model, molding | rad:মাটি
+k_n1_1214 塡 ভরাট | fill in, fill up, make good | rad:মাটি
+k_n1_1215 墾 চাষ | ground-breaking, open up farmland | rad:মাটি
+k_n1_1216 奎 তারা | star, god of literature | rad:বড়
+k_n1_1217 妬 হিংসা | jealous, envy | rad:নারী
+k_n1_1218 宥 শান্তি | soothe, calm, pacify | rad:ছাদ
+k_n1_1219 崖 পাহাড় | cliff, bluff, precipice | rad:দুই পাশ
+k_n1_1220 崚 উচ্চ | mountains towering in a row | rad:দুই পাশ
+k_n1_1221 嵩 ফোলা | be aggravated, grow worse, grow bulky, swell | rad:দুই পাশ
+k_n1_1222 弄 খেলা | play with, tamper, trifle with | rad:দুই হাত তোলা
+k_n1_1223 弐 দুই | II, two, second | rad:দণ্ড
+k_n1_1224 彙 শ্রেণী | same kind, collect, classify, category, hedgehog | rad:শূকরের মাথা
+k_n1_1225 恕 ক্ষমা | excuse, tolerate, forgive | rad:মন
+k_n1_1226 慄 ভয় | fear | rad:মন
+k_n1_1227 憬 আকাঙ্ক্ষা | yearn for, aspire to, admire | rad:মন
+k_n1_1228 拉 অপহরণ | Latin, kidnap, crush | rad:হাত
+k_n1_1229 捗 প্রগতি | make progress | rad:হাত
+k_n1_1230 捷 জয় | victory, fast | rad:হাত
+k_n1_1231 捺 সিল | press, print, affix a seal, stamp | rad:হাত
+k_n1_1232 斤 পরিমাপ | axe, 1.32 lb, catty, counter for loaves of bread, axe radical (no. 69) | rad:কুড়াল
+k_n1_1233 旦 ভোর | daybreak, dawn, morning | rad:সূর্য
+k_n1_1234 昂 উত্থান | rise | rad:সূর্য
+k_n1_1235 昧 অস্পষ্ট | dark, foolish | rad:সূর্য
+k_n1_1236 昴 তারা | the Pleiades | rad:সূর্য
+k_n1_1237 晏 শান্ত | late, quiet, sets (sun) | rad:সূর্য
+k_n1_1238 晟 পরিষ্কার | clear | rad:সূর্য
+k_n1_1239 晨 সকাল | morning, early | rad:সূর্য
+k_n1_1240 曖 অস্পষ্ট | dark, not clear | rad:সূর্য
+k_n1_1241 朕 সম্রাট | majestic plural, imperial we | rad:মাংস
+k_n1_1242 柊 হলি | holly | rad:গাছ
+k_n1_1243 柵 বেড়া | stockade, fence, weir, entwine around | rad:গাছ
+k_n1_1244 柾 কাঠ | straight grain, spindle tree, (kokuji) | rad:গাছ
+k_n1_1245 栞 গাইডবুক | bookmark, guidebook | rad:গাছ
+k_n1_1246 梗 কান্ড | for the most part, close up, flower stem | rad:গাছ
+k_n1_1247 梢 গাছ | treetops, twig | rad:গাছ
+k_n1_1248 梧 গাছ | Chinese parasol tree, phoenix tree | rad:গাছ
+k_n1_1249 椋 গাছ | type of deciduous tree, grey starling | rad:গাছ
+k_n1_1250 椰 নারকেল | coconut tree | rad:গাছ
+k_n1_1251 楓 ম্যাপল | maple | rad:গাছ
+k_n1_1252 楷 স্টাইল | square character style, correctness | rad:গাছ
+k_n1_1253 毀 ভাঙা | break, destroy, censure, be chipped, be scratched, be broken, be ruined | rad:অস্ত্র
+k_n1_1254 氾 বিস্তৃত | spread out, wide | rad:পানি
+k_n1_1255 汰 পরিষ্কার | washing, sieving, filtering, weeding out, luxury | rad:পানি
+k_n1_1256 沃 উর্বর | fertility | rad:পানি
+k_n1_1257 洵 সত্য | alike, truth | rad:পানি
+k_n1_1258 淫 অশ্লীল | lewdness, licentiousness | rad:পানি
+k_n1_1259 滉 জল | deep and broad (water) | rad:পানি
+k_n1_1260 澪 চ্যানেল | water route, shipping channel | rad:পানি
+k_n1_1261 濫 অতিরিক্ত | excessive, overflow, spread out | rad:পানি
+k_n1_1262 熙 উজ্জ্বল | bright, sunny, prosperous, merry | rad:আগুন
+k_n1_1263 燎 আগুন | burn, bonfire | rad:আগুন
+k_n1_1264 燦 উজ্জ্বল | brilliant | rad:আগুন
+k_n1_1265 燿 উজ্জ্বল | shine | rad:আগুন
+k_n1_1266 爵 পদবী | baron, peerage, court rank | rad:নখ, থাবা
+k_n1_1267 爾 আপনি | you, thou, second person | rad:মিলিয়ে জোড়া দাগ
+k_n1_1268 玖 নয় | beautiful black jewel, nine | rad:রত্ন, মণি
+k_n1_1269 琳 রত্ন | jewel, tinkling of jewelry | rad:রত্ন, মণি
+k_n1_1270 瑚 প্রবাল | ancestral offering receptacle, coral | rad:রত্ন, মণি
+k_n1_1271 瑳 স্মিত | polish, brilliant white luster of a gem, artful smile | rad:রত্ন, মণি
+k_n1_1272 瑶 রত্ন | beautiful as a jewel | rad:রত্ন, মণি
+k_n1_1273 璃 কাঁচ | glassy, lapis lazuli | rad:রত্ন, মণি
+k_n1_1274 璧 গোলক | sphere, ball | rad:রত্ন, মণি
+k_n1_1275 璽 সিল | emperor's seal | rad:রত্ন, মণি
+k_n1_1276 痘 বসন্ত | pox, smallpox | rad:অসুস্থতা
+k_n1_1277 瘍 ফোড়া | swelling, boil, tumor | rad:অসুস্থতা
+k_n1_1278 眸 চোখ | pupil of the eye | rad:চোখ
+k_n1_1279 瞭 স্পষ্ট | clear | rad:চোখ
+k_n1_1280 碩 মহান | large, great, eminent | rad:পাথর
+k_n1_1281 窟 গুহা | cavern | rad:গর্ত
+k_n1_1282 竣 সমাপ্তি | end, finish | rad:দাঁড়ানো
+k_n1_1283 笙 বাঁশি | a reed instrument | rad:বাঁশ
+k_n1_1284 箇 আইটেম | counter for articles | rad:বাঁশ
+k_n1_1285 紗 গজ | gauze, gossamer | rad:সুতা
+k_n1_1286 紬 রেশম | pongee (a knotted silk cloth) | rad:সুতা
+k_n1_1287 絃 তার | string, cord, samisen music | rad:সুতা
+k_n1_1288 綸 সুতা | thread, silk cloth | rad:সুতা
+k_n1_1289 綻 ছিঁড়ে | be rent, ripped, unravel, run, begin to open, smile | rad:সুতা
+k_n1_1290 羞 লজ্জা | feel ashamed | rad:ভেড়া
+k_n1_1291 耗 হ্রাস | decrease | rad:লাঙল
+k_n1_1292 耶 কি | question mark | rad:কান
+k_n1_1293 胤 বংশ | descendent, issue, offspring | rad:মাংস
+k_n1_1294 脹 ফোলা | dilate, distend, bulge, fill out, swell | rad:মাংস
+k_n1_1295 腺 গ্রন্থি | gland, (kokuji) | rad:মাংস
+k_n1_1296 臆 ভয় | timidity, heart, mind, fear, cowardly | rad:মাংস
+k_n1_1297 舷 জাহাজ | gunwale | rad:নৌকা
+k_n1_1298 苛 কঠোর | torment, scold, chastise | rad:ঘাস
+k_n1_1299 茄 বেগুন | eggplant | rad:ঘাস
+k_n1_1300 茉 জুঁই | jasmine | rad:ঘাস
+k_n1_1301 莉 জুঁই | jasmine | rad:ঘাস
+k_n1_1302 莞 কাদা | smiling, reed used to cover tatami | rad:ঘাস
+k_n1_1303 菖 আইরিস | iris | rad:ঘাস
+k_n1_1304 菫 ভায়োলেট | the violet | rad:ঘাস
+k_n1_1305 萎 ঝিমিয়ে | wither, droop, lame | rad:ঘাস
+k_n1_1306 蓉 পদ্ম | lotus | rad:ঘাস
+k_n1_1307 蔽 আবরণ | cover, shade, mantle, capsize, be ruined | rad:ঘাস
+k_n1_1308 蕗 শাক | butterbur, bog rhubarb | rad:ঘাস
+k_n1_1309 虞 ভয় | fear, uneasiness, anxiety, concern, expectation, consideration | rad:বাঘের মাথার দাগ
+k_n1_1310 衿 কলার | neck, collar, lapel | rad:পোশাক
+k_n1_1311 袈 পোশাক | a coarse camlet | rad:পোশাক
+k_n1_1312 裟 পোশাক | Buddhist surplice | rad:পোশাক
+k_n1_1313 詢 পরামর্শ | consult with | rad:কথা
+k_n1_1314 詣 দর্শন | visit a temple, arrive, attain | rad:কথা
+k_n1_1315 詮 নির্বাচন | discussion, methods called for, selection, result | rad:কথা
+k_n1_1316 誼 বন্ধুত্ব | friendship, intimacy | rad:কথা
+k_n1_1317 諄 বিরক্তিকর | tedious | rad:কথা
+k_n1_1318 諒 বোঝা | fact, reality, understand, appreciate | rad:কথা
+k_n1_1319 諧 সামঞ্জস্য | harmony | rad:কথা
+k_n1_1320 謁 সাক্ষাৎ | audience, audience (with king) | rad:কথা
+k_n1_1321 貌 আকৃতি | form, appearance, countenance | rad:দীর্ঘ পশু
+k_n1_1322 貪 লোভ | covet, indulge in | rad:শঙ্খ, কড়ি
+k_n1_1323 賂 ঘুষ | bribe | rad:শঙ্খ, কড়ি
+k_n1_1324 賦 লেভি | levy, ode, prose, poem, tribute, installment | rad:শঙ্খ, কড়ি
+k_n1_1325 踪 চিহ্ন | remains, clue, footprint | rad:পা
+k_n1_1326 辣 তীব্র | pungent, spicy, harsh, cruel, severe | rad:তিতা, ঝাল
+k_n1_1327 迪 পথ | edify, way, path | rad:হাঁটা
+k_n1_1328 遵 অনুসরণ | abide by, follow, obey, learn | rad:হাঁটা
+k_n1_1329 酎 সাকে | sake | rad:মদ
+k_n1_1330 醒 জাগ্রত | awake, be disillusioned, sober up | rad:মদ
+k_n1_1331 采 চেহারা | dice, form, appearance, take, gather, coloring | rad:দানা আলাদা করা
+k_n1_1332 銑 লোহা | pig iron | rad:ধাতু
+k_n1_1333 錘 ওজন | weight, plumb bob, sinker, spindle | rad:ধাতু
+k_n1_1334 錮 কারাবাস | confinement, to tie | rad:ধাতু
+k_n1_1335 鞠 বল | ball | rad:চামড়া
+k_n1_1336 頌 প্রশংসা | eulogy | rad:পাতা
+k_n1_1337 頓 হঠাৎ | suddenly, immediately, in a hurry, arrange, stay in place, bow, kowtow | rad:পাতা
+k_n1_1338 頰 গাল | cheeks, jaw | rad:পাতা
+k_n1_1339 顎 চোয়াল | jaw, chin, gill | rad:পাতা
+k_n1_1340 颯 দ্রুত | sudden, quick, sound of the wind | rad:বাতাস
+k_n1_1341 骸 অস্থি | bone, body, corpse | rad:হাড়
+k_n1_1342 鬱 বিষাদ | gloom, depression, melancholy, luxuriant | rad:পবিত্র মদের পাত্র
+k_n1_1343 麟 ইউনিকর্ন | Chinese unicorn, genius, giraffe, bright, shining | rad:হরিণ
+k_n1_1344 麿 আমি | I, you, (kokuji) | rad:আঁশ গাছ
+k_n1_1345 𠮟 তিরস্কার | scold, reprove | rad:মুখ

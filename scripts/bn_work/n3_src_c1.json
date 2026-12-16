@@ -1,0 +1,992 @@
+[
+ {
+  "id": "w_n3_0017",
+  "word": "悪魔",
+  "reading": "あくま",
+  "en": "devil, demon, evil spirit"
+ },
+ {
+  "id": "w_n3_0018",
+  "word": "明ける",
+  "reading": "あける",
+  "en": "to dawn, to become daylight"
+ },
+ {
+  "id": "w_n3_0019",
+  "word": "預ける",
+  "reading": "あずける",
+  "en": "to give into custody, to entrust, to deposit"
+ },
+ {
+  "id": "w_n3_0021",
+  "word": "与える",
+  "reading": "あたえる",
+  "en": "to give, to present, to award"
+ },
+ {
+  "id": "w_n3_0022",
+  "word": "辺り",
+  "reading": "あたり",
+  "en": "vicinity, nearby"
+ },
+ {
+  "id": "w_n3_0023",
+  "word": "当たる",
+  "reading": "あたる",
+  "en": "to be hit, to be successful, to be equivalent to"
+ },
+ {
+  "id": "w_n3_0024",
+  "word": "あちこち",
+  "reading": "あちこち",
+  "en": "here and there"
+ },
+ {
+  "id": "w_n3_0025",
+  "word": "あっ",
+  "reading": "あっ",
+  "en": "Ah!, Oh!"
+ },
+ {
+  "id": "w_n3_0026",
+  "word": "扱う",
+  "reading": "あつかう",
+  "en": "to handle, to deal with, to treat"
+ },
+ {
+  "id": "w_n3_0028",
+  "word": "当てる",
+  "reading": "あてる",
+  "en": "to hit, to apply a patch"
+ },
+ {
+  "id": "w_n3_0030",
+  "word": "穴",
+  "reading": "あな",
+  "en": "hole"
+ },
+ {
+  "id": "w_n3_0032",
+  "word": "誤り",
+  "reading": "あやまり",
+  "en": "error"
+ },
+ {
+  "id": "w_n3_0034",
+  "word": "嵐",
+  "reading": "あらし",
+  "en": "storm, tempest"
+ },
+ {
+  "id": "w_n3_0036",
+  "word": "あらゆる",
+  "reading": "あらゆる",
+  "en": "all, every"
+ },
+ {
+  "id": "w_n3_0037",
+  "word": "現す",
+  "reading": "あらわす",
+  "en": "to show, to indicate, to display"
+ },
+ {
+  "id": "w_n3_0038",
+  "word": "表す",
+  "reading": "あらわす",
+  "en": "to express, to show, to reveal"
+ },
+ {
+  "id": "w_n3_0039",
+  "word": "現れ",
+  "reading": "あらわれ",
+  "en": "embodiment, materialization"
+ },
+ {
+  "id": "w_n3_0040",
+  "word": "現れる",
+  "reading": "あらわれる",
+  "en": "to appear, to come in sight, to become visible, to express oneself"
+ },
+ {
+  "id": "w_n3_0041",
+  "word": "或",
+  "reading": "ある",
+  "en": "a certain..., some..."
+ },
+ {
+  "id": "w_n3_0042",
+  "word": "あるいは",
+  "reading": "あるいは",
+  "en": "or, possibly"
+ },
+ {
+  "id": "w_n3_0043",
+  "word": "アルバム",
+  "reading": "アルバム",
+  "en": "album"
+ },
+ {
+  "id": "w_n3_0046",
+  "word": "哀れ",
+  "reading": "あわれ",
+  "en": "helpless, pity, sorrow, grief"
+ },
+ {
+  "id": "w_n3_0049",
+  "word": "安定",
+  "reading": "あんてい",
+  "en": "stability, equilibrium"
+ },
+ {
+  "id": "w_n3_0050",
+  "word": "あんなに",
+  "reading": "あんなに",
+  "en": "to that extent, to that degree"
+ },
+ {
+  "id": "w_n3_0051",
+  "word": "あんまり",
+  "reading": "あんまり",
+  "en": "not very, not much, remainder, rest"
+ },
+ {
+  "id": "w_n3_0053",
+  "word": "委員",
+  "reading": "いいん",
+  "en": "committee member"
+ },
+ {
+  "id": "w_n3_0054",
+  "word": "いえ",
+  "reading": "いえ",
+  "en": "no"
+ },
+ {
+  "id": "w_n3_0055",
+  "word": "意外",
+  "reading": "いがい",
+  "en": "unexpected, surprising"
+ },
+ {
+  "id": "w_n3_0056",
+  "word": "行き",
+  "reading": "いき",
+  "en": "going"
+ },
+ {
+  "id": "w_n3_0058",
+  "word": "勢い",
+  "reading": "いきおい",
+  "en": "force, vigor, energy, spirit"
+ },
+ {
+  "id": "w_n3_0060",
+  "word": "いけない",
+  "reading": "いけない",
+  "en": "must not do, bad, wrong, not good"
+ },
+ {
+  "id": "w_n3_0061",
+  "word": "意志",
+  "reading": "いし",
+  "en": "will, volition"
+ },
+ {
+  "id": "w_n3_0062",
+  "word": "意思",
+  "reading": "いし",
+  "en": "intention, purpose"
+ },
+ {
+  "id": "w_n3_0064",
+  "word": "維持",
+  "reading": "いじ",
+  "en": "maintenance, preservation"
+ },
+ {
+  "id": "w_n3_0065",
+  "word": "意識",
+  "reading": "いしき",
+  "en": "consciousness, senses"
+ },
+ {
+  "id": "w_n3_0066",
+  "word": "異常",
+  "reading": "いじょう",
+  "en": "strangeness, abnormality, disorder"
+ },
+ {
+  "id": "w_n3_0068",
+  "word": "いずれ",
+  "reading": "いずれ",
+  "en": "where, which, who"
+ },
+ {
+  "id": "w_n3_0069",
+  "word": "以前",
+  "reading": "いぜん",
+  "en": "ago, since, before, previous"
+ },
+ {
+  "id": "w_n3_0070",
+  "word": "板",
+  "reading": "いた",
+  "en": "board, plank"
+ },
+ {
+  "id": "w_n3_0071",
+  "word": "偉大",
+  "reading": "いだい",
+  "en": "greatness"
+ },
+ {
+  "id": "w_n3_0072",
+  "word": "抱く",
+  "reading": "いだく",
+  "en": "(slang) to embrace, to hug, to harbour, to entertain"
+ },
+ {
+  "id": "w_n3_0073",
+  "word": "いたずら",
+  "reading": "いたずら",
+  "en": "tease, prank, trick, practical joke"
+ },
+ {
+  "id": "w_n3_0075",
+  "word": "至る",
+  "reading": "いたる",
+  "en": "to come, to arrive"
+ },
+ {
+  "id": "w_n3_0076",
+  "word": "いち",
+  "reading": "いち",
+  "en": "market, fair"
+ },
+ {
+  "id": "w_n3_0077",
+  "word": "位置",
+  "reading": "いち",
+  "en": "place, situation, position, location"
+ },
+ {
+  "id": "w_n3_0078",
+  "word": "一時",
+  "reading": "いちじ",
+  "en": "moment, time"
+ },
+ {
+  "id": "w_n3_0079",
+  "word": "一度に",
+  "reading": "いちどに",
+  "en": "all at once"
+ },
+ {
+  "id": "w_n3_0080",
+  "word": "市場",
+  "reading": "いちば",
+  "en": "(the) market (as a concept)"
+ },
+ {
+  "id": "w_n3_0082",
+  "word": "いつか",
+  "reading": "いつか",
+  "en": "sometime, someday, one day"
+ },
+ {
+  "id": "w_n3_0083",
+  "word": "一種",
+  "reading": "いっしゅ",
+  "en": "a species, a kind, a variety"
+ },
+ {
+  "id": "w_n3_0084",
+  "word": "一瞬",
+  "reading": "いっしゅん",
+  "en": "a moment, an instant"
+ },
+ {
+  "id": "w_n3_0086",
+  "word": "一層",
+  "reading": "いっそう",
+  "en": "much more, still more, all the more"
+ },
+ {
+  "id": "w_n3_0088",
+  "word": "一致",
+  "reading": "いっち",
+  "en": "coincidence, agreement, conformity"
+ },
+ {
+  "id": "w_n3_0089",
+  "word": "いつでも",
+  "reading": "いつでも",
+  "en": "(at) any time, always, at all times, never (neg)"
+ },
+ {
+  "id": "w_n3_0090",
+  "word": "一般",
+  "reading": "いっぱん",
+  "en": "general, liberal, universal, ordinary, average"
+ },
+ {
+  "id": "w_n3_0092",
+  "word": "いつまでも",
+  "reading": "いつまでも",
+  "en": "forever, for good, eternally, as long as one likes, indefinitely"
+ },
+ {
+  "id": "w_n3_0093",
+  "word": "移動",
+  "reading": "いどう",
+  "en": "removal, migration, movement"
+ },
+ {
+  "id": "w_n3_0094",
+  "word": "従兄弟",
+  "reading": "いとこ",
+  "en": "cousin (male)"
+ },
+ {
+  "id": "w_n3_0095",
+  "word": "稲",
+  "reading": "いね",
+  "en": "rice-plant"
+ },
+ {
+  "id": "w_n3_0096",
+  "word": "居眠り",
+  "reading": "いねむり",
+  "en": "dozing, nodding off"
+ },
+ {
+  "id": "w_n3_0099",
+  "word": "衣服",
+  "reading": "いふく",
+  "en": "clothes"
+ },
+ {
+  "id": "w_n3_0102",
+  "word": "今にも",
+  "reading": "いまにも",
+  "en": "at any time, soon"
+ },
+ {
+  "id": "w_n3_0103",
+  "word": "否",
+  "reading": "いや",
+  "en": "no, the noes"
+ },
+ {
+  "id": "w_n3_0104",
+  "word": "以来",
+  "reading": "いらい",
+  "en": "since, henceforth"
+ },
+ {
+  "id": "w_n3_0105",
+  "word": "依頼",
+  "reading": "いらい",
+  "en": "request, commission, dispatch, dependence, trust"
+ },
+ {
+  "id": "w_n3_0106",
+  "word": "いらいら",
+  "reading": "いらいら",
+  "en": "getting nervous, irritation"
+ },
+ {
+  "id": "w_n3_0107",
+  "word": "いらっしゃい",
+  "reading": "いらっしゃい",
+  "en": "welcome"
+ },
+ {
+  "id": "w_n3_0109",
+  "word": "岩",
+  "reading": "いわ",
+  "en": "rock, crag"
+ },
+ {
+  "id": "w_n3_0110",
+  "word": "祝い",
+  "reading": "いわい",
+  "en": "celebration, festival"
+ },
+ {
+  "id": "w_n3_0111",
+  "word": "祝う",
+  "reading": "いわう",
+  "en": "to congratulate, to celebrate"
+ },
+ {
+  "id": "w_n3_0112",
+  "word": "言わば",
+  "reading": "いわば",
+  "en": "so to speak"
+ },
+ {
+  "id": "w_n3_0113",
+  "word": "いわゆる",
+  "reading": "いわゆる",
+  "en": "the so-called, so to speak"
+ },
+ {
+  "id": "w_n3_0114",
+  "word": "インク",
+  "reading": "インク",
+  "en": "ink"
+ },
+ {
+  "id": "w_n3_0115",
+  "word": "印刷",
+  "reading": "いんさつ",
+  "en": "printing"
+ },
+ {
+  "id": "w_n3_0116",
+  "word": "印象",
+  "reading": "いんしょう",
+  "en": "impression"
+ },
+ {
+  "id": "w_n3_0117",
+  "word": "引退",
+  "reading": "いんたい",
+  "en": "retire"
+ },
+ {
+  "id": "w_n3_0118",
+  "word": "引用",
+  "reading": "いんよう",
+  "en": "quotation, citation"
+ },
+ {
+  "id": "w_n3_0119",
+  "word": "ウイスキー",
+  "reading": "ウイスキー",
+  "en": "whisky"
+ },
+ {
+  "id": "w_n3_0121",
+  "word": "受け取る",
+  "reading": "うけとる",
+  "en": "to receive, to get, to accept, to take"
+ },
+ {
+  "id": "w_n3_0122",
+  "word": "動かす",
+  "reading": "うごかす",
+  "en": "to move, to shift"
+ },
+ {
+  "id": "w_n3_0123",
+  "word": "兎",
+  "reading": "うさぎ",
+  "en": "rabbit, hare, cony"
+ },
+ {
+  "id": "w_n3_0124",
+  "word": "牛",
+  "reading": "うし",
+  "en": "cattle, cow"
+ },
+ {
+  "id": "w_n3_0125",
+  "word": "失う",
+  "reading": "うしなう",
+  "en": "to lose, to part with"
+ },
+ {
+  "id": "w_n3_0126",
+  "word": "疑う",
+  "reading": "うたがう",
+  "en": "to doubt, to distrust, to be suspicious of, to suspect"
+ },
+ {
+  "id": "w_n3_0127",
+  "word": "宇宙",
+  "reading": "うちゅう",
+  "en": "universe, cosmos, space"
+ },
+ {
+  "id": "w_n3_0129",
+  "word": "移す",
+  "reading": "うつす",
+  "en": "to remove, to transfer, to infect"
+ },
+ {
+  "id": "w_n3_0130",
+  "word": "訴える",
+  "reading": "うったえる",
+  "en": "to sue (a person), to resort to, to appeal to"
+ },
+ {
+  "id": "w_n3_0131",
+  "word": "うなる",
+  "reading": "うなる",
+  "en": "to groan, to moan"
+ },
+ {
+  "id": "w_n3_0132",
+  "word": "奪う",
+  "reading": "うばう",
+  "en": "to snatch away"
+ },
+ {
+  "id": "w_n3_0134",
+  "word": "生まれ",
+  "reading": "うまれ",
+  "en": "birth, birth-place"
+ },
+ {
+  "id": "w_n3_0135",
+  "word": "梅",
+  "reading": "うめ",
+  "en": "plum, plum-tree, lowest (of a three-tier ranking system)"
+ },
+ {
+  "id": "w_n3_0136",
+  "word": "裏切る",
+  "reading": "うらぎる",
+  "en": "to betray, to turn traitor to, to double-cross"
+ },
+ {
+  "id": "w_n3_0137",
+  "word": "売れる",
+  "reading": "うれる",
+  "en": "to be sold"
+ },
+ {
+  "id": "w_n3_0138",
+  "word": "上",
+  "reading": "うわ",
+  "en": "upper, outer, surface"
+ },
+ {
+  "id": "w_n3_0139",
+  "word": "噂",
+  "reading": "うわさ",
+  "en": "rumour, report, gossip, common talk"
+ },
+ {
+  "id": "w_n3_0140",
+  "word": "運",
+  "reading": "うん",
+  "en": "fortune, luck"
+ },
+ {
+  "id": "w_n3_0141",
+  "word": "柄",
+  "reading": "え",
+  "en": "handle, grip"
+ },
+ {
+  "id": "w_n3_0142",
+  "word": "永遠",
+  "reading": "えいえん",
+  "en": "eternity, perpetuity, immortality, permanence"
+ },
+ {
+  "id": "w_n3_0143",
+  "word": "永久",
+  "reading": "えいきゅう",
+  "en": "eternity, perpetuity, immortality"
+ },
+ {
+  "id": "w_n3_0144",
+  "word": "影響",
+  "reading": "えいきょう",
+  "en": "influence, effect"
+ },
+ {
+  "id": "w_n3_0146",
+  "word": "衛星",
+  "reading": "えいせい",
+  "en": "satellite"
+ },
+ {
+  "id": "w_n3_0147",
+  "word": "栄養",
+  "reading": "えいよう",
+  "en": "nutrition, nourishment"
+ },
+ {
+  "id": "w_n3_0149",
+  "word": "描く",
+  "reading": "えがく",
+  "en": "to draw, to paint, to sketch, to depict, to describe"
+ },
+ {
+  "id": "w_n3_0150",
+  "word": "餌",
+  "reading": "えさ",
+  "en": "feed, bait"
+ },
+ {
+  "id": "w_n3_0151",
+  "word": "エネルギー",
+  "reading": "エネルギー",
+  "en": "energy (de: Energie)"
+ },
+ {
+  "id": "w_n3_0152",
+  "word": "得る",
+  "reading": "える",
+  "en": "to get, to gain, to win"
+ },
+ {
+  "id": "w_n3_0154",
+  "word": "延期",
+  "reading": "えんき",
+  "en": "postponement, adjournment"
+ },
+ {
+  "id": "w_n3_0155",
+  "word": "演技",
+  "reading": "えんぎ",
+  "en": "acting, performance"
+ },
+ {
+  "id": "w_n3_0156",
+  "word": "援助",
+  "reading": "えんじょ",
+  "en": "assistance, aid, support"
+ },
+ {
+  "id": "w_n3_0157",
+  "word": "エンジン",
+  "reading": "エンジン",
+  "en": "engine"
+ },
+ {
+  "id": "w_n3_0159",
+  "word": "演奏",
+  "reading": "えんそう",
+  "en": "musical performance"
+ },
+ {
+  "id": "w_n3_0160",
+  "word": "御",
+  "reading": "お",
+  "en": "honourable"
+ },
+ {
+  "id": "w_n3_0162",
+  "word": "追い付く",
+  "reading": "おいつく",
+  "en": "to overtake, to catch up (with)"
+ },
+ {
+  "id": "w_n3_0163",
+  "word": "王",
+  "reading": "おう",
+  "en": "king, ruler, sovereign, monarch"
+ },
+ {
+  "id": "w_n3_0164",
+  "word": "追う",
+  "reading": "おう",
+  "en": "to chase, to run after"
+ },
+ {
+  "id": "w_n3_0165",
+  "word": "王様",
+  "reading": "おうさま",
+  "en": "king"
+ },
+ {
+  "id": "w_n3_0166",
+  "word": "王子",
+  "reading": "おうじ",
+  "en": "prince"
+ },
+ {
+  "id": "w_n3_0167",
+  "word": "応じる",
+  "reading": "おうじる",
+  "en": "to respond, to satisfy, to accept, to comply with, to apply for"
+ },
+ {
+  "id": "w_n3_0168",
+  "word": "横断",
+  "reading": "おうだん",
+  "en": "crossing"
+ },
+ {
+  "id": "w_n3_0169",
+  "word": "終える",
+  "reading": "おえる",
+  "en": "to finish"
+ },
+ {
+  "id": "w_n3_0170",
+  "word": "大いに",
+  "reading": "おおいに",
+  "en": "very, much, greatly"
+ },
+ {
+  "id": "w_n3_0171",
+  "word": "覆う",
+  "reading": "おおう",
+  "en": "to cover, to hide, to conceal, to wrap, to disguise"
+ },
+ {
+  "id": "w_n3_0172",
+  "word": "オーバー",
+  "reading": "オーバー",
+  "en": "overcoat, over"
+ },
+ {
+  "id": "w_n3_0173",
+  "word": "大家",
+  "reading": "おおや",
+  "en": "landlord, landlady"
+ },
+ {
+  "id": "w_n3_0174",
+  "word": "丘",
+  "reading": "おか",
+  "en": "hill, height, knoll, rising ground"
+ },
+ {
+  "id": "w_n3_0176",
+  "word": "奥",
+  "reading": "おく",
+  "en": "interior, inner part"
+ },
+ {
+  "id": "w_n3_0177",
+  "word": "贈る",
+  "reading": "おくる",
+  "en": "to send, to give to, to award to, to confer on"
+ },
+ {
+  "id": "w_n3_0178",
+  "word": "起こる",
+  "reading": "おこる",
+  "en": "to occur, to happen"
+ },
+ {
+  "id": "w_n3_0181",
+  "word": "おしゃべり",
+  "reading": "おしゃべり",
+  "en": "chattering, talk, idle talk"
+ },
+ {
+  "id": "w_n3_0182",
+  "word": "汚染",
+  "reading": "おせん",
+  "en": "pollution, contamination"
+ },
+ {
+  "id": "w_n3_0183",
+  "word": "おそらく",
+  "reading": "おそらく",
+  "en": "perhaps"
+ },
+ {
+  "id": "w_n3_0184",
+  "word": "恐れる",
+  "reading": "おそれる",
+  "en": "to fear, to be afraid of"
+ },
+ {
+  "id": "w_n3_0185",
+  "word": "恐ろしい",
+  "reading": "おそろしい",
+  "en": "terrible, dreadful"
+ },
+ {
+  "id": "w_n3_0186",
+  "word": "お互い",
+  "reading": "おたがい",
+  "en": "mutual, reciprocal, each other"
+ },
+ {
+  "id": "w_n3_0187",
+  "word": "穏やか",
+  "reading": "おだやか",
+  "en": "calm, gentle, quiet"
+ },
+ {
+  "id": "w_n3_0188",
+  "word": "男の人",
+  "reading": "おとこのひと",
+  "en": "man"
+ },
+ {
+  "id": "w_n3_0189",
+  "word": "劣る",
+  "reading": "おとる",
+  "en": "to fall behind, to be inferior to"
+ },
+ {
+  "id": "w_n3_0190",
+  "word": "鬼",
+  "reading": "おに",
+  "en": "ogre, demon, it (i.e., in a game of tag)"
+ },
+ {
+  "id": "w_n3_0191",
+  "word": "帯",
+  "reading": "おび",
+  "en": "band (e.g. conduction, valence)"
+ },
+ {
+  "id": "w_n3_0192",
+  "word": "お昼",
+  "reading": "おひる",
+  "en": "lunch, noon"
+ },
+ {
+  "id": "w_n3_0194",
+  "word": "溺れる",
+  "reading": "おぼれる",
+  "en": "to be drowned, to indulge in"
+ },
+ {
+  "id": "w_n3_0195",
+  "word": "おまえ",
+  "reading": "おまえ",
+  "en": "(familiar) you (sing), presence (of a high personage)"
+ },
+ {
+  "id": "w_n3_0196",
+  "word": "おめでとう",
+  "reading": "おめでとう",
+  "en": "Congratulations!, an auspicious occasion!"
+ },
+ {
+  "id": "w_n3_0197",
+  "word": "お目に掛かる",
+  "reading": "おめにかかる",
+  "en": "to meet (someone of higher status)"
+ },
+ {
+  "id": "w_n3_0198",
+  "word": "思い出",
+  "reading": "おもいで",
+  "en": "memories, recollections, reminiscence"
+ },
+ {
+  "id": "w_n3_0199",
+  "word": "主に",
+  "reading": "おもに",
+  "en": "mainly, primarily"
+ },
+ {
+  "id": "w_n3_0200",
+  "word": "思わず",
+  "reading": "おもわず",
+  "en": "unintentional, spontaneous"
+ },
+ {
+  "id": "w_n3_0201",
+  "word": "泳ぎ",
+  "reading": "およぎ",
+  "en": "swimming"
+ },
+ {
+  "id": "w_n3_0203",
+  "word": "及ぼす",
+  "reading": "およぼす",
+  "en": "to exert, to cause, to exercise"
+ },
+ {
+  "id": "w_n3_0204",
+  "word": "居る",
+  "reading": "おる",
+  "en": "to be (animate), to be, to exist"
+ },
+ {
+  "id": "w_n3_0205",
+  "word": "降ろす",
+  "reading": "おろす",
+  "en": "to take down, to launch, to drop"
+ },
+ {
+  "id": "w_n3_0206",
+  "word": "恩",
+  "reading": "おん",
+  "en": "favour, obligation, debt of gratitude"
+ },
+ {
+  "id": "w_n3_0207",
+  "word": "音",
+  "reading": "おん",
+  "en": "sound, note"
+ },
+ {
+  "id": "w_n3_0208",
+  "word": "温暖",
+  "reading": "おんだん",
+  "en": "warmth"
+ },
+ {
+  "id": "w_n3_0210",
+  "word": "可",
+  "reading": "か",
+  "en": "passable"
+ },
+ {
+  "id": "w_n3_0213",
+  "word": "カード",
+  "reading": "カード",
+  "en": "card, curd"
+ },
+ {
+  "id": "w_n3_0215",
+  "word": "回",
+  "reading": "かい",
+  "en": "counter for occurrences"
+ },
+ {
+  "id": "w_n3_0216",
+  "word": "害",
+  "reading": "がい",
+  "en": "injury, harm, evil influence, damage"
+ },
+ {
+  "id": "w_n3_0217",
+  "word": "会員",
+  "reading": "かいいん",
+  "en": "member, the membership"
+ },
+ {
+  "id": "w_n3_0219",
+  "word": "海外",
+  "reading": "かいがい",
+  "en": "foreign, abroad, overseas"
+ },
+ {
+  "id": "w_n3_0220",
+  "word": "会計",
+  "reading": "かいけい",
+  "en": "account, finance, accountant"
+ },
+ {
+  "id": "w_n3_0223",
+  "word": "外交",
+  "reading": "がいこう",
+  "en": "diplomacy"
+ },
+ {
+  "id": "w_n3_0224",
+  "word": "開始",
+  "reading": "かいし",
+  "en": "start, commencement, beginning"
+ },
+ {
+  "id": "w_n3_0227",
+  "word": "改善",
+  "reading": "かいぜん",
+  "en": "betterment, improvement"
+ },
+ {
+  "id": "w_n3_0228",
+  "word": "快適",
+  "reading": "かいてき",
+  "en": "pleasant, agreeable, comfortable"
+ }
+]

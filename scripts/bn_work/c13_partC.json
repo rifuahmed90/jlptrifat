@@ -1,0 +1,292 @@
+{
+ "k_n1_1281": {
+  "components": [
+   {
+    "component": "穴",
+    "meaning_bn": "গর্ত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "屈",
+    "meaning_bn": "বাঁকা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "গর্তের (穴) ভেতরে বাঁকা (屈) পথ — 'গুহা' (窟)।"
+ },
+ "k_n1_1282": {
+  "components": [
+   {
+    "component": "立",
+    "meaning_bn": "দাঁড়ানো",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夋",
+    "meaning_bn": "ধীরে হাঁটা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দাঁড়িয়ে (立) থাকা কাজ ধীরে (夋) ধীরে শেষ — 'সমাপ্তি' (竣)।"
+ },
+ "k_n1_1283": {
+  "components": [
+   {
+    "component": "竹",
+    "meaning_bn": "বাঁশ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "生",
+    "meaning_bn": "জন্ম",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "বাঁশের (竹) নতুন জন্ম (生) নেওয়া ডগা — 'বাঁশি' (笙)।"
+ },
+ "k_n1_1284": {
+  "components": [
+   {
+    "component": "竹",
+    "meaning_bn": "বাঁশ",
+    "role_bn": "আকৃতি"
+   },
+   {
+    "component": "合",
+    "meaning_bn": "মেলা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "বাঁশের (竹) টুকরো মেলা (合) মেলানো হয় গুনতে — 'আইটেম' (箇)।"
+ },
+ "k_n1_1285": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "沙",
+    "meaning_bn": "বালি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) বালির (沙) মতো চিকন জাল — 'গজ' (紗)।"
+ },
+ "k_n1_1286": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "由",
+    "meaning_bn": "কারণ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) কারণে (由) শক্ত বোনা কাপড় — 'রেশম' (紬)।"
+ },
+ "k_n1_1287": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "弦",
+    "meaning_bn": "তন্ত্রী",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) তন্ত্রীর (弦) সুর — 'তার' (絃)।"
+ },
+ "k_n1_1288": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "侖",
+    "meaning_bn": "সাজানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতা (糸) সাজিয়ে (侖) সাজানো কাপড় — 'সুতা' (綸)।"
+ },
+ "k_n1_1289": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亶",
+    "meaning_bn": "পুরো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) পুরো (亶) জাল ছিঁড়ে যায় — 'ছিঁড়ে' (綻)।"
+ },
+ "k_n1_1290": {
+  "components": [
+   {
+    "component": "羊",
+    "meaning_bn": "ভেড়া",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "ভেড়ার (羊) মাথা নিচু লজ্জা — 'লজ্জা' (羞)।"
+ },
+ "k_n1_1291": {
+  "components": [
+   {
+    "component": "耒",
+    "meaning_bn": "লাঙল",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "毛",
+    "meaning_bn": "লোম",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "লাঙলের (耒) লোমের (毛) মতো ক্ষয়ে যাওয়া — 'হ্রাস' (耗)।"
+ },
+ "k_n1_1292": {
+  "components": [
+   {
+    "component": "耳",
+    "meaning_bn": "কান",
+    "role_bn": "আকৃতি"
+   },
+   {
+    "component": "阝",
+    "meaning_bn": "শহর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কানে (耳) শহরের (阝) প্রশ্ন শোনা — 'কি' (耶)।"
+ },
+ "k_n1_1293": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "দেহ",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "দেহ (月) থেকে জন্ম নেওয়া বংশ — 'বংশ' (胤)।"
+ },
+ "k_n1_1294": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "দেহ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "長",
+    "meaning_bn": "লম্বা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেহের (月) লম্বা (長) হয়ে ফোলা — 'ফোলা' (脹)।"
+ },
+ "k_n1_1295": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "দেহ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "泉",
+    "meaning_bn": "ঝর্ণা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেহের (月) ঝর্ণার (泉) মতো নিঃসরণ — 'গ্রন্থি' (腺)।"
+ },
+ "k_n1_1296": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "দেহ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "意",
+    "meaning_bn": "মন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেহের (月) ভেতরে মনের (意) ভয় — 'ভয়' (臆)।"
+ },
+ "k_n1_1297": {
+  "components": [
+   {
+    "component": "舟",
+    "meaning_bn": "নৌকা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "玄",
+    "meaning_bn": "গাঢ়",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "নৌকার (舟) গাঢ় (玄) পাশের ধার — 'জাহাজের পাশ' (舷)।"
+ },
+ "k_n1_1298": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "可",
+    "meaning_bn": "ঠিক",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) ঠিক (可) করে শাসন — 'কঠোর' (苛)।"
+ },
+ "k_n1_1299": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "加",
+    "meaning_bn": "যোগ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) উপর যোগ (加) হওয়া সবজি — 'বেগুন' (茄)।"
+ },
+ "k_n1_1300": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "末",
+    "meaning_bn": "শেষ ডগা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) শেষ ডগার (末) ফুল — 'জুঁই' (茉)।"
+ }
+}

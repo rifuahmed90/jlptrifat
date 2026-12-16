@@ -1,0 +1,143 @@
+{
+  "k_n1_0681": {
+    "components": [
+      {"component": "日", "meaning_bn": "সূর্য", "role_bn": "অর্থ"},
+      {"component": "光", "meaning_bn": "আলো", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "সূর্যের (日) আলোয় (光) ঝলমলে স্বচ্ছতা — 'উজ্জ্বল/পরিষ্কার' (晃)।"
+  },
+  "k_n1_0682": {
+    "components": [
+      {"component": "疒", "meaning_bn": "অসুস্থতা", "role_bn": "অর্থ"},
+      {"component": "兪", "meaning_bn": "উত্তীর্ণ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "অসুস্থতা (疒) থেকে উত্তীর্ণ হয়ে সুস্থ হওয়া — 'নিরাময়/আরোগ্য' (癒)।"
+  },
+  "k_n1_0683": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "অর্থ"},
+      {"component": "同", "meaning_bn": "একই", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "বড় বড় পাতার একই (同) আকারের বিশাল গাছ (木) — 'পলওনিয়া/তুলসীগাছ' (桐)।"
+  },
+  "k_n1_0684": {
+    "components": [
+      {"component": "寸", "meaning_bn": "পরিমাপ", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "হাতের তালু থেকে নাড়ি পর্যন্ত দূরত্বের মাপ — 'পরিমাপ/ইঞ্চি' (寸)।"
+  },
+  "k_n1_0685": {
+    "components": [
+      {"component": "享", "meaning_bn": "উপভোগ", "role_bn": "শব্দ"},
+      {"component": "阝", "meaning_bn": "শহর", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "শহরের (阝) চারপাশে ঘেরে বাঁধা প্রাচীর এলাকা — 'ঘের/দুর্গ-এলাকা' (郭)।"
+  },
+  "k_n1_0686": {
+    "components": [
+      {"component": "尸", "meaning_bn": "মৃতদেহ/অবয়ব", "role_bn": "অর্থ"},
+      {"component": "水", "meaning_bn": "পানি", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "দেহ (尸) থেকে বেরিয়ে আসা পানি (水) — 'প্রস্রাব' (尿)।"
+  },
+  "k_n1_0687": {
+    "components": [
+      {"component": "凵", "meaning_bn": "খোলা বাটি", "role_bn": "আকৃতি"},
+      {"component": "乂", "meaning_bn": "ছেদ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "খোলা বাটির (凵) ভেতরে ভাঙা-চিড়ের ছেদ (乂) — 'মন্দ/দুর্ভাগ্য' (凶)।"
+  },
+  "k_n1_0688": {
+    "components": [
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "অর্থ"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মুখ (口) থেকে পেটের মাটি রঙা জিনিস উঠে আসা — 'বমি/বমন' (吐)।"
+  },
+  "k_n1_0689": {
+    "components": [
+      {"component": "宀", "meaning_bn": "ছাদ", "role_bn": "আকৃতি"},
+      {"component": "日", "meaning_bn": "দিন", "role_bn": "অর্থ"},
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "ছাদের (宀) নিচে দিনভর (日) নারীদের (女) মিলনের উৎসব — 'ভোজ/আড়ম্বর' (宴)।"
+  },
+  "k_n1_0690": {
+    "components": [
+      {"component": "鳥", "meaning_bn": "পাখি", "role_bn": "অর্থ"},
+      {"component": "庚", "meaning_bn": "বাজপাখির ডাক", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "আকাশে উড়ন্ত তীক্ষ্ণ নখওয়ালা শিকারি পাখি (鳥) — 'বাজ/ঈগল' (鷹)।"
+  },
+  "k_n1_0691": {
+    "components": [
+      {"component": "宀", "meaning_bn": "ছাদ", "role_bn": "আকৃতি"},
+      {"component": "兵", "meaning_bn": "সৈনিক", "role_bn": "অর্থ"},
+      {"component": "貝", "meaning_bn": "অর্থ/সম্পদ", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "ছাদের (宀) নিচে সৈনিকের (兵) কাছে সম্পদ (貝) নিয়ে আসা সম্মানিত লোক — 'অতিথি/মেহমান' (賓)।"
+  },
+  "k_n1_0692": {
+    "components": [
+      {"component": "虍", "meaning_bn": "বাঘের মাথার দাগ", "role_bn": "অর্থ"},
+      {"component": "男", "meaning_bn": "পুরুষ", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "বাঘের (虍) মতো আক্রমণকারীর হাতে বন্দি পুরুষ (男) — 'বন্দী/যুদ্ধবন্দি' (虜)।"
+  },
+  "k_n1_0693": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "অর্থ"},
+      {"component": "匋", "meaning_bn": "মাটির হাঁড়ি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাহাড়ের (阝) মাটি দিয়ে হাঁড়ি-পাতিল বানানো — 'মৃৎশিল্প/পোড়ামাটি' (陶)।"
+  },
+  "k_n1_0694": {
+    "components": [
+      {"component": "金", "meaning_bn": "ধাতু", "role_bn": "অর্থ"},
+      {"component": "童", "meaning_bn": "শিশু", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ধাতুর (金) তৈরি বড় বড় বাটিওয়ালা শব্দ করা জিনিস — 'ঘণ্টা/মণ্ড' (鐘)।"
+  },
+  "k_n1_0695": {
+    "components": [
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "অর্থ"},
+      {"component": "感", "meaning_bn": "অনুভূতি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মনে (忄) চাপা পড়া গভীর অনুভূতির (感) কষ্ট — 'অনুতাপ/আক্ষেপ' (憾)।"
+  },
+  "k_n1_0696": {
+    "components": [
+      {"component": "田", "meaning_bn": "মাঠ", "role_bn": "আকৃতি"},
+      {"component": "幾", "meaning_bn": "কিছুটা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "রাজকীয় মাঠের (田) সীমানা জুড়ে থাকা পবিত্র অঞ্চল — 'রাজধানী ও তার আশেপাশে' (畿)।"
+  },
+  "k_n1_0697": {
+    "components": [
+      {"component": "犭", "meaning_bn": "কুকুর", "role_bn": "অর্থ"},
+      {"component": "者", "meaning_bn": "ব্যক্তি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কুকুরের (犭) মতো দেখতে বনে ঘোরা ব্যক্তি (者)-আকৃতির পশু — 'বুনো শূকর' (猪)।"
+  },
+  "k_n1_0698": {
+    "components": [
+      {"component": "糸", "meaning_bn": "সুতা", "role_bn": "অর্থ"},
+      {"component": "弘", "meaning_bn": "বিস্তৃত", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "সুতার (糸) বিস্তৃত (弘) জালে বাঁধা বিশালতা — 'বিশাল/বহুল' (紘)।"
+  },
+  "k_n1_0699": {
+    "components": [
+      {"component": "石", "meaning_bn": "পাথর", "role_bn": "অর্থ"},
+      {"component": "兹", "meaning_bn": "এখানে", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাথরের (石) ভেতর লুকানো আকর্ষণ টেনে নেওয়া জিনিস — 'চুম্বক/চৌম্বকীয়' (磁)।"
+  },
+  "k_n1_0700": {
+    "components": [
+      {"component": "弓", "meaning_bn": "ধনুক", "role_bn": "অর্থ"},
+      {"component": "爾", "meaning_bn": "আপনি/তুমি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ধনুকের (弓) ছেড়া তীর যেদিকেই যায় আরও আরও দূরে — 'আরও/ক্রমবর্ধমান' (弥)।"
+  }
+}

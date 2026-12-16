@@ -1,0 +1,1452 @@
+{
+ "k_n1_1001": {
+  "components": [
+   {
+    "component": "火",
+    "meaning_bn": "আগুন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "番",
+    "meaning_bn": "ধাপ/সারি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "আগুনের (火) অসংখ্য ধাপ (番) — 'চিন্তা/প্রাচুর্য' (煩)।"
+ },
+ "k_n1_1002": {
+  "components": [
+   {
+    "component": "巳",
+    "meaning_bn": "সর্প/বাজি",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "সর্পের (巳) বাজানো — 'কমা/ডিজাইন' (巴)।"
+ },
+ "k_n1_1003": {
+  "components": [
+   {
+    "component": "礻",
+    "meaning_bn": "দেবতা/উপাসনা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "貞",
+    "meaning_bn": "পরদান/শক্তি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেবতার (礻) পরদানের (貞) সৌভাগ্য — 'মঙ্গল/ভাগ্য' (禎)।"
+ },
+ "k_n1_1004": {
+  "components": [
+   {
+    "component": "力",
+    "meaning_bn": "শক্তি",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "শক্তির (力) দোষ ধরা — 'নিন্দা/বিচার' (劾)।"
+ },
+ "k_n1_1005": {
+  "components": [
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "垂",
+    "meaning_bn": "নতানো/ঝুলানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাটিতে (土) নতানো (垂) — 'পতন/নিম্নগমন' (堕)।"
+ },
+ "k_n1_1006": {
+  "components": [
+   {
+    "component": "禾",
+    "meaning_bn": "শস্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "此",
+    "meaning_bn": "এ/এই",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শস্যের (禾) এই (此) বাজি — 'শুল্ক/বকেস' (租)।"
+ },
+ "k_n1_1007": {
+  "components": [
+   {
+    "component": "禾",
+    "meaning_bn": "শস্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夌",
+    "meaning_bn": "পরিমিত প্রান্ত",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শস্যের (禾) পরিমিত প্রান্ত (夌) — 'প্রান্ত/দুয়ার' (稜)।"
+ },
+ "k_n1_1008": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "毿",
+    "meaning_bn": "সূক্ষ্ম কুঁজ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "গাছের (木) সূক্ষ্ম কুঁজ (毿) — 'ফ্রেম/স্কেলফল্ড' (桟)।"
+ },
+ "k_n1_1009": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "巨",
+    "meaning_bn": "বিশাল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (忄) বিশাল ভয় (巨) — 'ভয়/সংকোচ' (惧)।"
+ },
+ "k_n1_1010": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "我",
+    "meaning_bn": "আমি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মানুষের (亻) আমি (我) — 'জাপান/যামাটো' (倭)।"
+ },
+ "k_n1_1011": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "胥",
+    "meaning_bn": "অনুসম্বন্ধ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "নারীর (女) অনুসম্বন্ধ (胥) — 'জামাই/পুরুষ' (婿)।"
+ },
+ "k_n1_1012": {
+  "components": [
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "莫",
+    "meaning_bn": "না/সন্ধ্যা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (心) সন্ধ্যার (莫) আকাঙ্ক্ষা — 'আকাঙ্ক্ষা/আসক্তি' (慕)।"
+ },
+ "k_n1_1013": {
+  "components": [
+   {
+    "component": "非",
+    "meaning_bn": "ভিন্ন",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "文",
+    "meaning_bn": "রচনা/অলঙ্কার",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "ভিন্ন (非) রচনা (文) — 'সুন্দর/রমণীয়' (斐)।"
+ },
+ "k_n1_1014": {
+  "components": [
+   {
+    "component": "罒",
+    "meaning_bn": "জাল",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "জাল (罒) ছেড়ে যেমন থেমে যায় — 'ত্যাগ/বাতিল' (罷)।"
+ },
+ "k_n1_1015": {
+  "components": [
+   {
+    "component": "弓",
+    "meaning_bn": "তীর/কবচ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "犮",
+    "meaning_bn": "জাল/আঁটি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "তীর (弓) সোজা করা (犮) — 'সংশোধন/সরু' (矯)।"
+ },
+ "k_n1_1016": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "গাছের (木) মুখ (口) — 'কেউ/একজন' (某)।"
+ },
+ "k_n1_1017": {
+  "components": [
+   {
+    "component": "囗",
+    "meaning_bn": "ঘেরা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "人",
+    "meaning_bn": "মানুষ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘেরার (囗) ভিতর মানুষ (人) — 'বন্দী/আত্মঘাতী' (囚)।"
+ },
+ "k_n1_1018": {
+  "components": [
+   {
+    "component": "鬼",
+    "meaning_bn": "প্রেত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "斗",
+    "meaning_bn": "বাটি/দ্বন্দ্ব",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "প্রেতের (鬼) বাটি (斗) — 'নেতৃত্ব/গ্লুয়া' (魁)।"
+ },
+ "k_n1_1019": {
+  "components": [
+   {
+    "component": "虫",
+    "meaning_bn": "পোকা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "工",
+    "meaning_bn": "কাজ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পোকার (虫) কাজ (工) — 'রামধনু' (虹)।"
+ },
+ "k_n1_1020": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "弘",
+    "meaning_bn": "বিশাল",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "鳥",
+    "meaning_bn": "পাখি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পানির (氵) বিশাল (弘) পাখি (鳥) — 'বিশাল পাখি/মহান' (鴻)।"
+ },
+ "k_n1_1021": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "缶",
+    "meaning_bn": "মুড়ে/ঘড়া",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পানি (氵) ঘড়া থেকে (缶) গলে — 'নিঃসরণ/ফলানো' (泌)।"
+ },
+ "k_n1_1022": {
+  "components": [
+   {
+    "component": "方",
+    "meaning_bn": "দিক/চতুৰ্ব্বিংশ",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "এক দিকে (方) — 'এ/তার/তবে' (於)।"
+ },
+ "k_n1_1023": {
+  "components": [
+   {
+    "component": "彳",
+    "meaning_bn": "চলতে",
+    "role_bn": "আকৃতি"
+   },
+   {
+    "component": "止",
+    "meaning_bn": "পা/থামা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "চলা (彳) থামানো (止) — 'শক্তিশালী/দ্বান্দব' (赳)।"
+ },
+ "k_n1_1024": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "戔",
+    "meaning_bn": "খুবই ছোট",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পানি (氵) ধীরে কমে (戔) — 'ধীরে/ধীরগতি' (漸)।"
+ },
+ "k_n1_1025": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "মাংস/খাদ্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亼",
+    "meaning_bn": "চাদর/শীর্ষ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাংসের (月) চাদর (亼) — 'খাদ্য/ট্রে' (膳)।"
+ },
+ "k_n1_1026": {
+  "components": [
+   {
+    "component": "虫",
+    "meaning_bn": "পোকা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "文",
+    "meaning_bn": "রচনা/প্যাটার্ন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পোকার (虫) প্যাটার্ন (文) — 'মশা' (蚊)।"
+ },
+ "k_n1_1027": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "癸",
+    "meaning_bn": "দশম",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) দশম (癸) — 'ফুল/সূর্যকান্ত' (葵)।"
+ },
+ "k_n1_1028": {
+  "components": [
+   {
+    "component": "厂",
+    "meaning_bn": "পাহাড়ের ঢাল",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "匕",
+    "meaning_bn": "খামা/দা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঢালে (厂) খামা (匕) — 'দুর্ভাগ্য/বিপর্যয়' (厄)।"
+ },
+ "k_n1_1029": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "喿",
+    "meaning_bn": "ডাক/বহু",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) ডাক (喿) — 'শ্যাওলা/উদ্ভিদ' (藻)।"
+ },
+ "k_n1_1030": {
+  "components": [
+   {
+    "component": "礻",
+    "meaning_bn": "দেবতা/উপাসনা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "各",
+    "meaning_bn": "প্রতি/বিভিন্ন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেবতার (礻) প্রতিটি (各) — 'ভাগ/মোহর' (禄)।"
+ },
+ "k_n1_1031": {
+  "components": [
+   {
+    "component": "子",
+    "meaning_bn": "শিশু/মহৎ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শিরোমণি (子) — 'প্রধান/অগ্রণী' (孟)।"
+ },
+ "k_n1_1032": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "নারীর (女) দশ (十) — 'বৈধ/স্বভাবিক' (嫡)।"
+ },
+ "k_n1_1033": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "咒",
+    "meaning_bn": "মন্ত্র/শাপ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখে (口) মন্ত্র (咒) — 'অবিশাপ/অশ্বনি' (呪)।"
+ },
+ "k_n1_1034": {
+  "components": [
+   {
+    "component": "兀",
+    "meaning_bn": "কাঁটা/খুলি",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "高",
+    "meaning_bn": "উঁচু",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "খুলি (兀) উঁচু (高) — 'উচ্চ/দূর' (尭)।"
+ },
+ "k_n1_1035": {
+  "components": [
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夗",
+    "meaning_bn": "দ্রুত/পরিবর্তন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মন (心) দ্রুত ফেরা (夗) — 'বিষ/অপরাধ' (怨)।"
+ },
+ "k_n1_1036": {
+  "components": [
+   {
+    "component": "二",
+    "meaning_bn": "দুই",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "丨",
+    "meaning_bn": "সোজা রেখা",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "দুটি (二) কে কুঁজ (丨) — 'কাঠি/স্কেওয়ার' (串)।"
+ },
+ "k_n1_1037": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亥",
+    "meaning_bn": "দ্বাদশ",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "殳",
+    "meaning_bn": "অস্ত্র/ভাঙ্গা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখে (口) দ্বাদশ (亥) অস্ত্র (殳) — 'হুমকি/উদগোষ' (嚇)।"
+ },
+ "k_n1_1038": {
+  "components": [
+   {
+    "component": "已",
+    "meaning_bn": "ইতোমধ্যে",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "ঘুরানো (已) — 'সাপ/ছোঁয়া' (巳)।"
+ },
+ "k_n1_1039": {
+  "components": [
+   {
+    "component": "上",
+    "meaning_bn": "উপরে",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "উপরে (上) ঢালা — 'উঁচু/কনভেক্স' (凸)।"
+ },
+ "k_n1_1040": {
+  "components": [
+   {
+    "component": "申",
+    "meaning_bn": "স্ট্রেচ/প্রসারণ",
+    "role_bn": "আকৃতি"
+   },
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "স্ট্রেচ (申) সূর্যের (日) দিকে — 'প্রসারণ/প্রসার' (暢)।"
+ },
+ "k_n1_1041": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "মাংস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "重",
+    "meaning_bn": "ভারী",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাংসের (月) ভার (重) — 'ফোলা/টিউমার' (腫)।"
+ },
+ "k_n1_1042": {
+  "components": [
+   {
+    "component": "音",
+    "meaning_bn": "শব্দ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "員",
+    "meaning_bn": "সদস্য/গোল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শব্দের (音) গোল পরিমণ্ডল (員) — 'তাল/ছন্দ' (韻)।"
+ },
+ "k_n1_1043": {
+  "components": [
+   {
+    "component": "雨",
+    "meaning_bn": "বৃষ্টি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "相",
+    "meaning_bn": "পরস্পর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "বৃষ্টির (雨) পরস্পর জমা (相) — 'তুষার/কুয়াশা' (霜)।"
+ },
+ "k_n1_1044": {
+  "components": [
+   {
+    "component": "石",
+    "meaning_bn": "পাথর",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "肖",
+    "meaning_bn": "সদৃশ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাথরের (石) সদৃশ খনিজ (肖) — 'নাইট্রেট/খনিজ' (硝)।"
+ },
+ "k_n1_1045": {
+  "components": [
+   {
+    "component": "竹",
+    "meaning_bn": "বাঁশ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "者",
+    "meaning_bn": "ব্যক্তি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "বাঁশের (竹) জোড়া হাতল (者) — 'চপস্টিক' (箸)।"
+ },
+ "k_n1_1046": {
+  "components": [
+   {
+    "component": "束",
+    "meaning_bn": "বাঁধা/আদেশ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "殳",
+    "meaning_bn": "অস্ত্র",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "আদেশের (束) অস্ত্র (殳) — 'রাজকীয় আদেশ' (勅)।"
+ },
+ "k_n1_1047": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "斤",
+    "meaning_bn": "কুড়াল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) কুড়ালে কাটা (斤) — 'শাক/সেলারি' (芹)।"
+ },
+ "k_n1_1048": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ/ফল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "গাছের (木) ফলের মুখ (口) — 'এপ্রিকট' (杏)।"
+ },
+ "k_n1_1049": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "কাঠ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "官",
+    "meaning_bn": "কর্মকর্তা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কাঠের (木) সরকারি বাক্স (官) — 'কফিন' (棺)।"
+ },
+ "k_n1_1050": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "需",
+    "meaning_bn": "প্রয়োজন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মানুষের (亻) প্রয়োজন (需) — 'কনফুসীয়/পণ্ডিত' (儒)।"
+ },
+ "k_n1_1051": {
+  "components": [
+   {
+    "component": "鳥",
+    "meaning_bn": "পাখি",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "মহাজাগতিক পাখি (鳥) — 'ফিনিক্স/পৌরাণিক পাখি' (鳳)।"
+ },
+ "k_n1_1052": {
+  "components": [
+   {
+    "component": "香",
+    "meaning_bn": "সুগন্ধ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "殳",
+    "meaning_bn": "অস্ত্র/আঘাত",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুগন্ধ (香) হাওয়ায় ছড়ায় (殳) — 'সুগন্ধি/সুবাস' (馨)।"
+ },
+ "k_n1_1053": {
+  "components": [
+   {
+    "component": "王",
+    "meaning_bn": "রত্ন/পাথর",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "文",
+    "meaning_bn": "প্যাটার্ন",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "দুটি রত্নের (王) মাঝে প্যাটার্ন (文) — 'দাগ/চিহ্ন' (斑)।"
+ },
+ "k_n1_1054": {
+  "components": [
+   {
+    "component": "彗",
+    "meaning_bn": "ঝাড়ু/ধারালো বুদ্ধি",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "ঝাড়ুর (彗) মতো পরিষ্কার মন (心) — 'জ্ঞানী/প্রতিভাবান' (慧)।"
+ },
+ "k_n1_1055": {
+  "components": [
+   {
+    "component": "摯",
+    "meaning_bn": "হাতে ধরা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "手",
+    "meaning_bn": "হাত",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "হাতে (手) ধরে উপহার দেওয়া (摯) — 'গুরুত্ব/আন্তরিকতা' (摯)।"
+ },
+ "k_n1_1056": {
+  "components": [
+   {
+    "component": "秋",
+    "meaning_bn": "শরৎ",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "শরতের (秋) মন (心) — 'বিষাদ/দুঃখ' (愁)।"
+ },
+ "k_n1_1057": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "কাঠ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "婁",
+    "meaning_bn": "স্তূপ/বারবার",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কাঠের (木) বারবার স্তূপ (婁) — 'টাওয়ার/উচ্চ ভবন' (楼)।"
+ },
+ "k_n1_1058": {
+  "components": [
+   {
+    "component": "林",
+    "meaning_bn": "বন",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "彡",
+    "meaning_bn": "অলংকার",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "বনের (林) অলংকার (彡) — 'মার্জিত/পরিপাটি' (彬)।"
+ },
+ "k_n1_1059": {
+  "components": [
+   {
+    "component": "匡",
+    "meaning_bn": "বাক্সে ভরা",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "বাক্সে ভরে সোজা করা (匡) — 'সংশোধন/সাহায্য' (匡)।"
+ },
+ "k_n1_1060": {
+  "components": [
+   {
+    "component": "眉",
+    "meaning_bn": "চোখের উপরের রেখা",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "চোখের উপরের রেখা (眉) — 'ভুরু' (眉)।"
+ },
+ "k_n1_1061": {
+  "components": [
+   {
+    "component": "欠",
+    "meaning_bn": "হাই তোলা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "単",
+    "meaning_bn": "একক",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "এককের (単) প্রতি মাথা নত (欠) — 'শ্রদ্ধা/সম্মান' (欽)।"
+ },
+ "k_n1_1062": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "新",
+    "meaning_bn": "নতুন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) নতুন কাঠ (新) — 'জ্বালানি/কাঠ' (薪)।"
+ },
+ "k_n1_1063": {
+  "components": [
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "隹",
+    "meaning_bn": "পাখি/স্তূপ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাটিতে (土) পাখির মতো স্তূপ (隹) — 'স্তূপ/জমা' (堆)।"
+ },
+ "k_n1_1064": {
+  "components": [
+   {
+    "component": "衣",
+    "meaning_bn": "পোশাক",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "曷",
+    "meaning_bn": "সময়/আবরণ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পোশাকের (衣) মোটা আবরণ (曷) — 'বাদামী/পশমি' (褐)।"
+ },
+ "k_n1_1065": {
+  "components": [
+   {
+    "component": "貝",
+    "meaning_bn": "শঙ্খ/কড়ি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "易",
+    "meaning_bn": "দান/সহজ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কড়ির (貝) সহজ দান (易) — 'উপহার/দান' (賜)।"
+ },
+ "k_n1_1066": {
+  "components": [
+   {
+    "component": "山",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "差",
+    "meaning_bn": "ভিন্নতা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (山) ভিন্ন খাড়া রূপ (差) — 'খাড়া/দুর্গম' (嵯)।"
+ },
+ "k_n1_1067": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "宗",
+    "meaning_bn": "প্রধান/মত",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) প্রধান মত (宗) — 'নিয়ম/সংকলন' (綜)।"
+ },
+ "k_n1_1068": {
+  "components": [
+   {
+    "component": "糸",
+    "meaning_bn": "সুতা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亶",
+    "meaning_bn": "আন্তরিক",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সুতার (糸) আন্তরিক সেলাই (亶) — 'মেরামত/সারানো' (繕)।"
+ },
+ "k_n1_1069": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "কাঠ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "全",
+    "meaning_bn": "পূর্ণ/আটকানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কাঠের (木) পূর্ণ বন্ধক (全) — 'স্টপার/প্লাগ' (栓)।"
+ },
+ "k_n1_1070": {
+  "components": [
+   {
+    "component": "羽",
+    "meaning_bn": "পালক",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "卒",
+    "meaning_bn": "শেষ/সৈনিক",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পালকের (羽) সৈনিক রঙ (卒) — 'সবুজ/মুক্তা' (翠)।"
+ },
+ "k_n1_1071": {
+  "components": [
+   {
+    "component": "魚",
+    "meaning_bn": "মাছ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "占",
+    "meaning_bn": "ভাগ্য/পুষ্ট",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাছের (魚) পুষ্ট রূপ (占) — 'মিঠে পানির মাছ' (鮎)।"
+ },
+ "k_n1_1072": {
+  "components": [
+   {
+    "component": "宀",
+    "meaning_bn": "ছাদ",
+    "role_bn": "আকৃতি"
+   },
+   {
+    "component": "必",
+    "meaning_bn": "অবশ্যই",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "虫",
+    "meaning_bn": "পোকা",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "ছাদের (宀) নিচে অবশ্যই (必) মিষ্টি বানানো পোকা (虫) — 'মধু' (蜜)।"
+ },
+ "k_n1_1073": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "গাছ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "秦",
+    "meaning_bn": "চীনের রাজ্য",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "গাছের (木) চীনা বাদাম (秦) — 'হ্যাজেলনাট/বাদাম' (榛)।"
+ },
+ "k_n1_1074": {
+  "components": [
+   {
+    "component": "凹",
+    "meaning_bn": "গভীর খাঁজ",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "ভিতরে ঢোকা খাঁজ (凹) — 'অবতল/গর্ত' (凹)।"
+ },
+ "k_n1_1075": {
+  "components": [
+   {
+    "component": "豊",
+    "meaning_bn": "ঢেউয়ের সারি",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "色",
+    "meaning_bn": "রং",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "ঢেউয়ের (豊) সারির রং (色) — 'চকচকে/জৌলুস' (艶)।"
+ },
+ "k_n1_1076": {
+  "components": [
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "貝",
+    "meaning_bn": "কড়ি/সব",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনে (心) কড়ির সমাহার (貝) — 'সব/সম্পূর্ণ' (惣)।"
+ },
+ "k_n1_1077": {
+  "components": [
+   {
+    "component": "月",
+    "meaning_bn": "মাংস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "殳",
+    "meaning_bn": "অস্ত্র/ভাগ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাংসের (月) অস্ত্রে ভাগ (殳) — 'উরু/ভাগ' (股)।"
+ },
+ "k_n1_1078": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "鳥",
+    "meaning_bn": "পাখি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) পাখির মতো বিস্তার (鳥) — 'লতা/আইভি' (蔦)।"
+ },
+ "k_n1_1079": {
+  "components": [
+   {
+    "component": "王",
+    "meaning_bn": "রত্ন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "元",
+    "meaning_bn": "খেলা/প্রথম",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "রত্নের (王) সঙ্গে খেলা (元) — 'খেলনা/ক্রীড়া' (玩)।"
+ },
+ "k_n1_1080": {
+  "components": [
+   {
+    "component": "金",
+    "meaning_bn": "ধাতু",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "東",
+    "meaning_bn": "পূর্ব/চাঙা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ধাতুর (金) চাঙা করা (東) — 'পরিশোধন/নিখুঁত' (錬)।"
+ },
+ "k_n1_1081": {
+  "components": [
+   {
+    "component": "虫",
+    "meaning_bn": "পোকা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夆",
+    "meaning_bn": "দেখা/জোড়া",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পোকার (虫) জোড়া ভ্রমণ (夆) — 'মৌমাছি/ভোমরা' (蜂)।"
+ },
+ "k_n1_1082": {
+  "components": [
+   {
+    "component": "隼",
+    "meaning_bn": "ঝোপের তীক্ষ্ণ পাখি",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "ঝুঁকে ঝড়ের বেগে ছোঁড়া (隼) — 'বাজ/শিকারি পাখি' (隼)।"
+ },
+ "k_n1_1083": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "者",
+    "meaning_bn": "স্থান",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পানির (氵) ধারের স্থান (者) — 'উপকূল/তট' (渚)।"
+ },
+ "k_n1_1084": {
+  "components": [
+   {
+    "component": "衣",
+    "meaning_bn": "পোশাক",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "中",
+    "meaning_bn": "ভিতর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পোশাকের (衣) ভিতর (中) — 'অন্তর/মনের ভিতর' (衷)।"
+ },
+ "k_n1_1085": {
+  "components": [
+   {
+    "component": "辶",
+    "meaning_bn": "হাঁটা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "豕",
+    "meaning_bn": "শূকর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শূকরের (豕) পিছু হাঁটা (辶) — 'পিছু/ধাওয়া' (逐)।"
+ },
+ "k_n1_1086": {
+  "components": [
+   {
+    "component": "斥",
+    "meaning_bn": "ছুড়ে ফেলা",
+    "role_bn": "আকৃতি"
+   }
+  ],
+  "story_bn": "ছুড়ে ফেলে দূরে সরা (斥) — 'প্রত্যাখ্যান/বর্জন' (斥)।"
+ },
+ "k_n1_1087": {
+  "components": [
+   {
+    "component": "禾",
+    "meaning_bn": "শস্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "希",
+    "meaning_bn": "কম/আশা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "শস্যের (禾) কম ফলন (希) — 'বিরল/দুর্লভ' (稀)।"
+ },
+ "k_n1_1088": {
+  "components": [
+   {
+    "component": "艹",
+    "meaning_bn": "ঘাস",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夫",
+    "meaning_bn": "পুরুষ/বিশাল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ঘাসের (艹) বিশাল ফুল (夫) — 'পদ্ম/পদ্মফুল' (芙)।"
+ },
+ "k_n1_1089": {
+  "components": [
+   {
+    "component": "言",
+    "meaning_bn": "কথা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "召",
+    "meaning_bn": "ডাকা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "রাজার কথায় ডাকা (召) — 'ঘোষণা/রাজকীয় ফরমান' (詔)।"
+ },
+ "k_n1_1090": {
+  "components": [
+   {
+    "component": "白",
+    "meaning_bn": "সাদা",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "夲",
+    "meaning_bn": "উপকূল/উঠা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সাদা (白) বালুর উপকূল (夲) — 'উপকূল/জলাভূমি' (皐)।"
+ },
+ "k_n1_1091": {
+  "components": [
+   {
+    "component": "隹",
+    "meaning_bn": "পাখি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "子",
+    "meaning_bn": "শিশু",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাখির (隹) শিশু (子) — 'ছানা/বাচ্চা' (雛)।"
+ },
+ "k_n1_1092": {
+  "components": [
+   {
+    "component": "木",
+    "meaning_bn": "কাঠ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "奇",
+    "meaning_bn": "অদ্ভুত/আশ্রয়",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কাঠের (木) অদ্ভুত আসন (奇) — 'চেয়ার/আসন' (椅)।"
+ },
+ "k_n1_1093": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "隹",
+    "meaning_bn": "পাখি/মনোযোগ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (忄) পাখির মতো মনোযোগ (隹) — 'বিবেচনা/চিন্তা' (惟)।"
+ },
+ "k_n1_1094": {
+  "components": [
+   {
+    "component": "亻",
+    "meaning_bn": "মানুষ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "右",
+    "meaning_bn": "ডান/রক্ষা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মানুষের (亻) ডান হাতে রক্ষা (右) — 'সাহায্য/আশীর্বাদ' (佑)।"
+ },
+ "k_n1_1095": {
+  "components": [
+   {
+    "component": "光",
+    "meaning_bn": "আলো",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "羽",
+    "meaning_bn": "পালক/ঝিলমিল",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "আলোর (光) ঝিলমিল পালক (羽) — 'উজ্জ্বল/দ্যুতি' (耀)।"
+ },
+ "k_n1_1096": {
+  "components": [
+   {
+    "component": "黒",
+    "meaning_bn": "কালো",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "代",
+    "meaning_bn": "রং করা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "কালো (黒) রং করা (代) — 'আইল্যানার/ভুরুর কালো' (黛)।"
+ },
+ "k_n1_1097": {
+  "components": [
+   {
+    "component": "氵",
+    "meaning_bn": "পানি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "屋",
+    "meaning_bn": "ঘর/ভেজা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পানিতে (氵) ঘর ভিজে যাওয়া (屋) — 'অনুগ্রহ/পুষ্টি' (渥)।"
+ },
+ "k_n1_1098": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "重",
+    "meaning_bn": "ভারী/অভিমুখ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (忄) ভারী টান (重) — 'আকাঙ্ক্ষা/স্মরণ' (憧)।"
+ },
+ "k_n1_1099": {
+  "components": [
+   {
+    "component": "宀",
+    "meaning_bn": "ছাদ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "肖",
+    "meaning_bn": "ক্ষয়/সন্ধ্যা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ছাদের (宀) নিচে দিনের ক্ষয় (肖) — 'সন্ধ্যা/প্রথম রাত' (宵)।"
+ },
+ "k_n1_1100": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亡",
+    "meaning_bn": "হারানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "নারীর (女) হারিয়ে যাওয়া চিন্তা (亡) — 'বিভ্রান্তি/মোহ' (妄)।"
+ }
+}

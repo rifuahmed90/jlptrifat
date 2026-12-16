@@ -1,0 +1,140 @@
+{
+  "k_n1_1081": {
+    "components": [
+      {"component": "虫", "meaning_bn": "পোকা", "role_bn": "অর্থ"},
+      {"component": "夆", "meaning_bn": "দেখা/জোড়া", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পোকার (虫) জোড়া ভ্রমণ (夆) — 'মৌমাছি/ভোমরা' (蜂)।"
+  },
+  "k_n1_1082": {
+    "components": [
+      {"component": "隼", "meaning_bn": "ঝোপের তীক্ষ্ণ পাখি", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "ঝুঁকে ঝড়ের বেগে ছোঁড়া (隼) — 'বাজ/শিকারি পাখি' (隼)।"
+  },
+  "k_n1_1083": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "者", "meaning_bn": "স্থান", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানির (氵) ধারের স্থান (者) — 'উপকূল/তট' (渚)।"
+  },
+  "k_n1_1084": {
+    "components": [
+      {"component": "衣", "meaning_bn": "পোশাক", "role_bn": "অর্থ"},
+      {"component": "中", "meaning_bn": "ভিতর", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পোশাকের (衣) ভিতর (中) — 'অন্তর/মনের ভিতর' (衷)।"
+  },
+  "k_n1_1085": {
+    "components": [
+      {"component": "辶", "meaning_bn": "হাঁটা", "role_bn": "অর্থ"},
+      {"component": "豕", "meaning_bn": "শূকর", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "শূকরের (豕) পিছু হাঁটা (辶) — 'পিছু/ধাওয়া' (逐)।"
+  },
+  "k_n1_1086": {
+    "components": [
+      {"component": "斥", "meaning_bn": "ছুড়ে ফেলা", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "ছুড়ে ফেলে দূরে সরা (斥) — 'প্রত্যাখ্যান/বর্জন' (斥)।"
+  },
+  "k_n1_1087": {
+    "components": [
+      {"component": "禾", "meaning_bn": "শস্য", "role_bn": "অর্থ"},
+      {"component": "希", "meaning_bn": "কম/আশা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "শস্যের (禾) কম ফলন (希) — 'বিরল/দুর্লভ' (稀)।"
+  },
+  "k_n1_1088": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "অর্থ"},
+      {"component": "夫", "meaning_bn": "পুরুষ/বিশাল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ঘাসের (艹) বিশাল ফুল (夫) — 'পদ্ম/পদ্মফুল' (芙)।"
+  },
+  "k_n1_1089": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "অর্থ"},
+      {"component": "召", "meaning_bn": "ডাকা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "রাজার কথায় ডাকা (召) — 'ঘোষণা/রাজকীয় ফরমান' (詔)।"
+  },
+  "k_n1_1090": {
+    "components": [
+      {"component": "白", "meaning_bn": "সাদা", "role_bn": "অর্থ"},
+      {"component": "夲", "meaning_bn": "উপকূল/উঠা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "সাদা (白) বালুর উপকূল (夲) — 'উপকূল/জলাভূমি' (皐)।"
+  },
+  "k_n1_1091": {
+    "components": [
+      {"component": "隹", "meaning_bn": "পাখি", "role_bn": "অর্থ"},
+      {"component": "子", "meaning_bn": "শিশু", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাখির (隹) শিশু (子) — 'ছানা/বাচ্চা' (雛)।"
+  },
+  "k_n1_1092": {
+    "components": [
+      {"component": "木", "meaning_bn": "কাঠ", "role_bn": "অর্থ"},
+      {"component": "奇", "meaning_bn": "অদ্ভুত/আশ্রয়", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কাঠের (木) অদ্ভুত আসন (奇) — 'চেয়ার/আসন' (椅)।"
+  },
+  "k_n1_1093": {
+    "components": [
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "অর্থ"},
+      {"component": "隹", "meaning_bn": "পাখি/মনোযোগ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মনের (忄) পাখির মতো মনোযোগ (隹) — 'বিবেচনা/চিন্তা' (惟)।"
+  },
+  "k_n1_1094": {
+    "components": [
+      {"component": "亻", "meaning_bn": "মানুষ", "role_bn": "অর্থ"},
+      {"component": "右", "meaning_bn": "ডান/রক্ষা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মানুষের (亻) ডান হাতে রক্ষা (右) — 'সাহায্য/আশীর্বাদ' (佑)।"
+  },
+  "k_n1_1095": {
+    "components": [
+      {"component": "光", "meaning_bn": "আলো", "role_bn": "অর্থ"},
+      {"component": "羽", "meaning_bn": "পালক/ঝিলমিল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "আলোর (光) ঝিলমিল পালক (羽) — 'উজ্জ্বল/দ্যুতি' (耀)।"
+  },
+  "k_n1_1096": {
+    "components": [
+      {"component": "黒", "meaning_bn": "কালো", "role_bn": "অর্থ"},
+      {"component": "代", "meaning_bn": "রং করা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কালো (黒) রং করা (代) — 'আইল্যানার/ভুরুর কালো' (黛)।"
+  },
+  "k_n1_1097": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "屋", "meaning_bn": "ঘর/ভেজা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানিতে (氵) ঘর ভিজে যাওয়া (屋) — 'অনুগ্রহ/পুষ্টি' (渥)।"
+  },
+  "k_n1_1098": {
+    "components": [
+      {"component": "忄", "meaning_bn": "মন", "role_bn": "অর্থ"},
+      {"component": "重", "meaning_bn": "ভারী/অভিমুখ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মনের (忄) ভারী টান (重) — 'আকাঙ্ক্ষা/স্মরণ' (憧)।"
+  },
+  "k_n1_1099": {
+    "components": [
+      {"component": "宀", "meaning_bn": "ছাদ", "role_bn": "অর্থ"},
+      {"component": "肖", "meaning_bn": "ক্ষয়/সন্ধ্যা", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "ছাদের (宀) নিচে দিনের ক্ষয় (肖) — 'সন্ধ্যা/প্রথম রাত' (宵)।"
+  },
+  "k_n1_1100": {
+    "components": [
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "অর্থ"},
+      {"component": "亡", "meaning_bn": "হারানো", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "নারীর (女) হারিয়ে যাওয়া চিন্তা (亡) — 'বিভ্রান্তি/মোহ' (妄)।"
+  }
+}

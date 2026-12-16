@@ -1,0 +1,19 @@
+{
+ "1": {
+  "parse": "Bad escaped character in JSON at position 1121 (line 33 column 28)"
+ },
+ "5": [
+  [
+   "w_n3_0913",
+   "EN_LEAK sleeve: শহ বা আভ decoration (sleeve part)"
+  ],
+  [
+   "w_n3_0926",
+   "EN_LEAK existence: অস্তিত্ব, উপস্থিতি, existence"
+  ],
+  [
+   "w_n3_0927",
+   "EN_LEAK regard: সম্মান, সম্মাননা, regard"
+  ]
+ ]
+}

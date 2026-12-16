@@ -1,0 +1,175 @@
+{
+  "k_n1_0244": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "বাম অংশ"},
+      {"component": "射", "meaning_bn": "ছোটা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "কথার (言) তীর ছুটে গিয়ে দোষ আঁকড়ে ধরে — 'দুঃখ প্রকাশ/অনুগ্রহ' (謝)।"
+  },
+  "k_n1_0245": {
+    "components": [
+      {"component": "區", "meaning_bn": "খাতে ভাগ", "role_bn": "বাম অংশ"},
+      {"component": "馬", "meaning_bn": "গোড়া", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "খা্তে ভাগ করা (區) গোড়ার (馬) চাল — 'চালনা করা/গতি' (駆)।"
+  },
+  "k_n1_0246": {
+    "components": [
+      {"component": "彳", "meaning_bn": "ছোট পদক্ষেপ", "role_bn": "বাম অংশ"},
+      {"component": "秀", "meaning_bn": "চতুর/দ্রুত", "role_bn": "মাঝ-ডান"},
+      {"component": "寸", "meaning_bn": "হাত", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ছোট পদক্ষেপে (彳) হাত দিয়ে (寸) ঢুকিয়ে দেখা — ভেতর দেখা যাচ্ছে — 'স্বচ্ছ/প্রবেশ' (透)।"
+  },
+  "k_n1_0247": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "বাম অংশ"},
+      {"component": "聿", "meaning_bn": "শুনিতে", "role_bn": "ডান-উপর"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "পানি (氵) মাটির (土) গভীরে জমে, সেখান থেকে শোনা (聿) — 'বন্দর/ফেরি' (津)।"
+  },
+  "k_n1_0248": {
+    "components": [
+      {"component": "辟", "meaning_bn": "বিভক্ত", "role_bn": "উপরে"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "নিচে"}
+    ],
+    "story_bn": "বিভক্ত (辟) করা মাটির (土) পাথর — 'দেয়াল/প্রাচীর' (壁)।"
+  },
+  "k_n1_0249": {
+    "components": [
+      {"component": "禾", "meaning_bn": "ধান", "role_bn": "বাম অংশ"},
+      {"component": "イ", "meaning_bn": "তরুণ", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "ধানের (禾) তরুণ শস্য (イ) মাটির উপরে খেলে — 'ধান/ধানের ফসল' (稲)।"
+  },
+  "k_n1_0250": {
+    "components": [
+      {"component": "亻", "meaning_bn": "মানুষ", "role_bn": "বাম অংশ"},
+      {"component": "爪", "meaning_bn": "পেঁজা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "মানুষ (亻) পেঁজা দিয়ে (爪) সাময়িকভাবে ধরে — 'সাময়িক/পরিবর্তন' (仮)।"
+  },
+  "k_n1_0251": {
+    "components": [
+      {"component": "列", "meaning_bn": "ভাগ", "role_bn": "দুই পক্ষ"},
+      {"component": "衣", "meaning_bn": "কপড়", "role_bn": "নিচে"}
+    ],
+    "story_bn": "দুই দিকে ভাগ (列) হয়ে কপড় (衣) ছিটকে গেছে — 'ছিন্ন/ছোট' (裂)।"
+  },
+  "k_n1_0252": {
+    "components": [
+      {"component": "每", "meaning_bn": "প্রতি", "role_bn": "বাম অংশ"},
+      {"component": "⻌", "meaning_bn": "পা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "প্রতি (每) মুহূর্তে পা দিয়ে (⻌) দ্রুত এগোওয়া — 'তীক্ষ্ণ/স্পর্শকাতর' (敏)।"
+  },
+  "k_n1_0253": {
+    "components": [
+      {"component": "日", "meaning_bn": "সূর্য", "role_bn": "উপরে"},
+      {"component": "一", "meaning_bn": "এক", "role_bn": "মাঝে"},
+      {"component": "止", "meaning_bn": "থামা", "role_bn": "নিচে"}
+    ],
+    "story_bn": "সূর্য (日) এক (一) হাতে থামাই (止) — সত্য যাচাই করা — 'সঠিক/সত্য' (是)।"
+  },
+  "k_n1_0254": {
+    "components": [
+      {"component": "扌", "meaning_bn": "হাত", "role_bn": "বাম অংশ"},
+      {"component": "列", "meaning_bn": "ভাগ", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "হাত (扌) দিয়ে সারি থেকে (列) বাদ করা — 'বাদ দেওয়া/বর্জন' (排)।"
+  },
+  "k_n1_0255": {
+    "components": [
+      {"component": "衣", "meaning_bn": "কপড়", "role_bn": "বাম অংশ"},
+      {"component": "谷", "meaning_bn": "ঝাল", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "কপড়ের (衣) ঘাড়ে ঝালের (谷) খুঁড়ে ফেলা — 'প্রচুর/সমৃদ্ধ' (裕)।"
+  },
+  "k_n1_0256": {
+    "components": [
+      {"component": "臤", "meaning_bn": "আগে থেকে দৃঢ়", "role_bn": "উপরে"},
+      {"component": "土", "meaning_bn": "মাটি", "role_bn": "নিচে"}
+    ],
+    "story_bn": "আগে থেকে দৃঢ় (臤) মাটির (土) মতো শক্ত — 'শক্ত/মজবুত' (堅)।"
+  },
+  "k_n1_0257": {
+    "components": [
+      {"component": "讠", "meaning_bn": "কথা", "role_bn": "বাম অংশ"},
+      {"component": "爻", "meaning_bn": "ক্রম", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "কথা (讠) ক্রম দিয়ে (爻) অন্য ভাষায় বদলানো — 'অনুবাদ/কারণ' (訳)।"
+  },
+  "k_n1_0258": {
+    "components": [
+      {"component": "艹", "meaning_bn": "ঘাস", "role_bn": "উপরে"},
+      {"component": "之", "meaning_bn": "সংস্কৃত", "role_bn": "নিচে"}
+    ],
+    "story_bn": "ঘাসের (艹) শিকড় মাটিতে খুঁড়ে ধরা (之) — 'ঘাস/বাসন' (芝)।"
+  },
+  "k_n1_0259": {
+    "components": [
+      {"component": "糸", "meaning_bn": "সুতা", "role_bn": "বাম অংশ"},
+      {"component": "岡", "meaning_bn": "উঁচু", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "সুতা (糸) উঁচু (岡) জায়গায় টাঙানো — 'দড়ি/মূল সুতা' (綱)।"
+  },
+  "k_n1_0260": {
+    "components": [
+      {"component": "八", "meaning_bn": "আট দিক", "role_bn": "উপরে"},
+      {"component": "丯", "meaning_bn": "খোঁজা", "role_bn": "মাঝে"},
+      {"component": "二", "meaning_bn": "দুই", "role_bn": "নিচে"}
+    ],
+    "story_bn": "আট দিকে (八) খোঁজা (丯) দুই পা (二) দিয়ে — 'আনুষ্ঠানিক/নিয়ম' (典)।"
+  },
+  "k_n1_0261": {
+    "components": [
+      {"component": "加", "meaning_bn": "যোগ", "role_bn": "উপরে"},
+      {"component": "貝", "meaning_bn": "শামুক/অর্থ", "role_bn": "নিচে"}
+    ],
+    "story_bn": "যোগ (加) করে অর্থ (貝) বাড়ানো — 'অভিনন্দন/উৎসব' (賀)।"
+  },
+  "k_n1_0262": {
+    "components": [
+      {"component": "扌", "meaning_bn": "হাত", "role_bn": "বাম অংশ"},
+      {"component": "各", "meaning_bn": "বিভিন্ন", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "হাত (扌) দিয়ে বিভিন্ন (各) জিনিস ধরে নিতে — 'সংগ্রহ/প্রাণী' (扱)।"
+  },
+  "k_n1_0263": {
+    "components": [
+      {"component": "雇", "meaning_bn": "মজুর", "role_bn": "বাম অংশ"},
+      {"component": "頁", "meaning_bn": "মাথা", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "মজুরের (雇) মাথা (頁) ঘুরিয়ে দেখা — 'পরিদর্শন/মনে করা' (顧)।"
+  },
+  "k_n1_0264": {
+    "components": [
+      {"component": "弓", "meaning_bn": "কম্বল", "role_bn": "বাম অংশ"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "ডান-উপর"},
+      {"component": "一", "meaning_bn": "এক", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "কম্বল (弓) মুখ দিয়ে (口) এক হাত (一) টানলে বিস্তৃত — 'বিস্তৃত/বড়' (弘)।"
+  },
+  "k_n1_0265": {
+    "components": [
+      {"component": "手", "meaning_bn": "হাত", "role_bn": "উপরে"},
+      {"component": "目", "meaning_bn": "চোখ", "role_bn": "নিচে"}
+    ],
+    "story_bn": "হাতের (手) তলায় চোখ (目) রাখা — 'দেখা/পরিদর্শন' (看)।"
+  },
+  "k_n1_0266": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা", "role_bn": "বাম অংশ"},
+      {"component": "公", "meaning_bn": "জনস্বার্থ", "role_bn": "ডান অংশ"}
+    ],
+    "story_bn": "কথায় (言) জনস্বার্থ (公) নিয়ে বিচারে পৌঁছানো — 'বিচার/মামলা' (訟)।"
+  },
+  "k_n1_0267": {
+    "components": [
+      {"component": "戈", "meaning_bn": "অস্ত্র", "role_bn": "বাম-উপর"},
+      {"component": "口", "meaning_bn": "মুখ", "role_bn": "ডান-নিচ"}
+    ],
+    "story_bn": "অস্ত্রের (戈) মুখ (口) দেখে নিজের গল্গলি ভাঙা — 'নিবৃত্তি/অনুশাসন' (戒)।"
+  }
+}

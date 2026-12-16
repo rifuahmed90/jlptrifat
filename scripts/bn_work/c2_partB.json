@@ -1,0 +1,233 @@
+{
+"k_n1_0135": {
+"components": [
+{"component":"耳","meaning_bn":"কান","role_bn":"শ্রবণের অঙ্গ"},
+{"component":"長","meaning_bn":"দীর্ঘ","role_bn":"দীর্ঘ শ্রবণ"}
+],
+"story_bn": "কানে (耳) দীর্ঘ (長) শ্রবণ — 'শ্রবণ' (聴)।"
+},
+"k_n1_0136": {
+"components": [
+{"component":"月","meaning_bn":"মাংস","role_bn":"মাংসের অঙ্গ"},
+{"component":"兌","meaning_bn":"বদল","role_bn":"অঙ্গ বদল করে ফেলে দেওয়া"}
+],
+"story_bn": "মাংসের (月) অঙ্গ বদল (兌) করে ফেলে — 'ত্যাগ' (脱)।"
+},
+"k_n1_0137": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতার পাক"},
+{"component":"及","meaning_bn":"পৌঁছা","role_bn":"এক পাক থেকে অন্যে পৌঁছানো"}
+],
+"story_bn": "সুতার (糸) মাধ্যমে এক পাক থেকে অন্যে (及) পৌঁছে — 'শ্রেণী' (級)।"
+},
+"k_n1_0138": {
+"components": [
+{"component":"十","meaning_bn":"দশ","role_bn":"দশ দিকে ছড়ানো"},
+{"component":"尃","meaning_bn":"বিশেষ","role_bn":"বিশেষ দিকে ছড়িয়ে"}
+],
+"story_bn": "দশ (十) বিশেষ (尃) দিকে ছড়িয়ে — 'বিস্তৃত' (博)।"
+},
+"k_n1_0139": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতা দিয়ে বাঁধা"},
+{"component":"弔","meaning_bn":"হাত ওঠানো","role_bn":"হাত ওঠিয়ে বান্ডাই"}
+],
+"story_bn": "সুতা দিয়ে (糸) হাত ওঠিয়ে (弔) বান্ডাই করা — 'আটকে' (締)।"
+},
+"k_n1_0140": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে তুলে নেওয়া"},
+{"component":"求","meaning_bn":"খোঁজা","role_bn":"তলিয়ে খুঁজে তুলে নেওয়া"}
+],
+"story_bn": "হাত দিয়ে (扌) তলিয়ে (求) তুলে নেওয়া — 'ত্রাণ' (救)।"
+},
+"k_n1_0141": {
+"components": [
+{"component":"幸","meaning_bn":"সুখ","role_bn":"দুই সুখ — দুই পাশের আঁকড়া"},
+{"component":"丸","meaning_bn":"গোল","role_bn":"মাঝের গোল বস্তু"}
+],
+"story_bn": "দুই সুখ (幸) মাঝে এক গোল (丸) — 'আঁকড়ে' (執)।"
+},
+"k_n1_0142": {
+"components": [
+{"component":"户","meaning_bn":"দরজা","role_bn":"দরজার পেছনে"},
+{"component":"方","meaning_bn":"দিক","role_bn":"এক দিকে জড়ো"}
+],
+"story_bn": "এক দরজার (户) পেছনে এক দিকে (方) জড়ো — 'গুচ্ছ' (房)।"
+},
+"k_n1_0143": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে পিছিয়ে নেওয়া"},
+{"component":"徹","meaning_bn":"সম্পূর্ণ","role_bn":"সম্পূর্ণভাবে পিছিয়ে"}
+],
+"story_bn": "হাত দিয়ে (扌) সম্পূর্ণ (徹) পিছিয়ে নেওয়া — 'প্রত্যাহার' (撤)।"
+},
+"k_n1_0144": {
+"components": [
+{"component":"肖","meaning_bn":"সদৃশ","role_bn":"সদৃশ চিহ্ন"},
+{"component":"刂","meaning_bn":"চাকা","role_bn":"চাকা দিয়ে কাটা"}
+],
+"story_bn": "সদৃশ (肖) চাকা দিয়ে (刂) কাটা — 'কাটা' (削)।"
+},
+"k_n1_0145": {
+"components": [
+{"component":"宀","meaning_bn":"ছাদ","role_bn":"ছাদের নিচে গোপন"},
+{"component":"必","meaning_bn":"নিশ্চিত","role_bn":"নিশ্চিত গোপনীয়তা"}
+],
+"story_bn": "ছাদের (宀) নিচে নিশ্চিত (必) গোপনীয়তা — 'গোপন' (密)।"
+},
+"k_n1_0146": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে সাজানো"},
+{"component":"昔","meaning_bn":"পুরনো","role_bn":"পুরনো সাজানো"}
+],
+"story_bn": "হাত দিয়ে (扌) পুরনো (昔) সাজানো — 'বিন্যাস' (措)।"
+},
+"k_n1_0147": {
+"components": [
+{"component":"士","meaning_bn":"জনীন","role_bn":"জনীন লোক"},
+{"component":"心","meaning_bn":"মন","role_bn":"মনের উদ্দেশ্য"}
+],
+"story_bn": "জনীনের (士) মনের (心) উদ্দেশ্য — 'উদ্দেশ্য' (志)।"
+},
+"k_n1_0148": {
+"components": [
+{"component":"十","meaning_bn":"দশ","role_bn":"দশটি শস্ত্র"},
+{"component":"戈","meaning_bn":"শস্ত্র","role_bn":"শস্ত্র মাটিতে খোঁটা"}
+],
+"story_bn": "দশ (十) শস্ত্র (戈) মাটিতে খোঁটা — 'রেকর্ড' (載)।"
+},
+"k_n1_0149": {
+"components": [
+{"component":"阝","meaning_bn":"মাটি","role_bn":"মাটির পাহাড়"},
+{"component":"車","meaning_bn":"গাড়ি","role_bn":"গাড়ি সাজানো"}
+],
+"story_bn": "মাটির (阝) পাহাড়ে গাড়ি (車) সাজানো — 'শিবির' (陣)।"
+},
+"k_n1_0150": {
+"components": [
+{"component":"禾","meaning_bn":"ধান","role_bn":"ধানের শীষ"},
+{"component":"戈","meaning_bn":"শস্ত্র","role_bn":"শস্ত্র ধরা"}
+],
+"story_bn": "ধানের (禾) শীষে শস্ত্র (戈) ধরে — 'আমি' (我)।"
+},
+"k_n1_0151": {
+"components": [
+{"component":"爪","meaning_bn":"খামলি","role_bn":"খামলি দিয়ে চালিত"},
+{"component":"象","meaning_bn":"হাতী","role_bn":"হাতীকে চালিত করা"}
+],
+"story_bn": "খামলি দিয়ে (爪) হাতীকে (象) চালিত করা — 'কাজ' (為)।"
+},
+"k_n1_0152": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত চেপে ধরা"},
+{"component":"卬","meaning_bn":"গলা","role_bn":"গলা চেপে ধরা"}
+],
+"story_bn": "হাত দিয়ে (扌) গলা চেপে ধরা (卬) — 'দমন' (抑)।"
+},
+"k_n1_0153": {
+"components": [
+{"component":"巾","meaning_bn":"কপা","role_bn":"কপা দিয়ে ঢাকা"},
+{"component":"莫","meaning_bn":"অন্ধকার","role_bn":"অন্ধকারের কপা"}
+],
+"story_bn": "অন্ধকার (莫) কপা দিয়ে (巾) ঢাকা — 'পর্দা' (幕)।"
+},
+"k_n1_0154": {
+"components": [
+{"component":"木","meaning_bn":"গাছ","role_bn":"গাছের পাতা"},
+{"component":"九","meaning_bn":"নয়","role_bn":"নয়বার নিরান্ধন"}
+],
+"story_bn": "গাছের (木) পাতায় নয়বার (九) নিরান্ধন — 'রঙ' (染)।"
+},
+"k_n1_0155": {
+"components": [
+{"component":"大","meaning_bn":"বড়","role_bn":"বড় দেবতা"},
+{"component":"示","meaning_bn":"দর্শন","role_bn":"দর্শনের নাম"}
+],
+"story_bn": "বড় (大) দেবতার (示) নাম — 'নারা' (奈)।"
+},
+"k_n1_0156": {
+"components": [
+{"component":"亻","meaning_bn":"লোক","role_bn":"আক্রান্ত লোক"},
+{"component":"昜","meaning_bn":"আলো","role_bn":"আঘাতের চিহ্ন"}
+],
+"story_bn": "লোকের (亻) ত্বকে আলোর (昜) মতো আঘাত — 'আঘাত' (傷)।"
+},
+"k_n1_0157": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে নির্বাচন"},
+{"component":"寺","meaning_bn":"মন্দির","role_bn":"মন্দিরের দ্বার খোলা"}
+],
+"story_bn": "হাত দিয়ে (扌) মন্দিরের (寺) দ্বার খোলা — 'নির্বাচন' (択)।"
+},
+"k_n1_0158": {
+"components": [
+{"component":"禾","meaning_bn":"ধান","role_bn":"ধানের শীষ"},
+{"component":"冃","meaning_bn":"চাদর","role_bn":"চাদর দিয়ে ঢাকা"}
+],
+"story_bn": "ধানের (禾) শীষে চাদর (冃) — 'সেরা' (秀)।"
+},
+"k_n1_0159": {
+"components": [
+{"component":"彳","meaning_bn":"হাঁটা","role_bn":"হাঁটার চিহ্ন"},
+{"component":"征","meaning_bn":"যাত্রা","role_bn":"যাত্রার লক্ষণ"}
+],
+"story_bn": "হাঁটা (彳) দিয়ে যাত্রা (征) করা — 'লক্ষণ' (徴)।"
+},
+"k_n1_0160": {
+"components": [
+{"component":"単","meaning_bn":"একক","role_bn":"একক বুলেট"},
+{"component":"犮","meaning_bn":"কীট","role_bn":"কীট ছোঁড়া"}
+],
+"story_bn": "একক (単) কীট (犮) ছোঁড়া — 'বুলেট' (弾)।"
+},
+"k_n1_0161": {
+"components": [
+{"component":"亻","meaning_bn":"লোক","role_bn":"লোক ক্ষতিপূরণ"},
+{"component":"賞","meaning_bn":"পুরস্কার","role_bn":"পুরস্কার দিয়ে ক্ষতিপূরণ"}
+],
+"story_bn": "লোক (亻) পুরস্কার (賞) দিয়ে ক্ষতিপূরণ — 'ক্ষতিপূরণ' (償)।"
+},
+"k_n1_0162": {
+"components": [
+{"component":"工","meaning_bn":"কাজ","role_bn":"কাজের ফলাফল"},
+{"component":"攵","meaning_bn":"হাত","role_bn":"হাত দিয়ে কাজ শেষ"}
+],
+"story_bn": "কাজ (工) হাত (攵) দিয়ে শেষ করা — 'অর্জন' (功)।"
+},
+"k_n1_0163": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে ভিত্তি"},
+{"component":"豦","meaning_bn":"বিল","role_bn":"বিলের চিহ্ন"}
+],
+"story_bn": "হাত দিয়ে (扌) বিলে (豦) চিহ্ন দলো — 'ভিত্তি' (拠)।"
+},
+"k_n1_0164": {
+"components": [
+{"component":"禾","meaning_bn":"ধান","role_bn":"ধানের নিচে"},
+{"component":"必","meaning_bn":"নিশ্চিত","role_bn":"নিশ্চিত গোপন"}
+],
+"story_bn": "ধানের (禾) নিচে নিশ্চিত (必) গোপন — 'গোপন' (秘)।"
+},
+"k_n1_0165": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"বড় হাত ধর"},
+{"component":"巨","meaning_bn":"বড়","role_bn":"বড় হাত দিয়ে ধর"}
+],
+"story_bn": "বড় (巨) হাত দিয়ে (扌) ধর — 'প্রত্যাখ্যান' (拒)।"
+},
+"k_n1_0166": {
+"components": [
+{"component":"开","meaning_bn":"খোলা","role_bn":"খোলার চাকা"},
+{"component":"刂","meaning_bn":"চাকা","role_bn":"চাকা দিয়ে শাস্তি"}
+],
+"story_bn": "খোলার (开) চাকা দিয়ে (刂) দেওয়া — 'শাস্তি' (刑)।"
+},
+"k_n1_0167": {
+"components": [
+{"component":"土","meaning_bn":"মাটি","role_bn":"মাটির ঢিবি"},
+{"component":"童","meaning_bn":"শিশু","role_bn":"শিশুর ঢিবি"}
+],
+"story_bn": "মাটির (土) শিশু (童) — 'ঢিবি' (塚)।"
+}
+}

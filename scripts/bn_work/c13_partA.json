@@ -1,0 +1,552 @@
+{
+ "k_n1_1201": {
+  "components": [
+   {
+    "component": "力",
+    "meaning_bn": "শক্তি",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "শক্তির (力) ভাঁজ, কঠোর চেহারা — 'দৃঢ়/প্রবল' (勁)।"
+ },
+ "k_n1_1202": {
+  "components": [
+   {
+    "component": "力",
+    "meaning_bn": "শক্তি",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "শক্তির (力) ভাঁজ, হঠাৎ ওঠা — 'হঠাৎ/উত্থান' (勃)।"
+ },
+ "k_n1_1203": {
+  "components": [
+   {
+    "component": "勺",
+    "meaning_bn": "চামচ",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "চামচের (勺) ভাঁজ — \"পরিমাপ\" (勺)।"
+ },
+ "k_n1_1204": {
+  "components": [
+   {
+    "component": "勹",
+    "meaning_bn": "জড়িয়ে রাখা",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "জড়িয়ে রাখার (勹) হাকের বাঁক — \"বাঁক/খুঁটি\" (勾)।"
+ },
+ "k_n1_1205": {
+  "components": [
+   {
+    "component": "匁",
+    "meaning_bn": "ওজন",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "ওজনের (monme) ভাঁজ — 'ওজন' (匁)।"
+ },
+ "k_n1_1206": {
+  "components": [
+   {
+    "component": "水",
+    "meaning_bn": "জল",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "জলের (水) স্রোতে জ্ঞান জমলে — 'জ্ঞান/সাম্রাট' (叡)।"
+ },
+ "k_n1_1207": {
+  "components": [
+   {
+    "component": "尸",
+    "meaning_bn": "দেহ/শিকার",
+    "role_bn": "আকরীতি"
+   },
+   {
+    "component": "史",
+    "meaning_bn": "ইতিহাস",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "দেহের (尸) ইতিহাস (史) — 'কর্মকর্তা' (吏)।"
+ },
+ "k_n1_1208": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "今",
+    "meaning_bn": "আজ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখের (口) আজকের (今) গলা — 'গলা/গলাবন্ধ' (咽)।"
+ },
+ "k_n1_1209": {
+  "components": [
+   {
+    "component": "十",
+    "meaning_bn": "দশ",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "দশের (十) মুখে (口) প্রশ্ন — \"কি/হায়\" (哉)।"
+ },
+ "k_n1_1210": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "垂",
+    "meaning_bn": "ঝরে পড়া",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখের (口) ঝরে পড়া (垂) — 'লালা' (唾)।"
+ },
+ "k_n1_1211": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "喻",
+    "meaning_bn": "রূপক",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখের (口) রূপক (喻) — 'রূপক/অঙ্ক' (喩)।"
+ },
+ "k_n1_1212": {
+  "components": [
+   {
+    "component": "口",
+    "meaning_bn": "মুখ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "朝",
+    "meaning_bn": "ভোর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মুখের (口) ভোরের (朝) হাসি — \"উপহাস\" (嘲)।"
+ },
+ "k_n1_1213": {
+  "components": [
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "মাটির (土) গুণে বানানো — \"মডেল/আকৃতি\" (塑)।"
+ },
+ "k_n1_1214": {
+  "components": [
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "展",
+    "meaning_bn": "খোলা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাটির (土) খোলা ভরাট (展) — 'ভরাট/পূর্ণ' (塡)।"
+ },
+ "k_n1_1215": {
+  "components": [
+   {
+    "component": "土",
+    "meaning_bn": "মাটি",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "亘",
+    "meaning_bn": "আরও",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মাটির (土) আরও গভীর (亘) খনন — \"চাষ/গড়\" (墾)।"
+ },
+ "k_n1_1216": {
+  "components": [
+   {
+    "component": "大",
+    "meaning_bn": "বড়",
+    "role_bn": "আকরীতি"
+   },
+   {
+    "component": "圭",
+    "meaning_bn": "গাঠ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "বড় (大) আর গাঠ (圭) — 'তারা/দেবতা' (奎)।"
+ },
+ "k_n1_1217": {
+  "components": [
+   {
+    "component": "女",
+    "meaning_bn": "নারী",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "火",
+    "meaning_bn": "আগুন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "নারীর (女) আগুন (火) — 'হিংসা' (妬)।"
+ },
+ "k_n1_1218": {
+  "components": [
+   {
+    "component": "宀",
+    "meaning_bn": "ছাদ",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "有",
+    "meaning_bn": "অর্থাৎ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "ছাদের (宀) অর্থাৎ (有) — 'শান্তি/ক্ষমা' (宥)।"
+ },
+ "k_n1_1219": {
+  "components": [
+   {
+    "component": "山",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "大",
+    "meaning_bn": "বড়",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (山) বড় গিরি (大) — 'গিরি/বুক' (崖)।"
+ },
+ "k_n1_1220": {
+  "components": [
+   {
+    "component": "山",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "凌",
+    "meaning_bn": "উঁচু",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (山) উঁচু শিখর (凌) — 'উচ্চ পর্বত' (崚)।"
+ },
+ "k_n1_1221": {
+  "components": [
+   {
+    "component": "山",
+    "meaning_bn": "পাহাড়",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "高",
+    "meaning_bn": "উচ্চ",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "পাহাড়ের (山) উচ্চতা (高) — 'ফোলা/উচ্চ' (嵩)।"
+ },
+ "k_n1_1222": {
+  "components": [
+   {
+    "component": "王",
+    "meaning_bn": "রত্ন",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "廾",
+    "meaning_bn": "দুই হাত",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "রত্নের (王) দুই হাত (廾) — 'খেলা/আচর' (弄)।"
+ },
+ "k_n1_1223": {
+  "components": [
+   {
+    "component": "二",
+    "meaning_bn": "দুই",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "দুইয়ের (二) টিলা — \"দুই/দ্বিতীয়\" (弐)।"
+ },
+ "k_n1_1224": {
+  "components": [
+   {
+    "component": "彑",
+    "meaning_bn": "খরগোশের মাথা",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "豕",
+    "meaning_bn": "গাভরা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "খরগোশের মাথা (彑) আর গাভরুর (豕) চিহ্ন — \"শ্রেণী/প্রজাতি\" (彙)।"
+ },
+ "k_n1_1225": {
+  "components": [
+   {
+    "component": "如",
+    "meaning_bn": "এমনি",
+    "role_bn": "শব্দ"
+   },
+   {
+    "component": "心",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "এমনি (如) মনের (心) ক্ষমা — 'ক্ষমা/বিরতি' (恕)।"
+ },
+ "k_n1_1226": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "栗",
+    "meaning_bn": "কাঠ/ভয়",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (忄) কাঠের ভয় (栗) — 'ভয়/ভীতি' (慄)।"
+ },
+ "k_n1_1227": {
+  "components": [
+   {
+    "component": "忄",
+    "meaning_bn": "মন",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "景",
+    "meaning_bn": "দৃশ্য",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "মনের (忄) দৃশ্য (景) — 'আকাঙ্ক্ষা/ভালোবাসা' (憬)।"
+ },
+ "k_n1_1228": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "立",
+    "meaning_bn": "খাড়া",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "হাতের (扌) খাড়া টান (立) — 'আপহরণ/টান' (拉)।"
+ },
+ "k_n1_1229": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "及",
+    "meaning_bn": "পৌঁছানো",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "হাতের (扌) পৌঁছানো (及) — 'প্রগতি' (捗)।"
+ },
+ "k_n1_1230": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "疌",
+    "meaning_bn": "দ্রুত",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "হাতের (扌) দ্রুত আঘাত (疌) — 'জয়/দ্রুত' (捷)।"
+ },
+ "k_n1_1231": {
+  "components": [
+   {
+    "component": "扌",
+    "meaning_bn": "হাত",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "那",
+    "meaning_bn": "ওটুকু",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "হাতের (扌) ওটুকু (那) চাপ — \"সিল/চাপ\" (捺)।"
+ },
+ "k_n1_1232": {
+  "components": [
+   {
+    "component": "斤",
+    "meaning_bn": "কুড়াল",
+    "role_bn": "আকরীতি"
+   }
+  ],
+  "story_bn": "কুড়াল, পরিমাপের ভাঁজ — 'পরিমাপ/কুড়াল' (斤)।"
+ },
+ "k_n1_1233": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "一",
+    "meaning_bn": "মাটি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) মাটির (一) ভোর — 'ভোর/সকাল' (旦)।"
+ },
+ "k_n1_1234": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "卬",
+    "meaning_bn": "ওঠা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) ওঠা (卬) — \"উত্থান\" (昂)।"
+ },
+ "k_n1_1235": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "未",
+    "meaning_bn": "আগামী",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) আগামী (未) অস্পষ্টতা — 'অস্পষ্ট/অন্ধকার' (昧)।"
+ },
+ "k_n1_1236": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) তারার সন্নিধান — \"প্লেয়াড তারা\" (昴)।"
+ },
+ "k_n1_1237": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "安",
+    "meaning_bn": "শান্তি",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) শান্তি (安) — 'শান্ত/প্রসন্ন' (晏)।"
+ },
+ "k_n1_1238": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "成",
+    "meaning_bn": "সম্পন্ন",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) সম্পন্ন আলো (成) — \"উজ্জ্বল\" (晟)।"
+ },
+ "k_n1_1239": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "辰",
+    "meaning_bn": "ভোর",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) ভোরের (辰) আলো — 'সকাল' (晨)।"
+ },
+ "k_n1_1240": {
+  "components": [
+   {
+    "component": "日",
+    "meaning_bn": "সূর্য",
+    "role_bn": "অর্থ"
+   },
+   {
+    "component": "愛",
+    "meaning_bn": "ভালোবাসা",
+    "role_bn": "শব্দ"
+   }
+  ],
+  "story_bn": "সূর্যের (日) ভালোবাসার (愛) অস্পষ্ট আলো — 'অস্পষ্ট' (曖)।"
+ }
+}

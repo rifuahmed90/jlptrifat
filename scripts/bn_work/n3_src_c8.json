@@ -1,0 +1,992 @@
+[
+ {
+  "id": "w_n3_1450",
+  "word": "本人",
+  "reading": "ほんにん",
+  "en": "the person himself"
+ },
+ {
+  "id": "w_n3_1451",
+  "word": "本物",
+  "reading": "ほんもの",
+  "en": "genuine article"
+ },
+ {
+  "id": "w_n3_1452",
+  "word": "ぼんやり",
+  "reading": "ぼんやり",
+  "en": "absent-minded, block-head, dim, faint, vague"
+ },
+ {
+  "id": "w_n3_1454",
+  "word": "まあ",
+  "reading": "まあ",
+  "en": "(female) you might say"
+ },
+ {
+  "id": "w_n3_1455",
+  "word": "マーケット",
+  "reading": "マーケット",
+  "en": "market"
+ },
+ {
+  "id": "w_n3_1456",
+  "word": "マイク",
+  "reading": "マイク",
+  "en": "mike"
+ },
+ {
+  "id": "w_n3_1457",
+  "word": "迷子",
+  "reading": "まいご",
+  "en": "lost (stray) child"
+ },
+ {
+  "id": "w_n3_1458",
+  "word": "任せる",
+  "reading": "まかせる",
+  "en": "to entrust to another, to leave to"
+ },
+ {
+  "id": "w_n3_1459",
+  "word": "幕",
+  "reading": "まく",
+  "en": "curtain, bunting, act (in play)"
+ },
+ {
+  "id": "w_n3_1461",
+  "word": "孫",
+  "reading": "まご",
+  "en": "grandchild"
+ },
+ {
+  "id": "w_n3_1462",
+  "word": "まさか",
+  "reading": "まさか",
+  "en": "by no means"
+ },
+ {
+  "id": "w_n3_1463",
+  "word": "まさに",
+  "reading": "まさに",
+  "en": "correctly, surely"
+ },
+ {
+  "id": "w_n3_1464",
+  "word": "増す",
+  "reading": "ます",
+  "en": "to increase, to grow"
+ },
+ {
+  "id": "w_n3_1467",
+  "word": "ますます",
+  "reading": "ますます",
+  "en": "increasingly, more and more"
+ },
+ {
+  "id": "w_n3_1468",
+  "word": "街",
+  "reading": "まち",
+  "en": "town, street, road"
+ },
+ {
+  "id": "w_n3_1469",
+  "word": "間違い",
+  "reading": "まちがい",
+  "en": "mistake"
+ },
+ {
+  "id": "w_n3_1472",
+  "word": "全く",
+  "reading": "まったく",
+  "en": "really, truly, entirely, completely"
+ },
+ {
+  "id": "w_n3_1473",
+  "word": "祭",
+  "reading": "まつり",
+  "en": "festival, feast"
+ },
+ {
+  "id": "w_n3_1475",
+  "word": "真似",
+  "reading": "まね",
+  "en": "mimicry, imitation, behavior, pretense"
+ },
+ {
+  "id": "w_n3_1476",
+  "word": "招く",
+  "reading": "まねく",
+  "en": "to invite"
+ },
+ {
+  "id": "w_n3_1477",
+  "word": "ママ",
+  "reading": "ママ",
+  "en": "Mama"
+ },
+ {
+  "id": "w_n3_1478",
+  "word": "豆",
+  "reading": "まめ",
+  "en": "beans, peas"
+ },
+ {
+  "id": "w_n3_1479",
+  "word": "守る",
+  "reading": "まもる",
+  "en": "to protect, to obey, to guard, to abide (by the rules)"
+ },
+ {
+  "id": "w_n3_1480",
+  "word": "丸",
+  "reading": "まる",
+  "en": "circle, full (month), perfection, purity, suffix for ship names"
+ },
+ {
+  "id": "w_n3_1481",
+  "word": "まるで",
+  "reading": "まるで",
+  "en": "quite, entirely, completely"
+ },
+ {
+  "id": "w_n3_1482",
+  "word": "回す",
+  "reading": "まわす",
+  "en": "to turn, to revolve"
+ },
+ {
+  "id": "w_n3_1483",
+  "word": "回り",
+  "reading": "まわり",
+  "en": "circumference, surroundings, circulation"
+ },
+ {
+  "id": "w_n3_1484",
+  "word": "万一",
+  "reading": "まんいち",
+  "en": "by some chance, by some possibility, if by any chance"
+ },
+ {
+  "id": "w_n3_1485",
+  "word": "満足",
+  "reading": "まんぞく",
+  "en": "satisfaction"
+ },
+ {
+  "id": "w_n3_1488",
+  "word": "見送り",
+  "reading": "みおくり",
+  "en": "seeing one off, farewell, escort"
+ },
+ {
+  "id": "w_n3_1490",
+  "word": "見事",
+  "reading": "みごと",
+  "en": "splendid, magnificent, beautiful, admirable"
+ },
+ {
+  "id": "w_n3_1492",
+  "word": "満ちる",
+  "reading": "みちる",
+  "en": "to be full, to rise (tide), to mature, to expire"
+ },
+ {
+  "id": "w_n3_1493",
+  "word": "密",
+  "reading": "みつ",
+  "en": "dense, thick, crowded"
+ },
+ {
+  "id": "w_n3_1494",
+  "word": "認める",
+  "reading": "みとめる",
+  "en": "to recognize, to appreciate, to approve, to admit, to notice"
+ },
+ {
+  "id": "w_n3_1495",
+  "word": "見舞い",
+  "reading": "みまい",
+  "en": "enquiry, expression of sympathy, expression of concern"
+ },
+ {
+  "id": "w_n3_1497",
+  "word": "都",
+  "reading": "みやこ",
+  "en": "capital"
+ },
+ {
+  "id": "w_n3_1498",
+  "word": "妙",
+  "reading": "みょう",
+  "en": "strange, unusual"
+ },
+ {
+  "id": "w_n3_1501",
+  "word": "魅力",
+  "reading": "みりょく",
+  "en": "charm, fascination, glamour"
+ },
+ {
+  "id": "w_n3_1502",
+  "word": "ミルク",
+  "reading": "ミルク",
+  "en": "milk"
+ },
+ {
+  "id": "w_n3_1503",
+  "word": "無",
+  "reading": "む",
+  "en": "nothing, naught, nil, zero"
+ },
+ {
+  "id": "w_n3_1504",
+  "word": "向かい",
+  "reading": "むかい",
+  "en": "facing, opposite, across the street, other side"
+ },
+ {
+  "id": "w_n3_1507",
+  "word": "向ける",
+  "reading": "むける",
+  "en": "to turn towards, to point"
+ },
+ {
+  "id": "w_n3_1508",
+  "word": "無視",
+  "reading": "むし",
+  "en": "disregard, ignore"
+ },
+ {
+  "id": "w_n3_1510",
+  "word": "寧ろ",
+  "reading": "むしろ",
+  "en": "rather, better, instead"
+ },
+ {
+  "id": "w_n3_1511",
+  "word": "結ぶ",
+  "reading": "むすぶ",
+  "en": "to tie, to bind, to link"
+ },
+ {
+  "id": "w_n3_1512",
+  "word": "無駄",
+  "reading": "むだ",
+  "en": "futility, uselessness"
+ },
+ {
+  "id": "w_n3_1513",
+  "word": "夢中",
+  "reading": "むちゅう",
+  "en": "daze, (in a) trance, ecstasy, delirium, engrossment"
+ },
+ {
+  "id": "w_n3_1514",
+  "word": "胸",
+  "reading": "むね",
+  "en": "breast, chest"
+ },
+ {
+  "id": "w_n3_1516",
+  "word": "芽",
+  "reading": "め",
+  "en": "sprout"
+ },
+ {
+  "id": "w_n3_1517",
+  "word": "明確",
+  "reading": "めいかく",
+  "en": "clear up, clarify, define"
+ },
+ {
+  "id": "w_n3_1518",
+  "word": "命じる",
+  "reading": "めいじる",
+  "en": "to order, to command, to appoint"
+ },
+ {
+  "id": "w_n3_1519",
+  "word": "名人",
+  "reading": "めいじん",
+  "en": "master, expert"
+ },
+ {
+  "id": "w_n3_1520",
+  "word": "命令",
+  "reading": "めいれい",
+  "en": "order, command, decree, directive, (software) instruction"
+ },
+ {
+  "id": "w_n3_1521",
+  "word": "迷惑",
+  "reading": "めいわく",
+  "en": "trouble, bother, annoyance"
+ },
+ {
+  "id": "w_n3_1522",
+  "word": "飯",
+  "reading": "めし",
+  "en": "(slang) meals, food"
+ },
+ {
+  "id": "w_n3_1523",
+  "word": "滅多に",
+  "reading": "めったに",
+  "en": "rarely (with neg. verb), seldom"
+ },
+ {
+  "id": "w_n3_1524",
+  "word": "メモ",
+  "reading": "メモ",
+  "en": "memorandum"
+ },
+ {
+  "id": "w_n3_1525",
+  "word": "綿",
+  "reading": "めん",
+  "en": "cotton, padding"
+ },
+ {
+  "id": "w_n3_1527",
+  "word": "免許",
+  "reading": "めんきょ",
+  "en": "license, permit, licence, certificate"
+ },
+ {
+  "id": "w_n3_1529",
+  "word": "メンバー",
+  "reading": "メンバー",
+  "en": "member"
+ },
+ {
+  "id": "w_n3_1530",
+  "word": "申し込む",
+  "reading": "もうしこむ",
+  "en": "to apply for, to make an application"
+ },
+ {
+  "id": "w_n3_1531",
+  "word": "申し訳",
+  "reading": "もうしわけ",
+  "en": "apology, excuse"
+ },
+ {
+  "id": "w_n3_1532",
+  "word": "毛布",
+  "reading": "もうふ",
+  "en": "blanket"
+ },
+ {
+  "id": "w_n3_1533",
+  "word": "燃える",
+  "reading": "もえる",
+  "en": "to burn"
+ },
+ {
+  "id": "w_n3_1535",
+  "word": "目標",
+  "reading": "もくひょう",
+  "en": "mark, objective, target"
+ },
+ {
+  "id": "w_n3_1536",
+  "word": "木曜",
+  "reading": "もくよう",
+  "en": "Thursday"
+ },
+ {
+  "id": "w_n3_1538",
+  "word": "もしも",
+  "reading": "もしも",
+  "en": "if"
+ },
+ {
+  "id": "w_n3_1539",
+  "word": "持ち上げる",
+  "reading": "もちあげる",
+  "en": "to raise, to lift up, to flatter"
+ },
+ {
+  "id": "w_n3_1540",
+  "word": "用いる",
+  "reading": "もちいる",
+  "en": "to use, to make use of"
+ },
+ {
+  "id": "w_n3_1541",
+  "word": "尤も",
+  "reading": "もっとも",
+  "en": "quite right, plausible, natural, but then, although"
+ },
+ {
+  "id": "w_n3_1542",
+  "word": "基",
+  "reading": "もと",
+  "en": "basis"
+ },
+ {
+  "id": "w_n3_1543",
+  "word": "元",
+  "reading": "もと",
+  "en": "origin, original, former"
+ },
+ {
+  "id": "w_n3_1544",
+  "word": "素",
+  "reading": "もと",
+  "en": "origin, source, beginning"
+ },
+ {
+  "id": "w_n3_1545",
+  "word": "戻す",
+  "reading": "もどす",
+  "en": "to restore, to put back, to return"
+ },
+ {
+  "id": "w_n3_1546",
+  "word": "基づく",
+  "reading": "もとづく",
+  "en": "to be grounded on, to be based on, to be due to, to originate from"
+ },
+ {
+  "id": "w_n3_1548",
+  "word": "者",
+  "reading": "もの",
+  "en": "person"
+ },
+ {
+  "id": "w_n3_1549",
+  "word": "物音",
+  "reading": "ものおと",
+  "en": "sounds"
+ },
+ {
+  "id": "w_n3_1550",
+  "word": "物語",
+  "reading": "ものがたり",
+  "en": "tale, story, legend"
+ },
+ {
+  "id": "w_n3_1551",
+  "word": "物事",
+  "reading": "ものごと",
+  "en": "things, everything"
+ },
+ {
+  "id": "w_n3_1552",
+  "word": "模様",
+  "reading": "もよう",
+  "en": "pattern, figure, design"
+ },
+ {
+  "id": "w_n3_1553",
+  "word": "文句",
+  "reading": "もんく",
+  "en": "phrase, complaint"
+ },
+ {
+  "id": "w_n3_1555",
+  "word": "役",
+  "reading": "やく",
+  "en": "use, service, role, position"
+ },
+ {
+  "id": "w_n3_1556",
+  "word": "約",
+  "reading": "やく",
+  "en": "approximately, about, some"
+ },
+ {
+  "id": "w_n3_1557",
+  "word": "役割",
+  "reading": "やくわり",
+  "en": "part, assigning (allotment of) parts, role, duties"
+ },
+ {
+  "id": "w_n3_1558",
+  "word": "家賃",
+  "reading": "やちん",
+  "en": "rent"
+ },
+ {
+  "id": "w_n3_1559",
+  "word": "厄介",
+  "reading": "やっかい",
+  "en": "trouble, burden, care, bother"
+ },
+ {
+  "id": "w_n3_1560",
+  "word": "宿",
+  "reading": "やど",
+  "en": "inn, lodging"
+ },
+ {
+  "id": "w_n3_1561",
+  "word": "雇う",
+  "reading": "やとう",
+  "en": "to employ, to hire"
+ },
+ {
+  "id": "w_n3_1562",
+  "word": "屋根",
+  "reading": "やね",
+  "en": "roof"
+ },
+ {
+  "id": "w_n3_1564",
+  "word": "辞める",
+  "reading": "やめる",
+  "en": "to retire"
+ },
+ {
+  "id": "w_n3_1565",
+  "word": "やや",
+  "reading": "やや",
+  "en": "a little, partially, somewhat, a short time, a while"
+ },
+ {
+  "id": "w_n3_1566",
+  "word": "唯一",
+  "reading": "ゆいいつ",
+  "en": "only, sole, unique"
+ },
+ {
+  "id": "w_n3_1567",
+  "word": "言う",
+  "reading": "ゆう",
+  "en": "to say"
+ },
+ {
+  "id": "w_n3_1568",
+  "word": "勇気",
+  "reading": "ゆうき",
+  "en": "courage, bravery, valour, nerve, boldness"
+ },
+ {
+  "id": "w_n3_1569",
+  "word": "有効",
+  "reading": "ゆうこう",
+  "en": "validity, availability, effectiveness"
+ },
+ {
+  "id": "w_n3_1570",
+  "word": "優秀",
+  "reading": "ゆうしゅう",
+  "en": "superiority, excellence"
+ },
+ {
+  "id": "w_n3_1572",
+  "word": "友情",
+  "reading": "ゆうじょう",
+  "en": "friendship, fellowship"
+ },
+ {
+  "id": "w_n3_1574",
+  "word": "有能",
+  "reading": "ゆうのう",
+  "en": "able, capable, efficient, skill"
+ },
+ {
+  "id": "w_n3_1575",
+  "word": "郵便",
+  "reading": "ゆうびん",
+  "en": "mail, postal service"
+ },
+ {
+  "id": "w_n3_1576",
+  "word": "夕べ",
+  "reading": "ゆうべ",
+  "en": "evening"
+ },
+ {
+  "id": "w_n3_1577",
+  "word": "ユーモア",
+  "reading": "ユーモア",
+  "en": "humor"
+ },
+ {
+  "id": "w_n3_1578",
+  "word": "有利",
+  "reading": "ゆうり",
+  "en": "advantageous, better, profitable, lucrative"
+ },
+ {
+  "id": "w_n3_1579",
+  "word": "床",
+  "reading": "ゆか",
+  "en": "floor"
+ },
+ {
+  "id": "w_n3_1581",
+  "word": "譲る",
+  "reading": "ゆずる",
+  "en": "to turn over, to assign, to hand over"
+ },
+ {
+  "id": "w_n3_1583",
+  "word": "ゆっくり",
+  "reading": "ゆっくり",
+  "en": "slowly, at ease"
+ },
+ {
+  "id": "w_n3_1584",
+  "word": "許す",
+  "reading": "ゆるす",
+  "en": "to permit, to allow, to approve"
+ },
+ {
+  "id": "w_n3_1585",
+  "word": "夜明け",
+  "reading": "よあけ",
+  "en": "dawn, daybreak"
+ },
+ {
+  "id": "w_n3_1586",
+  "word": "よい",
+  "reading": "よい",
+  "en": "good, nice, pleasant, ok"
+ },
+ {
+  "id": "w_n3_1587",
+  "word": "酔う",
+  "reading": "よう",
+  "en": "to get drunk, to become intoxicated"
+ },
+ {
+  "id": "w_n3_1588",
+  "word": "様",
+  "reading": "よう",
+  "en": "way, manner, kind"
+ },
+ {
+  "id": "w_n3_1591",
+  "word": "要求",
+  "reading": "ようきゅう",
+  "en": "request, demand, requisition"
+ },
+ {
+  "id": "w_n3_1593",
+  "word": "様子",
+  "reading": "ようす",
+  "en": "aspect, state, appearance"
+ },
+ {
+  "id": "w_n3_1594",
+  "word": "要するに",
+  "reading": "ようするに",
+  "en": "in a word, after all, the point is .., in short .."
+ },
+ {
+  "id": "w_n3_1595",
+  "word": "要素",
+  "reading": "ようそ",
+  "en": "element"
+ },
+ {
+  "id": "w_n3_1596",
+  "word": "要点",
+  "reading": "ようてん",
+  "en": "gist, main point"
+ },
+ {
+  "id": "w_n3_1597",
+  "word": "曜日",
+  "reading": "ようび",
+  "en": "day of the week"
+ },
+ {
+  "id": "w_n3_1598",
+  "word": "ヨーロッパ",
+  "reading": "ヨーロッパ",
+  "en": "Europe"
+ },
+ {
+  "id": "w_n3_1599",
+  "word": "予期",
+  "reading": "よき",
+  "en": "expectation, assume will happen, forecast"
+ },
+ {
+  "id": "w_n3_1600",
+  "word": "横切る",
+  "reading": "よこぎる",
+  "en": "to cross (e.g. arms), to traverse"
+ },
+ {
+  "id": "w_n3_1601",
+  "word": "予算",
+  "reading": "よさん",
+  "en": "estimate, budget"
+ },
+ {
+  "id": "w_n3_1603",
+  "word": "予測",
+  "reading": "よそく",
+  "en": "prediction, estimation"
+ },
+ {
+  "id": "w_n3_1604",
+  "word": "ヨット",
+  "reading": "ヨット",
+  "en": "yacht"
+ },
+ {
+  "id": "w_n3_1605",
+  "word": "夜中",
+  "reading": "よなか",
+  "en": "midnight, dead of night"
+ },
+ {
+  "id": "w_n3_1607",
+  "word": "余分",
+  "reading": "よぶん",
+  "en": "extra, excess, surplus"
+ },
+ {
+  "id": "w_n3_1608",
+  "word": "予報",
+  "reading": "よほう",
+  "en": "forecast, prediction"
+ },
+ {
+  "id": "w_n3_1609",
+  "word": "予防",
+  "reading": "よぼう",
+  "en": "prevention, precaution, protection against"
+ },
+ {
+  "id": "w_n3_1611",
+  "word": "嫁",
+  "reading": "よめ",
+  "en": "bride, daughter-in-law"
+ },
+ {
+  "id": "w_n3_1613",
+  "word": "よると",
+  "reading": "よると",
+  "en": "according to"
+ },
+ {
+  "id": "w_n3_1614",
+  "word": "喜び",
+  "reading": "よろこび",
+  "en": "(a) joy, (a) delight, rapture, pleasure, gratification, rejoicing, congratulations, felicitations"
+ },
+ {
+  "id": "w_n3_1615",
+  "word": "よろしく",
+  "reading": "よろしく",
+  "en": "well, properly, suitably, best regards, please remember me"
+ },
+ {
+  "id": "w_n3_1616",
+  "word": "来",
+  "reading": "らい",
+  "en": "for (10 days), next (year)"
+ },
+ {
+  "id": "w_n3_1617",
+  "word": "ライター",
+  "reading": "ライター",
+  "en": "lighter, rider, writer"
+ },
+ {
+  "id": "w_n3_1618",
+  "word": "楽",
+  "reading": "らく",
+  "en": "comfort, ease"
+ },
+ {
+  "id": "w_n3_1619",
+  "word": "ラケット",
+  "reading": "ラケット",
+  "en": "paddle, racket"
+ },
+ {
+  "id": "w_n3_1620",
+  "word": "利益",
+  "reading": "りえき",
+  "en": "profits, gains, (political, economic) interest"
+ },
+ {
+  "id": "w_n3_1621",
+  "word": "理解",
+  "reading": "りかい",
+  "en": "understanding, comprehension"
+ },
+ {
+  "id": "w_n3_1622",
+  "word": "陸",
+  "reading": "りく",
+  "en": "six (used in legal documents)"
+ },
+ {
+  "id": "w_n3_1624",
+  "word": "離婚",
+  "reading": "りこん",
+  "en": "divorce"
+ },
+ {
+  "id": "w_n3_1625",
+  "word": "理想",
+  "reading": "りそう",
+  "en": "ideal"
+ },
+ {
+  "id": "w_n3_1626",
+  "word": "率",
+  "reading": "りつ",
+  "en": "rate, ratio, proportion, percentage"
+ },
+ {
+  "id": "w_n3_1627",
+  "word": "留学",
+  "reading": "りゅうがく",
+  "en": "studying abroad"
+ },
+ {
+  "id": "w_n3_1628",
+  "word": "流行",
+  "reading": "りゅうこう",
+  "en": "fashionable, fad, in vogue, prevailing"
+ },
+ {
+  "id": "w_n3_1629",
+  "word": "量",
+  "reading": "りょう",
+  "en": "quantity, amount, volume, portion (of food)"
+ },
+ {
+  "id": "w_n3_1633",
+  "word": "礼",
+  "reading": "れい",
+  "en": "expression of gratitude"
+ },
+ {
+  "id": "w_n3_1634",
+  "word": "礼儀",
+  "reading": "れいぎ",
+  "en": "manners, courtesy, etiquette"
+ },
+ {
+  "id": "w_n3_1635",
+  "word": "冷静",
+  "reading": "れいせい",
+  "en": "calm, composure, coolness, serenity"
+ },
+ {
+  "id": "w_n3_1636",
+  "word": "列",
+  "reading": "れつ",
+  "en": "queue, line, row"
+ },
+ {
+  "id": "w_n3_1638",
+  "word": "連想",
+  "reading": "れんそう",
+  "en": "association (of ideas), suggestion"
+ },
+ {
+  "id": "w_n3_1639",
+  "word": "連続",
+  "reading": "れんぞく",
+  "en": "serial, consecutive, continuity, continuing"
+ },
+ {
+  "id": "w_n3_1642",
+  "word": "ロケット",
+  "reading": "ロケット",
+  "en": "locket, rocket"
+ },
+ {
+  "id": "w_n3_1643",
+  "word": "論じる",
+  "reading": "ろんじる",
+  "en": "to argue, to discuss, to debate"
+ },
+ {
+  "id": "w_n3_1644",
+  "word": "論争",
+  "reading": "ろんそう",
+  "en": "controversy, dispute"
+ },
+ {
+  "id": "w_n3_1645",
+  "word": "論文",
+  "reading": "ろんぶん",
+  "en": "thesis, essay, treatise, paper"
+ },
+ {
+  "id": "w_n3_1646",
+  "word": "輪",
+  "reading": "わ",
+  "en": "ring, hoop, circle"
+ },
+ {
+  "id": "w_n3_1647",
+  "word": "ワイン",
+  "reading": "ワイン",
+  "en": "wine"
+ },
+ {
+  "id": "w_n3_1648",
+  "word": "わがまま",
+  "reading": "わがまま",
+  "en": "selfishness, egoism, wilfulness, disobedience, whim"
+ },
+ {
+  "id": "w_n3_1649",
+  "word": "別れ",
+  "reading": "わかれ",
+  "en": "parting, separation, farewell"
+ },
+ {
+  "id": "w_n3_1650",
+  "word": "脇",
+  "reading": "わき",
+  "en": "side"
+ },
+ {
+  "id": "w_n3_1651",
+  "word": "分ける",
+  "reading": "わける",
+  "en": "to divide, to separate"
+ },
+ {
+  "id": "w_n3_1652",
+  "word": "わざと",
+  "reading": "わざと",
+  "en": "on purpose"
+ },
+ {
+  "id": "w_n3_1654",
+  "word": "話題",
+  "reading": "わだい",
+  "en": "topic, subject"
+ },
+ {
+  "id": "w_n3_1655",
+  "word": "笑い",
+  "reading": "わらい",
+  "en": "laugh, laughter, smile"
+ },
+ {
+  "id": "w_n3_1656",
+  "word": "割る",
+  "reading": "わる",
+  "en": "to divide, to cut, to break, to halve"
+ },
+ {
+  "id": "w_n3_1658",
+  "word": "我々",
+  "reading": "われわれ",
+  "en": "we"
+ },
+ {
+  "id": "w_n3_1659",
+  "word": "湾",
+  "reading": "わん",
+  "en": "bay, gulf, inlet"
+ }
+]

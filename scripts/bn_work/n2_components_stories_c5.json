@@ -1,0 +1,1417 @@
+{
+  "k_n2_0201": {
+    "components": [
+      {
+        "component": "冎",
+        "meaning_bn": "দুই পায়ে দাঁড়ানো চিহ্ন",
+        "role_bn": "দাঁড়ানো চিহ্ন"
+      },
+      {
+        "component": "月",
+        "meaning_bn": "হাড় / চাঁদ",
+        "role_bn": "হাড়"
+      }
+    ],
+    "story_bn": "দাঁড়ানো চিহ্ন (冎) হাড়ের (月) মতো — 'হাড়' (骨)।"
+  },
+  "k_n2_0202": {
+    "components": [
+      {
+        "component": "人",
+        "meaning_bn": "মানুষ",
+        "role_bn": "দাঁড়ানো মানুষ"
+      },
+      {
+        "component": "頁",
+        "meaning_bn": "মাথা / পাতা",
+        "role_bn": "মাথা"
+      },
+      {
+        "component": "止",
+        "meaning_bn": "থামা",
+        "role_bn": "থামার দিক"
+      }
+    ],
+    "story_bn": "মাথা (頁) নিচে থামা (止) মানুষ — 'ঢেলে পড়া' (傾)।"
+  },
+  "k_n2_0203": {
+    "components": [
+      {
+        "component": "尸",
+        "meaning_bn": "মৃতদেহ",
+        "role_bn": "শোওয়ার দিক"
+      },
+      {
+        "component": "急",
+        "meaning_bn": "জরুরি / দ্রুত",
+        "role_bn": "জরুরি"
+      },
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠের চিহ্ন"
+      }
+    ],
+    "story_bn": "শোয়ার (尸) জরুরি (急) দিক — 'পৌঁছান' (届)।"
+  },
+  "k_n2_0204": {
+    "components": [
+      {
+        "component": "龹",
+        "meaning_bn": "স্ক্রলের উপর",
+        "role_bn": "স্ক্রল"
+      },
+      {
+        "component": "八",
+        "meaning_bn": "দুই ভাগ",
+        "role_bn": "ভাগ"
+      },
+      {
+        "component": "己",
+        "meaning_bn": "নিজ",
+        "role_bn": "স্ক্রল নিজের"
+      }
+    ],
+    "story_bn": "স্ক্রলের (龹) দুই ভাগ (八) নিজ (己) — 'মোটা' (巻)।"
+  },
+  "k_n2_0205": {
+    "components": [
+      {
+        "component": "林",
+        "meaning_bn": "বন",
+        "role_bn": "বন"
+      },
+      {
+        "component": "火",
+        "meaning_bn": "আগুন",
+        "role_bn": "আগুন"
+      }
+    ],
+    "story_bn": "বনের (林) আগুন (火) — 'জ্বলন' (燃)।"
+  },
+  "k_n2_0206": {
+    "components": [
+      {
+        "component": "辶",
+        "meaning_bn": "হাঁটা",
+        "role_bn": "চিহ্নের হাঁটা"
+      },
+      {
+        "component": "亦",
+        "meaning_bn": "সেই",
+        "role_bn": "চিহ্ন"
+      },
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠের চিহ্ন"
+      }
+    ],
+    "story_bn": "হাঁটার (辶) সেই কাঠের (亦+木) চিহ্ন — 'চিহ্ন' (跡)।"
+  },
+  "k_n2_0207": {
+    "components": [
+      {
+        "component": "勹",
+        "meaning_bn": "জড়িয়ে রাখা",
+        "role_bn": "জড়ানো"
+      },
+      {
+        "component": "巳",
+        "meaning_bn": "নোং",
+        "role_bn": "জড়ানোর চিহ্ন"
+      }
+    ],
+    "story_bn": "জড়িয়ে (勹) রাখলে — 'ব্যাক' (包)।"
+  },
+  "k_n2_0208": {
+    "components": [
+      {
+        "component": "馬",
+        "meaning_bn": "ঘোড়া",
+        "role_bn": "ঘোড়া"
+      },
+      {
+        "component": "主",
+        "meaning_bn": "প্রভু",
+        "role_bn": "প্রভু"
+      }
+    ],
+    "story_bn": "ঘোড়া (馬) প্রভুর (主) হাতে — 'নিয়োগ' (駐)।"
+  },
+  "k_n2_0209": {
+    "components": [
+      {
+        "component": "弓",
+        "meaning_bn": "ধনুক",
+        "role_bn": "ধনুক"
+      },
+      {
+        "component": "尰",
+        "meaning_bn": "দুর্বল",
+        "role_bn": "দুর্বল ভঙ্গি"
+      }
+    ],
+    "story_bn": "ধনুকে (弓) দুর্বলতা — 'দুর্বল' (弱)।"
+  },
+  "k_n2_0210": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতা"
+      },
+      {
+        "component": "召",
+        "meaning_bn": "বলানো / আহ্বান",
+        "role_bn": "আহ্বান"
+      },
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "মুখ"
+      }
+    ],
+    "story_bn": "সুতো (糸) দিয়ে আহ্বান (召) — 'উপস্থাপন' (紹)।"
+  },
+  "k_n2_0211": {
+    "components": [
+      {
+        "component": "戶",
+        "meaning_bn": "দরজা",
+        "role_bn": "দরজা"
+      },
+      {
+        "component": "隹",
+        "meaning_bn": "পাখি",
+        "role_bn": "পাখি"
+      }
+    ],
+    "story_bn": "দরজায় (戶) পাখি — 'নিয়োগ' (雇)।"
+  },
+  "k_n2_0212": {
+    "components": [
+      {
+        "component": "日",
+        "meaning_bn": "দিন",
+        "role_bn": "দিন"
+      },
+      {
+        "component": "一",
+        "meaning_bn": "সারি",
+        "role_bn": "সারি"
+      },
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "মুখ"
+      },
+      {
+        "component": "廾",
+        "meaning_bn": "দুই হাত",
+        "role_bn": "দুই হাত"
+      }
+    ],
+    "story_bn": "দিন (日) মুখ (口) দুই হাত (廾) — 'প্রতিস্থাপন' (替)।"
+  },
+  "k_n2_0213": {
+    "components": [
+      {
+        "component": "予",
+        "meaning_bn": "দিয়া / দেওয়া",
+        "role_bn": "দেওয়া"
+      },
+      {
+        "component": "頁",
+        "meaning_bn": "মাথা / পাতা",
+        "role_bn": "মাথা"
+      }
+    ],
+    "story_bn": "মাথা দিয়ে (頁) আগে দিলে (予) — 'অগ্রিম' (預)।"
+  },
+  "k_n2_0214": {
+    "components": [
+      {
+        "component": "火",
+        "meaning_bn": "আগুন",
+        "role_bn": "আগুন"
+      },
+      {
+        "component": "尞",
+        "meaning_bn": "ঝলকানো / দৃষ্টি",
+        "role_bn": "ঝলকানো"
+      }
+    ],
+    "story_bn": "আগুন (火) ঝলকানো — 'পোড়া' (焼)।"
+  },
+  "k_n2_0215": {
+    "components": [
+      {
+        "component": "竹",
+        "meaning_bn": "বাঁশ",
+        "role_bn": "বাঁশ"
+      },
+      {
+        "component": "間",
+        "meaning_bn": "মাঝের জায়গা",
+        "role_bn": "মাঝের জায়গা"
+      }
+    ],
+    "story_bn": "বাঁশের (竹) মাঝের (間) জায়গা — 'সরল' (簡)।"
+  },
+  "k_n2_0216": {
+    "components": [
+      {
+        "component": "音",
+        "meaning_bn": "ধ্বনি",
+        "role_bn": "ধ্বনি"
+      },
+      {
+        "component": "十",
+        "meaning_bn": "দশ",
+        "role_bn": "দশটি"
+      }
+    ],
+    "story_bn": "ধ্বনি (音) দশটি — 'অধ্যায়' (章)।"
+  },
+  "k_n2_0217": {
+    "components": [
+      {
+        "component": "月",
+        "meaning_bn": "মাংস",
+        "role_bn": "মাংস"
+      },
+      {
+        "component": "藏",
+        "meaning_bn": "ভাণ্ডার / চিহ্ন",
+        "role_bn": "অঙ্গের চিহ্ন"
+      }
+    ],
+    "story_bn": "মাংস (月) ভাণ্ডার — 'অঙ্গ' (臓)।"
+  },
+  "k_n2_0218": {
+    "components": [
+      {
+        "component": "彳",
+        "meaning_bn": "পথ / ছোট পদক্ষেপ",
+        "role_bn": "পথ চলার চিহ্ন"
+      },
+      {
+        "component": "聿",
+        "meaning_bn": "কান / শুনান",
+        "role_bn": "শুনানোর চিহ্ন"
+      }
+    ],
+    "story_bn": "পথে (彳) শুনানি — 'নিয়ম' (律)।"
+  },
+  "k_n2_0219": {
+    "components": [
+      {
+        "component": "貝",
+        "meaning_bn": "কড়ি / টাকা",
+        "role_bn": "কড়ি"
+      },
+      {
+        "component": "曽",
+        "meaning_bn": "মুদ্র / পুনরায়",
+        "role_bn": "মুদ্রা"
+      },
+      {
+        "component": "寸",
+        "meaning_bn": "পরিমাপ",
+        "role_bn": "পরিমাপ"
+      }
+    ],
+    "story_bn": "কড়ি (貝) মুদ্রা (曽) দিয়ে — 'উপহার' (贈)।"
+  },
+  "k_n2_0220": {
+    "components": [
+      {
+        "component": "昭",
+        "meaning_bn": "জ্যোতি / দৃষ্টি",
+        "role_bn": "জ্যোতি"
+      },
+      {
+        "component": "火",
+        "meaning_bn": "আগুন",
+        "role_bn": "আগুন"
+      }
+    ],
+    "story_bn": "জ্যোতি (昭) আগুন — 'আলো' (照)।"
+  },
+  "k_n2_0221": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "ঘাস"
+      },
+      {
+        "component": "甫",
+        "meaning_bn": "পুরুষ / কাজ",
+        "role_bn": "কাজ"
+      }
+    ],
+    "story_bn": "ঘাস (艹) পুরুষ — 'পাতলা' (薄)।"
+  },
+  "k_n2_0222": {
+    "components": [
+      {
+        "component": "君",
+        "meaning_bn": "প্রভু / রাজা",
+        "role_bn": "প্রভু"
+      },
+      {
+        "component": "羊",
+        "meaning_bn": "ভেড়া",
+        "role_bn": "ভেড়া"
+      }
+    ],
+    "story_bn": "প্রভুর (君) ভেড়া — 'দল' (群)।"
+  },
+  "k_n2_0223": {
+    "components": [
+      {
+        "component": "禾",
+        "meaning_bn": "ধানগাছ",
+        "role_bn": "ধানগাছ"
+      },
+      {
+        "component": "尗",
+        "meaning_bn": "মাথা",
+        "role_bn": "মাথা"
+      }
+    ],
+    "story_bn": "ধানগাছের (禾) মাথা — 'সেকেন্ড' (秒)।"
+  },
+  "k_n2_0224": {
+    "components": [
+      {
+        "component": "亠",
+        "meaning_bn": "মাথার চিহ্ন",
+        "role_bn": "ওপরে"
+      },
+      {
+        "component": "曲",
+        "meaning_bn": "বাঁকা",
+        "role_bn": "বাঁকানো"
+      },
+      {
+        "component": "大",
+        "meaning_bn": "বড়",
+        "role_bn": "গভীর"
+      }
+    ],
+    "story_bn": "মাথার (亠) ওপরে বাঁকানো (曲) বড় ঘর (大) — 'গভীর' (奥)।"
+  },
+  "k_n2_0225": {
+    "components": [
+      {
+        "component": "言",
+        "meaning_bn": "কথা",
+        "role_bn": "কথা"
+      },
+      {
+        "component": "責",
+        "meaning_bn": "দায়িত্ব",
+        "role_bn": "দায়িত্ব"
+      }
+    ],
+    "story_bn": "কথা (言) দায়িত্ব — 'চাপ' (詰)।"
+  },
+  "k_n2_0226": {
+    "components": [
+      {
+        "component": "又",
+        "meaning_bn": "আবার",
+        "role_bn": "আবার / দুইটি"
+      }
+    ],
+    "story_bn": "আবার (又) আর আবার (又) — 'জোড়া' (双)।"
+  },
+  "k_n2_0227": {
+    "components": [
+      {
+        "component": "耂",
+        "meaning_bn": "বৃদ্ধের দণ্ড",
+        "role_bn": "বৃদ্ধের দণ্ড"
+      },
+      {
+        "component": "子",
+        "meaning_bn": "শিশু",
+        "role_bn": "শিশু"
+      }
+    ],
+    "story_bn": "বৃদ্ধের (耂) শিশু — 'শ্রদ্ধা' (孝)।"
+  },
+  "k_n2_0228": {
+    "components": [
+      {
+        "component": "朿",
+        "meaning_bn": "কটা / গাছ",
+        "role_bn": "গাছ"
+      },
+      {
+        "component": "刀",
+        "meaning_bn": "ছুরি",
+        "role_bn": "ছুরি"
+      }
+    ],
+    "story_bn": "গাছের (朿) ছুরি — 'ছুরি' (刺)।"
+  },
+  "k_n2_0229": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতা"
+      },
+      {
+        "component": "屯",
+        "meaning_bn": "জড়ানো / থামানো",
+        "role_bn": "জড়ানো"
+      }
+    ],
+    "story_bn": "সুতো (糸) জড়ানো — 'খাঁটি' (純)।"
+  },
+  "k_n2_0230": {
+    "components": [
+      {
+        "component": "羽",
+        "meaning_bn": "পালক",
+        "role_bn": "পালকের মতো"
+      },
+      {
+        "component": "立",
+        "meaning_bn": "দাঁড়ানো",
+        "role_bn": "পরদিন দাঁড়িয়ে"
+      }
+    ],
+    "story_bn": "পালক (羽) দিয়ে পরদিন (立) — 'পরদিন' (翌)।"
+  },
+  "k_n2_0231": {
+    "components": [
+      {
+        "component": "忄",
+        "meaning_bn": "মন",
+        "role_bn": "মন"
+      },
+      {
+        "component": "夬",
+        "meaning_bn": "ফল / প্রকাশ",
+        "role_bn": "ফল"
+      }
+    ],
+    "story_bn": "মনের (忄) ফল — 'দ্রুত' (快)।"
+  },
+  "k_n2_0232": {
+    "components": [
+      {
+        "component": "片",
+        "meaning_bn": "অর্ধেক টুকরা",
+        "role_bn": "টুকরা"
+      }
+    ],
+    "story_bn": "অর্ধেক টুকরার মতোই 'খণ্ড' (片)।"
+  },
+  "k_n2_0233": {
+    "components": [
+      {
+        "component": "苟",
+        "meaning_bn": "সতর্ক / যত্ন",
+        "role_bn": "যত্ন"
+      },
+      {
+        "component": "攵",
+        "meaning_bn": "চাবুক / লাঠি",
+        "role_bn": "চাবুক"
+      },
+      {
+        "component": "日",
+        "meaning_bn": "দিন",
+        "role_bn": "দিন"
+      }
+    ],
+    "story_bn": "যত্নে (苟) চাবুক — 'সম্মান' (敬)।"
+  },
+  "k_n2_0234": {
+    "components": [
+      {
+        "component": "忄",
+        "meaning_bn": "মন",
+        "role_bn": "মন"
+      },
+      {
+        "component": "農",
+        "meaning_bn": "কৃষি",
+        "role_bn": "কৃষি"
+      }
+    ],
+    "story_bn": "মন (忄) কৃষি — 'দুশ্চিন্তা' (悩)।"
+  },
+  "k_n2_0235": {
+    "components": [
+      {
+        "component": "白",
+        "meaning_bn": "সাদা",
+        "role_bn": "সাদা"
+      },
+      {
+        "component": "水",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      }
+    ],
+    "story_bn": "সাদা (白) পানি — 'পানিস্রোত' (泉)।"
+  },
+  "k_n2_0236": {
+    "components": [
+      {
+        "component": "皮",
+        "meaning_bn": "চামড়া",
+        "role_bn": "চামড়া"
+      }
+    ],
+    "story_bn": "চামড়ার মতোই 'ত্বক' (皮)।"
+  },
+  "k_n2_0237": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "魚",
+        "meaning_bn": "মাছ",
+        "role_bn": "মাছ"
+      }
+    ],
+    "story_bn": "পানিতে (氵) মাছ — 'মাছ ধরা' (漁)।"
+  },
+  "k_n2_0238": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "নির্জন ঘাস"
+      },
+      {
+        "component": "黄",
+        "meaning_bn": "হলুদ",
+        "role_bn": "শুকানো হলুদ"
+      }
+    ],
+    "story_bn": "ঘাসের (艹) হলুদ শুকানো চারণ (黄) — 'নির্জন' (荒)।"
+  },
+  "k_n2_0239": {
+    "components": [
+      {
+        "component": "貝",
+        "meaning_bn": "কড়ি / টাকা",
+        "role_bn": "জমার টাকার চিহ্ন"
+      }
+    ],
+    "story_bn": "কড়ি (貝) জমা রাখলে — 'জমা' (貯)।"
+  },
+  "k_n2_0240": {
+    "components": [
+      {
+        "component": "石",
+        "meaning_bn": "পাথর",
+        "role_bn": "পাথর"
+      },
+      {
+        "component": "更",
+        "meaning_bn": "আরও / পরিবর্তন",
+        "role_bn": "আরও মজবুত"
+      }
+    ],
+    "story_bn": "পাথর (石) আরও মজবুত — 'কঠিন' (硬)।"
+  },
+  "k_n2_0241": {
+    "components": [
+      {
+        "component": "土",
+        "meaning_bn": "মাটি",
+        "role_bn": "মাটি"
+      },
+      {
+        "component": "里",
+        "meaning_bn": "গ্রাম / দূরত্ব",
+        "role_bn": "দূরত্ব"
+      }
+    ],
+    "story_bn": "মাটির (土) নিচে গ্রাম — 'পুঁত' (埋)।"
+  },
+  "k_n2_0242": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠ"
+      },
+      {
+        "component": "主",
+        "meaning_bn": "প্রভু",
+        "role_bn": "প্রভু"
+      }
+    ],
+    "story_bn": "কাঠের (木) প্রভু — 'স্তম্ভ' (柱)।"
+  },
+  "k_n2_0243": {
+    "components": [
+      {
+        "component": "示",
+        "meaning_bn": "দেখানো",
+        "role_bn": "দেবতার নির্দেশ"
+      },
+      {
+        "component": "肉",
+        "meaning_bn": "মাংস",
+        "role_bn": "মাংস"
+      }
+    ],
+    "story_bn": "দেবতার (示) মাংস — 'উৎসব' (祭)।"
+  },
+  "k_n2_0244": {
+    "components": [
+      {
+        "component": "衣",
+        "meaning_bn": "পোশাক",
+        "role_bn": "পোশাক"
+      },
+      {
+        "component": "代",
+        "meaning_bn": "পরিবর্তন",
+        "role_bn": "পরিবর্তন"
+      }
+    ],
+    "story_bn": "পোশাক (衣) পরিবর্তন — 'ব্যাগ' (袋)।"
+  },
+  "k_n2_0245": {
+    "components": [
+      {
+        "component": "竹",
+        "meaning_bn": "বাঁশ",
+        "role_bn": "কলমের কাঠ"
+      },
+      {
+        "component": "聿",
+        "meaning_bn": "লেখা",
+        "role_bn": "লেখার ধ্বনি"
+      }
+    ],
+    "story_bn": "বাঁশের (竹) কাঠে লেখার (聿) — 'কলম' (筆)।"
+  },
+  "k_n2_0246": {
+    "components": [
+      {
+        "component": "言",
+        "meaning_bn": "কথা",
+        "role_bn": "কথা"
+      },
+      {
+        "component": "川",
+        "meaning_bn": "নদী",
+        "role_bn": "নদী"
+      }
+    ],
+    "story_bn": "কথা (言) নদীর (川) মতো — 'পাঠ' (訓)।"
+  },
+  "k_n2_0247": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠ"
+      },
+      {
+        "component": "乍",
+        "meaning_bn": "চাচা / দাদা",
+        "role_bn": "দাদার চিহ্ন"
+      }
+    ],
+    "story_bn": "পানি (氵) কাঠ (木) দাদার — 'স্নান' (浴)।"
+  },
+  "k_n2_0248": {
+    "components": [
+      {
+        "component": "立",
+        "meaning_bn": "দাঁড়ানো",
+        "role_bn": "দাঁড়ানো"
+      },
+      {
+        "component": "里",
+        "meaning_bn": "গ্রাম",
+        "role_bn": "গ্রামের শিশু"
+      }
+    ],
+    "story_bn": "দাঁড়ানো (立) গ্রামের (里) শিশু — 'শিশু' (童)।"
+  },
+  "k_n2_0249": {
+    "components": [
+      {
+        "component": "宀",
+        "meaning_bn": "ছাদ",
+        "role_bn": "ছাদ"
+      },
+      {
+        "component": "王",
+        "meaning_bn": "রাজা",
+        "role_bn": "রাজা"
+      }
+    ],
+    "story_bn": "ছাদের (宀) রাজা — 'সম্পদ' (宝)।"
+  },
+  "k_n2_0250": {
+    "components": [
+      {
+        "component": "圭",
+        "meaning_bn": "রত্ন দুটি",
+        "role_bn": "রত্ন দুটি"
+      },
+      {
+        "component": "寸",
+        "meaning_bn": "পরিমাপ",
+        "role_bn": "পরিমাপ"
+      }
+    ],
+    "story_bn": "রত্ন দুটি (圭) পরিমাপ — 'সিল' (封)।"
+  },
+  "k_n2_0251": {
+    "components": [
+      {
+        "component": "月",
+        "meaning_bn": "মাংস",
+        "role_bn": "মাংস"
+      },
+      {
+        "component": "凶",
+        "meaning_bn": "অশুভ",
+        "role_bn": "অশুভ চিহ্ন"
+      }
+    ],
+    "story_bn": "মাংস (月) অশুভ — 'বক্ষ' (胸)।"
+  },
+  "k_n2_0252": {
+    "components": [
+      {
+        "component": "石",
+        "meaning_bn": "পাথর",
+        "role_bn": "পাথর"
+      },
+      {
+        "component": "少",
+        "meaning_bn": "অল্প",
+        "role_bn": "অল্প"
+      }
+    ],
+    "story_bn": "পাথর (石) অল্প — 'বালি' (砂)।"
+  },
+  "k_n2_0253": {
+    "components": [
+      {
+        "component": "土",
+        "meaning_bn": "মাটি",
+        "role_bn": "মাটির লবণ"
+      }
+    ],
+    "story_bn": "মাটির (土) লবণ — 'লবণ' (塩)।"
+  },
+  "k_n2_0254": {
+    "components": [
+      {
+        "component": "貝",
+        "meaning_bn": "কড়ি / মূল্য",
+        "role_bn": "জ্ঞানের মূল্য"
+      }
+    ],
+    "story_bn": "কড়ির (貝) মতো মূল্যবান জ্ঞান — 'জ্ঞানী' (賢)।"
+  },
+  "k_n2_0255": {
+    "components": [
+      {
+        "component": "月",
+        "meaning_bn": "মাংস",
+        "role_bn": "মাংস"
+      },
+      {
+        "component": "宛",
+        "meaning_bn": "পূর্ণ / মরম",
+        "role_bn": "পূর্ণ"
+      }
+    ],
+    "story_bn": "মাংস (月) পূর্ণ — 'বাহু' (腕)।"
+  },
+  "k_n2_0256": {
+    "components": [
+      {
+        "component": "儿",
+        "meaning_bn": "পা",
+        "role_bn": "পা"
+      },
+      {
+        "component": "凵",
+        "meaning_bn": "গর্ত",
+        "role_bn": "গর্ত"
+      }
+    ],
+    "story_bn": "পায়ের (儿) গর্ত — 'লক্ষণ' (兆)।"
+  },
+  "k_n2_0257": {
+    "components": [
+      {
+        "component": "广",
+        "meaning_bn": "আশ্রয়",
+        "role_bn": "আশ্রয়"
+      },
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠ"
+      }
+    ],
+    "story_bn": "আশ্রয়ের (广) কাঠ — 'বিছানা' (床)।"
+  },
+  "k_n2_0258": {
+    "components": [
+      {
+        "component": "毛",
+        "meaning_bn": "চুল / লোম",
+        "role_bn": "লোমের চিহ্ন"
+      }
+    ],
+    "story_bn": "লম্বা লোম (毛) — 'চুল' (毛)।"
+  },
+  "k_n2_0259": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতা"
+      },
+      {
+        "component": "录",
+        "meaning_bn": "সবুজ / সবুজ",
+        "role_bn": "সবুজ"
+      }
+    ],
+    "story_bn": "সুতো (糸) সবুজ — 'সবুজ' (緑)।"
+  },
+  "k_n2_0260": {
+    "components": [
+      {
+        "component": "寸",
+        "meaning_bn": "মাপ",
+        "role_bn": "উঁচু মাপ"
+      }
+    ],
+    "story_bn": "উঁচু পাত্রের (寸) মাপ — 'মূল্যবান' (尊)।"
+  },
+  "k_n2_0261": {
+    "components": [
+      {
+        "component": "示",
+        "meaning_bn": "দেখানো",
+        "role_bn": "দেবতার নির্দেশ"
+      },
+      {
+        "component": "兄",
+        "meaning_bn": "ভাই",
+        "role_bn": "ভাই"
+      }
+    ],
+    "story_bn": "দেবতার (示) ভাই — 'অভিনন্দন' (祝)।"
+  },
+  "k_n2_0262": {
+    "components": [
+      {
+        "component": "矛",
+        "meaning_bn": "খড়গ",
+        "role_bn": "খড়গ"
+      },
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "কাঠ"
+      }
+    ],
+    "story_bn": "খড়গ (矛) কাঠ — 'নরম' (柔)।"
+  },
+  "k_n2_0263": {
+    "components": [
+      {
+        "component": "殳",
+        "meaning_bn": "অস্ত্র",
+        "role_bn": "মহলের চিহ্ন"
+      }
+    ],
+    "story_bn": "অস্ত্রের (殳) মহল — 'মহাশয় / মহল' (殿)।"
+  },
+  "k_n2_0264": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "農",
+        "meaning_bn": "কৃষি",
+        "role_bn": "কৃষি"
+      }
+    ],
+    "story_bn": "পানি (氵) কৃষি — 'ঘন' (濃)।"
+  },
+  "k_n2_0265": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "夜",
+        "meaning_bn": "রাত",
+        "role_bn": "রাত"
+      }
+    ],
+    "story_bn": "পানি (氵) রাত — 'তরল' (液)।"
+  },
+  "k_n2_0266": {
+    "components": [
+      {
+        "component": "衣",
+        "meaning_bn": "পোশাক",
+        "role_bn": "কাপড়"
+      }
+    ],
+    "story_bn": "মাথার ওপর কাপড় (衣) — 'পোশাক' (衣)।"
+  },
+  "k_n2_0267": {
+    "components": [
+      {
+        "component": "肉",
+        "meaning_bn": "মাংস",
+        "role_bn": "মাংস"
+      },
+      {
+        "component": "䧹",
+        "meaning_bn": "কাঁধের চিহ্ন",
+        "role_bn": "কাঁধের চিহ্ন"
+      }
+    ],
+    "story_bn": "মাংস (肉) কাঁধের চিহ্ন — 'কাঁধ' (肩)।"
+  },
+  "k_n2_0268": {
+    "components": [
+      {
+        "component": "雨",
+        "meaning_bn": "বৃষ্টি",
+        "role_bn": "শূন্যতা"
+      },
+      {
+        "component": "令",
+        "meaning_bn": "আদেশ",
+        "role_bn": "মাঝের ভাগ"
+      }
+    ],
+    "story_bn": "বৃষ্টি (雨) আদেশ (令) — 'শূন্য' (零)।"
+  },
+  "k_n2_0269": {
+    "components": [
+      {
+        "component": "幺",
+        "meaning_bn": "ক্ষুদ্র",
+        "role_bn": "ছোট"
+      },
+      {
+        "component": "小",
+        "meaning_bn": "ছোট",
+        "role_bn": "দুই ছোট"
+      }
+    ],
+    "story_bn": "দুই ছোট (小) ব্যাঘাত (幺) — 'অল্পবয়সী' (幼)।"
+  },
+  "k_n2_0270": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "ঘাস"
+      },
+      {
+        "component": "何",
+        "meaning_bn": "কী",
+        "role_bn": "কী"
+      }
+    ],
+    "story_bn": "ঘাসের (艹) উপর চাপ — 'চাপ' (荷)।"
+  },
+  "k_n2_0271": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "白",
+        "meaning_bn": "সাদা",
+        "role_bn": "সাদা"
+      }
+    ],
+    "story_bn": "পানি (氵) সাদা — 'অবস্থান' (泊)।"
+  },
+  "k_n2_0272": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "হলুদ ধান"
+      },
+      {
+        "component": "黄",
+        "meaning_bn": "হলুদ",
+        "role_bn": "হলুদ রং"
+      }
+    ],
+    "story_bn": "ঘাসের (艹) হলুদ (黄) রং — 'হলুদ' (黄)।"
+  },
+  "k_n2_0273": {
+    "components": [
+      {
+        "component": "耆",
+        "meaning_bn": "বয়স",
+        "role_bn": "বয়স"
+      },
+      {
+        "component": "寸",
+        "meaning_bn": "পরিমাপ",
+        "role_bn": "পরিমাপ"
+      }
+    ],
+    "story_bn": "বয়স (耆) পরিমাপ — 'দীর্ঘজীবন' (寿)।"
+  },
+  "k_n2_0274": {
+    "components": [
+      {
+        "component": "甘",
+        "meaning_bn": "মিষ্টি",
+        "role_bn": "মিষ্টি"
+      }
+    ],
+    "story_bn": "মিষ্টির মতোই 'মিষ্টি' (甘)।"
+  },
+  "k_n2_0275": {
+    "components": [
+      {
+        "component": "臣",
+        "meaning_bn": "রাজার চাকর",
+        "role_bn": "বশীনের চিহ্ন"
+      }
+    ],
+    "story_bn": "রাজার চাকর (臣) — 'বশীন' (臣)।"
+  },
+  "k_n2_0276": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "尖",
+        "meaning_bn": "তীক্ষ্ণ / ধারালো",
+        "role_bn": "তীক্ষ্ণ"
+      }
+    ],
+    "story_bn": "পানি (氵) তীক্ষ্ণ — 'পাতলা' (浅)।"
+  },
+  "k_n2_0277": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "মোচার হাত"
+      }
+    ],
+    "story_bn": "হাতের (扌) ব্রাশ — 'মোছা' (掃)।"
+  },
+  "k_n2_0278": {
+    "components": [
+      {
+        "component": "雨",
+        "meaning_bn": "বৃষ্টি",
+        "role_bn": "বৃষ্টি"
+      },
+      {
+        "component": "云",
+        "meaning_bn": "মেঘ",
+        "role_bn": "মেঘ"
+      }
+    ],
+    "story_bn": "বৃষ্টি (雨) মেঘ — 'মেঘ' (雲)।"
+  },
+  "k_n2_0279": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "খননের হাত"
+      }
+    ],
+    "story_bn": "হাত দিয়ে খনন (掘) — 'খনন' (掘)।"
+  },
+  "k_n2_0280": {
+    "components": [
+      {
+        "component": "扌",
+        "meaning_bn": "হাত",
+        "role_bn": "ত্যাগের হাত"
+      }
+    ],
+    "story_bn": "হাত ছাড়লে ত্যাগ (捨) — 'ত্যাগ' (捨)।"
+  },
+  "k_n2_0281": {
+    "components": [
+      {
+        "component": "車",
+        "meaning_bn": "গাড়ি",
+        "role_bn": "নরম চিহ্ন"
+      }
+    ],
+    "story_bn": "গাড়ির (車) নরম (軟) অংশ — 'নরম' (軟)।"
+  },
+  "k_n2_0282": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "পানি"
+      },
+      {
+        "component": "冗",
+        "meaning_bn": "অপ্রয়োজনীয় / নিচ",
+        "role_bn": "নিচ"
+      }
+    ],
+    "story_bn": "পানি (氵) নিচে — 'নিমজ্জিত' (沈)।"
+  },
+  "k_n2_0283": {
+    "components": [
+      {
+        "component": "冫",
+        "meaning_bn": "বরফ",
+        "role_bn": "বরফ"
+      },
+      {
+        "component": "東",
+        "meaning_bn": "পূর্ব / মাঝ",
+        "role_bn": "মাঝ"
+      }
+    ],
+    "story_bn": "বরফ (冫) মাঝে — 'বরফ' (凍)।"
+  },
+  "k_n2_0284": {
+    "components": [
+      {
+        "component": "乳",
+        "meaning_bn": "দুধ",
+        "role_bn": "দুধের চিহ্ন"
+      }
+    ],
+    "story_bn": "দুধের (乳) টোপা — 'দুধ' (乳)।"
+  },
+  "k_n2_0285": {
+    "components": [
+      {
+        "component": "心",
+        "meaning_bn": "মন",
+        "role_bn": "প্রেমের মন"
+      }
+    ],
+    "story_bn": "মনের (心) আকর্ষণ — 'প্রেম' (恋)।"
+  },
+  "k_n2_0286": {
+    "components": [
+      {
+        "component": "糸",
+        "meaning_bn": "সুতা",
+        "role_bn": "সুতা"
+      },
+      {
+        "component": "工",
+        "meaning_bn": "কাজ",
+        "role_bn": "কাজ"
+      }
+    ],
+    "story_bn": "সুতো (糸) কাজ — 'লাল' (紅)।"
+  },
+  "k_n2_0287": {
+    "components": [
+      {
+        "component": "阝",
+        "meaning_bn": "পাহাড়ের ঢাল",
+        "role_bn": "গ্রামের ঢাল"
+      },
+      {
+        "component": "交",
+        "meaning_bn": "মিলন",
+        "role_bn": "সড়ক মিলিত"
+      }
+    ],
+    "story_bn": "ঢালু পাহাড়ে (阝) সড়ক (交) মিলিত — 'গ্রামীণ' (郊)।"
+  },
+  "k_n2_0288": {
+    "components": [
+      {
+        "component": "肉",
+        "meaning_bn": "মাংস",
+        "role_bn": "কোমরের মাংস"
+      }
+    ],
+    "story_bn": "মাংসের (肉) কোমর (腰) — 'মেরুক' (腰)।"
+  },
+  "k_n2_0289": {
+    "components": [
+      {
+        "component": "山",
+        "meaning_bn": "পাহাড়",
+        "role_bn": "পাহাড়"
+      },
+      {
+        "component": "灰",
+        "meaning_bn": "ভস্ম",
+        "role_bn": "ভস্ম"
+      }
+    ],
+    "story_bn": "পাহাড়ের (山) ভস্ম — 'কয়লা' (炭)।"
+  },
+  "k_n2_0290": {
+    "components": [
+      {
+        "component": "足",
+        "meaning_bn": "পা",
+        "role_bn": "নৃত্যের পা"
+      }
+    ],
+    "story_bn": "পায়ে (足) নাচ (踊) — 'নৃত্য' (踊)।"
+  },
+  "k_n2_0291": {
+    "components": [
+      {
+        "component": "冂",
+        "meaning_bn": "উল্টো খোলা বাক্স",
+        "role_bn": "উল্টো খোলা বাক্স"
+      },
+      {
+        "component": "二",
+        "meaning_bn": "দুই",
+        "role_bn": "দুই"
+      }
+    ],
+    "story_bn": "উল্টো খোলা বাক্স (冂) দুই — 'খণ্ড' (冊)।"
+  },
+  "k_n2_0292": {
+    "components": [
+      {
+        "component": "力",
+        "meaning_bn": "শক্তি",
+        "role_bn": "সাহসের শক্তি"
+      }
+    ],
+    "story_bn": "শক্তি (力) দিয়ে সাহস — 'সাহস' (勇)।"
+  },
+  "k_n2_0293": {
+    "components": [
+      {
+        "component": "木",
+        "meaning_bn": "কাঠ",
+        "role_bn": "যন্ত্রের কাঠ"
+      }
+    ],
+    "story_bn": "কাঠের (木) যন্ত্র (械) — 'যন্ত্র' (械)।"
+  },
+  "k_n2_0294": {
+    "components": [
+      {
+        "component": "艹",
+        "meaning_bn": "ঘাস",
+        "role_bn": "সবজির ঘাস"
+      }
+    ],
+    "story_bn": "ঘাসের (艹) সবজি (菜) — 'সবজি' (菜)।"
+  },
+  "k_n2_0295": {
+    "components": [
+      {
+        "component": "王",
+        "meaning_bn": "রত্ন",
+        "role_bn": "বিরল রত্ন"
+      }
+    ],
+    "story_bn": "রত্নের (王) বিরল দানা (珍) — 'বিরল' (珍)।"
+  },
+  "k_n2_0296": {
+    "components": [
+      {
+        "component": "卵",
+        "meaning_bn": "ডিম",
+        "role_bn": "ডিমের চিহ্ন"
+      }
+    ],
+    "story_bn": "ডিমের (卵) আকৃতি — 'ডিম' (卵)।"
+  },
+  "k_n2_0297": {
+    "components": [
+      {
+        "component": "氵",
+        "meaning_bn": "পানি",
+        "role_bn": "সরোবরের পানি"
+      }
+    ],
+    "story_bn": "পানির (氵) সরোবর (湖) — 'সরোবর' (湖)।"
+  },
+  "k_n2_0298": {
+    "components": [
+      {
+        "component": "口",
+        "meaning_bn": "মুখ",
+        "role_bn": "খাওয়ার মুখ"
+      }
+    ],
+    "story_bn": "মুখে (口) খাওয়া (喫) — 'খাওয়া' (喫)।"
+  },
+  "k_n2_0299": {
+    "components": [
+      {
+        "component": "十",
+        "meaning_bn": "দশ",
+        "role_bn": "দশ"
+      },
+      {
+        "component": "一",
+        "meaning_bn": "সারি",
+        "role_bn": "সারি"
+      }
+    ],
+    "story_bn": "দশ (十) সারি — 'নির্যাস' (干)।"
+  },
+  "k_n2_0300": {
+    "components": [
+      {
+        "component": "虫",
+        "meaning_bn": "পোকা",
+        "role_bn": "পোকের চিহ্ন"
+      }
+    ],
+    "story_bn": "পোকার (虫) চিহ্ন — 'পোকা' (虫)।"
+  }
+}

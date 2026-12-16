@@ -1,0 +1,122 @@
+{
+"k_n1_0168": {
+"components": [
+{"component":"至","meaning_bn":"পৌঁছানো","role_bn":"কারণ পৌঁছে"},
+{"component":"攵","meaning_bn":"হাত","role_bn":"হাত দিয়ে খেজুর"}
+],
+"story_bn": "হাত (攵) দিয়ে কারণ (至) খোঁজা — 'কারণ' (致)।"
+},
+"k_n1_0169": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতা টানা"},
+{"component":"貴","meaning_bn":"মূল্যবান","role_bn":"মূল্যবান সুতা"}
+],
+"story_bn": "মূল্যবান (貴) সুতা (糸) টেনে — 'ঘোরানো' (繰)।"
+},
+"k_n1_0170": {
+"components": [
+{"component":"尸","meaning_bn":"দেহ","role_bn":"দেহের লেজ"},
+{"component":"毛","meaning_bn":"রোমাঞ্চ","role_bn":"রোমাঞ্চের লেজ"}
+],
+"story_bn": "দেহের (尸) নিচে রোমাঞ্চ (毛) — 'লেজ' (尾)।"
+},
+"k_n1_0171": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত দিয়ে আঁকা"},
+{"component":"保","meaning_bn":"সুরক্ষা","role_bn":"সুরক্ষা আঁকা"}
+],
+"story_bn": "হাত দিয়ে (扌) সুরক্ষা (保) আঁকা — 'চিত্র' (描)।"
+},
+"k_n1_0172": {
+"components": [
+{"component":"金","meaning_bn":"দুটি","role_bn":"দুটির ঘণ্টা"},
+{"component":"令","meaning_bn":"আদেশ","role_bn":"আদেশের গুঞ্জন"}
+],
+"story_bn": "দুটির (金) নিচে আদেশ (令) — 'ঘণ্টা' (鈴)।"
+},
+"k_n1_0173": {
+"components": [
+{"component":"舟","meaning_bn":"নৌকা","role_bn":"নৌকা সাজানো"},
+{"component":"殳","meaning_bn":"ছুরি","role_bn":"ছুরি দিয়ে কাটা"}
+],
+"story_bn": "নৌকা (舟) ছুরি (殳) দিয়ে কাটা — 'বোর্ড' (盤)।"
+},
+"k_n1_0174": {
+"components": [
+{"component":"頁","meaning_bn":"মাথা","role_bn":"মাথা গণনা"},
+{"component":"工","meaning_bn":"কারখানা","role_bn":"কারখানার গণনা"}
+],
+"story_bn": "মাথা (頁) দিয়ে কারখানা (工) গণনা — 'অনুচ্ছেদ' (項)।"
+},
+"k_n1_0175": {
+"components": [
+{"component":"衣","meaning_bn":"পোশাক","role_bn":"পোশাক ছেড়ে দেওয়া"},
+{"component":"䜌","meaning_bn":"বিরক্ত","role_bn":"বিরক্ত পোশাক"}
+],
+"story_bn": "বিরক্ত (䜌) পোশাক (衣) ছেড়ে — 'শোক' (喪)।"
+},
+"k_n1_0176": {
+"components": [
+{"component":"亻","meaning_bn":"লোক","role_bn":"সঙ্গী লোক"},
+{"component":"半","meaning_bn":"আধ","role_bn":"আধা পাশে দাঁড়ানো"}
+],
+"story_bn": "আধ (半) পাশে দাঁড়ানো লোক (亻) — 'সঙ্গী' (伴)।"
+},
+"k_n1_0177": {
+"components": [
+{"component":"羊","meaning_bn":"বাছর","role_bn":"বাছর খাওয়া"},
+{"component":"食","meaning_bn":"খাদ্য","role_bn":"খাদ্য দিলে পালন"}
+],
+"story_bn": "বাছর (羊) খাদ্য (食) দিয়ে — 'পালন' (養)।"
+},
+"k_n1_0178": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতা ঝুলিয়ে"},
+{"component":"県","meaning_bn":"জেলা","role_bn":"জেলার ঝুলন"}
+],
+"story_bn": "সুতা দিয়ে (糸) জেলা (県) ঝুলিয়ে — 'ঝুলন্ত' (懸)।"
+},
+"k_n1_0179": {
+"components": [
+{"component":"行","meaning_bn":"চলা","role_bn":"চলার দুই দিক"},
+{"component":"圭","meaning_bn":"কয়লা","role_bn":"দুই কয়লার মাঝে"}
+],
+"story_bn": "দুই কয়লার (圭) মাঝে চলা (行) — 'রাস্তা' (街)।"
+},
+"k_n1_0180": {
+"components": [
+{"component":"大","meaning_bn":"বড়","role_bn":"বড় প্রতিজ্ঞা"},
+{"component":"刀","meaning_bn":"খনলি","role_bn":"খনলি দিয়ে কেটা"},
+{"component":"木","meaning_bn":"গাছ","role_bn":"গাছে কেটা"}
+],
+"story_bn": "গাছে (木) খনলি দিয়ে (刀) বড় (大) কেটা — 'প্রতিজ্ঞা' (契)।"
+},
+"k_n1_0181": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত ওড়ানো"},
+{"component":"曷","meaning_bn":"কিন্তু","role_bn":"কিন্তু উঁচু"}
+],
+"story_bn": "হাত ওড়ে (扌) উঁচুতে (曷) — 'প্রকাশ' (掲)।"
+},
+"k_n1_0182": {
+"components": [
+{"component":"足","meaning_bn":"পা","role_bn":"পা লাফ"},
+{"component":"喿","meaning_bn":"চুপচাপ","role_bn":"চুপচাপ লাফ"}
+],
+"story_bn": "পা দিয়ে (足) চুপচাপ (喿) লাফ — 'লাফ' (躍)।"
+},
+"k_n1_0183": {
+"components": [
+{"component":"禾","meaning_bn":"ধান","role_bn":"ধান ছেড়ে"},
+{"component":"共","meaning_bn":"সাধারণ","role_bn":"সাধারণ ছেড়ে"}
+],
+"story_bn": "ধান (禾) সাধারণ (共) ছেড়ে — 'পরিত্যাগ' (棄)।"
+},
+"k_n1_0184": {
+"components": [
+{"component":"户","meaning_bn":"দরজা","role_bn":"দরজার নিশান"},
+{"component":"氐","meaning_bn":"মূল","role_bn":"মূলের চিহ্ন"}
+],
+"story_bn": "দরজার (户) নিচে মূলের (氐) চিহ্ন — 'বাসভবন' (邸)।"
+}
+}

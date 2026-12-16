@@ -1,0 +1,20 @@
+  {
+    "name": "kanji-dark-jlpt-trainer",
+    "version": "1.0.0",
+    "private": true,
+    "description": "A modern, dark kanji learning app for JLPT N5–N1.",
+    "scripts": {
+      "start": "node serve.js 3000",
+      "build": "node scripts/verify-build.js",
+      "lint": "node scripts/verify-build.js",
+      "deploy": "vercel --prod",
+      "preview": "vercel",
+      "dev": "node serve.js 3000"
+    },
+    "devDependencies": {
+      "vercel": "^38.0.0"
+    },
+    "engines": {
+      "node": ">=18"
+    }
+  }

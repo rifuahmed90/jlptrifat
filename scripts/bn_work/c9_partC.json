@@ -1,0 +1,139 @@
+{
+  "k_n1_0881": {
+    "components": [
+      {"component": "戸", "meaning_bn": "দরজা", "role_bn": "আকৃতি"},
+      {"component": "刀", "meaning_bn": "ছুরি", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "দরজার (戸) ভেতরে ছুরি (刀) — 'বিভাজন' (剖)।"
+  },
+  "k_n1_0882": {
+    "components": [
+      {"component": "言", "meaning_bn": "কথা/ভাষা", "role_bn": "অর্থ"},
+      {"component": "甫", "meaning_bn": "উৎস", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কথার (言) উৎস (甫) — 'সংগীতের স্কোর' (譜)।"
+  },
+  "k_n1_0883": {
+    "components": [
+      {"component": "阝", "meaning_bn": "পাহাড়", "role_bn": "আকৃতি"},
+      {"component": "邑", "meaning_bn": "শহর", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাহাড়ের (阝) পাশের শহর (邑) — 'সুগন্ধ' (郁)।"
+  },
+  "k_n1_0884": {
+    "components": [
+      {"component": "亻", "meaning_bn": "মানুষ", "role_bn": "আকৃতি"},
+      {"component": "心", "meaning_bn": "মন", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "মানুষের (亻) মনের (心) শান্ত দীর্ঘ অবস্থা — 'স্থায়ী/দীর্ঘ' (悠)।"
+  },
+  "k_n1_0885": {
+    "components": [
+      {"component": "氵", "meaning_bn": "পানি", "role_bn": "অর্থ"},
+      {"component": "叔", "meaning_bn": "চাচা/শান্ত", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পানির (氵) শান্ত চাচা (叔) — 'মার্জিত/শালীন' (淑)।"
+  },
+  "k_n1_0886": {
+    "components": [
+      {"component": "巾", "meaning_bn": "কাপড়", "role_bn": "আকৃতি"},
+      {"component": "凡", "meaning_bn": "সাধারণ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "কাপড়ের (巾) সাধারণ (凡) খালি অবস্থা — 'পাল' (帆)।"
+  },
+  "k_n1_0887": {
+    "components": [
+      {"component": "日", "meaning_bn": "সূর্য", "role_bn": "অর্থ"},
+      {"component": "兆", "meaning_bn": "চিহ্ন/আরম্ভ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "সূর্যের (日) আরম্ভের চিহ্ন (兆) — 'ভোর' (暁)।"
+  },
+  "k_n1_0888": {
+    "components": [
+      {"component": "亻", "meaning_bn": "মানুষ", "role_bn": "অর্থ"},
+      {"component": "桀", "meaning_bn": "শক্ত", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মানুষের (亻) শক্ত (桀) গুণ — 'শ্রেষ্ঠ/দক্ষ' (傑)।"
+  },
+  "k_n1_0889": {
+    "components": [
+      {"component": "木", "meaning_bn": "গাছ", "role_bn": "অর্থ"},
+      {"component": "南", "meaning_bn": "দক্ষিণ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "দক্ষিণের (南) গাছ (木) — 'কর্পূরের গাছ' (楠)।"
+  },
+  "k_n1_0890": {
+    "components": [
+      {"component": "竹", "meaning_bn": "বাঁশ", "role_bn": "অর্থ"},
+      {"component": "由", "meaning_bn": "মূল", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "বাঁশের (竹) মূল (由) — 'বাঁশি' (笛)।"
+  },
+  "k_n1_0891": {
+    "components": [
+      {"component": "王", "meaning_bn": "রত্ন", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "রত্নের (王) সুর — 'রত্নের শব্দ' (玲)।"
+  },
+  "k_n1_0892": {
+    "components": [
+      {"component": "女", "meaning_bn": "নারী", "role_bn": "অর্থ"},
+      {"component": "又", "meaning_bn": "আবার/হাত", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "নারীর (女) আবার (又) বন্দী — 'দাস/গোবরদাস' (奴)।"
+  },
+  "k_n1_0893": {
+    "components": [
+      {"component": "金", "meaning_bn": "ধাতু", "role_bn": "অর্থ"}
+    ],
+    "story_bn": "ধাতুর (金) লক — 'লক/জেনা' (錠)।"
+  },
+  "k_n1_0894": {
+    "components": [
+      {"component": "手", "meaning_bn": "হাত", "role_bn": "অর্থ"},
+      {"component": "寸", "meaning_bn": "মাপ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাতের (手) মাপ (寸) — 'মুষ্টি' (拳)।"
+  },
+  "k_n1_0895": {
+    "components": [
+      {"component": "羊", "meaning_bn": "বাছুর", "role_bn": "শব্দ"},
+      {"component": "羽", "meaning_bn": "পালক", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "বাছুরের (羊) পাশে পালক (羽) — 'উড্ডয়ন/উড়ান' (翔)।"
+  },
+  "k_n1_0896": {
+    "components": [
+      {"component": "辶", "meaning_bn": "হাঁটা", "role_bn": "আকৃতি"},
+      {"component": "千", "meaning_bn": "হাজার", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাজার (千) মাইল হাঁটা (辶) — 'পরিবর্তন/সংযোজন' (遷)।"
+  },
+  "k_n1_0897": {
+    "components": [
+      {"component": "扌", "meaning_bn": "হাত", "role_bn": "অর্থ"},
+      {"component": "出", "meaning_bn": "নিষ্কর্ষণ", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "হাতের (扌) নিষ্কর্ষণ (出) — 'অদক্ষ' (拙)।"
+  },
+  "k_n1_0898": {
+    "components": [
+      {"component": "亻", "meaning_bn": "মানুষ", "role_bn": "অর্থ"},
+      {"component": "又", "meaning_bn": "আবার", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "মানুষের (亻) আবার (又) সেবা — 'সামুরাই/সেবক' (侍)।"
+  },
+  "k_n1_0899": {
+    "components": [
+      {"component": "尸", "meaning_bn": "দেহ", "role_bn": "আকৃতি"}
+    ],
+    "story_bn": "দেহের (尸) মাপ — 'ফুট/মাপ' (尺)।"
+  },
+  "k_n1_0900": {
+    "components": [
+      {"component": "山", "meaning_bn": "পাহাড়", "role_bn": "অর্থ"},
+      {"component": "上", "meaning_bn": "উপরে", "role_bn": "শব্দ"}
+    ],
+    "story_bn": "পাহাড়ের (山) উপরের (上) মুখ — 'পাস' (峠)।"
+    }
+}

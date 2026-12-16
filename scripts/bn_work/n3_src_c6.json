@@ -1,0 +1,992 @@
+[
+ {
+  "id": "w_n3_1060",
+  "word": "疲れ",
+  "reading": "つかれ",
+  "en": "tiredness, fatigue"
+ },
+ {
+  "id": "w_n3_1061",
+  "word": "付き合い",
+  "reading": "つきあい",
+  "en": "association, socializing, fellowship"
+ },
+ {
+  "id": "w_n3_1062",
+  "word": "次々",
+  "reading": "つぎつぎ",
+  "en": "in succession, one by one"
+ },
+ {
+  "id": "w_n3_1064",
+  "word": "付ける",
+  "reading": "つける",
+  "en": "to attach, to join, to add, to append"
+ },
+ {
+  "id": "w_n3_1065",
+  "word": "土",
+  "reading": "つち",
+  "en": "earth, soil"
+ },
+ {
+  "id": "w_n3_1066",
+  "word": "続き",
+  "reading": "つづき",
+  "en": "sequel, continuation"
+ },
+ {
+  "id": "w_n3_1067",
+  "word": "包み",
+  "reading": "つつみ",
+  "en": "bundle, package, parcel, bale"
+ },
+ {
+  "id": "w_n3_1069",
+  "word": "務め",
+  "reading": "つとめ",
+  "en": "service, duty, Buddhist religious services"
+ },
+ {
+  "id": "w_n3_1070",
+  "word": "繋ぐ",
+  "reading": "つなぐ",
+  "en": "to tie, to fasten, to connect, to transfer (phone call)"
+ },
+ {
+  "id": "w_n3_1071",
+  "word": "常に",
+  "reading": "つねに",
+  "en": "always, constantly"
+ },
+ {
+  "id": "w_n3_1072",
+  "word": "角",
+  "reading": "つの",
+  "en": "horn"
+ },
+ {
+  "id": "w_n3_1073",
+  "word": "翼",
+  "reading": "つばさ",
+  "en": "wings"
+ },
+ {
+  "id": "w_n3_1077",
+  "word": "積もる",
+  "reading": "つもる",
+  "en": "to pile up"
+ },
+ {
+  "id": "w_n3_1079",
+  "word": "辛い",
+  "reading": "つらい",
+  "en": "painful, heart-breaking"
+ },
+ {
+  "id": "w_n3_1080",
+  "word": "釣",
+  "reading": "つり",
+  "en": "fishing, angling"
+ },
+ {
+  "id": "w_n3_1084",
+  "word": "出会う",
+  "reading": "であう",
+  "en": "to meet by chance, to come across, to happen to encounter"
+ },
+ {
+  "id": "w_n3_1085",
+  "word": "提案",
+  "reading": "ていあん",
+  "en": "proposal, proposition, suggestion"
+ },
+ {
+  "id": "w_n3_1086",
+  "word": "定期",
+  "reading": "ていき",
+  "en": "fixed term"
+ },
+ {
+  "id": "w_n3_1087",
+  "word": "抵抗",
+  "reading": "ていこう",
+  "en": "electrical resistance, resistance, opposition"
+ },
+ {
+  "id": "w_n3_1089",
+  "word": "程度",
+  "reading": "ていど",
+  "en": "degree, amount, grade, standard, of the order of (following a number)"
+ },
+ {
+  "id": "w_n3_1091",
+  "word": "デート",
+  "reading": "デート",
+  "en": "date, go on a date"
+ },
+ {
+  "id": "w_n3_1092",
+  "word": "敵",
+  "reading": "てき",
+  "en": "enemy, rival"
+ },
+ {
+  "id": "w_n3_1094",
+  "word": "適する",
+  "reading": "てきする",
+  "en": "to fit, to suit"
+ },
+ {
+  "id": "w_n3_1095",
+  "word": "適切",
+  "reading": "てきせつ",
+  "en": "pertinent, appropriate, adequate, relevance"
+ },
+ {
+  "id": "w_n3_1096",
+  "word": "適度",
+  "reading": "てきど",
+  "en": "moderate"
+ },
+ {
+  "id": "w_n3_1097",
+  "word": "適用",
+  "reading": "てきよう",
+  "en": "applying"
+ },
+ {
+  "id": "w_n3_1098",
+  "word": "できれば",
+  "reading": "できれば",
+  "en": "if possible"
+ },
+ {
+  "id": "w_n3_1100",
+  "word": "ですから",
+  "reading": "ですから",
+  "en": "therefore"
+ },
+ {
+  "id": "w_n3_1102",
+  "word": "哲学",
+  "reading": "てつがく",
+  "en": "philosophy"
+ },
+ {
+  "id": "w_n3_1104",
+  "word": "徹底",
+  "reading": "てってい",
+  "en": "thoroughness, completeness"
+ },
+ {
+  "id": "w_n3_1105",
+  "word": "鉄道",
+  "reading": "てつどう",
+  "en": "railroad"
+ },
+ {
+  "id": "w_n3_1106",
+  "word": "徹夜",
+  "reading": "てつや",
+  "en": "all night, all night vigil, sleepless night"
+ },
+ {
+  "id": "w_n3_1107",
+  "word": "手間",
+  "reading": "てま",
+  "en": "time, labour"
+ },
+ {
+  "id": "w_n3_1108",
+  "word": "デモ",
+  "reading": "デモ",
+  "en": "(abbreviation) demo, demonstration"
+ },
+ {
+  "id": "w_n3_1109",
+  "word": "典型",
+  "reading": "てんけい",
+  "en": "type, pattern, archetypal"
+ },
+ {
+  "id": "w_n3_1111",
+  "word": "電子",
+  "reading": "でんし",
+  "en": "electron"
+ },
+ {
+  "id": "w_n3_1112",
+  "word": "テント",
+  "reading": "テント",
+  "en": "tent"
+ },
+ {
+  "id": "w_n3_1113",
+  "word": "伝統",
+  "reading": "でんとう",
+  "en": "tradition, convention"
+ },
+ {
+  "id": "w_n3_1116",
+  "word": "党",
+  "reading": "とう",
+  "en": "party (political)"
+ },
+ {
+  "id": "w_n3_1117",
+  "word": "塔",
+  "reading": "とう",
+  "en": "tower, pagoda"
+ },
+ {
+  "id": "w_n3_1119",
+  "word": "同一",
+  "reading": "どういつ",
+  "en": "identity, sameness, similarity"
+ },
+ {
+  "id": "w_n3_1120",
+  "word": "どうか",
+  "reading": "どうか",
+  "en": "copper coin"
+ },
+ {
+  "id": "w_n3_1121",
+  "word": "当時",
+  "reading": "とうじ",
+  "en": "at that time, in those days"
+ },
+ {
+  "id": "w_n3_1122",
+  "word": "動詞",
+  "reading": "どうし",
+  "en": "verb"
+ },
+ {
+  "id": "w_n3_1123",
+  "word": "同時",
+  "reading": "どうじ",
+  "en": "simultaneous(ly), concurrent, same time, synchronous"
+ },
+ {
+  "id": "w_n3_1125",
+  "word": "到着",
+  "reading": "とうちゃく",
+  "en": "arrival"
+ },
+ {
+  "id": "w_n3_1126",
+  "word": "道徳",
+  "reading": "どうとく",
+  "en": "morals"
+ },
+ {
+  "id": "w_n3_1127",
+  "word": "投票",
+  "reading": "とうひょう",
+  "en": "voting, poll"
+ },
+ {
+  "id": "w_n3_1128",
+  "word": "同様",
+  "reading": "どうよう",
+  "en": "identical, equal to, same (kind), like"
+ },
+ {
+  "id": "w_n3_1129",
+  "word": "同僚",
+  "reading": "どうりょう",
+  "en": "coworker, colleague, associate"
+ },
+ {
+  "id": "w_n3_1130",
+  "word": "道路",
+  "reading": "どうろ",
+  "en": "road, highway"
+ },
+ {
+  "id": "w_n3_1131",
+  "word": "通す",
+  "reading": "とおす",
+  "en": "to let pass, to overlook, to continue"
+ },
+ {
+  "id": "w_n3_1132",
+  "word": "通り",
+  "reading": "とおり",
+  "en": "in accordance with ~, following ~, ~ Street, ~ Avenue"
+ },
+ {
+  "id": "w_n3_1133",
+  "word": "通り過ぎる",
+  "reading": "とおりすぎる",
+  "en": "to pass, to pass through"
+ },
+ {
+  "id": "w_n3_1134",
+  "word": "都会",
+  "reading": "とかい",
+  "en": "city"
+ },
+ {
+  "id": "w_n3_1135",
+  "word": "時",
+  "reading": "とき",
+  "en": "time, hour, occasion, moment"
+ },
+ {
+  "id": "w_n3_1136",
+  "word": "解く",
+  "reading": "とく",
+  "en": "to unfasten"
+ },
+ {
+  "id": "w_n3_1137",
+  "word": "毒",
+  "reading": "どく",
+  "en": "poison, toxicant"
+ },
+ {
+  "id": "w_n3_1138",
+  "word": "得意",
+  "reading": "とくい",
+  "en": "pride, triumph, prosperity"
+ },
+ {
+  "id": "w_n3_1140",
+  "word": "独身",
+  "reading": "どくしん",
+  "en": "bachelorhood, single, unmarried, celibate"
+ },
+ {
+  "id": "w_n3_1141",
+  "word": "特徴",
+  "reading": "とくちょう",
+  "en": "feature, characteristic"
+ },
+ {
+  "id": "w_n3_1142",
+  "word": "独特",
+  "reading": "どくとく",
+  "en": "peculiarity, uniqueness, characteristic"
+ },
+ {
+  "id": "w_n3_1143",
+  "word": "独立",
+  "reading": "どくりつ",
+  "en": "independence (e.g. Ind. Day), self-support"
+ },
+ {
+  "id": "w_n3_1144",
+  "word": "解ける",
+  "reading": "とける",
+  "en": "to come untied, to come apart"
+ },
+ {
+  "id": "w_n3_1145",
+  "word": "どこか",
+  "reading": "どこか",
+  "en": "somewhere, anywhere"
+ },
+ {
+  "id": "w_n3_1146",
+  "word": "ところが",
+  "reading": "ところが",
+  "en": "however, while, even if"
+ },
+ {
+  "id": "w_n3_1147",
+  "word": "ところで",
+  "reading": "ところで",
+  "en": "by the way, even if, no matter what"
+ },
+ {
+  "id": "w_n3_1148",
+  "word": "登山",
+  "reading": "とざん",
+  "en": "mountain-climbing"
+ },
+ {
+  "id": "w_n3_1149",
+  "word": "都市",
+  "reading": "とし",
+  "en": "town, city, municipal, urban"
+ },
+ {
+  "id": "w_n3_1150",
+  "word": "年月",
+  "reading": "としつき",
+  "en": "months and years"
+ },
+ {
+  "id": "w_n3_1151",
+  "word": "図書",
+  "reading": "としょ",
+  "en": "books"
+ },
+ {
+  "id": "w_n3_1154",
+  "word": "途端",
+  "reading": "とたん",
+  "en": "just (now, at the moment, etc.)"
+ },
+ {
+  "id": "w_n3_1155",
+  "word": "土地",
+  "reading": "とち",
+  "en": "plot of land, lot, soil"
+ },
+ {
+  "id": "w_n3_1156",
+  "word": "突然",
+  "reading": "とつぜん",
+  "en": "abruptly, suddenly, unexpectedly, all at once"
+ },
+ {
+  "id": "w_n3_1157",
+  "word": "トップ",
+  "reading": "トップ",
+  "en": "top"
+ },
+ {
+  "id": "w_n3_1158",
+  "word": "届く",
+  "reading": "とどく",
+  "en": "to reach"
+ },
+ {
+  "id": "w_n3_1160",
+  "word": "飛ばす",
+  "reading": "とばす",
+  "en": "to skip over, to omit"
+ },
+ {
+  "id": "w_n3_1162",
+  "word": "留める",
+  "reading": "とめる",
+  "en": "to fasten, to turn off, to detain"
+ },
+ {
+  "id": "w_n3_1164",
+  "word": "共に",
+  "reading": "ともに",
+  "en": "sharing with, participate in"
+ },
+ {
+  "id": "w_n3_1165",
+  "word": "土曜",
+  "reading": "どよう",
+  "en": "Saturday"
+ },
+ {
+  "id": "w_n3_1166",
+  "word": "虎",
+  "reading": "とら",
+  "en": "tiger"
+ },
+ {
+  "id": "w_n3_1168",
+  "word": "トラック",
+  "reading": "トラック",
+  "en": "truck, (running) track"
+ },
+ {
+  "id": "w_n3_1169",
+  "word": "ドラマ",
+  "reading": "ドラマ",
+  "en": "drama"
+ },
+ {
+  "id": "w_n3_1170",
+  "word": "トランプ",
+  "reading": "トランプ",
+  "en": "playing cards (lit: trump)"
+ },
+ {
+  "id": "w_n3_1171",
+  "word": "取り上げる",
+  "reading": "とりあげる",
+  "en": "to take up, to pick up, to disqualify, to confiscate, to deprive"
+ },
+ {
+  "id": "w_n3_1172",
+  "word": "努力",
+  "reading": "どりょく",
+  "en": "great effort, exertion, endeavour, effort"
+ },
+ {
+  "id": "w_n3_1173",
+  "word": "ドレス",
+  "reading": "ドレス",
+  "en": "dress"
+ },
+ {
+  "id": "w_n3_1174",
+  "word": "取れる",
+  "reading": "とれる",
+  "en": "to come off, to be taken off, to be removed"
+ },
+ {
+  "id": "w_n3_1175",
+  "word": "泥",
+  "reading": "どろ",
+  "en": "mud"
+ },
+ {
+  "id": "w_n3_1176",
+  "word": "トン",
+  "reading": "トン",
+  "en": "ton"
+ },
+ {
+  "id": "w_n3_1177",
+  "word": "とんでもない",
+  "reading": "とんでもない",
+  "en": "unexpected, offensive, What a thing to say!, No way!"
+ },
+ {
+  "id": "w_n3_1178",
+  "word": "どんな",
+  "reading": "どんな",
+  "en": "what, what kind of"
+ },
+ {
+  "id": "w_n3_1179",
+  "word": "どんなに",
+  "reading": "どんなに",
+  "en": "how, how much"
+ },
+ {
+  "id": "w_n3_1180",
+  "word": "トンネル",
+  "reading": "トンネル",
+  "en": "tunnel"
+ },
+ {
+  "id": "w_n3_1181",
+  "word": "名",
+  "reading": "な",
+  "en": "name, reputation"
+ },
+ {
+  "id": "w_n3_1182",
+  "word": "内容",
+  "reading": "ないよう",
+  "en": "subject, contents, matter, substance, detail, import"
+ },
+ {
+  "id": "w_n3_1183",
+  "word": "なお",
+  "reading": "なお",
+  "en": "still, yet"
+ },
+ {
+  "id": "w_n3_1184",
+  "word": "仲",
+  "reading": "なか",
+  "en": "relation, relationship"
+ },
+ {
+  "id": "w_n3_1185",
+  "word": "流す",
+  "reading": "ながす",
+  "en": "to drain, to float, to shed (blood, tears), to cruise (e.g. taxi)"
+ },
+ {
+  "id": "w_n3_1186",
+  "word": "半ば",
+  "reading": "なかば",
+  "en": "middle, half, semi, halfway, partly"
+ },
+ {
+  "id": "w_n3_1188",
+  "word": "眺め",
+  "reading": "ながめ",
+  "en": "scene, view, prospect, outlook"
+ },
+ {
+  "id": "w_n3_1189",
+  "word": "眺める",
+  "reading": "ながめる",
+  "en": "to view, to gaze at"
+ },
+ {
+  "id": "w_n3_1190",
+  "word": "流れ",
+  "reading": "ながれ",
+  "en": "stream, current"
+ },
+ {
+  "id": "w_n3_1191",
+  "word": "流れる",
+  "reading": "ながれる",
+  "en": "to stream, to flow, to run (ink), to be washed away"
+ },
+ {
+  "id": "w_n3_1192",
+  "word": "無し",
+  "reading": "なし",
+  "en": "without"
+ },
+ {
+  "id": "w_n3_1193",
+  "word": "なぜなら",
+  "reading": "なぜなら",
+  "en": "because"
+ },
+ {
+  "id": "w_n3_1194",
+  "word": "謎",
+  "reading": "なぞ",
+  "en": "riddle, puzzle, enigma"
+ },
+ {
+  "id": "w_n3_1195",
+  "word": "納得",
+  "reading": "なっとく",
+  "en": "consent, assent, understanding"
+ },
+ {
+  "id": "w_n3_1196",
+  "word": "何",
+  "reading": "なに",
+  "en": "what"
+ },
+ {
+  "id": "w_n3_1197",
+  "word": "何か",
+  "reading": "なにか",
+  "en": "something"
+ },
+ {
+  "id": "w_n3_1198",
+  "word": "なにも",
+  "reading": "なにも",
+  "en": "nothing"
+ },
+ {
+  "id": "w_n3_1199",
+  "word": "鍋",
+  "reading": "なべ",
+  "en": "saucepan, pot"
+ },
+ {
+  "id": "w_n3_1200",
+  "word": "生",
+  "reading": "なま",
+  "en": "draft (beer), raw, unprocessed"
+ },
+ {
+  "id": "w_n3_1201",
+  "word": "怠ける",
+  "reading": "なまける",
+  "en": "to be idle, to neglect"
+ },
+ {
+  "id": "w_n3_1202",
+  "word": "波",
+  "reading": "なみ",
+  "en": "wave"
+ },
+ {
+  "id": "w_n3_1203",
+  "word": "涙",
+  "reading": "なみだ",
+  "en": "tear"
+ },
+ {
+  "id": "w_n3_1204",
+  "word": "悩む",
+  "reading": "なやむ",
+  "en": "to be worried, to be troubled"
+ },
+ {
+  "id": "w_n3_1205",
+  "word": "縄",
+  "reading": "なわ",
+  "en": "rope, hemp"
+ },
+ {
+  "id": "w_n3_1206",
+  "word": "何で",
+  "reading": "なんで",
+  "en": "Why?, What for?"
+ },
+ {
+  "id": "w_n3_1207",
+  "word": "何でも",
+  "reading": "なんでも",
+  "en": "by all means, everything"
+ },
+ {
+  "id": "w_n3_1208",
+  "word": "何とか",
+  "reading": "なんとか",
+  "en": "somehow, anyhow, one way or another"
+ },
+ {
+  "id": "w_n3_1211",
+  "word": "握る",
+  "reading": "にぎる",
+  "en": "to grasp, to seize, to mould sushi"
+ },
+ {
+  "id": "w_n3_1212",
+  "word": "日",
+  "reading": "にち",
+  "en": "day (of the month), counter for days, Sunday (abbreviation)"
+ },
+ {
+  "id": "w_n3_1213",
+  "word": "日常",
+  "reading": "にちじょう",
+  "en": "ordinary, regular, everyday, usual"
+ },
+ {
+  "id": "w_n3_1214",
+  "word": "日曜",
+  "reading": "にちよう",
+  "en": "Sunday"
+ },
+ {
+  "id": "w_n3_1215",
+  "word": "日光",
+  "reading": "にっこう",
+  "en": "sunlight"
+ },
+ {
+  "id": "w_n3_1216",
+  "word": "にっこり",
+  "reading": "にっこり",
+  "en": "smile sweetly, smile, grin"
+ },
+ {
+  "id": "w_n3_1217",
+  "word": "日中",
+  "reading": "にっちゅう",
+  "en": "daytime, broad daylight"
+ },
+ {
+  "id": "w_n3_1218",
+  "word": "日本",
+  "reading": "にっぽん",
+  "en": "Japan"
+ },
+ {
+  "id": "w_n3_1219",
+  "word": "入場",
+  "reading": "にゅうじょう",
+  "en": "entrance, admission, entering"
+ },
+ {
+  "id": "w_n3_1220",
+  "word": "人気",
+  "reading": "にんき",
+  "en": "popularity, public favor"
+ },
+ {
+  "id": "w_n3_1221",
+  "word": "人間",
+  "reading": "にんげん",
+  "en": "human being, man, person"
+ },
+ {
+  "id": "w_n3_1224",
+  "word": "布",
+  "reading": "ぬの",
+  "en": "cloth"
+ },
+ {
+  "id": "w_n3_1226",
+  "word": "根",
+  "reading": "ね",
+  "en": "root"
+ },
+ {
+  "id": "w_n3_1227",
+  "word": "願い",
+  "reading": "ねがい",
+  "en": "desire, wish, request"
+ },
+ {
+  "id": "w_n3_1228",
+  "word": "願う",
+  "reading": "ねがう",
+  "en": "to desire, to wish, to request"
+ },
+ {
+  "id": "w_n3_1230",
+  "word": "熱帯",
+  "reading": "ねったい",
+  "en": "tropics"
+ },
+ {
+  "id": "w_n3_1231",
+  "word": "熱中",
+  "reading": "ねっちゅう",
+  "en": "nuts!, enthusiasm, zeal, mania"
+ },
+ {
+  "id": "w_n3_1232",
+  "word": "年間",
+  "reading": "ねんかん",
+  "en": "year"
+ },
+ {
+  "id": "w_n3_1233",
+  "word": "年中",
+  "reading": "ねんじゅう",
+  "en": "whole year, always, everyday"
+ },
+ {
+  "id": "w_n3_1234",
+  "word": "年代",
+  "reading": "ねんだい",
+  "en": "age, era, period, date"
+ },
+ {
+  "id": "w_n3_1235",
+  "word": "年齢",
+  "reading": "ねんれい",
+  "en": "age, years"
+ },
+ {
+  "id": "w_n3_1236",
+  "word": "野",
+  "reading": "の",
+  "en": "field"
+ },
+ {
+  "id": "w_n3_1237",
+  "word": "能",
+  "reading": "のう",
+  "en": "being skilled in, nicely, properly"
+ },
+ {
+  "id": "w_n3_1239",
+  "word": "農業",
+  "reading": "のうぎょう",
+  "en": "agriculture"
+ },
+ {
+  "id": "w_n3_1240",
+  "word": "農民",
+  "reading": "のうみん",
+  "en": "farmers, peasants"
+ },
+ {
+  "id": "w_n3_1241",
+  "word": "能力",
+  "reading": "のうりょく",
+  "en": "ability, faculty"
+ },
+ {
+  "id": "w_n3_1242",
+  "word": "ノー",
+  "reading": "ノー",
+  "en": "no"
+ },
+ {
+  "id": "w_n3_1243",
+  "word": "軒",
+  "reading": "のき",
+  "en": "eaves"
+ },
+ {
+  "id": "w_n3_1244",
+  "word": "残す",
+  "reading": "のこす",
+  "en": "to leave (behind, over), to bequeath, to save, to reserve"
+ },
+ {
+  "id": "w_n3_1245",
+  "word": "残り",
+  "reading": "のこり",
+  "en": "remnant, residue, remaining, left-over"
+ },
+ {
+  "id": "w_n3_1246",
+  "word": "乗せる",
+  "reading": "のせる",
+  "en": "to place on (something), to take on board, to give a ride"
+ },
+ {
+  "id": "w_n3_1247",
+  "word": "除く",
+  "reading": "のぞく",
+  "en": "to remove, to exclude, to except"
+ },
+ {
+  "id": "w_n3_1248",
+  "word": "望み",
+  "reading": "のぞみ",
+  "en": "wish, desire, (a) hope"
+ },
+ {
+  "id": "w_n3_1249",
+  "word": "望む",
+  "reading": "のぞむ",
+  "en": "to desire, to wish for, to see, to command (a view of)"
+ },
+ {
+  "id": "w_n3_1250",
+  "word": "後",
+  "reading": "のち",
+  "en": "afterwards, since then, in the future"
+ },
+ {
+  "id": "w_n3_1251",
+  "word": "ノック",
+  "reading": "ノック",
+  "en": "knock, fungo (baseball)"
+ },
+ {
+  "id": "w_n3_1254",
+  "word": "述べる",
+  "reading": "のべる",
+  "en": "to state, to express, to mention"
+ },
+ {
+  "id": "w_n3_1255",
+  "word": "昇る",
+  "reading": "のぼる",
+  "en": "to arise, to ascend, to go up"
+ },
+ {
+  "id": "w_n3_1256",
+  "word": "のんびり",
+  "reading": "のんびり",
+  "en": "carefree, at leisure"
+ },
+ {
+  "id": "w_n3_1257",
+  "word": "場",
+  "reading": "ば",
+  "en": "place, field (physics)"
+ },
+ {
+  "id": "w_n3_1258",
+  "word": "はあ",
+  "reading": "はあ",
+  "en": "yes, indeed, well"
+ },
+ {
+  "id": "w_n3_1259",
+  "word": "パーセント",
+  "reading": "パーセント",
+  "en": "percent"
+ },
+ {
+  "id": "w_n3_1260",
+  "word": "灰",
+  "reading": "はい",
+  "en": "ash"
+ },
+ {
+  "id": "w_n3_1261",
+  "word": "バイオリン",
+  "reading": "バイオリン",
+  "en": "violin"
+ }
+]

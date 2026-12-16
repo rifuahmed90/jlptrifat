@@ -1,0 +1,416 @@
+[
+ {
+  "id": "w_n3_0022",
+  "word": "辺り",
+  "reading": "あたり",
+  "en": "vicinity, nearby"
+ },
+ {
+  "id": "w_n3_0026",
+  "word": "扱う",
+  "reading": "あつかう",
+  "en": "to handle, to deal with, to treat"
+ },
+ {
+  "id": "w_n3_0032",
+  "word": "誤り",
+  "reading": "あやまり",
+  "en": "error"
+ },
+ {
+  "id": "w_n3_0034",
+  "word": "嵐",
+  "reading": "あらし",
+  "en": "storm, tempest"
+ },
+ {
+  "id": "w_n3_0051",
+  "word": "あんまり",
+  "reading": "あんまり",
+  "en": "not very, not much, remainder, rest"
+ },
+ {
+  "id": "w_n3_0053",
+  "word": "委員",
+  "reading": "いいん",
+  "en": "committee member"
+ },
+ {
+  "id": "w_n3_0060",
+  "word": "いけない",
+  "reading": "いけない",
+  "en": "must not do, bad, wrong, not good"
+ },
+ {
+  "id": "w_n3_0072",
+  "word": "抱く",
+  "reading": "いだく",
+  "en": "(slang) to embrace, to hug, to harbour, to entertain"
+ },
+ {
+  "id": "w_n3_0079",
+  "word": "一度に",
+  "reading": "いちどに",
+  "en": "all at once"
+ },
+ {
+  "id": "w_n3_0080",
+  "word": "市場",
+  "reading": "いちば",
+  "en": "(the) market (as a concept)"
+ },
+ {
+  "id": "w_n3_0083",
+  "word": "一種",
+  "reading": "いっしゅ",
+  "en": "a species, a kind, a variety"
+ },
+ {
+  "id": "w_n3_0092",
+  "word": "いつまでも",
+  "reading": "いつまでも",
+  "en": "forever, for good, eternally, as long as one likes, indefinitely"
+ },
+ {
+  "id": "w_n3_0095",
+  "word": "稲",
+  "reading": "いね",
+  "en": "rice-plant"
+ },
+ {
+  "id": "w_n3_0096",
+  "word": "居眠り",
+  "reading": "いねむり",
+  "en": "dozing, nodding off"
+ },
+ {
+  "id": "w_n3_0099",
+  "word": "衣服",
+  "reading": "いふく",
+  "en": "clothes"
+ },
+ {
+  "id": "w_n3_0102",
+  "word": "今にも",
+  "reading": "いまにも",
+  "en": "at any time, soon"
+ },
+ {
+  "id": "w_n3_0103",
+  "word": "否",
+  "reading": "いや",
+  "en": "no, the noes"
+ },
+ {
+  "id": "w_n3_0104",
+  "word": "以来",
+  "reading": "いらい",
+  "en": "since, henceforth"
+ },
+ {
+  "id": "w_n3_0105",
+  "word": "依頼",
+  "reading": "いらい",
+  "en": "request, commission, dispatch, dependence, trust"
+ },
+ {
+  "id": "w_n3_0109",
+  "word": "岩",
+  "reading": "いわ",
+  "en": "rock, crag"
+ },
+ {
+  "id": "w_n3_0112",
+  "word": "言わば",
+  "reading": "いわば",
+  "en": "so to speak"
+ },
+ {
+  "id": "w_n3_0114",
+  "word": "インク",
+  "reading": "インク",
+  "en": "ink"
+ },
+ {
+  "id": "w_n3_0115",
+  "word": "印刷",
+  "reading": "いんさつ",
+  "en": "printing"
+ },
+ {
+  "id": "w_n3_0116",
+  "word": "印象",
+  "reading": "いんしょう",
+  "en": "impression"
+ },
+ {
+  "id": "w_n3_0117",
+  "word": "引退",
+  "reading": "いんたい",
+  "en": "retire"
+ },
+ {
+  "id": "w_n3_0118",
+  "word": "引用",
+  "reading": "いんよう",
+  "en": "quotation, citation"
+ },
+ {
+  "id": "w_n3_0123",
+  "word": "兎",
+  "reading": "うさぎ",
+  "en": "rabbit, hare, cony"
+ },
+ {
+  "id": "w_n3_0125",
+  "word": "失う",
+  "reading": "うしなう",
+  "en": "to lose, to part with"
+ },
+ {
+  "id": "w_n3_0130",
+  "word": "訴える",
+  "reading": "うったえる",
+  "en": "to sue (a person), to resort to, to appeal to"
+ },
+ {
+  "id": "w_n3_0132",
+  "word": "奪う",
+  "reading": "うばう",
+  "en": "to snatch away"
+ },
+ {
+  "id": "w_n3_0136",
+  "word": "裏切る",
+  "reading": "うらぎる",
+  "en": "to betray, to turn traitor to, to double-cross"
+ },
+ {
+  "id": "w_n3_0138",
+  "word": "上",
+  "reading": "うわ",
+  "en": "upper, outer, surface"
+ },
+ {
+  "id": "w_n3_0143",
+  "word": "永久",
+  "reading": "えいきゅう",
+  "en": "eternity, perpetuity, immortality"
+ },
+ {
+  "id": "w_n3_0152",
+  "word": "得る",
+  "reading": "える",
+  "en": "to get, to gain, to win"
+ },
+ {
+  "id": "w_n3_0154",
+  "word": "延期",
+  "reading": "えんき",
+  "en": "postponement, adjournment"
+ },
+ {
+  "id": "w_n3_0155",
+  "word": "演技",
+  "reading": "えんぎ",
+  "en": "acting, performance"
+ },
+ {
+  "id": "w_n3_0159",
+  "word": "演奏",
+  "reading": "えんそう",
+  "en": "musical performance"
+ },
+ {
+  "id": "w_n3_0164",
+  "word": "追う",
+  "reading": "おう",
+  "en": "to chase, to run after"
+ },
+ {
+  "id": "w_n3_0165",
+  "word": "王様",
+  "reading": "おうさま",
+  "en": "king"
+ },
+ {
+  "id": "w_n3_0168",
+  "word": "横断",
+  "reading": "おうだん",
+  "en": "crossing"
+ },
+ {
+  "id": "w_n3_0169",
+  "word": "終える",
+  "reading": "おえる",
+  "en": "to finish"
+ },
+ {
+  "id": "w_n3_0171",
+  "word": "覆う",
+  "reading": "おおう",
+  "en": "to cover, to hide, to conceal, to wrap, to disguise"
+ },
+ {
+  "id": "w_n3_0172",
+  "word": "オーバー",
+  "reading": "オーバー",
+  "en": "overcoat, over"
+ },
+ {
+  "id": "w_n3_0173",
+  "word": "大家",
+  "reading": "おおや",
+  "en": "landlord, landlady"
+ },
+ {
+  "id": "w_n3_0174",
+  "word": "丘",
+  "reading": "おか",
+  "en": "hill, height, knoll, rising ground"
+ },
+ {
+  "id": "w_n3_0178",
+  "word": "起こる",
+  "reading": "おこる",
+  "en": "to occur, to happen"
+ },
+ {
+  "id": "w_n3_0181",
+  "word": "おしゃべり",
+  "reading": "おしゃべり",
+  "en": "chattering, talk, idle talk"
+ },
+ {
+  "id": "w_n3_0184",
+  "word": "恐れる",
+  "reading": "おそれる",
+  "en": "to fear, to be afraid of"
+ },
+ {
+  "id": "w_n3_0187",
+  "word": "穏やか",
+  "reading": "おだやか",
+  "en": "calm, gentle, quiet"
+ },
+ {
+  "id": "w_n3_0189",
+  "word": "劣る",
+  "reading": "おとる",
+  "en": "to fall behind, to be inferior to"
+ },
+ {
+  "id": "w_n3_0196",
+  "word": "おめでとう",
+  "reading": "おめでとう",
+  "en": "Congratulations!, an auspicious occasion!"
+ },
+ {
+  "id": "w_n3_0197",
+  "word": "お目に掛かる",
+  "reading": "おめにかかる",
+  "en": "to meet (someone of higher status)"
+ },
+ {
+  "id": "w_n3_0198",
+  "word": "思い出",
+  "reading": "おもいで",
+  "en": "memories, recollections, reminiscence"
+ },
+ {
+  "id": "w_n3_0200",
+  "word": "思わず",
+  "reading": "おもわず",
+  "en": "unintentional, spontaneous"
+ },
+ {
+  "id": "w_n3_0203",
+  "word": "及ぼす",
+  "reading": "およぼす",
+  "en": "to exert, to cause, to exercise"
+ },
+ {
+  "id": "w_n3_0206",
+  "word": "恩",
+  "reading": "おん",
+  "en": "favour, obligation, debt of gratitude"
+ },
+ {
+  "id": "w_n3_0207",
+  "word": "音",
+  "reading": "おん",
+  "en": "sound, note"
+ },
+ {
+  "id": "w_n3_0208",
+  "word": "温暖",
+  "reading": "おんだん",
+  "en": "warmth"
+ },
+ {
+  "id": "w_n3_0210",
+  "word": "可",
+  "reading": "か",
+  "en": "passable"
+ },
+ {
+  "id": "w_n3_0219",
+  "word": "海外",
+  "reading": "かいがい",
+  "en": "foreign, abroad, overseas"
+ },
+ {
+  "id": "w_n3_0878",
+  "word": "絶対",
+  "reading": "ぜったい",
+  "en": "absolute, unconditional, absoluteness"
+ },
+ {
+  "id": "w_n3_0911",
+  "word": "そっくり",
+  "reading": "そっくり",
+  "en": "all, altogether, entirely, be just like, the splitting image of"
+ },
+ {
+  "id": "w_n3_0916",
+  "word": "そのまま",
+  "reading": "そのまま",
+  "en": "without change, as it is (i.e. now)"
+ },
+ {
+  "id": "w_n3_0919",
+  "word": "それぞれ",
+  "reading": "それぞれ",
+  "en": "each, every, either, respectively, severally"
+ },
+ {
+  "id": "w_n3_0921",
+  "word": "それと",
+  "reading": "それと",
+  "en": "and then, in addition to that, also, even so"
+ },
+ {
+  "id": "w_n3_0922",
+  "word": "それとも",
+  "reading": "それとも",
+  "en": "or, or else"
+ },
+ {
+  "id": "w_n3_0923",
+  "word": "損",
+  "reading": "そん",
+  "en": "loss, disadvantage"
+ },
+ {
+  "id": "w_n3_0925",
+  "word": "尊敬",
+  "reading": "そんけい",
+  "en": "respect, esteem, reverence, honour"
+ },
+ {
+  "id": "w_n3_1256",
+  "word": "のんびり",
+  "reading": "のんびり",
+  "en": "carefree, at leisure"
+ }
+]

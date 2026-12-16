@@ -1,0 +1,114 @@
+{
+"k_n1_0185": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতা টেনে আনা"},
+{"component":"宿","meaning_bn":"বাসস্থান","role_bn":"বাসস্থানে টানা"}
+],
+"story_bn": "সুতা দিয়ে (糸) বাসস্থানে (宿) টেনে — 'সংকোচন' (縮)।"
+},
+"k_n1_0186": {
+"components": [
+{"component":"辶","meaning_bn":"হাঁটা","role_bn":"পাশুর হাঁটা"},
+{"component":"睘","meaning_bn":"ফেরা","role_bn":"ফেরার চিহ্ন"}
+],
+"story_bn": "হাঁটা দিয়ে (辶) ফেরা (睘) — 'ফিরে' (還)।"
+},
+"k_n1_0187": {
+"components": [
+{"component":"尸","meaning_bn":"দেহ","role_bn":"দেহের অংশ"},
+{"component":"禹","meaning_bn":"আদর্শ","role_bn":"আদর্শ অনুসরণ"}
+],
+"story_bn": "দেহের (尸) আদর্শ (禹) অনুসরণ — 'অধিভুক্ত' (属)।"
+},
+"k_n1_0188": {
+"components": [
+{"component":"虍","meaning_bn":"বাঘ","role_bn":"বাঘের মাথা"},
+{"component":"田","meaning_bn":"খামার","role_bn":"খামারের মাঝে"}
+],
+"story_bn": "বাঘের (虍) মাথার নিচে খামার (田) — 'বিবেচনা' (慮)।"
+},
+"k_n1_0189": {
+"components": [
+{"component":"木","meaning_bn":"গাছ","role_bn":"গাছের কাঠ"},
+{"component":"各","meaning_bn":"প্রতিটি","role_bn":"প্রতিটি দিকের কাঠ"}
+],
+"story_bn": "গাছের (木) নিচে প্রতিটি দিকের (各) কাঠ — 'ফ্রেম' (枠)।"
+},
+"k_n1_0190": {
+"components": [
+{"component":"心","meaning_bn":"মন","role_bn":"মনের আশীর্বাদ"},
+{"component":"叒","meaning_bn":"তিন","role_bn":"তিন মন একসাথে"}
+],
+"story_bn": "তিন মন (叒) মিলে (心) — 'আশীর্বাদ' (恵)।"
+},
+"k_n1_0191": {
+"components": [
+{"component":"雨","meaning_bn":"বৃষ্টি","role_bn":"বৃষ্টির ফোঁটা"},
+{"component":"路","meaning_bn":"পথ","role_bn":"পথের শিশির"}
+],
+"story_bn": "বৃষ্টি (雨) পথের (路) উপরে — 'শিশির' (露)।"
+},
+"k_n1_0192": {
+"components": [
+{"component":"冫","meaning_bn":"মুখে","role_bn":"মুখের পানি"},
+{"component":"中","meaning_bn":"মাঝ","role_bn":"মাঝের জল"}
+],
+"story_bn": "মুখের (冫) মাঝে (中) — 'সমুদ্র' (沖)।"
+},
+"k_n1_0193": {
+"components": [
+{"component":"糸","meaning_bn":"সুতা","role_bn":"সুতার শিথিল"},
+{"component":"爰","meaning_bn":"প্রিয়","role_bn":"প্রিয় সুতা"}
+],
+"story_bn": "প্রিয় (爰) সুতা (糸) শিথিল — 'শিথিল' (緩)।"
+},
+"k_n1_0194": {
+"components": [
+{"component":"竹","meaning_bn":"বাঁশ","role_bn":"বাঁশের পর্ব"},
+{"component":"即","meaning_bn":"অবিলম্ব","role_bn":"অবিলম্ব পর্ব"}
+],
+"story_bn": "বাঁশের (竹) পর্বে (即) — 'পর্ব' (節)।"
+},
+"k_n1_0195": {
+"components": [
+{"component":"雨","meaning_bn":"বৃষ্টি","role_bn":"বৃষ্টি দরকার"},
+{"component":"而","meaning_bn":"হলুদ","role_bn":"হলুদ চাহিদা"}
+],
+"story_bn": "বৃষ্টি (雨) হলুদ (而) — 'চাহিদা' (需)।"
+},
+"k_n1_0196": {
+"components": [
+{"component":"弓","meaning_bn":"ধনুক","role_bn":"ধনুক টানার"},
+{"component":"寸","meaning_bn":"ইঞ্চি","role_bn":"ইঞ্চি মাপ"}
+],
+"story_bn": "ধনুক (弓) ইঞ্চি (寸) দিয়ে টানা — 'শুটিং' (射)।"
+},
+"k_n1_0197": {
+"components": [
+{"component":"貝","meaning_bn":"সংকেত","role_bn":"সংকেত দিয়ে ক্রয়"},
+{"component":"勾","meaning_bn":"টানা","role_bn":"টানার চিহ্ন"}
+],
+"story_bn": "সংকেত দিয়ে (貝) টানার (勾) — 'ক্রয়' (購)।"
+},
+"k_n1_0198": {
+"components": [
+{"component":"扌","meaning_bn":"হাত","role_bn":"হাত ওড়ানো"},
+{"component":"軍","meaning_bn":"সৈন্য","role_bn":"সৈন্যের হাত"}
+],
+"story_bn": "হাত দিয়ে (扌) সৈন্যের (軍) ওড়া — 'প্রয়োগ' (揮)।"
+},
+"k_n1_0199": {
+"components": [
+{"component":"亖","meaning_bn":"চার","role_bn":"চার পূর্ণ"},
+{"component":"儿","meaning_bn":"পা","role_bn":"পা দিয়ে পূর্ণ"}
+],
+"story_bn": "চার (亖) পা দিয়ে (儿) পূর্ণ — 'পূর্ণ' (充)।"
+},
+"k_n1_0200": {
+"components": [
+{"component":"八","meaning_bn":"বিতৃণ","role_bn":"বিতৃণের মাঝে"},
+{"component":"貝","meaning_bn":"সংকেত","role_bn":"সংকেত অবদান"}
+],
+"story_bn": "বিতৃণের (八) মাঝে সংকেত (貝) — 'অবদান' (貢)।"
+}
+}
