@@ -5371,7 +5371,8 @@ function sheetMarkup(k) {
           <span class="small muted">${vocab.length} words</span>
         </div>
         <div class="vocab-list">
-          ${vocab.map((v) => `
+          ${(() => {
+            const rowHtml = (v) => `
             <div class="vocab-row">
               <div class="vocab-row-main">
                 <span class="vocab-jp" lang="ja">
@@ -5385,7 +5386,18 @@ function sheetMarkup(k) {
                 ${v.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(v.tts)}" aria-label="Speak ${escapeHtml(v.word)}">${icon("volume", 15)}</button>` : ""}
               </div>
               ${renderJukugoEquationMarkup(v.word, k.char)}
-            </div>`).join("")}
+            </div>`;
+            const primary = vocab.find((v) => v.is_primary) || vocab[0];
+            const rest = vocab.filter((v) => v !== primary);
+            if (!rest.length) return rowHtml(primary);
+            return rowHtml(primary) + `
+          <details class="more-vocab">
+            <summary>আরও শব্দ দেখুন (Show ${rest.length} more words)</summary>
+            <div class="vocab-list">
+              ${rest.map(rowHtml).join("")}
+            </div>
+          </details>`;
+          })()}
         </div>
       </section>` : ""}
 
