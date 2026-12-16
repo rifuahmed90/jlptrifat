@@ -1159,7 +1159,7 @@ function toggleLearned(char) {
 
 /* ---------- Kanji Stage (Stroke Order & Large Handwriting Practice Studio) ---------- */
 
-let stageMode = "watch"; // "watch" | "draw"
+let stageMode = "draw"; // "watch" | "draw" — Draw is the default for active recall
 let canvasGuide = true;
 let canvasXL = false;
 let isDrawing = false;
@@ -1193,14 +1193,11 @@ function initStrokeViewer(k) {
     return;
   }
 
-  stageMode = "watch";
+  stageMode = "draw";
   updateStrokeDisplay();
   setupPracticeCanvas();
 
-  // Auto-play stroke drawing when new kanji opens!
-  setTimeout(() => {
-    strokeAutoStart();
-  }, 400);
+  setStageMode("draw");
 }
 
 function strokeAutoStart() {
