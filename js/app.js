@@ -3483,6 +3483,31 @@ function resetProgress() {
 
 /* ---------- Speech ---------- */
 
+/* Chrome/Android ভয়েস লিস্ট async লোড করে — ভয়েস না থাকলে একবার জানানো হয় */
+let jaVoiceWarned = false;
+
+function japaneseVoiceAvailable() {
+  if (!("speechSynthesis" in window)) return false;
+  const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
+  return voices.some((item) => item.lang?.toLowerCase().startsWith("ja"));
+}
+
+if ("speechSynthesis" in window) {
+  const warnIfNoJapaneseVoice = () => {
+    if (jaVoiceWarned || japaneseVoiceAvailable()) return;
+    const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
+    if (voices.length === 0) return;
+    jaVoiceWarned = true;
+    snackbar("জাপানি ভয়েস পাওয়া যায়নি — ডিভাইসের টেক্সট-টু-স্পিচ সেটিংসে Japanese voice ইনস্টল করুন", "info");
+  };
+  if (typeof speechSynthesis.addEventListener === "function") {
+    speechSynthesis.addEventListener("voiceschanged", warnIfNoJapaneseVoice);
+  } else {
+    speechSynthesis.onvoiceschanged = warnIfNoJapaneseVoice;
+  }
+  warnIfNoJapaneseVoice();
+}
+
 function speakJapanese(text, triggerEl) {
   if (!text) return;
   if (!("speechSynthesis" in window)) {
@@ -3505,6 +3530,10 @@ function speakJapanese(text, triggerEl) {
   const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
   const voice = voices.find((item) => item.lang?.toLowerCase().startsWith("ja"));
   if (voice) utterance.voice = voice;
+  else if (voices.length > 0 && !jaVoiceWarned) {
+    jaVoiceWarned = true;
+    snackbar("জাপানি ভয়েস পাওয়া যায়নি — ডিভাইসের টেক্সট-টু-স্পিচ সেটিংসে Japanese voice ইনস্টল করুন", "info");
+  }
   speechSynthesis.speak(utterance);
 }
 
@@ -3530,6 +3559,10 @@ function speakJapaneseSlow(text, triggerEl) {
   const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
   const voice = voices.find((item) => item.lang?.toLowerCase().startsWith("ja"));
   if (voice) utterance.voice = voice;
+  else if (voices.length > 0 && !jaVoiceWarned) {
+    jaVoiceWarned = true;
+    snackbar("জাপানি ভয়েস পাওয়া যায়নি — ডিভাইসের টেক্সট-টু-স্পিচ সেটিংসে Japanese voice ইনস্টল করুন", "info");
+  }
   speechSynthesis.speak(utterance);
 }
 

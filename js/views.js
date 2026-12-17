@@ -319,7 +319,7 @@ function getKanjiVisualFormula(k) {
 function prefSwitch(pref) {
   const on = displayPrefs()[pref.key];
   return `
-    <button class="setting-row pref-row" data-action="toggle-pref" data-pref="${pref.key}" role="switch" aria-checked="${on}">
+    <button class="setting-row pref-row" data-action="toggle-pref" data-pref="${pref.key}" role="switch" aria-checked="${on}" aria-label="${escapeHtml(pref.label)}">
       <span class="setting-icon">${icon(pref.icon, 16)}</span>
       <span class="setting-copy">
         <strong>${pref.label}</strong>
