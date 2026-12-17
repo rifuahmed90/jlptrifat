@@ -3653,8 +3653,9 @@ function renderConfusable() {
 
     <div class="chips soft-chips" role="group" aria-label="Filter look-alike groups by level" style="margin-bottom:16px">
       <button class="chip ${confusableLevel === "all" ? "active" : ""}" data-action="confusable-level" data-level="all">সব লেভেল (${CONFUSABLE_GROUPS.length})</button>
-      ${["N5", "N4", "N3"].map((lvl) => {
+      ${["N5", "N4", "N3", "N2", "N1"].map((lvl) => {
         const cnt = CONFUSABLE_GROUPS.filter((g) => g.level === lvl).length;
+        if (cnt === 0) return "";
         return `<button class="chip ${confusableLevel === lvl ? "active" : ""}" data-action="confusable-level" data-level="${lvl}">${lvl} (${cnt})</button>`;
       }).join("")}
     </div>
