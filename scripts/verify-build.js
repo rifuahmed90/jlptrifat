@@ -16,6 +16,7 @@ const ctx = {
     getElementById: () => ({
       dataset: {},
       classList: { toggle: () => {}, remove: () => {}, add: () => {} },
+      style: {},
       innerHTML: "",
       addEventListener: () => {},
       setAttribute: () => {},
