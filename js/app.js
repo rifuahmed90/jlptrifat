@@ -4153,7 +4153,7 @@ function handleAction(event) {
       saveState();
       refreshSheet();
       render(false);
-      snackbar(`「${char}」বৈজ্ঞানিক SRS চক্রে যুক্ত হয়েছে! প্রথম রিভিশন ৪ ঘণ্টা পর।`, "check");
+      snackbar(`「${char}」বৈজ্ঞানিক FSRS চক্রে যুক্ত হয়েছে! প্রথম রিভিশন ৪ ঘণ্টা পর।`, "check");
       break;
     }
     case "srs-reset": {
@@ -4163,7 +4163,7 @@ function handleAction(event) {
       saveState();
       refreshSheet();
       render(false);
-      snackbar(`「${char}」SRS ডেক থেকে মুছে ফেলা হয়েছে`, "refresh");
+      snackbar(`「${char}」FSRS ডেক থেকে মুছে ফেলা হয়েছে`, "refresh");
       break;
     }
     case "srs-review-single": {
