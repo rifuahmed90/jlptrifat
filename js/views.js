@@ -5451,14 +5451,14 @@ function sheetMarkup(k) {
           <div class="srs-detail-card">
             <div class="srs-card-top">
               <span class="srs-status-tag muted"><span class="srs-dot"></span> নতুন কাঞ্জি</span>
-              <span class="srs-countdown-tag">${icon("sparkles", 13)} SRS মেমোরি শুরু করুন</span>
+              <span class="srs-countdown-tag">${icon("sparkles", 13)} FSRS মেমোরি শুরু করুন</span>
             </div>
             <p class="srs-explanation">
-              বৈজ্ঞানিক <strong>Spaced Repetition System (SRS)</strong> এর মাধ্যমে কাঞ্জিটি শিখুন। এটি নির্দিষ্ট বিরতিতে রিভিশন মনে করিয়ে দিয়ে দীর্ঘমেয়াদি স্মৃতিতে গেঁথে ফেলে।
+              বৈজ্ঞানিক <strong>Free Spaced Repetition Scheduler (FSRS)</strong> এর মাধ্যমে কাঞ্জিটি শিখুন। এটি নির্দিষ্ট বিরতিতে রিভিশন মনে করিয়ে দিয়ে দীর্ঘমেয়াদি স্মৃতিতে গেঁথে ফেলে।
             </p>
             <div class="srs-action-buttons">
               <button class="btn primary wide" data-action="srs-start" data-char="${k.char}">
-                ${icon("plus", 17)} বৈজ্ঞানিক SRS-এ যুক্ত করুন
+                ${icon("plus", 17)} বৈজ্ঞানিক FSRS-এ যুক্ত করুন
               </button>
             </div>
           </div>`;
@@ -5506,7 +5506,7 @@ function sheetMarkup(k) {
             <button class="btn ${srs.isDue ? "primary" : "tonal"}" data-action="srs-review-single" data-char="${k.char}">
               ${icon("play", 16)} ${srs.isDue ? "এখনই কুইজ রিভিশন দিন" : "অনুশীলন কুইজ"}
             </button>
-            <button class="btn ghost icon-only" data-action="srs-reset" data-char="${k.char}" title="SRS থেকে রিসেট করুন" aria-label="SRS রিসেট">
+            <button class="btn ghost icon-only" data-action="srs-reset" data-char="${k.char}" title="FSRS থেকে রিসেট করুন" aria-label="FSRS রিসেট">
               ${icon("trash", 16)}
             </button>
           </div>
