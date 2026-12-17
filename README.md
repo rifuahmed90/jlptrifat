@@ -1,4 +1,6 @@
-# 🌸 KanjiFlow — Dark Japanese Kanji & JLPT Trainer (PWA)
+# 🌸 KanjiTomo (漢字友) — Dark Japanese Kanji & JLPT Trainer (PWA)
+
+> **KanjiTomo** = "Kanji" (漢字) + "Tomo" (友, friend) — তোমার কাঞ্জি বন্ধু। ভাষা শেখা একা কঠিন, কিন্তু বন্ধু থাকলে সহজ।
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-rifuahmed90.github.io%2Fjlptrifat-brightgreen?style=for-the-badge&logo=github)](https://rifuahmed90.github.io/jlptrifat/)
 [![PWA Ready](https://img.shields.io/badge/PWA-100%25%20Offline-teal?style=for-the-badge)](https://rifuahmed90.github.io/jlptrifat/)
