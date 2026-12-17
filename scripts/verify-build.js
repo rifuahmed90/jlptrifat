@@ -52,7 +52,7 @@ vm.runInContext(dataJs, ctx);
 vm.runInContext(viewsJs, ctx);
 vm.runInContext(appJs, ctx);
 
-console.log("=== VERIFYING KANJIFLOW BUILD INTEGRITY ===");
+console.log("=== VERIFYING KANJITOMO BUILD INTEGRITY ===");
 
 // 1. Dataset Sentences
 const n3 = vm.runInContext("KANJI.filter(k => k.level === 'N3')", ctx);
@@ -231,7 +231,7 @@ console.log("18. Limit Expansion, Resume & Popup-Closed Guard Check:", {
   popupClosedHandledCleanly: fbSyncCode.includes("auth/popup-closed-by-user") && fbSyncCode.includes("cancelled: true"),
 });
 
-console.log("\n✓ ALL KANJIFLOW CHECKS PASSED 100%!");
+console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
 
 

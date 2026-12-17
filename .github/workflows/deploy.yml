@@ -1,4 +1,4 @@
-name: Deploy KanjiFlow to GitHub Pages
+name: Deploy KanjiTomo to GitHub Pages
 
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Verify KanjiFlow build integrity
+      - name: Verify KanjiTomo build integrity
         run: node scripts/verify-build.js
 
       - name: Setup GitHub Pages

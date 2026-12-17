@@ -1,8 +1,8 @@
   {
     "id": "./",
-    "name": "JLPT Rifat Kanji Trainer",
-    "short_name": "JLPT Rifat",
-    "description": "Complete offline JLPT N5-N1 Kanji Learning App with Bengali support",
+    "name": "KanjiTomo — 漢字友 JLPT Kanji Trainer",
+    "short_name": "KanjiTomo",
+    "description": "Your kanji friend. Complete offline JLPT N5-N1 Kanji Learning App with Bengali support",
     "start_url": "./",
     "scope": "./",
     "display": "standalone",

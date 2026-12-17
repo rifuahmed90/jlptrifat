@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#ffffff"/>
+  <text x="512" y="470" text-anchor="middle"
+        font-family="'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','MS Mincho',serif"
+        font-size="220" font-weight="600" fill="#111111">漢字<tspan fill="#2e7d32">友</tspan></text>
+  <text x="512" y="600" text-anchor="middle"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="64" font-weight="500" letter-spacing="14" fill="#111111">KanjiTomo</text>
+  <rect x="412" y="650" width="200" height="4" fill="#2e7d32"/>
+</svg>

@@ -1,5 +1,5 @@
 /* =========================================================
-   Kanji — app state, quiz engine and interactions
+   KanjiTomo — app state, quiz engine and interactions
    ========================================================= */
 
 const STORAGE_KEY = "kanji-dark-v1";
@@ -5253,7 +5253,7 @@ function init() {
       pwaInstalledSession = true;
       syncInstallButtonVisibility();
       if (currentView === "profile" || currentView === "settings") render(false);
-      snackbar("✓ KanjiFlow অ্যাপ আপনার ডিভাইসে ইনস্টল সম্পন্ন হয়েছে!", "check");
+      snackbar("✓ KanjiTomo অ্যাপ আপনার ডিভাইসে ইনস্টল সম্পন্ন হয়েছে!", "check");
     });
 
     if (typeof window.matchMedia === "function") {
