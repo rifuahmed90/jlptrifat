@@ -1,0 +1,1992 @@
+{
+  "k_n1_0010": {
+    "japanese": "この店の品物は価格が高い。",
+    "reading": "この みせの しなものは かかくが たかい。",
+    "romaji": "Kono mise no shinamono wa kakaku ga takai.",
+    "meaning_bn": "এই দোকানের পণ্যের দাম বেশি।",
+    "meaning_en": "The prices of goods at this shop are high.",
+    "target": "価格",
+    "target_reading": "かかく",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0016": {
+    "japanese": "庭の藤の花が美しく咲いた。",
+    "reading": "にわの ふじのはなが うつくしく さいた。",
+    "romaji": "Niwa no fuji no hana ga utsukushiku saita.",
+    "meaning_bn": "বাগানের উইস্টেরিয়া ফুল সুন্দরভাবে ফুটেছে।",
+    "meaning_en": "The wisteria flowers in the garden bloomed beautifully.",
+    "target": "藤",
+    "target_reading": "ふじ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0036": {
+    "japanese": "地球環境を守る活動に参加した。",
+    "reading": "ちきゅうかんきょうを まもる かつどうに さんかした。",
+    "romaji": "Chikyū kankyō o mamoru katsudō ni sanka shita.",
+    "meaning_bn": "পৃথিবীর পরিবেশ রক্ষার কাজে অংশ নিয়েছি।",
+    "meaning_en": "I took part in an activity to protect the global environment.",
+    "target": "環境",
+    "target_reading": "かんきょう",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0041": {
+    "japanese": "夕焼けに染まる山の姿が美しい。",
+    "reading": "ゆうやけに そまる やまの すがたが うつくしい。",
+    "romaji": "Yūyake ni somaru yama no sugata ga utsukushii.",
+    "meaning_bn": "সূর্যাস্তে রাঙানো পাহাড়ের আকৃতি সুন্দর।",
+    "meaning_en": "The figure of the mountain dyed by the sunset is beautiful.",
+    "target": "姿",
+    "target_reading": "すがた",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0043": {
+    "japanese": "韓国ドラマを毎晩楽しんで見ている。",
+    "reading": "かんこくドラマを まいばん たのしんで みている。",
+    "romaji": "Kankoku dorama o maiban tanoshinde mite iru.",
+    "meaning_bn": "প্রতি রাতে কোরিয়ান নাটক আনন্দ নিয়ে দেখি।",
+    "meaning_en": "I enjoy watching Korean dramas every night.",
+    "target": "韓国",
+    "target_reading": "かんこく",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0046": {
+    "japanese": "静岡から来た岡田さんと知り合った。",
+    "reading": "しずおかから きた おかださんと しりあった。",
+    "romaji": "Shizuoka kara kita Okada-san to shiriatta.",
+    "meaning_bn": "শিজুওকা থেকে আসা ওকাদা সানের সঙ্গে পরিচয় হয়েছে।",
+    "meaning_en": "I got acquainted with Mr. Okada who came from Shizuoka.",
+    "target": "岡",
+    "target_reading": "おか",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0047": {
+    "japanese": "夕日で塔の影が長く伸びた。",
+    "reading": "ゆうひで とうの かげが ながく のびた。",
+    "romaji": "Yūhi de tō no kage ga nagaku nobita.",
+    "meaning_bn": "সূর্যাস্তে মিনারের ছায়া লম্বা হয়ে গেল।",
+    "meaning_en": "In the setting sun, the tower's shadow stretched long.",
+    "target": "影",
+    "target_reading": "かげ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0048": {
+    "japanese": "庭に植えた松がすくすく育っている。",
+    "reading": "にわに うえた まつが すくすく そだっている。",
+    "romaji": "Niwa ni ueta matsu ga sukusuku sodatte iru.",
+    "meaning_bn": "বাগানে লাগানো পাইন গাছ সুন্দরভাবে বেড়ে উঠছে।",
+    "meaning_en": "The pine tree planted in the garden is growing steadily.",
+    "target": "松",
+    "target_reading": "まつ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0050": {
+    "japanese": "佐藤先生が作文を直してくれた。",
+    "reading": "さとうせんせいが さくぶんを なおしてくれた。",
+    "romaji": "Satō-sensei ga sakubun o naoshite kureta.",
+    "meaning_bn": "সাতো স্যার আমার রচনা শুধরে দিয়েছেন।",
+    "meaning_en": "Mr. Satō corrected my essay for me.",
+    "target": "佐藤",
+    "target_reading": "さとう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0058": {
+    "japanese": "阪神電車で大阪まで行った。",
+    "reading": "はんしんでんしゃで おおさかまで いった。",
+    "romaji": "Hanshin densha de Ōsaka made itta.",
+    "meaning_bn": "হানশিন ট্রেনে করে ওসাকা পর্যন্ত গিয়েছিলাম।",
+    "meaning_en": "I went to Osaka on the Hanshin line.",
+    "target": "阪神",
+    "target_reading": "はんしん",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0065": {
+    "japanese": "長崎の港から船に乗った。",
+    "reading": "ながさきの みなとから ふねに のった。",
+    "romaji": "Nagasaki no minato kara fune ni notta.",
+    "meaning_bn": "নাগাসাকির বন্দর থেকে জাহাজে উঠেছিলাম।",
+    "meaning_en": "I boarded a ship from the port of Nagasaki.",
+    "target": "長崎",
+    "target_reading": "ながさき",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0066": {
+    "japanese": "部長が私の仕事を監督している。",
+    "reading": "ぶちょうが わたしの しごとを かんとくしている。",
+    "romaji": "Buchō ga watashi no shigoto o kantoku shite iru.",
+    "meaning_bn": "বিভাগীয় প্রধান আমার কাজ তদারকি করছেন।",
+    "meaning_en": "The department head is supervising my work.",
+    "target": "監督",
+    "target_reading": "かんとく",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0070": {
+    "japanese": "日本国憲法は基本的人権を守る。",
+    "reading": "にほんこくけんぽうは きほんてきじんけんを まもる。",
+    "romaji": "Nihonkoku kenpō wa kihonteki jinken o mamoru.",
+    "meaning_bn": "জাপানের সংবিধান মৌলিক মানবাধিকার রক্ষা করে।",
+    "meaning_en": "The Japanese constitution protects fundamental human rights.",
+    "target": "憲法",
+    "target_reading": "けんぽう",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0075": {
+    "japanese": "先生は私の論文を厳しく批評した。",
+    "reading": "せんせいは わたしの ろんぶんを きびしく ひひょうした。",
+    "romaji": "Sensei wa watashi no ronbun o kibishiku hihyō shita.",
+    "meaning_bn": "শিক্ষক আমার গবেষণাপত্র কঠোরভাবে সমালোচনা করলেন।",
+    "meaning_en": "The teacher harshly criticized my thesis.",
+    "target": "批評",
+    "target_reading": "ひひょう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0076": {
+    "japanese": "太郎は弟と公園で野球をした。",
+    "reading": "たろうは おとうとと こうえんで やきゅうを した。",
+    "romaji": "Tarō wa otōto to kōen de yakyū o shita.",
+    "meaning_bn": "তারো ছোট ভাইয়ের সঙ্গে পার্কে বেসবল খেলল।",
+    "meaning_en": "Tarō played baseball with his younger brother in the park.",
+    "target": "太郎",
+    "target_reading": "たろう",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0081": {
+    "japanese": "消防隊が火事の現場に駆けつけた。",
+    "reading": "しょうぼうたいが かじの げんばに かけつけた。",
+    "romaji": "Shōbōtai ga kaji no genba ni kaketsuketa.",
+    "meaning_bn": "দমকল দল আগুনের ঘটনাস্থলে ছুটে এলো।",
+    "meaning_en": "The fire brigade rushed to the scene of the fire.",
+    "target": "消防隊",
+    "target_reading": "しょうぼうたい",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0089": {
+    "japanese": "彼は母校に多額の献金をした。",
+    "reading": "かれは ぼこうに たがくの けんきんを した。",
+    "romaji": "Kare wa bokō ni tagaku no kenkin o shita.",
+    "meaning_bn": "তিনি পুরনো বিদ্যালয়ে প্রচুর অর্থ দান করেছেন।",
+    "meaning_en": "He donated a large sum of money to his alma mater.",
+    "target": "献金",
+    "target_reading": "けんきん",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0094": {
+    "japanese": "ピッチャーが一塁ランナーを刺した。",
+    "reading": "ピッチャーが いちるいランナーを さした。",
+    "romaji": "Pitchā ga ichirui rannā o sashita.",
+    "meaning_bn": "পিচার প্রথম বেসের রানারকে আউট করল।",
+    "meaning_en": "The pitcher tagged out the runner at first base.",
+    "target": "一塁",
+    "target_reading": "いちるい",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0105": {
+    "japanese": "祖父は昭和生まれの硬骨漢です。",
+    "reading": "そふは しょうわうまれの こうこつかんです。",
+    "romaji": "Sofu wa Shōwa-ume no kōkotsukan desu.",
+    "meaning_bn": "দাদা শোয়া যুগে জন্মা দৃঢ়চেতা মানুষ।",
+    "meaning_en": "My grandfather, born in the Shōwa era, is a man of firm character.",
+    "target": "昭和",
+    "target_reading": "しょうわ",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0107": {
+    "japanese": "夏休みに伊豆の温泉へ行った。",
+    "reading": "なつやすみに いずの おんせんへ いった。",
+    "romaji": "Natsuyasumi ni Izu no onsen e itta.",
+    "meaning_bn": "গ্রীষ্মের ছুটিতে ইজুর গরম পানির ঝর্ণায় গিয়েছিলাম।",
+    "meaning_en": "During summer vacation I went to the hot springs of Izu.",
+    "target": "伊豆",
+    "target_reading": "いず",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0108": {
+    "japanese": "江戸時代の街並みが保存されている。",
+    "reading": "えどじだいの まちなみが ほぞんされている。",
+    "romaji": "Edo jidai no machinami ga hozon sarete iru.",
+    "meaning_bn": "এদো যুগের শহরের গলিপথ সংরক্ষিত আছে।",
+    "meaning_en": "The townscape from the Edo period is preserved.",
+    "target": "江戸",
+    "target_reading": "えど",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0119": {
+    "japanese": "結婚式は静かな儀式で行われた。",
+    "reading": "けっこんしきは しずかな ぎしきで おこなわれた。",
+    "romaji": "Kekkonshiki wa shizuka na gishiki de okonawareta.",
+    "meaning_bn": "বিয়ের অনুষ্ঠানটি শান্তভাবে সম্পন্ন হলো।",
+    "meaning_en": "The wedding was held as a quiet ceremony.",
+    "target": "儀式",
+    "target_reading": "ぎしき",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0128": {
+    "japanese": "祖父は健康で長寿を保っている。",
+    "reading": "そふは けんこうで ちょうじゅを たもっている。",
+    "romaji": "Sofu wa kenkō de chōju o tamotte iru.",
+    "meaning_bn": "দাদা সুস্থ থেকে দীর্ঘ আয়ু ধরে রেখেছেন।",
+    "meaning_en": "My grandfather stays healthy and enjoys longevity.",
+    "target": "健康",
+    "target_reading": "けんこう",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n1_0130": {
+    "japanese": "警察は容疑者を逮捕した。",
+    "reading": "けいさつは ようぎしゃを たいほした。",
+    "romaji": "Keisatsu wa yōgisha o taiho shita.",
+    "meaning_bn": "পুলিশ সন্দেহভাজন ব্যক্তিকে গ্রেপ্তার করেছে।",
+    "meaning_en": "The police arrested the suspect.",
+    "target": "逮捕",
+    "target_reading": "たいほ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0134": {
+    "japanese": "新しい世紀の始まりを花火で祝った。",
+    "reading": "あたらしい せいきの はじまりを はなびで いわった。",
+    "romaji": "Atarashii seiki no hajimari o hanabi de iwatta.",
+    "meaning_bn": "নতুন শতাব্দীর শুরু আতশবাজি দিয়ে উদযাপন করলাম।",
+    "meaning_en": "We celebrated the start of the new century with fireworks.",
+    "target": "世紀",
+    "target_reading": "せいき",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0138": {
+    "japanese": "姉は博士号を取って大学で教えている。",
+    "reading": "あねは はかしごうを とって だいがくで おしえている。",
+    "romaji": "Ane wa hakushi-gō o totte daigaku de oshiete iru.",
+    "meaning_bn": "বড় বোন পিএইচডি ডিগ্রি নিয়ে বিশ্ববিদ্যালয়ে পড়ান।",
+    "meaning_en": "My older sister earned a doctorate and teaches at a university.",
+    "target": "博士",
+    "target_reading": "はかし",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0142": {
+    "japanese": "黄色いバナナが房になって吊るされている。",
+    "reading": "きいろい バナナが ふさに なって つるされている。",
+    "romaji": "Kiiroi banana ga fusa ni natte tsurarete iru.",
+    "meaning_bn": "হলুদ কলার গুচ্ছ ঝুলিয়ে রাখা আছে।",
+    "meaning_en": "Yellow bananas are hanging in a bunch.",
+    "target": "房",
+    "target_reading": "ふさ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0143": {
+    "japanese": "政府は部隊の撤退を発表した。",
+    "reading": "せいふは ぶたいの てったいを はっぴょうした。",
+    "romaji": "Seifu wa butai no tettai o happyō shita.",
+    "meaning_bn": "সরকার সৈন্য প্রত্যাহারের ঘোষণা দিল।",
+    "meaning_en": "The government announced the withdrawal of the troops.",
+    "target": "撤退",
+    "target_reading": "てったい",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0149": {
+    "japanese": "一陣の風が桜の花びらを舞い上げた。",
+    "reading": "いちじんの かぜが さくらの はなびらを まいあげた。",
+    "romaji": "Ichijin no kaze ga sakura no hanabira o maiageta.",
+    "meaning_bn": "ঝড়ো হাওয়ার দমকা চেরি ফুলের পাপড়ি উড়িয়ে নিয়ে গেল।",
+    "meaning_en": "A gust of wind swept up the cherry blossom petals.",
+    "target": "一陣",
+    "target_reading": "いちじん",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0153": {
+    "japanese": "劇場の幕が上がると拍手が沸いた。",
+    "reading": "げきじょうの まくが あがると はくしゅが わいた。",
+    "romaji": "Gekijō no maku ga agaru to hakushu ga waita.",
+    "meaning_bn": "মঞ্চের পর্দা উঠতেই দর্শকদের হাততালি ওঠে।",
+    "meaning_en": "As the theater curtain rose, applause broke out.",
+    "target": "幕",
+    "target_reading": "まく",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0155": {
+    "japanese": "奈良公園で鹿と記念撮影をした。",
+    "reading": "ならこうえんで しかと きねんさつえいを した。",
+    "romaji": "Nara kōen de shika to kinen satsuei o shita.",
+    "meaning_bn": "নারা পার্কে হরিণের সঙ্গে স্মৃতির ছবি তুললাম।",
+    "meaning_en": "I took a commemorative photo with the deer in Nara Park.",
+    "target": "奈良",
+    "target_reading": "なら",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0158": {
+    "japanese": "彼女は学年で抜群に秀でている。",
+    "reading": "かのじょは がくねんで ばつぐんに ひいでている。",
+    "romaji": "Kanojo wa gakunen de batsugun ni hiidete iru.",
+    "meaning_bn": "সে ক্লাসে সবার চেয়ে সেরা ছাত্রী।",
+    "meaning_en": "She stands out exceptionally in her grade.",
+    "target": "秀",
+    "target_reading": "ひい",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0162": {
+    "japanese": "彼は十年の研究で功績を残した。",
+    "reading": "かれは じゅうねんの けんきゅうで こうせきを のこした。",
+    "romaji": "Kare wa jūnen no kenkyū de kōseki o nokoshita.",
+    "meaning_bn": "দশ বছরের গবেষণায় তিনি অর্জন রেখে গেছেন।",
+    "meaning_en": "He left great achievements through ten years of research.",
+    "target": "功績",
+    "target_reading": "こうせき",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0167": {
+    "japanese": "古い塚の上に小さな祠がある。",
+    "reading": "ふるい つかの うえに ちいさな ほこらが ある。",
+    "romaji": "Furui tsuka no ue ni chīsana hokora ga aru.",
+    "meaning_bn": "পুরনো ঢিবির ওপর ছোট্ট একটি মন্দির আছে।",
+    "meaning_en": "There is a small shrine on top of the old mound.",
+    "target": "塚",
+    "target_reading": "つか",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0169": {
+    "japanese": "母は機械で糸を繰っている。",
+    "reading": "ははは きかいで いとを くっている。",
+    "romaji": "Haha wa kikai de ito o kutteru.",
+    "meaning_bn": "মা যন্ত্রে সুতা জালছেন।",
+    "meaning_en": "My mother spins thread on a machine.",
+    "target": "繰",
+    "target_reading": "く",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0172": {
+    "japanese": "台所の鈴木さんが会いに来た。",
+    "reading": "だいどころの すずきさんが あいに きた。",
+    "romaji": "Daidokoro no Suzuki-san ga ai ni kita.",
+    "meaning_bn": "রান্নাঘরে সুজুকি সান দেখা করতে এলেন।",
+    "meaning_en": "Suzuki-san, who was in the kitchen, came to see me.",
+    "target": "鈴木",
+    "target_reading": "すずき",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0173": {
+    "japanese": "盤面の駒を動かして勝負した。",
+    "reading": "ばんめんの こまを うごかして しょうぶした。",
+    "romaji": "Banmen no koma o ugokashite shōbu shita.",
+    "meaning_bn": "বোর্ডের ঘুঁটি সরিয়ে খেলায় জেতার চেষ্টা করলাম।",
+    "meaning_en": "I moved the pieces on the board and played the match.",
+    "target": "盤面",
+    "target_reading": "ばんめん",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0175": {
+    "japanese": "祖母の喪服姿が厳かに見えた。",
+    "reading": "そぼの もふくすがたが おごそかに みえた。",
+    "romaji": "Sobo no mofuku sugata ga ogosoka ni mieta.",
+    "meaning_bn": "দাদির শোকের পোশাক পরিহিত রূপটি মার্জিত দেখাল।",
+    "meaning_en": "Grandmother in her mourning dress looked solemn.",
+    "target": "喪服",
+    "target_reading": "もふく",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0182": {
+    "japanese": "イルカが水面で高く跳躍した。",
+    "reading": "イルカが すいめんで たかく ちょうやくした。",
+    "romaji": "Iruka ga suimen de takaku chōyaku shita.",
+    "meaning_bn": "ডলফিন পানির ওপর উঁচু লাফ দিল।",
+    "meaning_en": "The dolphin leaped high above the water.",
+    "target": "跳躍",
+    "target_reading": "ちょうやく",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0192": {
+    "japanese": "沖に出ると波が高くなった。",
+    "reading": "おきに でると なみが たかく なった。",
+    "romaji": "Oki ni deru to nami ga takaku natta.",
+    "meaning_bn": "গভীর সমুদ্রে গেলে ঢেউ উঁচু হয়ে উঠল।",
+    "meaning_en": "Once we reached the open sea, the waves grew high.",
+    "target": "沖",
+    "target_reading": "おき",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0195": {
+    "japanese": "新型の需要が急に伸びた。",
+    "reading": "しんがたの じゅようが きゅうに のびた。",
+    "romaji": "Shingata no juyō ga kyū ni nobita.",
+    "meaning_bn": "নতুন মডেলের চাহিদা হঠাৎ বেড়ে গেল।",
+    "meaning_en": "Demand for the new model suddenly grew.",
+    "target": "需要",
+    "target_reading": "じゅよう",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0200": {
+    "japanese": "彼の研究は医学の発展に貢献した。",
+    "reading": "かれの けんきゅうは いがくの はってんに こうけんした。",
+    "romaji": "Kare no kenkyū wa igaku no hatten ni kōken shita.",
+    "meaning_bn": "তাঁর গবেষণা চিকিৎসাবিজ্ঞানের উন্নতিতে অবদান রেখেছে।",
+    "meaning_en": "His research contributed to the development of medicine.",
+    "target": "貢献",
+    "target_reading": "こうけん",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0202": {
+    "japanese": "その案は会議で却下された。",
+    "reading": "その あんは かいぎで きゃっかされた。",
+    "romaji": "Sono an wa kaigi de kyakka sareta.",
+    "meaning_bn": "সেই প্রস্তাব সভায় খারিজ করা হলো।",
+    "meaning_en": "The proposal was rejected at the meeting.",
+    "target": "却下",
+    "target_reading": "きゃっか",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0206": {
+    "japanese": "隣の郡の農場で働いたことがある。",
+    "reading": "となりの ぐんの のうじょうで はたらいたことが ある。",
+    "romaji": "Tonari no gun no nōjō de hataraita koto ga aru.",
+    "meaning_bn": "পাশের জেলার খামারে কাজ করার অভিজ্ঞতা আছে।",
+    "meaning_en": "I have worked on a farm in the neighboring district.",
+    "target": "郡",
+    "target_reading": "ぐん",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0210": {
+    "japanese": "埼玉の友人が遊びに来た。",
+    "reading": "さいたまの ゆうじんが あそびに きた。",
+    "romaji": "Saitama no yūjin ga asobi ni kita.",
+    "meaning_bn": "সাইতামার বন্ধু ঘুরতে এলো।",
+    "meaning_en": "A friend from Saitama came to visit.",
+    "target": "埼玉",
+    "target_reading": "さいたま",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0215": {
+    "japanese": "浦安の遊園地で一日遊んだ。",
+    "reading": "うらやすの ゆうえんちで いちにち あそんだ。",
+    "romaji": "Urayasu no yūenchi de ichinichi asonda.",
+    "meaning_bn": "উরায়াসুর থিম পার্কে সারাদিন ঘুরলাম।",
+    "meaning_en": "I spent the whole day at the amusement park in Urayasu.",
+    "target": "浦安",
+    "target_reading": "うらやす",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0216": {
+    "japanese": "水を分析して成分を調べた。",
+    "reading": "みずを ぶんせきして せいぶんを しらべた。",
+    "romaji": "Mizu o bunseki shite seibun o shirabeta.",
+    "meaning_bn": "পানি বিশ্লেষণ করে এর উপাদান পরীক্ষা করলাম।",
+    "meaning_en": "I analyzed the water to examine its components.",
+    "target": "分析",
+    "target_reading": "ぶんせき",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0225": {
+    "japanese": "先祖代々この宗を守ってきた。",
+    "reading": "せんぞだいだい この しゅうを まもってきた。",
+    "romaji": "Senzo daidai kono shū o mamotte kita.",
+    "meaning_bn": "পূর্বপুরুষ থেকে এই ধর্মপন্থা পালন করে আসছি।",
+    "meaning_en": "For generations my ancestors have kept this faith.",
+    "target": "宗",
+    "target_reading": "しゅう",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0229": {
+    "japanese": "彼女は智恵を絞って難問を解いた。",
+    "reading": "かのじょは ちえを しぼって なんもんを といた。",
+    "romaji": "Kanojo wa chie o shibotte nanmon o toita.",
+    "meaning_bn": "সে জ্ঞান খাটিয়ে কঠিন প্রশ্নের সমাধান করল।",
+    "meaning_en": "She racked her brains and solved the difficult problem.",
+    "target": "智恵",
+    "target_reading": "ちえ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0232": {
+    "japanese": "彼は俊敏な動きでボールを奪った。",
+    "reading": "かれは しゅんびんな うごきで ボールを うばった。",
+    "romaji": "Kare wa shunbin na ugoki de bōru o ubatta.",
+    "meaning_bn": "তার দ্রুত ও চটপটে চলাচলে বলটি কেড়ে নিল।",
+    "meaning_en": "He snatched the ball with a swift movement.",
+    "target": "俊敏",
+    "target_reading": "しゅんびん",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0240": {
+    "japanese": "記念に家族写真を撮影することにした。",
+    "reading": "きねんに かぞくしゃしんを さつえいすることに した。",
+    "romaji": "Kinen ni kazoku shashin o satsueisuru koto ni shita.",
+    "meaning_bn": "স্মৃতি হিসেবে পারিবারিক ছবি তোলার সিদ্ধান্ত নিলাম।",
+    "meaning_en": "I decided to take a family photo as a memento.",
+    "target": "撮影",
+    "target_reading": "さつえい",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0241": {
+    "japanese": "来週の月曜日は私の二十歳の誕生日です。",
+    "reading": "らいしゅうの げつようびは わたしの はたちので たんじょうびです。",
+    "romaji": "Raishū no getsuyōbi wa watashi no hatachi no tanjōbi desu.",
+    "meaning_bn": "আগামী সোমবার আমার বিশতম জন্মদিন।",
+    "meaning_en": "Next Monday is my 20th birthday.",
+    "target": "誕生日",
+    "target_reading": "たんじょうび",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0246": {
+    "japanese": "このコップは透明で中身がよく見える。",
+    "reading": "この こっぷは とうめいで なかみが よく みえる。",
+    "romaji": "Kono koppu wa tōmei de nakami ga yoku mieru.",
+    "meaning_bn": "এই গ্লাসটি স্বচ্ছ এবং এর ভেতরের অংশ পরিষ্কার দেখা যায়।",
+    "meaning_en": "This glass is transparent and you can see the contents clearly.",
+    "target": "透明",
+    "target_reading": "とうめい",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0248": {
+    "japanese": "部屋の壁を白く塗り替えるつもりだ。",
+    "reading": "へやの かべを しろく ぬりかえる つもりだ。",
+    "romaji": "Heya no kabe o shiroku nurikaeru tsumori da.",
+    "meaning_bn": "ঘরের দেয়াল সাদা রঙ করার পরিকল্পনা করছি।",
+    "meaning_en": "I plan to repaint the walls of the room white.",
+    "target": "壁",
+    "target_reading": "かべ",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0253": {
+    "japanese": "今度の週末に是非遊びに来てください。",
+    "reading": "こんどの しゅうまつに ぜひ あそびに きてください。",
+    "romaji": "Kondo no shūmatsu ni zehi asobi ni kite kudasai.",
+    "meaning_bn": "আগামী সপ্তাহে অবশ্যই আমাদের সাথে দেখা করতে আসবেন।",
+    "meaning_en": "Please definitely come to visit next weekend.",
+    "target": "是非",
+    "target_reading": "ぜひ",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0255": {
+    "japanese": "時間に余裕を持って駅に向かいましょう。",
+    "reading": "じかんに よゆうを もって えきに むかいましょう。",
+    "romaji": "Jikan ni yoyū o motte eki ni mukaishō.",
+    "meaning_bn": "হাতে যথেষ্ট সময় নিয়ে স্টেশনের দিকে রওনা হওয়া যাক।",
+    "meaning_en": "Let's head to the station with plenty of time to spare.",
+    "target": "余裕",
+    "target_reading": "よゆう",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0256": {
+    "japanese": "彼は堅実な生活を送っている。",
+    "reading": "かれは けんじつな せいかつを おくっている。",
+    "romaji": "Kare wa kenjitsu na seikatsu o okutte iru.",
+    "meaning_bn": "তিনি একটি স্থিতিশীল জীবনযাপন করছেন।",
+    "meaning_en": "He is leading a steady and reliable life.",
+    "target": "堅実",
+    "target_reading": "けんじつ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0259": {
+    "japanese": "相撲の試合で横綱が勝ちました。",
+    "reading": "すもうの しあいで よこづなが かちました。",
+    "romaji": "Sumō no shiai de yokozuna ga kachimashita.",
+    "meaning_bn": "সুমো কুস্তিতে ইয়োকোজুনা (সর্বোচ্চ পদমর্যাদার কুস্তিগীর) জয়ী হয়েছেন।",
+    "meaning_en": "The Yokozuna won the sumo match.",
+    "target": "横綱",
+    "target_reading": "よこづな",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0261": {
+    "japanese": "毎年、親戚に年賀状を書いて送ります。",
+    "reading": "まいねん、しんせきに ねんがじょうを かいて おくります。",
+    "romaji": "Mainen, shinseki ni nengajō o kaite okurimasu.",
+    "meaning_bn": "প্রতি বছর আমি আত্মীয়দের কাছে নববর্ষের শুভেচ্ছা কার্ড লিখে পাঠাই।",
+    "meaning_en": "Every year, I write and send New Year's cards to my relatives.",
+    "target": "年賀状",
+    "target_reading": "ねんがじょう",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0264": {
+    "japanese": "弘法も筆の誤りという言葉がある。",
+    "reading": "こうぼうも ふでの あやまりという ことばが ある。",
+    "romaji": "Kōbō mo fude no ayamari to iu kotoba ga aru.",
+    "meaning_bn": "একটি প্রবাদ আছে যে, এমনকি দক্ষ লোকেরাও ভুল করতে পারে।",
+    "meaning_en": "There is a saying that even a great master sometimes makes a mistake.",
+    "target": "弘法",
+    "target_reading": "こうぼう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0271": {
+    "japanese": "彼女のピアノの演奏はとても感動的だった。",
+    "reading": "かのじょの ぴあのの えんそうは とても かんどうてきだった。",
+    "romaji": "Kanojo no piano no ensō wa totemo kandōteki datta.",
+    "meaning_bn": "তার পিয়ানো বাজানো ছিল অত্যন্ত হৃদয়স্পর্শী।",
+    "meaning_en": "Her piano performance was very moving.",
+    "target": "演奏",
+    "target_reading": "えんそう",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0274": {
+    "japanese": "会社内の派閥争いには関わりたくない。",
+    "reading": "かいしゃないの はばつあらそいには かかわりたくない。",
+    "romaji": "Kaishanai no habatsu arasoi ni wa kakawaritakunai.",
+    "meaning_bn": "আমি কোম্পানির অভ্যন্তরীণ দলাদলির মধ্যে জড়াতে চাই না।",
+    "meaning_en": "I don't want to get involved in factional disputes within the company.",
+    "target": "派閥",
+    "target_reading": "はばつ",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0275": {
+    "japanese": "亀がゆっくりと甲羅から顔を出した。",
+    "reading": "かめが ゆっくりと こうらから かおを だした。",
+    "romaji": "Kame ga yukkuri to kōra kara kao o dashita.",
+    "meaning_bn": "কচ্ছপটি ধীরে ধীরে তার শক্ত খোসা থেকে মুখ বের করল।",
+    "meaning_en": "The turtle slowly poked its face out of its shell.",
+    "target": "甲羅",
+    "target_reading": "こうら",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0276": {
+    "japanese": "子供たちが公園で縄跳びをして遊んでいる。",
+    "reading": "こどもたちが こうえんで なわとびを して あそんでいる。",
+    "romaji": "Kodomotachi ga kōen de nawatobi o shite asonde iru.",
+    "meaning_bn": "শিশুরা পার্কে দড়ি লাফ খেলে আনন্দ করছে।",
+    "meaning_en": "Children are playing jump rope in the park.",
+    "target": "縄跳び",
+    "target_reading": "なわとび",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0281": {
+    "japanese": "先生が私を留学の候補に推薦してくれた。",
+    "reading": "せんせいが わたしを りゅうがくの こうほに すいせんして くれた。",
+    "romaji": "Sensei ga watashi o ryūgaku no kōho ni suisen shite kureta.",
+    "meaning_bn": "শিক্ষক আমাকে বিদেশে পড়ার জন্য সুপারিশ করেছেন।",
+    "meaning_en": "My teacher recommended me as a candidate for studying abroad.",
+    "target": "推薦",
+    "target_reading": "すいせん",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0282": {
+    "japanese": "隣の部屋から大きな音が聞こえてきた。",
+    "reading": "となりの へやから おおきな おとが きこえてきた。",
+    "romaji": "Tonari no heya kara ōkina oto ga kikoetekita.",
+    "meaning_bn": "পাশের ঘর থেকে একটা বিকট শব্দ শোনা গেল।",
+    "meaning_en": "A loud noise was heard from the next room.",
+    "target": "隣",
+    "target_reading": "となり",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0285": {
+    "japanese": "彼は本当の気持ちを隠して笑った。",
+    "reading": "かれは ほんとうの きもちを かくして わらった。",
+    "romaji": "Kare wa hontō no kimochi o kakushite waratta.",
+    "meaning_bn": "সে তার আসল অনুভূতি লুকিয়ে হাসল।",
+    "meaning_en": "He hid his true feelings and smiled.",
+    "target": "隠して",
+    "target_reading": "かくして",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0286": {
+    "japanese": "学校で道徳の授業を受けるのは大切だ。",
+    "reading": "がっこうで どうとくの じゅぎょうを うけるのは たいせつだ。",
+    "romaji": "Gakkō de dōtoku no jugyō o ukeru no wa taisetsu da.",
+    "meaning_bn": "স্কুলে নৈতিক শিক্ষার ক্লাস নেওয়া খুব গুরুত্বপূর্ণ।",
+    "meaning_en": "It is important to take moral education classes at school.",
+    "target": "道徳",
+    "target_reading": "どうとく",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0287": {
+    "japanese": "大学で西洋の哲学について学んでいる。",
+    "reading": "だいがくで せいようの てつがくに ついて まなんでいる。",
+    "romaji": "Daigaku de seiyō no tetsugaku ni tsuite manande iru.",
+    "meaning_bn": "আমি বিশ্ববিদ্যালয়ে পাশ্চাত্য দর্শন নিয়ে পড়াশোনা করছি।",
+    "meaning_en": "I am studying Western philosophy at the university.",
+    "target": "哲学",
+    "target_reading": "てつがく",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0288": {
+    "japanese": "この山には大きな杉の木がたくさんある。",
+    "reading": "この やまには おおきな すぎの きが たくさん ある。",
+    "romaji": "Kono yama ni wa ōkina sugi no ki ga takusan aru.",
+    "meaning_bn": "এই পাহাড়ে অনেক বড় বড় সিডার গাছ আছে।",
+    "meaning_en": "There are many large cedar trees on this mountain.",
+    "target": "杉",
+    "target_reading": "すぎ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0290": {
+    "japanese": "証拠が不十分で、彼はすぐに釈放された。",
+    "reading": "しょうこが ふじゅうぶんで、かれは すぐに しゃくほうされた。",
+    "romaji": "Shōko ga fujūbun de, kare wa sugu ni shakuhōsareta.",
+    "meaning_bn": "অপর্যাপ্ত প্রমাণের কারণে তাকে দ্রুত মুক্তি দেওয়া হয়েছে।",
+    "meaning_en": "Due to insufficient evidence, he was released immediately.",
+    "target": "釈放",
+    "target_reading": "しゃくほう",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0295": {
+    "japanese": "山の中で野生の熊に遭遇して驚いた。",
+    "reading": "やまの なかで やせいの くまに そうぐうして おどろいた。",
+    "romaji": "Yama no naka de yasei no kuma ni sōgū shite odoroita.",
+    "meaning_bn": "পাহাড়ে বন্য ভাল্লুকের মুখোমুখি হয়ে আমি অবাক হয়েছিলাম।",
+    "meaning_en": "I was surprised to encounter a wild bear in the mountains.",
+    "target": "熊",
+    "target_reading": "くま",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0298": {
+    "japanese": "その国は文化の隆盛を極めていた。",
+    "reading": "その くには ぶんかの りゅうせいを きわめていた。",
+    "romaji": "Sono kuni wa bunka no ryūsei o kiwameteita.",
+    "meaning_bn": "সেই দেশটি তার সাংস্কৃতিক সমৃদ্ধির শীর্ষে ছিল।",
+    "meaning_en": "The country was at the peak of its cultural prosperity.",
+    "target": "隆盛",
+    "target_reading": "りゅうせい",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0300": {
+    "japanese": "会議の結果、暫定的な案が採用された。",
+    "reading": "かいぎの けっか、ざんていてきな あんが さいようされた。",
+    "romaji": "Kaigi no kekka, zanteiteki na an ga saiyōsareta.",
+    "meaning_bn": "সভার ফলাফল অনুযায়ী একটি অন্তর্বর্তীকালীন পরিকল্পনা গ্রহণ করা হয়েছে।",
+    "meaning_en": "As a result of the meeting, a provisional plan was adopted.",
+    "target": "暫定",
+    "target_reading": "ざんてい",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0302": {
+    "japanese": "使わなくなった荷物を倉庫に預けた。",
+    "reading": "つかわなく なった にもつを そうこに あずけた。",
+    "romaji": "Tsukawanaku natta nimotsu o sōko ni azuketa.",
+    "meaning_bn": "অপ্রয়োজনীয় মালামালগুলো গুদামে রেখেছি।",
+    "meaning_en": "I put the items I no longer use in the warehouse.",
+    "target": "倉庫",
+    "target_reading": "そうこ",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0303": {
+    "japanese": "七夕の夜、彦星と織姫が再会する。",
+    "reading": "たなばたの よる、ひこぼしと おりひめが さいかいする。",
+    "romaji": "Tanabata no yoru, Hikoboshi to Orihime ga saikaisuru.",
+    "meaning_bn": "তানাবাতা উৎসবে হিকোবোশি এবং ওরিহিম তারা একে অপরের সাথে দেখা করে।",
+    "meaning_en": "On the night of Tanabata, Hikoboshi and Orihime reunite.",
+    "target": "彦星",
+    "target_reading": "ひこぼし",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0305": {
+    "japanese": "先生は生徒に注意を喚起した。",
+    "reading": "せんせいは せいとに ちゅういを かんきした。",
+    "romaji": "Sensei wa seito ni chūi o kankishita.",
+    "meaning_bn": "শিক্ষক শিক্ষার্থীদের সতর্ক থাকার আহ্বান জানিয়েছেন।",
+    "meaning_en": "The teacher called the students' attention to be careful.",
+    "target": "喚起",
+    "target_reading": "かんき",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0309": {
+    "japanese": "彼らは阿吽の呼吸で作業を進めた。",
+    "reading": "かれらは あうんの こきゅうで さぎょうを すすめた。",
+    "romaji": "Karera wa aun no kokyū de sagyō o susumeta.",
+    "meaning_bn": "তারা চমৎকার সমন্বয়ের সাথে কাজটি সম্পন্ন করেছে।",
+    "meaning_en": "They proceeded with the work in perfect harmony.",
+    "target": "阿吽",
+    "target_reading": "あうん",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0313": {
+    "japanese": "先生と保護者の間で懇談会が開かれた。",
+    "reading": "せんせいと ほごしゃの あいだで こんだんかいが ひらかれた。",
+    "romaji": "Sensei to hogosha no aida de kondankai ga hirakareta.",
+    "meaning_bn": "শিক্ষক এবং অভিভাবকদের মধ্যে একটি অনানুষ্ঠানিক আলোচনা সভা অনুষ্ঠিত হয়েছে।",
+    "meaning_en": "An informal meeting was held between teachers and parents.",
+    "target": "懇談会",
+    "target_reading": "こんだんかい",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0314": {
+    "japanese": "彼は趣味で季節の俳句を詠んでいる。",
+    "reading": "かれは しゅみで きせつの はいくを よんでいる。",
+    "romaji": "Kare wa shumi de kisetsu no haiku o yonde iru.",
+    "meaning_bn": "তিনি শখের বশে ঋতুভিত্তিক হাইকু (এক ধরণের জাপানি কবিতা) লিখে থাকেন।",
+    "meaning_en": "He writes seasonal haiku as a hobby.",
+    "target": "俳句",
+    "target_reading": "はいく",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0318": {
+    "japanese": "庭にある李の木に実がなった。",
+    "reading": "にわに ある すももの きに みが なった。",
+    "romaji": "Niwa ni aru sumomo no ki ni mi ga natta.",
+    "meaning_bn": "বাগানের প্লাম গাছে ফল ধরেছে।",
+    "meaning_en": "The plum tree in the garden has borne fruit.",
+    "target": "李",
+    "target_reading": "すもも",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0319": {
+    "japanese": "友人の浩二君はスポーツが得い意だ。",
+    "reading": "ゆうじんの こうじくんは すぽーつが とくいだ。",
+    "romaji": "Yūjin no Kōji-kun wa supōtsu ga tokui da.",
+    "meaning_bn": "আমার বন্ধু কোজি খেলাধুলায় খুব দক্ষ।",
+    "meaning_en": "My friend Koji is good at sports.",
+    "target": "浩二",
+    "target_reading": "こうじ",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0320": {
+    "japanese": "食器用の洗剤を買いにスーパーへ行く。",
+    "reading": "しょっきようの せんざいを かいに すーぱーへ いく。",
+    "romaji": "Shokkiyō no senzai o kai ni sūpā e iku.",
+    "meaning_bn": "থালা-বাসন মাজার সাবান কিনতে সুপারমার্কেটে যাচ্ছি।",
+    "meaning_en": "I'm going to the supermarket to buy dish detergent.",
+    "target": "洗剤",
+    "target_reading": "せんざい",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0321": {
+    "japanese": "彼は今、倒産するかどうかの瀬戸際だ。",
+    "reading": "かれは いま、とうさんするか どうかの せとぎわだ。",
+    "romaji": "Kare wa ima, tōsansuru ka dōka no setogiwa da.",
+    "meaning_bn": "তিনি এখন দেউলিয়া হওয়ার চরম মুহূর্তে দাঁড়িয়ে আছেন।",
+    "meaning_en": "He is now on the brink of bankruptcy.",
+    "target": "瀬戸際",
+    "target_reading": "せとぎわ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0323": {
+    "japanese": "大雨の影響で道路の一部が陥没した。",
+    "reading": "おおあめの えいきょうで どうろの いちぶが かんぼつした。",
+    "romaji": "Ōame no eikyō de dōro no ichibu ga kanbotsu shita.",
+    "meaning_bn": "ভারী বৃষ্টির কারণে রাস্তার একাংশ ধসে গেছে।",
+    "meaning_en": "A part of the road collapsed due to heavy rain.",
+    "target": "陥没",
+    "target_reading": "かんぼつ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0324": {
+    "japanese": "お葬式を行うために斎場へ向かった。",
+    "reading": "おそうしきを おこなう ために さいじょうへ むかった。",
+    "romaji": "Osōshiki o okonau tame ni saijō e mukatta.",
+    "meaning_bn": "শেষকৃত্য অনুষ্ঠানের জন্য আমরা শ্মশান/কবরস্থানের দিকে রওনা হলাম।",
+    "meaning_en": "We headed to the funeral hall to perform the service.",
+    "target": "斎場",
+    "target_reading": "さいじょう",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0326": {
+    "japanese": "彼は山奥で仙人のような暮らしをしている。",
+    "reading": "かれは やまおくで せんにんの ような くらしを している。",
+    "romaji": "Kare wa yamaoku de sennin no yō na kurashi o shite iru.",
+    "meaning_bn": "তিনি পাহাড়ের গভীরে সন্ন্যাসীর মতো জীবন কাটাচ্ছেন।",
+    "meaning_en": "He lives like a hermit deep in the mountains.",
+    "target": "仙人",
+    "target_reading": "せんにん",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0327": {
+    "japanese": "落ち込んでいる友達を優しく慰めた。",
+    "reading": "おちこんでいる ともだちを やさしく なぐさめた。",
+    "romaji": "Ochikonde iru tomodachi o yasashiku nagusameta.",
+    "meaning_bn": "মন খারাপ করা বন্ধুকে আমি কোমলভাবে সান্ত্বনা দিয়েছি।",
+    "meaning_en": "I gently comforted my depressed friend.",
+    "target": "慰めた",
+    "target_reading": "なぐさめた",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0329": {
+    "japanese": "今が旬の果物はとても甘くて美味しい。",
+    "reading": "いまが しゅんの くだものは とても あまくて おいしい。",
+    "romaji": "Ima ga shun no kudamono wa totemo amakute oishii.",
+    "meaning_bn": "বর্তমান মৌসুমের ফলগুলো খুব মিষ্টি এবং সুস্বাদু।",
+    "meaning_en": "The fruits currently in season are very sweet and delicious.",
+    "target": "旬",
+    "target_reading": "しゅん",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0334": {
+    "japanese": "川沿いに並ぶ柳の枝が風に揺れている。",
+    "reading": "かわぞいに ならぶ やなぎの えだが かぜに ゆれている。",
+    "romaji": "Kawazoi ni narabu yanagi no eda ga kaze ni yurete iru.",
+    "meaning_bn": "নদীর ধারে সারিবদ্ধ উইলো গাছের ডালগুলো বাতাসে দুলছে।",
+    "meaning_en": "The willow branches lined up along the river are swaying in the wind.",
+    "target": "柳",
+    "target_reading": "やなぎ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0335": {
+    "japanese": "私たちの古い校舎が取り壊されることになった。",
+    "reading": "わたしたちの ふるい こうしゃが とりこわされる ことに なった。",
+    "romaji": "Watashitachi no furui kōsha ga torikowasareru koto ni natta.",
+    "meaning_bn": "আমাদের স্কুলের পুরনো ভবনটি ভেঙে ফেলার সিদ্ধান্ত নেওয়া হয়েছে।",
+    "meaning_en": "It has been decided that our old school building will be demolished.",
+    "target": "校舎",
+    "target_reading": "こうしゃ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0337": {
+    "japanese": "二つの商品を比較して安い方を選んだ。",
+    "reading": "ふたつの しょうひんを ひかくして やすい ほうを えらんだ。",
+    "romaji": "Futatsu no shōhin o hikaku shite yasui hō o eranda.",
+    "meaning_bn": "দুটি পণ্যের তুলনা করে আমি সস্তাটি বেছে নিলাম।",
+    "meaning_en": "I compared the two products and chose the cheaper one.",
+    "target": "比較",
+    "target_reading": "ひかく",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0338": {
+    "japanese": "ついに全国大会での完全制覇を成し遂げた。",
+    "reading": "ついに ぜんこくたいかいでの かんぜんせいはを なしとげた。",
+    "romaji": "Tsuini zenkoku taikai de no kanzen seiha o nashitogeta.",
+    "meaning_bn": "অবশেষে তিনি জাতীয় চ্যাম্পিয়নশিপে পূর্ণ আধিপত্য বিস্তার করতে সক্ষম হয়েছেন।",
+    "meaning_en": "He finally achieved total victory in the national championship.",
+    "target": "制覇",
+    "target_reading": "せいは",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0340": {
+    "japanese": "新しい制度に対して強い抵抗を感じる。",
+    "reading": "あたらしい せいどに たいして つよい ていこうを かんじる。",
+    "romaji": "Atarashii seido ni taishite tsuyoi teikō o kanjiru.",
+    "meaning_bn": "নতুন নিয়মের বিরুদ্ধে আমি তীব্র প্রতিবাদ অনুভব করছি।",
+    "meaning_en": "I feel strong resistance to the new system.",
+    "target": "抵抗",
+    "target_reading": "ていこう",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0342": {
+    "japanese": "庭の草が茂っていて手入れが大変だ。",
+    "reading": "にわの くさが しげっていて ていれが たいへんだ。",
+    "romaji": "Niwa no kusa ga shigette ite teire ga taihen da.",
+    "meaning_bn": "বাগানের ঘাসগুলো অনেক ঘন হয়ে গেছে, তাই পরিষ্কার করা বেশ কঠিন।",
+    "meaning_en": "The grass in the garden is overgrown and hard to maintain.",
+    "target": "茂って",
+    "target_reading": "しげって",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0344": {
+    "japanese": "船の屋根に大きな日本の旗が立っている。",
+    "reading": "ふねの やねに おおきな にほんの はたが たっている。",
+    "romaji": "Fune no yane ni ōkina Nihon no hata ga tatte iru.",
+    "meaning_bn": "নৌকার ছাদে একটি বড় জাপানি পতাকা উড়ছে।",
+    "meaning_en": "A large Japanese flag is standing on the roof of the ship.",
+    "target": "旗",
+    "target_reading": "はた",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0346": {
+    "japanese": "彼女は優雅に紅茶を飲んでいる。",
+    "reading": "かのじょは ゆうがに こうちゃを のんでいる。",
+    "romaji": "Kanojo wa yūga ni kōcha o nonde iru.",
+    "meaning_bn": "তিনি খুব মার্জিতভাবে চা পান করছেন।",
+    "meaning_en": "She is drinking black tea elegantly.",
+    "target": "優雅",
+    "target_reading": "ゆうが",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0349": {
+    "japanese": "伝説の竜が空を飛ぶ物語を読んだ。",
+    "reading": "でんせつの りゅうが そらを とぶ ものがたりを よんだ。",
+    "romaji": "Densetsu no ryū ga sora o tobu monogatari o yonda.",
+    "meaning_bn": "আমি একটি গল্প পড়েছি যেখানে কাল্পনিক ড্রাগন আকাশে উড়ছে।",
+    "meaning_en": "I read a story where a legendary dragon flies in the sky.",
+    "target": "竜",
+    "target_reading": "りゅう",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0350": {
+    "japanese": "自分の気持ちを短い詩に書き留めた。",
+    "reading": "じぶんの きもちを みじかい しに かきとめた。",
+    "romaji": "Jibun no kimochi o mijikai shi ni kakitometa.",
+    "meaning_bn": "আমি আমার অনুভূতিগুলো একটি ছোট কবিতায় লিখে রেখেছি।",
+    "meaning_en": "I wrote down my feelings in a short poem.",
+    "target": "詩",
+    "target_reading": "し",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0352": {
+    "japanese": "鳥が大きな翼を広げて空へ飛び立った。",
+    "reading": "とりが おおきな つばさを ひろげて そらへ とびたった。",
+    "romaji": "Tori ga ōkina tsubasa o hirogete sora e tobitatta.",
+    "meaning_bn": "পাখিটি তার বিশাল ডানা মেলে আকাশে উড়ে গেল।",
+    "meaning_en": "The bird spread its large wings and took flight into the sky.",
+    "target": "翼",
+    "target_reading": "つばさ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0353": {
+    "japanese": "道端に茨のトゲがあって、足に刺さった。",
+    "reading": "みちばたに いばらの とげが あって、あしに ささった。",
+    "romaji": "Michibata ni ibara no toge ga atte, ashi ni sasatta.",
+    "meaning_bn": "রাস্তার ধারে কাঁটাঝোপ ছিল এবং তা আমার পায়ে ফুটেছে।",
+    "meaning_en": "There were thorns from a briar by the roadside, and they stuck into my foot.",
+    "target": "茨",
+    "target_reading": "いばら",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0354": {
+    "japanese": "海岸には広い干潟が広がっている。",
+    "reading": "かいがんには ひろい ひがたが ひろがっている。",
+    "romaji": "Kaigan ni wa hiroi higata ga hirogatte iru.",
+    "meaning_bn": "উপকূলে একটি বিশাল জোয়ারের জলাভূমি (লগুন) বিস্তৃত রয়েছে।",
+    "meaning_en": "A wide tidal flat (lagoon) spreads along the coast.",
+    "target": "干潟",
+    "target_reading": "ひがた",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0356": {
+    "japanese": "彼女の笑顔はとても魅力的だ。",
+    "reading": "かのじょの えがおは とても みりょくてきだ。",
+    "romaji": "Kanojo no egao wa totemo miryokuteki da.",
+    "meaning_bn": "তার হাসি খুবই আকর্ষণীয়।",
+    "meaning_en": "Her smile is very charming.",
+    "target": "魅力的",
+    "target_reading": "みりょくてき",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0358": {
+    "japanese": "信号が変わると、車が一斉に動き出した。",
+    "reading": "しんごうが かわると、くるまが いっせいに うごきだした。",
+    "romaji": "Shingō ga kawaru to, kuruma ga issei ni ugokidashita.",
+    "meaning_bn": "সিগন্যাল পরিবর্তন হতেই গাড়িগুলো একসাথে চলতে শুরু করল।",
+    "meaning_en": "As soon as the signal changed, the cars started moving all at once.",
+    "target": "一斉",
+    "target_reading": "いっせい",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0360": {
+    "japanese": "野党は新しい候補者を擁立することを決めた。",
+    "reading": "やとうは あたらしい こうほしゃを ようりつすることを きめた。",
+    "romaji": "Yatō wa atarashii kōhosha o yōritsusuru koto o kimeta.",
+    "meaning_bn": "বিরোধী দল একজন নতুন প্রার্থীকে সমর্থন দেওয়ার সিদ্ধান্ত নিয়েছে।",
+    "meaning_en": "The opposition party decided to back a new candidate.",
+    "target": "擁立",
+    "target_reading": "ようりつ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0365": {
+    "japanese": "何事も基礎を固めることが成功への近道だ。",
+    "reading": "なにごとも きそを かためることが せいこうへの ちかみちだ。",
+    "romaji": "Nanigoto mo kiso o katameru koto ga seikō e no chikamichi da.",
+    "meaning_bn": "যেকোনো বিষয়ে ভিত্তি মজবুত করা সাফল্যের সহজ পথ।",
+    "meaning_en": "Solidifying the foundation in everything is a shortcut to success.",
+    "target": "基礎",
+    "target_reading": "きそ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0368": {
+    "japanese": "満潮になると、この辺りは海の下に沈む。",
+    "reading": "まんちょうに なると、この あたりは うみの したに しずむ。",
+    "romaji": "Manchō ni naru to, kono atari wa umi no shita ni shizumu.",
+    "meaning_bn": "জোয়ার এলে এই এলাকা সমুদ্রের নিচে তলিয়ে যায়।",
+    "meaning_en": "When it's high tide, this area sinks under the sea.",
+    "target": "満潮",
+    "target_reading": "まんちょう",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0372": {
+    "japanese": "日本の春といえば、美しい桜が有名だ。",
+    "reading": "にほんの はるといえば、うつくしい さくらが ゆうめいだ。",
+    "romaji": "Nihon no haru to ieba, utsukushii sakura ga yūmei da.",
+    "meaning_bn": "জাপানের বসন্ত বলতেই সুন্দর সাকুরা (চেরি ফুল) বিখ্যাত।",
+    "meaning_en": "Speaking of spring in Japan, the beautiful cherry blossoms are famous.",
+    "target": "桜",
+    "target_reading": "さくら",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0375": {
+    "japanese": "キャンプファイヤーの炎が夜空を照らしている。",
+    "reading": "きゃんぷふぁいやーの ほのおが よぞらを てらしている。",
+    "romaji": "Kyanpufaiyā no honoo ga yozora o terashite iru.",
+    "meaning_bn": "ক্যাম্পফায়ারের শিখা রাতের আকাশকে আলোকিত করছে।",
+    "meaning_en": "The campfire flame is lighting up the night sky.",
+    "target": "炎",
+    "target_reading": "ほのお",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0382": {
+    "japanese": "タイヤと地面の摩擦で熱が発生する。",
+    "reading": "たいやと じめんの まさつで ねつが はっせいする。",
+    "romaji": "Taiya to jimen no masatsu de netsu ga hasseisuru.",
+    "meaning_bn": "টায়ার এবং মাটির ঘর্ষণে তাপ উৎপন্ন হয়।",
+    "meaning_en": "Heat is generated by friction between the tire and the ground.",
+    "target": "摩擦",
+    "target_reading": "まさつ",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0385": {
+    "japanese": "夜空には満天の星が輝いている。",
+    "reading": "よぞらには まんてんの ほしが かがやいている。",
+    "romaji": "Yozora ni wa manten no hoshi ga kagayatte iru.",
+    "meaning_bn": "রাতের আকাশে অসংখ্য তারা উজ্জ্বল হয়ে জ্বলছে।",
+    "meaning_en": "The night sky is filled with twinkling stars.",
+    "target": "輝いて",
+    "target_reading": "かがやいて",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0388": {
+    "japanese": "警備員が夜の校舎を巡回している。",
+    "reading": "けいびいんが よるの こうしゃを じゅんかいしている。",
+    "romaji": "Keibiin ga yoru no kōsha o junkai shite iru.",
+    "meaning_bn": "নিরাপত্তা রক্ষী রাতে স্কুল ভবন পাহারা দিচ্ছেন।",
+    "meaning_en": "The security guard is patrolling the school building at night.",
+    "target": "巡回",
+    "target_reading": "じゅんかい",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0391": {
+    "japanese": "博物館で古い時代の鉄砲が展示されていた。",
+    "reading": "はくぶつかんで ふるい じだいの てっぽうが てんじされていた。",
+    "romaji": "Hakubutsukan de furui jidai no teppō ga tenjisareteita.",
+    "meaning_bn": "জাদুঘরে প্রাচীন আমলের বন্দুক প্রদর্শিত হয়েছে।",
+    "meaning_en": "Old-style guns were on display at the museum.",
+    "target": "鉄砲",
+    "target_reading": "てっぽう",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0394": {
+    "japanese": "この町は日本のカレーライスの発祥の地だ。",
+    "reading": "この まちは にほんの かれーらいすの はっしょうの ちだ。",
+    "romaji": "Kono machi wa Nihon no karēraisu no hasshō no chi da.",
+    "meaning_bn": "এই শহরটি জাপানি কারি রাইসের উৎপত্তিস্থল।",
+    "meaning_en": "This town is the birthplace of Japanese curry rice.",
+    "target": "発祥",
+    "target_reading": "はっしょう",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0397": {
+    "japanese": "歴史の授業でローマ帝国について学んだ。",
+    "reading": "れきしの じゅぎょうで ろーまていこくに ついて まなんだ。",
+    "romaji": "Rekishi no jugyō de Rōma Teikoku ni tsuite mananda.",
+    "meaning_bn": "ইতিহাসের ক্লাসে আমি রোমান সাম্রাজ্য সম্পর্কে শিখেছি।",
+    "meaning_en": "I learned about the Roman Empire in history class.",
+    "target": "帝国",
+    "target_reading": "ていこく",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0398": {
+    "japanese": "彼の名前は宏と言い、とても頼りがいがある。",
+    "reading": "かれの なまえは ひろしと いい、とても たよりがいが ある。",
+    "romaji": "Kare no namae wa Hiroshi to ii, totemo tayorigai ga aru.",
+    "meaning_bn": "তার নাম হিরোশি, এবং সে বেশ নির্ভরযোগ্য।",
+    "meaning_en": "His name is Hiroshi, and he is very reliable.",
+    "target": "宏",
+    "target_reading": "ひろし",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0399": {
+    "japanese": "彼は友人に万引きを教唆した疑いがある。",
+    "reading": "かれは ゆうじんに まんびきを きょうさした うたがいが ある。",
+    "romaji": "Kare wa yūjin ni manbiki o kyōsashita utagai ga aru.",
+    "meaning_bn": "তার বিরুদ্ধে বন্ধুকে চুরিতে প্ররোচিত করার সন্দেহ আছে।",
+    "meaning_en": "He is suspected of instigating his friend to shoplift.",
+    "target": "教唆",
+    "target_reading": "きょうさ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0401": {
+    "japanese": "会社が成長し、経営もようやく安泰となった。",
+    "reading": "かいしゃが せいちょうし、けいえいも ようやく あんたいと なった。",
+    "romaji": "Kaisha ga seichō shi, keiei mo yōyaku antai to natta.",
+    "meaning_bn": "কোম্পানিটি বৃদ্ধি পাওয়ায় ব্যবসা অবশেষে স্থিতিশীল হয়েছে।",
+    "meaning_en": "The company grew and the management finally became stable.",
+    "target": "安泰",
+    "target_reading": "あんたい",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0403": {
+    "japanese": "サッカーの練習中に足に打撲を負った。",
+    "reading": "さっかーの れんしゅうちゅうに あしに だぼくを おった。",
+    "romaji": "Sakkā no renshūchū ni ashi ni daboku o otta.",
+    "meaning_bn": "ফুটবল অনুশীলনের সময় আমার পায়ে আঘাত লেগেছে।",
+    "meaning_en": "I suffered a bruise on my leg during soccer practice.",
+    "target": "打撲",
+    "target_reading": "だぼく",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0404": {
+    "japanese": "お城の周りには深い堀が掘られている。",
+    "reading": "おしろの まわりには ふかい ほりが ほられている。",
+    "romaji": "Oshiro no mawari ni wa fukai hori ga horarete iru.",
+    "meaning_bn": "দুর্গের চারপাশে গভীর পরিখা খনন করা আছে।",
+    "meaning_en": "Deep moats are dug around the castle.",
+    "target": "堀",
+    "target_reading": "ほり",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0405": {
+    "japanese": "祖母は庭で綺麗な菊の花を育てている。",
+    "reading": "そぼは にわで きれいな きくのはなを そだてている。",
+    "romaji": "Sobo wa niwa de kirei na kiku no hana o sodatete iru.",
+    "meaning_bn": "দাদিমা বাগানে সুন্দর চন্দ্রমল্লিকা ফুল চাষ করছেন।",
+    "meaning_en": "My grandmother is growing beautiful chrysanthemum flowers in the garden.",
+    "target": "菊",
+    "target_reading": "きく",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0406": {
+    "japanese": "雑巾をしっかり絞ってから床を拭いた。",
+    "reading": "ぞうきんを しっかり しぼってから ゆかを ふいた。",
+    "romaji": "Zōkin o shikkari shibotte kara yuka o fuita.",
+    "meaning_bn": "মপ বা মোছার কাপড়টি ভালোভাবে চিপে নিয়ে মেঝ পরিষ্কার করলাম।",
+    "meaning_en": "I wrung the rag well before wiping the floor.",
+    "target": "絞って",
+    "target_reading": "しぼって",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0408": {
+    "japanese": "これが私に残された唯一の希望だ。",
+    "reading": "これが わたしに のこされた ゆいいつの きぼうだ。",
+    "romaji": "Kore ga watashi ni nokosareta yuiitsu no kibō da.",
+    "meaning_bn": "এটিই আমার কাছে অবশিষ্ট একমাত্র আশা।",
+    "meaning_en": "This is the only hope left for me.",
+    "target": "唯一",
+    "target_reading": "ゆいいつ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0414": {
+    "japanese": "親戚の家で慶事があり、お祝いに出かけた。",
+    "reading": "しんせきの いえで けいじが あり、おいわいに でかけた。",
+    "romaji": "Shinseki no ie de keiji ga ari, oiwai ni dekaketa.",
+    "meaning_bn": "আত্মীয়ের বাড়িতে একটি শুভ অনুষ্ঠান ছিল, তাই আমি সেখানে গিয়েছিলাম।",
+    "meaning_en": "There was a joyous occasion at a relative's house, so I went to celebrate.",
+    "target": "慶事",
+    "target_reading": "けいじ",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0416": {
+    "japanese": "今年の会社の業績はあまり芳しくない。",
+    "reading": "ことしの かいしゃの ぎょうせきは あまり かんばしくない。",
+    "romaji": "Kotoshi no kaisha no gyōseki wa amari kambashikunai.",
+    "meaning_bn": "এ বছর কোম্পানির কর্মদক্ষতা বা পারফরম্যান্স খুব একটা সন্তোষজনক নয়।",
+    "meaning_en": "The company's performance this year is not very favorable.",
+    "target": "芳しくない",
+    "target_reading": "かんばしくない",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0418": {
+    "japanese": "彼は放課後に剣道の練習をしている。",
+    "reading": "かれは ほうかごに けんどうの れんしゅうを している。",
+    "romaji": "Kare wa hōkago ni kendō no renshū o shite iru.",
+    "meaning_bn": "সে স্কুল ছুটির পর কেন্ডো (তলোয়ার যুদ্ধ) অনুশীলন করে।",
+    "meaning_en": "He is practicing Kendo after school.",
+    "target": "剣道",
+    "target_reading": "けんどう",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0419": {
+    "japanese": "彼の多大な功績を顕彰して、記念碑が建てられた。",
+    "reading": "かれの ただいな こうせきを けんしょうして、きねんひが たてられた。",
+    "romaji": "Kare no tadai na kōseki o kenshō shite, kinenhi ga taterareta.",
+    "meaning_bn": "তার মহান কৃতিত্বের স্মরণে একটি স্মৃতিস্তম্ভ স্থাপন করা হয়েছে।",
+    "meaning_en": "A monument was built to honor his great achievements.",
+    "target": "顕彰",
+    "target_reading": "けんしょう",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0420": {
+    "japanese": "おじいちゃんと一緒に将棋を指して遊んだ。",
+    "reading": "おじいちゃんと いっしょに しょうぎを さして あそんだ。",
+    "romaji": "Ojiichan to issho ni shōgi o sashite asonda.",
+    "meaning_bn": "আমি দাদার সাথে জাপানি দাবার গুটি চাললাম।",
+    "meaning_en": "I played Japanese chess (shogi) with my grandfather.",
+    "target": "将棋",
+    "target_reading": "しょうぎ",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0422": {
+    "japanese": "毎年、この時期に恒例の祭りが開催される。",
+    "reading": "まいねん、この じきに こうれいの まつりが かいさいされる。",
+    "romaji": "Mainen, kono jiki ni kōrei no matsuri ga kaisaisareru.",
+    "meaning_bn": "প্রতি বছর এই সময়ে একটি বার্ষিক উৎসব অনুষ্ঠিত হয়।",
+    "meaning_en": "Every year, a regular festival is held at this time.",
+    "target": "恒例",
+    "target_reading": "こうれい",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0423": {
+    "japanese": "夕食のために鶏の唐揚げを揚げた。",
+    "reading": "ゆうしょくの ために とりの からあげを あげた。",
+    "romaji": "Yūshoku no tame ni tori no karaage o ageta.",
+    "meaning_bn": "রাতের খাবারের জন্য মুরগির মাংস ভাজা করেছি।",
+    "meaning_en": "I deep-fried chicken for dinner.",
+    "target": "揚げた",
+    "target_reading": "あげた",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0425": {
+    "japanese": "芥川龍之介の小説を読んで感動した。",
+    "reading": "あくたがわ りゅうのすけの しょうせつを よんで かんどうした。",
+    "romaji": "Akutagawa Ryūnosuke no shōsetsu o yonde kandōshita.",
+    "meaning_bn": "আকুতাগাওয়া রিউনোসুকে-এর উপন্যাস পড়ে আমি মুগ্ধ হয়েছি।",
+    "meaning_en": "I was moved by reading Akutagawa Ryunosuke's novel.",
+    "target": "龍之介",
+    "target_reading": "りゅうのすけ",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0426": {
+    "japanese": "その地域は未曽有の大災害に見舞われた。",
+    "reading": "その ちいきは みぞうの だいさいがいに みまわれた。",
+    "romaji": "Sono chiiki wa mizou no daisaiagai ni mimawareta.",
+    "meaning_bn": "অঞ্চলটি নজিরবিহীন এক প্রাকৃতিক দুর্যোগের কবলে পড়েছে।",
+    "meaning_en": "The area was hit by an unprecedented disaster.",
+    "target": "未曽有",
+    "target_reading": "みぞう",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0427": {
+    "japanese": "最近、芸能人の不倫騒動がニュースになっている。",
+    "reading": "さいきん、げいのうじんの ふりんそうどうが にゅーすに なっている。",
+    "romaji": "Saikin, geinōjin no furin sōdō ga nyūsu ni natte iru.",
+    "meaning_bn": "সম্প্রতি তারকাদের বিবাহ বহির্ভূত সম্পর্কের খবর সংবাদে প্রকাশ পাচ্ছে।",
+    "meaning_en": "Recently, scandals about celebrities' affairs have been in the news.",
+    "target": "不倫",
+    "target_reading": "ふりん",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0429": {
+    "japanese": "子供の頃の記憶が鮮明に蘇ってきた。",
+    "reading": "こどもの ころの きおくが せんめいに よみがえってきた。",
+    "romaji": "Kodomo no koro no kioku ga semmei ni yomigaettekita.",
+    "meaning_bn": "ছোটবেলার স্মৃতিগুলো পরিষ্কারভাবে মনে পড়ছে।",
+    "meaning_en": "My childhood memories have come back vividly.",
+    "target": "記憶",
+    "target_reading": "きおく",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0431": {
+    "japanese": "秋になると甘い梨を食べるのが楽しみだ。",
+    "reading": "あきに なると あまい なしを たべるのが たのしみだ。",
+    "romaji": "Aki ni naru to amai nashi o taberu no ga tanoshimi da.",
+    "meaning_bn": "শরৎ এলেই মিষ্টি নাশপাতি খাওয়া নিয়ে আমি উৎসাহী থাকি।",
+    "meaning_en": "I look forward to eating sweet pears when autumn comes.",
+    "target": "梨",
+    "target_reading": "なし",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0432": {
+    "japanese": "彼は仁義を重んじる誠実な男だ。",
+    "reading": "かれは じんぎを おもんじる せいじつな おとこだ。",
+    "romaji": "Kare wa jingi o omonjiru seijitsu na otoko da.",
+    "meaning_bn": "তিনি এমন এক সৎ মানুষ যিনি ন্যায়বিচার ও কর্তব্যের প্রতি শ্রদ্ধাশীল।",
+    "meaning_en": "He is a sincere man who values humanity and justice.",
+    "target": "仁義",
+    "target_reading": "じんぎ",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0433": {
+    "japanese": "努力の末に、ついに自分の弱点を克服した。",
+    "reading": "どりょくの すえに、ついに じぶんの じゃくてんを こくふくした。",
+    "romaji": "Doryoku no sue ni, tsuini jibun no jakuten o kokufukushita.",
+    "meaning_bn": "অনেক প্রচেষ্টার পর অবশেষে আমি নিজের দুর্বলতাকে কাটিয়ে উঠেছি।",
+    "meaning_en": "After much effort, I finally overcame my weaknesses.",
+    "target": "克服",
+    "target_reading": "こくふく",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0439": {
+    "japanese": "現代の生活においてスマートフォンは必須だ。",
+    "reading": "げんだいの せいかつに おいて すまーとふぉんは ひっすだ。",
+    "romaji": "Gendai no seikatsu ni oite sumātofōn wa hissu da.",
+    "meaning_bn": "আধুনিক জীবনে স্মার্টফোন একটি অপরিহার্য বস্তু।",
+    "meaning_en": "Smartphones are essential in modern life.",
+    "target": "必須",
+    "target_reading": "ひっす",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0441": {
+    "japanese": "このレストランはとても良い雰囲気だ。",
+    "reading": "この れすとらんは とても よい ふんいきだ。",
+    "romaji": "Kono resutoran wa totemo yoi fun'iki da.",
+    "meaning_bn": "এই রেস্তোরাঁটি খুব চমৎকার পরিবেশের।",
+    "meaning_en": "This restaurant has a very good atmosphere.",
+    "target": "雰囲気",
+    "target_reading": "ふんいき",
+    "situation_bn": "কেনাকাটা"
+  },
+  "k_n1_0444": {
+    "japanese": "私の部屋は狭いが、とても落ち着く。",
+    "reading": "わたしの へやは せまいが、とても おちつく。",
+    "romaji": "Watashi no heya wa semai ga, totemo ochitsuku.",
+    "meaning_bn": "আমার ঘরটি ছোট হলেও এখানে থাকলে মন শান্ত থাকে।",
+    "meaning_en": "My room is narrow but very relaxing.",
+    "target": "狭い",
+    "target_reading": "せまい",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0445": {
+    "japanese": "家族全員が食卓を囲んで夕食を食べた。",
+    "reading": "かぞく ぜんいんが しょくたくを かこんで ゆうしょくを たべた。",
+    "romaji": "Kazoku zen'in ga shokutaku o kakonde yūshoku o tabeta.",
+    "meaning_bn": "পরিবারের সবাই ডাইনিং টেবিলে বসে একসাথে রাতের খাবার খেয়েছি।",
+    "meaning_en": "The whole family sat around the dining table and had dinner.",
+    "target": "食卓",
+    "target_reading": "しょくたく",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0446": {
+    "japanese": "浦島太郎は助けた亀に連れられて竜宮城へ行った。",
+    "reading": "うらしまたろうは たすけた かめに つれられて りゅうぐうじょうへ いった。",
+    "romaji": "Urashima Tarō wa tasuketa kame ni tsurerarete Ryūgūjō e itta.",
+    "meaning_bn": "উরাশিমা তারো উদ্ধার করা কচ্ছপের পিঠে চড়ে সমুদ্রের নিচের প্রাসাদে গিয়েছিলেন।",
+    "meaning_en": "Urashima Taro was taken to the Dragon Palace by the turtle he saved.",
+    "target": "亀",
+    "target_reading": "かめ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0447": {
+    "japanese": "災害に備えて十分な食糧を蓄えている。",
+    "reading": "さいがいに そなえて じゅうぶんな しょくりょうを たくわえている。",
+    "romaji": "Saigai ni sonaete jūbun na shokuryō o takuwaete iru.",
+    "meaning_bn": "দুর্যোগের প্রস্তুতির জন্য পর্যাপ্ত খাবার সঞ্চয় করে রেখেছি।",
+    "meaning_en": "I am stocking up on enough food in preparation for a disaster.",
+    "target": "食糧",
+    "target_reading": "しょくりょう",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0449": {
+    "japanese": "昔の家には囲炉裏があり、そこで暖をとった。",
+    "reading": "むかしの いえには いろりが あり、そこで だんを とった。",
+    "romaji": "Mukashi no ie ni wa irori ga ari, soko de dan o totta.",
+    "meaning_bn": "আগের দিনের ঘরগুলোতে ফায়ারপ্লেস থাকত এবং সেখানে তারা শরীর গরম রাখত।",
+    "meaning_en": "Old houses had a sunken hearth (irori) where they kept warm.",
+    "target": "囲炉裏",
+    "target_reading": "いろり",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0454": {
+    "japanese": "サークルの後輩にテニスの打ち方を教えた。",
+    "reading": "さーくるの こうはいに てにすの うちかたを おしえた。",
+    "romaji": "Sākuru no kōhai ni tenisu no uchikata o oshieta.",
+    "meaning_bn": "আমি ক্লাবের জুনিয়রদের টেনিস খেলা শিখিয়েছি।",
+    "meaning_en": "I taught my club juniors how to hit a tennis ball.",
+    "target": "後輩",
+    "target_reading": "こうはい",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0455": {
+    "japanese": "公園の地面に大きな穴が開いていた。",
+    "reading": "こうえんの じめんに おおきな あなが あいていた。",
+    "romaji": "Kōen no jimen ni ōkina ana ga aite ita.",
+    "meaning_bn": "পার্কের মাটিতে একটি বড় গর্ত ছিল।",
+    "meaning_en": "There was a big hole in the ground in the park.",
+    "target": "穴",
+    "target_reading": "あな",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0458": {
+    "japanese": "平和への願いを込めて千羽の折り鶴を作った。",
+    "reading": "へいわへの ねがいを こめて せんばの おりづるを つくった。",
+    "romaji": "Heiwa e no negai o komete semba no orizuru o tsukutta.",
+    "meaning_bn": "শান্তির কামনায় এক হাজার কাগজের সারস তৈরি করা হয়েছে।",
+    "meaning_en": "We made a thousand paper cranes with a wish for peace.",
+    "target": "折り鶴",
+    "target_reading": "おりづる",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0459": {
+    "japanese": "映画の中で悪役が恐ろしい陰謀を企てていた。",
+    "reading": "えいがの なかで あくやくが おそろしい いんぼうを くわだてていた。",
+    "romaji": "Eiga no naka de akuyaku ga osoroshii imbō o kuwadatete ita.",
+    "meaning_bn": "সিনেমার ভিলেন একটি ভয়ানক ষড়যন্ত্র করছিল।",
+    "meaning_en": "The villain in the movie was plotting a terrifying conspiracy.",
+    "target": "陰謀",
+    "target_reading": "いんぼউ",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0460": {
+    "japanese": "寒くなってきたので、部屋の暖房をつけた。",
+    "reading": "さむくなって きたので、へやの だんぼうを つけた。",
+    "romaji": "Samukunatte kita no de, heya no dambō o tsuketa.",
+    "meaning_bn": "ঠান্ডা লাগছিল তাই রুমের হিটার চালিয়ে দিয়েছি।",
+    "meaning_en": "It got cold, so I turned on the heater in the room.",
+    "target": "暖房",
+    "target_reading": "だんぼう",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0461": {
+    "japanese": "私の母の名前は昌子と言います。",
+    "reading": "わたしの ははの なまえは まさこと いいます。",
+    "romaji": "Watashi no haha no namae wa Masako to iimasu.",
+    "meaning_bn": "আমার মায়ের নাম মাসাকো।",
+    "meaning_en": "My mother's name is Masako.",
+    "target": "昌子",
+    "target_reading": "まさこ",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0462": {
+    "japanese": "素晴らしい演奏に観客から大きな拍手が送られた。",
+    "reading": "すばらしい えんそうに かんきゃくから おおきな はくしゅが おくられた。",
+    "romaji": "Subarashii ensō ni kankyaku kara ōkina hakushu ga okurareta.",
+    "meaning_bn": "চমৎকার পরিবেশনার জন্য দর্শকদের পক্ষ থেকে জোরালো করতালি দেওয়া হয়েছিল।",
+    "meaning_en": "The audience gave a big round of applause for the wonderful performance.",
+    "target": "拍手",
+    "target_reading": "はくしゅ",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0467": {
+    "japanese": "映画の悲しいシーンを見て、思わず泣いてしまった。",
+    "reading": "えいがの かなしい しーんを みて、おもわず ないてしまった。",
+    "romaji": "Eiga no kanashii shīn o mite, omowazu naite shimatta.",
+    "meaning_bn": "সিনেমার করুণ দৃশ্য দেখে আমি আনমনেই কেঁদে ফেলেছি।",
+    "meaning_en": "I couldn't help but cry after seeing a sad scene in the movie.",
+    "target": "泣いて",
+    "target_reading": "ないて",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0469": {
+    "japanese": "植物には空気を浄化する働きがあると言われている。",
+    "reading": "しょくぶつには くうきを じょうかする はたらきが あると いわれている。",
+    "romaji": "Shokubutsu ni wa kūki o jōkasuru hataraki ga aru to iwarete iru.",
+    "meaning_bn": "বলা হয় যে উদ্ভিদের বায়ু বিশুদ্ধ করার ক্ষমতা আছে।",
+    "meaning_en": "Plants are said to have the function of purifying the air.",
+    "target": "浄化",
+    "target_reading": "じょうか",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0473": {
+    "japanese": "彼女は貞淑な妻として周囲から尊敬されている。",
+    "reading": "かのじょは ていしゅくな つまとして しゅういから そんけいされている。",
+    "romaji": "Kanojo wa teishuku na tsuma to shite shūi kara sonkeisarete iru.",
+    "meaning_bn": "তিনি একজন সতী-সাধ্বী স্ত্রী হিসেবে সবার কাছে সম্মানিত।",
+    "meaning_en": "She is respected by those around her as a virtuous wife.",
+    "target": "貞淑",
+    "target_reading": "ていしゅく",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0474": {
+    "japanese": "私の兄の名前は靖史と言います。",
+    "reading": "わたしの あにの なまえは やすしと いいます。",
+    "romaji": "Watashi no ani no namae wa Yasushi to iimasu.",
+    "meaning_bn": "আমার বড় ভাইয়ের নাম ইয়াসুশি।",
+    "meaning_en": "My older brother's name is Yasushi.",
+    "target": "靖史",
+    "target_reading": "やすし",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0478": {
+    "japanese": "先生の貴重なアドバイスを心に銘記した。",
+    "reading": "せんせいの きちょうな あどばいすを こころに めいきした。",
+    "romaji": "Sensei no kichō na adobaisu o kokoro ni meiki shita.",
+    "meaning_bn": "শিক্ষকের মূল্যবান উপদেশ আমি হৃদয়ে গেঁথে নিয়েছি।",
+    "meaning_en": "I engraved the teacher's valuable advice in my heart.",
+    "target": "銘記",
+    "target_reading": "めいき",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0479": {
+    "japanese": "資料の追加については、随時お知らせします。",
+    "reading": "しりょうの ついかに ついては、ずいじ おしらせします。",
+    "romaji": "Shiryō no tsuika ni tsuite wa, zuiji oshirase shimasu.",
+    "meaning_bn": "অতিরিক্ত তথ্যের ব্যাপারে যে কোনো সময় জানানো হবে।",
+    "meaning_en": "We will inform you at any time about the addition of materials.",
+    "target": "随時",
+    "target_reading": "ずいじ",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0481": {
+    "japanese": "道が分からなくなったので、近くの人に尋ねた。",
+    "reading": "みちが わからなく なったので、ちかくの ひとに たずねた。",
+    "romaji": "Michi ga wakaranaku natta no de, chikaku no hito ni tazuneta.",
+    "meaning_bn": "রাস্তা চিনতে না পারায় কাছের একজনকে জিজ্ঞেস করলাম।",
+    "meaning_en": "Since I didn't know the way, I asked a person nearby.",
+    "target": "尋ねた",
+    "target_reading": "たずねた",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0482": {
+    "japanese": "締め切りに間に合うように、急いで原稿を書いた。",
+    "reading": "しめきりに まにあう ように、いそいで げんこうを かいた。",
+    "romaji": "Shimekiri ni maniau yō ni, isoide genkō o kaita.",
+    "meaning_bn": "ডেডলাইনের মধ্যে শেষ করার জন্য আমি দ্রুত পাণ্ডুলিপি লিখলাম।",
+    "meaning_en": "I wrote the manuscript in a hurry to meet the deadline.",
+    "target": "原稿",
+    "target_reading": "げんこう",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0483": {
+    "japanese": "彼は丹念に時間をかけて庭の手入れをしている。",
+    "reading": "かれは たんねんに じかんを かけて にわの ていれを している。",
+    "romaji": "Kare wa tannen ni jikan o kakete niwa no teire o shite iru.",
+    "meaning_bn": "সে খুব যত্ন সহকারে সময় নিয়ে বাগানের পরিচর্যা করছে।",
+    "meaning_en": "He is taking care of the garden very carefully and taking his time.",
+    "target": "丹念",
+    "target_reading": "たんねん",
+    "situation_bn": "ঘর"
+  },
+  "k_n1_0484": {
+    "japanese": "講演会を聞いて、多くの自己啓発を受けた。",
+    "reading": "こうえんかいを きいて、おおくの じこけいはつを うけた。",
+    "romaji": "Kōenkai o kiite, ōku no jiko keihatsu o uketa.",
+    "meaning_bn": "বক্তৃতা শুনে আমি অনেক আত্ম-উন্নয়নমূলক অনুপ্রেরণা পেয়েছি।",
+    "meaning_en": "I received a lot of self-inspiration after listening to the lecture.",
+    "target": "啓発",
+    "target_reading": "けいはつ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0485": {
+    "japanese": "彼は有名な写真家、篠山紀信也である。",
+    "reading": "かれは ゆうめいな しゃしんか、しのやま きしんやである。",
+    "romaji": "Kare wa yūmei na shashinka, Shinoyama Kishin-ya de aru.",
+    "meaning_bn": "তিনি একজন বিখ্যাত ফটোগ্রাফার, শিনোয়ামা কিশিন-য়া।",
+    "meaning_en": "He is the famous photographer, Shinoyama Kishinya.",
+    "target": "紀信也",
+    "target_reading": "きしんや",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0488": {
+    "japanese": "この地域の土壌は農作物の栽培に適している。",
+    "reading": "この ちいきの どじょうは のうさくぶつの さいばいに てきしている。",
+    "romaji": "Kono chiiki no dojou wa nousakubutsu no saibai ni tekishite iru.",
+    "meaning_bn": "এই অঞ্চলের মাটি ফসল চাষের জন্য উপযোগী।",
+    "meaning_en": "The soil in this region is suitable for cultivating agricultural crops.",
+    "target": "土壌",
+    "target_reading": "どじょう",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0489": {
+    "japanese": "私は暇な時間に家で漫画を読むのが好きだ。",
+    "reading": "わたしは ひまな じかんに いえで まんがを よむのが すきだ。",
+    "romaji": "Watashi wa hima na jikan ni ie de manga o yomu no ga suki da.",
+    "meaning_bn": "অবসর সময়ে আমি ঘরে বসে কমিকস (মাঙ্গা) পড়তে পছন্দ করি।",
+    "meaning_en": "I like to read comics (manga) at home in my free time.",
+    "target": "漫画",
+    "target_reading": "まんが",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0496": {
+    "japanese": "旭日の光が水平線から美しく差し込んできた。",
+    "reading": "きょくじつの ひかりが すいへいせんから うつくしく さしこんできた。",
+    "romaji": "Kyokujitsu no hikari ga suiheisen kara utsukushiku sashikondekita.",
+    "meaning_bn": "দিগন্ত রেখা থেকে ভোরের সূর্যের আলো চমৎকারভাবে ফুটে উঠেছে।",
+    "meaning_en": "The light of the rising sun shone beautifully from the horizon.",
+    "target": "旭日",
+    "target_reading": "きょくじつ",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0497": {
+    "japanese": "彼は私が困っていた時に助けてくれた恩人だ。",
+    "reading": "かれは わたしが こまっていた ときに たすけてくれた おんじんだ。",
+    "romaji": "Kare wa watashi ga komatte ita toki ni tasukete kureta onjin da.",
+    "meaning_bn": "তিনি আমার দুঃসময়ে সাহায্য করা একজন হিতৈষী বা উপকারকারী।",
+    "meaning_en": "He is the benefactor who helped me when I was in trouble.",
+    "target": "恩人",
+    "target_reading": "おんじん",
+    "situation_bn": "বন্ধুত্ব"
+  },
+  "k_n1_0499": {
+    "japanese": "家から学校まで、毎日自転車で往復している。",
+    "reading": "いえから がっこうまで、まいにち じてんしゃで おうふくしている。",
+    "romaji": "Ie kara gakkō made, mainichi jitensha de ōfuku shite iru.",
+    "meaning_bn": "বাড়ি থেকে স্কুলে আমি প্রতিদিন সাইকেলে আসা-যাওয়া করি।",
+    "meaning_en": "I travel back and forth from home to school by bicycle every day.",
+    "target": "往復",
+    "target_reading": "おうふく",
+    "situation_bn": "যাতায়াত"
+  },
+  "k_n1_0500": {
+    "japanese": "豆腐は健康に良いので、よく料理に使う。",
+    "reading": "とうふは けんこうに よいので、よく りょうりに つかう。",
+    "romaji": "Tōfu wa kenkō ni yoi no de, yoku ryōri ni tsukau.",
+    "meaning_bn": "টোফু স্বাস্থ্যের জন্য ভালো, তাই আমি রান্নায় প্রায়ই ব্যবহার করি।",
+    "meaning_en": "Tofu is good for health, so I often use it in cooking.",
+    "target": "豆腐",
+    "target_reading": "とうふ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0502": {
+    "japanese": "予定が狂ってしまい、慌てて連絡を入れた。",
+    "reading": "よていが くるってしまい、あわてて れんらくを いれた。",
+    "romaji": "Yotei ga kurutte shimai, awatete renraku o ireta.",
+    "meaning_bn": "পরিকল্পনায় গোলমাল হওয়ায় আমি তড়িঘড়ি করে যোগাযোগ করলাম।",
+    "meaning_en": "The schedule got messed up, so I hurriedly made a contact.",
+    "target": "狂って",
+    "target_reading": "くるって",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0503": {
+    "japanese": "連休に家族と一緒に栃木県へ旅行に行った。",
+    "reading": "れんきゅうに かぞくと いっしょに とちぎけんへ りょこうに いった。",
+    "romaji": "Renkyū ni kazoku to issho ni Tochigi-ken e ryokō ni itta.",
+    "meaning_bn": "ছুটিতে পরিবারের সাথে তোচিগি প্রিফেকচারে ঘুরতে গিয়েছিলাম।",
+    "meaning_en": "I went on a trip to Tochigi Prefecture with my family during the holidays.",
+    "target": "栃木県",
+    "target_reading": "とちぎけん",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0504": {
+    "japanese": "どちらの道へ進むか、人生の大きな分岐点にいる。",
+    "reading": "どちらの みちへ すすむか、じんせいの おおきな ぶんきてんに いる。",
+    "romaji": "Dochira no michi e susumu ka, jinsei no ōkina bunkiten ni iru.",
+    "meaning_bn": "কোন পথে এগোবো, আমি এখন জীবনের এক গুরুত্বপূর্ণ মোড়ে দাঁড়িয়ে আছি।",
+    "meaning_en": "I am at a major turning point in my life, deciding which path to take.",
+    "target": "分岐点",
+    "target_reading": "ぶんきてん",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0505": {
+    "japanese": "天皇陛下のお言葉がテレビで放送された。",
+    "reading": "てんのうへいかの おことばが てれびで ほうそうされた。",
+    "romaji": "Tennō Heika no okotoba ga terebi de hōsōsareta.",
+    "meaning_bn": "সম্রাটের বাণী টেলিভিশনে সম্প্রচারিত হয়েছে।",
+    "meaning_en": "The Emperor's words were broadcast on television.",
+    "target": "陛下",
+    "target_reading": "へいか",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0506": {
+    "japanese": "今回のトラブルに至った経緯を説明してください。",
+    "reading": "こんかいの とらぶるに いたった けいいを せつめいしてください。",
+    "romaji": "Konkai no toraburu ni itatta keii o setsumei shite kudasai.",
+    "meaning_bn": "বর্তমান সমস্যার পেছনের বিস্তারিত ইতিহাস বা ঘটনাপ্রবাহ ব্যাখ্যা করুন।",
+    "meaning_en": "Please explain the circumstances that led to this trouble.",
+    "target": "経緯",
+    "target_reading": "けいい",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0509": {
+    "japanese": "週末に友達と競艇のレースを見に行った。",
+    "reading": "しゅうまつに ともだちと きょうていの れーすを みに いった。",
+    "romaji": "Shūmatsu ni tomodachi to kyōtei no rēsu o mi ni itta.",
+    "meaning_bn": "সপ্তাহান্তে বন্ধুর সাথে স্পিডবোট রেস দেখতে গিয়েছিলাম।",
+    "meaning_en": "I went to see a speedboat race with my friend on the weekend.",
+    "target": "競艇",
+    "target_reading": "きょうてい",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0511": {
+    "japanese": "この円の半径はちょうど五センチメートルだ。",
+    "reading": "この えんの はんけいは ちょうど ごせんちめーとるだ。",
+    "romaji": "Kono en no hankei wa chōdo go-senchimēturu da.",
+    "meaning_bn": "এই বৃত্তের ব্যাসার্ধ ঠিক পাঁচ সেন্টিমিটার।",
+    "meaning_en": "The radius of this circle is exactly five centimeters.",
+    "target": "半径",
+    "target_reading": "はんけい",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0513": {
+    "japanese": "彼の絵は抽象的で、理解するのが少し難しい。",
+    "reading": "かれの えは ちゅうしょうてきで、りかいするのが すこし むずかしい。",
+    "romaji": "Kare no e wa chūshōteki de, rikai suru no ga sukoshi muzukashii.",
+    "meaning_bn": "তার ছবিগুলো বিমূর্ত, তাই বুঝতে কিছুটা কষ্ট হয়।",
+    "meaning_en": "His paintings are abstract and a bit difficult to understand.",
+    "target": "抽象的",
+    "target_reading": "ちゅうしょうてき",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0514": {
+    "japanese": "結婚式のパーティーで得意の歌を披露した。",
+    "reading": "けっこんしきの ぱーてぃーで とくいの うたを ひろうした。",
+    "romaji": "Kekkonshiki no pātī de tokui no uta o hirō shita.",
+    "meaning_bn": "বিয়ের অনুষ্ঠানে আমি আমার প্রিয় গানটি পরিবেশন করেছি।",
+    "meaning_en": "I performed my favorite song at the wedding party.",
+    "target": "披露",
+    "target_reading": "ひろう",
+    "situation_bn": "পরিবার"
+  },
+  "k_n1_0516": {
+    "japanese": "成功して故郷に錦を飾ることが私の夢だ。",
+    "reading": "せいこうして こきょうに にしきを かざることが わたしの ゆめだ。",
+    "romaji": "Seikō shite kokyō ni nishiki o kazaru koto ga watashi no yume da.",
+    "meaning_bn": "সফল হয়ে সম্মানের সাথে গ্রামে ফেরা আমার স্বপ্ন।",
+    "meaning_en": "It is my dream to succeed and return home in glory.",
+    "target": "錦",
+    "target_reading": "にしき",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0517": {
+    "japanese": "彼は大学で准教授として数学を教えている。",
+    "reading": "かれは だいがくで じゅんきょうじとして すうがくを おしえている。",
+    "romaji": "Kare wa daigaku de junkyōju to shite sūgaku o oshiete iru.",
+    "meaning_bn": "তিনি বিশ্ববিদ্যালয়ে সহযোগী অধ্যাপক হিসেবে গণিত পড়াচ্ছেন।",
+    "meaning_en": "He is teaching mathematics as an associate professor at the university.",
+    "target": "准教授",
+    "target_reading": "じゅんきょうじ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0518": {
+    "japanese": "今日はとても暑いので、冷たい水が飲みたい。",
+    "reading": "きょうは とても あついので、つめたい みずが のみたい。",
+    "romaji": "Kyō wa totemo atsui no de, tsumetai mizu ga nomitai.",
+    "meaning_bn": "আজ খুব গরম লাগছে, তাই একটু ঠান্ডা পানি পান করতে চাই।",
+    "meaning_en": "It's very hot today, so I want to drink cold water.",
+    "target": "暑い",
+    "target_reading": "あつい",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0519": {
+    "japanese": "海辺の磯で小さなカニを見つけて遊んだ。",
+    "reading": "うみべの いそで ちいさな かにを みつけて あそんだ。",
+    "romaji": "Umibe no iso de chiisana kani o mitsukete asonda.",
+    "meaning_bn": "সমুদ্র সৈকতের পাথুরে তীরে ছোট কাঁকড়া খুঁজে খেললাম।",
+    "meaning_en": "I found a small crab on the rocky beach and played with it.",
+    "target": "磯",
+    "target_reading": "いそ",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0522": {
+    "japanese": "水分を過剰に摂取しすぎないよう注意が必要だ。",
+    "reading": "すいぶんを かじょうに せっしゅしすぎないよう ちゅういが ひつようだ。",
+    "romaji": "Suibun o kajou ni sesshu shisuginai you chuui ga hitsuyou da.",
+    "meaning_bn": "অতিরিক্ত জলীয় অংশ গ্রহণ না করার ব্যাপারে সতর্ক থাকা প্রয়োজন।",
+    "meaning_en": "Care is needed not to intake an excessive amount of water.",
+    "target": "過剰",
+    "target_reading": "かじょう",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n1_0525": {
+    "japanese": "将棋の駒を並べて、対局の準備を整えた。",
+    "reading": "しょうぎの こまを ならべて、たいきょくの じゅんびを ととのえた。",
+    "romaji": "Shōgi no koma o narabete, taikyoku no junbi o totonoeta.",
+    "meaning_bn": "জাপানি দাবার গুটি সাজিয়ে খেলার প্রস্তুতি নিলাম।",
+    "meaning_en": "I lined up the shogi pieces and prepared for the match.",
+    "target": "駒",
+    "target_reading": "こま",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0526": {
+    "japanese": "警察に虚偽の報告をした疑いで調べられている。",
+    "reading": "けいさつに きょぎの ほうこくを した うたがいで しらべられている。",
+    "romaji": "Keisatsu ni kyogi no hōkoku o shita utagai de shiraberarete iru.",
+    "meaning_bn": "পুলিশের কাছে মিথ্যা রিপোর্ট দেওয়ার অভিযোগে তাকে জিজ্ঞাসাবাদ করা হচ্ছে।",
+    "meaning_en": "He is being investigated on suspicion of making a false report to the police.",
+    "target": "虚偽",
+    "target_reading": "きょぎ",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0530": {
+    "japanese": "先生は優しく、間違いを認めなさいと生徒を諭した。",
+    "reading": "せんせいは やさしく、まちがいを みとめなさいと せいとを さとした。",
+    "romaji": "Sensei wa yasashiku, machigai o mitomenasai to seito o satoshita.",
+    "meaning_bn": "শিক্ষক কোমলভাবে শিক্ষার্থীকে নিজের ভুল স্বীকার করতে উপদেশ দিলেন।",
+    "meaning_en": "The teacher gently admonished the student to admit their mistake.",
+    "target": "諭した",
+    "target_reading": "さとした",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0532": {
+    "japanese": "児童虐待を防ぐための活動に参加している。",
+    "reading": "じどうぎゃくたいを ふせぐ ための かつどうに さんかしている。",
+    "romaji": "Jidō gyakutai o fusegu tame no katsudō ni sankashite iru.",
+    "meaning_bn": "আমি শিশু নির্যাতন প্রতিরোধের কার্যক্রমে অংশগ্রহণ করছি।",
+    "meaning_en": "I am participating in activities to prevent child abuse.",
+    "target": "虐待",
+    "target_reading": "ぎゃくたい",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0533": {
+    "japanese": "彼は英語の小説を日本語に翻訳する仕事をしている。",
+    "reading": "かれは えいごの しょうせつを にほんごに ほんやくする しごとを している。",
+    "romaji": "Kare wa Eigo no shōsetsu o Nihongo ni hon'yakusuru shigoto o shite iru.",
+    "meaning_bn": "সে ইংরেজি উপন্যাস জাপানিতে অনুবাদ করার কাজ করে।",
+    "meaning_en": "He works at translating English novels into Japanese.",
+    "target": "翻訳",
+    "target_reading": "ほんやく",
+    "situation_bn": "কাজ"
+  },
+  "k_n1_0539": {
+    "japanese": "健康のために、糖分の取りすぎには気をつけている。",
+    "reading": "けんこうの ために、とうぶんの とりすぎには きをつけている。",
+    "romaji": "Kenkō no tame ni, tōbun no torisugi ni wa ki o tsukete iru.",
+    "meaning_bn": "স্বাস্থ্যের কথা ভেবে আমি অতিরিক্ত চিনি খাওয়া এড়িয়ে চলি।",
+    "meaning_en": "For my health, I am careful about consuming too much sugar.",
+    "target": "糖分",
+    "target_reading": "とうぶん",
+    "situation_bn": "স্বাস্থ্য"
+  },
+  "k_n1_0540": {
+    "japanese": "出発の三十分前までに、飛行機に搭乗してください。",
+    "reading": "しゅっぱつの さんじゅっぷんまえまでに、ひこうきに とうじょうしてください。",
+    "romaji": "Shuppatsu no sanjuppun mae made ni, hikōki ni tōjō shite kudasai.",
+    "meaning_bn": "রওনা হওয়ার অন্তত ৩০ মিনিট আগে বিমানে চড়ুন।",
+    "meaning_en": "Please board the plane at least thirty minutes before departure.",
+    "target": "搭乗",
+    "target_reading": "とうじょう",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0543": {
+    "japanese": "山の奥にある大きな滝を見に行き、癒された。",
+    "reading": "やまの おくに ある おおきな たきを みに いき、いやされた。",
+    "romaji": "Yama no oku ni aru ōkina taki o mi ni iki, iyasareta.",
+    "meaning_bn": "পাহাড়ের গভীরে একটি বড় ঝরনা দেখতে গিয়ে মন শান্ত হলো।",
+    "meaning_en": "I went to see a large waterfall deep in the mountains and felt healed.",
+    "target": "滝",
+    "target_reading": "たき",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0545": {
+    "japanese": "力士たちが土俵の上で激しくぶつかり合っている。",
+    "reading": "りきしたちが どひょうの うえで はげしく ぶつかりあっている。",
+    "romaji": "Rikishitachi ga dohyō no ue de hageshiku butsukariatte iru.",
+    "meaning_bn": "কুস্তিগীররা সুমো রিং-এর ওপর তীব্র লড়াই করছে।",
+    "meaning_en": "The sumo wrestlers are clashing violently on the dohyo.",
+    "target": "土俵",
+    "target_reading": "どひょう",
+    "situation_bn": "খেলাধুলা"
+  },
+  "k_n1_0549": {
+    "japanese": "夏休みは軽井沢にある別荘で過ごすつもりだ。",
+    "reading": "なつやすみは かるいざわに ある べっそうで すごす つもりだ。",
+    "romaji": "Natsuyasumi wa Karuizawa ni aru bessō de sugosu tsumori da.",
+    "meaning_bn": "গ্রীষ্মের ছুটি কারুইজাওয়ার একটি বাগানবাড়িতে কাটানোর পরিকল্পনা করছি।",
+    "meaning_en": "I plan to spend my summer vacation at a villa in Karuizawa.",
+    "target": "別荘",
+    "target_reading": "べっそう",
+    "situation_bn": "ভ্রমণ"
+  },
+  "k_n1_0551": {
+    "japanese": "外で大きな雷の音が聞こえて、子供が怖がった。",
+    "reading": "そとで おおきな かみなりの おとが きこえて、こどもが こわがった。",
+    "romaji": "Soto de ōkina kaminari no oto ga kikoete, kodomo ga kowagatta.",
+    "meaning_bn": "বাইরে বজ্রপাতের বিকট শব্দ শুনে শিশুটি ভয় পেয়েছে।",
+    "meaning_en": "A loud sound of thunder was heard outside, and the child was frightened.",
+    "target": "雷",
+    "target_reading": "かみなり",
+    "situation_bn": "প্রকৃতি"
+  },
+  "k_n1_0556": {
+    "japanese": "近所で子供の誘拐事件が発生し、皆が警戒している。",
+    "reading": "きんじょで こどもの ゆうかいじけんが はっせいし、みんなが けいかいしている。",
+    "romaji": "Kinjo de kodomo no yūkai jiken ga hassei shi, minna ga keikai shite iru.",
+    "meaning_bn": "আশপাশে শিশু অপহরণের ঘটনা ঘটায় সবাই সতর্ক অবস্থানে আছে।",
+    "meaning_en": "A child kidnapping occurred in the neighborhood, and everyone is on guard.",
+    "target": "誘拐",
+    "target_reading": "ゆうかい",
+    "situation_bn": "সংবাদ"
+  },
+  "k_n1_0559": {
+    "japanese": "博物館で金色の豪華な王冠が展示されていた。",
+    "reading": "はくぶつかんで きんいろの ごうかな おうかんが てんじされていた。",
+    "romaji": "Hakubutsukan de kiniro no gouka na oukan ga tenjisareteita.",
+    "meaning_bn": "জাদুঘরে একটি সোনালী ও জমকালো মুকুট প্রদর্শিত হয়েছিল।",
+    "meaning_en": "A luxurious golden crown was on display at the museum.",
+    "target": "王冠",
+    "target_reading": "おうかん",
+    "situation_bn": "বিনোদন"
+  },
+  "k_n1_0561": {
+    "japanese": "朝起きて、鏡を見て髪の毛を整えた。",
+    "reading": "あさ おきて、かがみを みて かみのけを ととのえた。",
+    "romaji": "Asa okite, kagami o mite kaminoke o totonoeta.",
+    "meaning_bn": "সকালে ঘুম থেকে উঠে আয়না দেখে চুল ঠিক করলাম।",
+    "meaning_en": "I woke up in the morning, looked in the mirror, and tidied my hair.",
+    "target": "鏡",
+    "target_reading": "かがみ",
+    "situation_bn": "দৈনন্দিন জীবন"
+  },
+  "k_n1_0562": {
+    "japanese": "彼の名前は聡と言い、とても頭が良い学生だ。",
+    "reading": "かれの なまえは さとしと いい、とても あたまが よい がくせいだ。",
+    "romaji": "Kare no namae wa Satoshi to ii, totemo atama ga yoi gakusei da.",
+    "meaning_bn": "তার নাম সাতোশি, এবং সে বেশ মেধাবী একজন ছাত্র।",
+    "meaning_en": "His name is Satoshi, and he is a very smart student.",
+    "target": "聡",
+    "target_reading": "さとし",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0564": {
+    "japanese": "彼は亜細亜大学で経済学を専攻している。",
+    "reading": "かれは あじあだいがくで けいざいがくを せんこうしている。",
+    "romaji": "Kare wa Ajia Daigaku de keizaigaku o senkou shite iru.",
+    "meaning_bn": "তিনি এশিয়া বিশ্ববিদ্যালয়ে অর্থনীতি নিয়ে পড়াশোনা করছেন।",
+    "meaning_en": "He is majoring in economics at Asia University.",
+    "target": "亜細亜",
+    "target_reading": "あじあ",
+    "situation_bn": "পড়ালেখা"
+  },
+  "k_n1_0568": {
+    "japanese": "彼は長年の功績が認められ、勲章を授与された。",
+    "reading": "かれは ながねんの こうせきが みとめられ、くんしょうを じゅよされた。",
+    "romaji": "Kare wa naganen no kōseki ga mitomerare, kunshō o juyosareta.",
+    "meaning_bn": "দীর্ঘদিনের কৃতিত্বের স্বীকৃতিস্বরূপ তাকে পদক বা সম্মাননা প্রদান করা হয়েছে।",
+    "meaning_en": "He was awarded a medal in recognition of his many years of achievement.",
+    "target": "勲章",
+    "target_reading": "くんしょう",
+    "situation_bn": "সংবাদ"
+  }
+}

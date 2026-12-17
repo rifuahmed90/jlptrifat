@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "k_n1_0878",
+    "character": "椎",
+    "meaning_en": "chinquapin, mallet, spine",
+    "meaning_bn": "স্পাইন"
+  },
+  {
+    "id": "k_n1_0879",
+    "character": "絹",
+    "meaning_en": "silk",
+    "meaning_bn": "রেশম"
+  },
+  {
+    "id": "k_n1_0880",
+    "character": "陪",
+    "meaning_en": "obeisance, follow, accompany, attend on",
+    "meaning_bn": "সঙ্গী"
+  },
+  {
+    "id": "k_n1_0883",
+    "character": "郁",
+    "meaning_en": "cultural progress, perfume",
+    "meaning_bn": "সুগন্ধ"
+  },
+  {
+    "id": "k_n1_0884",
+    "character": "悠",
+    "meaning_en": "permanence, distant, long time, leisure",
+    "meaning_bn": "স্থায়ী"
+  },
+  {
+    "id": "k_n1_0885",
+    "character": "淑",
+    "meaning_en": "graceful, gentle, pure",
+    "meaning_bn": "মার্জিত"
+  },
+  {
+    "id": "k_n1_0886",
+    "character": "帆",
+    "meaning_en": "sail",
+    "meaning_bn": "পাল"
+  },
+  {
+    "id": "k_n1_0887",
+    "character": "暁",
+    "meaning_en": "daybreak, dawn, in the event",
+    "meaning_bn": "ভোর"
+  },
+  {
+    "id": "k_n1_0888",
+    "character": "傑",
+    "meaning_en": "greatness, excellence",
+    "meaning_bn": "শ্রেষ্ঠ"
+  },
+  {
+    "id": "k_n1_0889",
+    "character": "楠",
+    "meaning_en": "camphor tree",
+    "meaning_bn": "কর্পূর"
+  },
+  {
+    "id": "k_n1_0890",
+    "character": "笛",
+    "meaning_en": "flute, clarinet, pipe, whistle, bagpipe, piccolo",
+    "meaning_bn": "বাঁশি"
+  },
+  {
+    "id": "k_n1_0891",
+    "character": "玲",
+    "meaning_en": "sound of jewels",
+    "meaning_bn": "রত্ন"
+  },
+  {
+    "id": "k_n1_0892",
+    "character": "奴",
+    "meaning_en": "guy, slave, manservant, fellow",
+    "meaning_bn": "লোক"
+  },
+  {
+    "id": "k_n1_0894",
+    "character": "拳",
+    "meaning_en": "fist",
+    "meaning_bn": "মুষ্টি"
+  },
+  {
+    "id": "k_n1_0895",
+    "character": "翔",
+    "meaning_en": "soar, fly",
+    "meaning_bn": "উড্ডয়ন"
+  },
+  {
+    "id": "k_n1_0897",
+    "character": "拙",
+    "meaning_en": "bungling, clumsy, unskillful",
+    "meaning_bn": "অদক্ষ"
+  },
+  {
+    "id": "k_n1_0899",
+    "character": "尺",
+    "meaning_en": "shaku, Japanese foot, measure, scale, rule",
+    "meaning_bn": "ফুট"
+  },
+  {
+    "id": "k_n1_0900",
+    "character": "峠",
+    "meaning_en": "mountain peak, mountain pass, climax, crest, (kokuji)",
+    "meaning_bn": "পাস"
+  },
+  {
+    "id": "k_n1_0901",
+    "character": "篤",
+    "meaning_en": "fervent, kind, cordial, serious, deliberate",
+    "meaning_bn": "আন্তরিক"
+  },
+  {
+    "id": "k_n1_0902",
+    "character": "肇",
+    "meaning_en": "beginning",
+    "meaning_bn": "শুরু"
+  },
+  {
+    "id": "k_n1_0903",
+    "character": "渇",
+    "meaning_en": "thirst, dry up, parch",
+    "meaning_bn": "তৃষ্ণা"
+  },
+  {
+    "id": "k_n1_0905",
+    "character": "叔",
+    "meaning_en": "uncle, youth",
+    "meaning_bn": "কাকা"
+  },
+  {
+    "id": "k_n1_0907",
+    "character": "亨",
+    "meaning_en": "pass through, go smoothly",
+    "meaning_bn": "প্রগতি"
+  },
+  {
+    "id": "k_n1_0908",
+    "character": "堪",
+    "meaning_en": "withstand, endure, support, resist",
+    "meaning_bn": "সহন"
+  },
+  {
+    "id": "k_n1_0909",
+    "character": "叙",
+    "meaning_en": "confer, relate, narrate, describe",
+    "meaning_bn": "বর্ণনা"
+  },
+  {
+    "id": "k_n1_0910",
+    "character": "酢",
+    "meaning_en": "vinegar, sour, acid, tart",
+    "meaning_bn": "ভিনেগার"
+  },
+  {
+    "id": "k_n1_0912",
+    "character": "逓",
+    "meaning_en": "relay, in turn, sending",
+    "meaning_bn": "স্থানান্তর"
+  },
+  {
+    "id": "k_n1_0913",
+    "character": "痕",
+    "meaning_en": "mark, foot print",
+    "meaning_bn": "দাগ"
+  },
+  {
+    "id": "k_n1_0914",
+    "character": "嶺",
+    "meaning_en": "peak, summit",
+    "meaning_bn": "শীর্ষ"
+  },
+  {
+    "id": "k_n1_0916",
+    "character": "喬",
+    "meaning_en": "high, boasting",
+    "meaning_bn": "উচ্চ"
+  },
+  {
+    "id": "k_n1_0917",
+    "character": "妖",
+    "meaning_en": "attractive, bewitching, calamity",
+    "meaning_bn": "বিমোহিত"
+  },
+  {
+    "id": "k_n1_0920",
+    "character": "漆",
+    "meaning_en": "lacquer, varnish, seven",
+    "meaning_bn": "লাকার"
+  },
+  {
+    "id": "k_n1_0921",
+    "character": "岬",
+    "meaning_en": "headland, cape, spit, promontory",
+    "meaning_bn": "অন্তরীপ"
+  },
+  {
+    "id": "k_n1_0922",
+    "character": "癖",
+    "meaning_en": "mannerism, habit, vice, trait, fault, kink",
+    "meaning_bn": "অভ্যাস"
+  },
+  {
+    "id": "k_n1_0923",
+    "character": "愉",
+    "meaning_en": "pleasure, happy, rejoice",
+    "meaning_bn": "আনন্দ"
+  },
+  {
+    "id": "k_n1_0924",
+    "character": "寅",
+    "meaning_en": "sign of the tiger, 3-5AM, third sign of Chinese zodiac",
+    "meaning_bn": "বাঘ"
+  },
+  {
+    "id": "k_n1_0925",
+    "character": "捉",
+    "meaning_en": "catch, capture",
+    "meaning_bn": "ধরা"
+  },
+  {
+    "id": "k_n1_0926",
+    "character": "礁",
+    "meaning_en": "reef, sunken rock",
+    "meaning_bn": "প্রবাল"
+  },
+  {
+    "id": "k_n1_0928",
+    "character": "洲",
+    "meaning_en": "continent, sandbar, island, country",
+    "meaning_bn": "মহাদেশ"
+  },
+  {
+    "id": "k_n1_0929",
+    "character": "屯",
+    "meaning_en": "barracks, police station, camp, ton",
+    "meaning_bn": "ক্যাম্প"
+  },
+  {
+    "id": "k_n1_0930",
+    "character": "樺",
+    "meaning_en": "birch, dark red",
+    "meaning_bn": "বার্চ"
+  },
+  {
+    "id": "k_n1_0931",
+    "character": "槙",
+    "meaning_en": "twig, ornamental evergreen",
+    "meaning_bn": "গাছ"
+  },
+  {
+    "id": "k_n1_0932",
+    "character": "姻",
+    "meaning_en": "matrimony, marry",
+    "meaning_bn": "বিবাহ"
+  },
+  {
+    "id": "k_n1_0933",
+    "character": "巌",
+    "meaning_en": "rock, crag, boulder",
+    "meaning_bn": "পাথর"
+  },
+  {
+    "id": "k_n1_0935",
+    "character": "擬",
+    "meaning_en": "mimic, aim (a gun) at, nominate, imitate",
+    "meaning_bn": "অনুকরণ"
+  },
+  {
+    "id": "k_n1_0936",
+    "character": "塀",
+    "meaning_en": "fence, wall, (kokuji)",
+    "meaning_bn": "বেড়া"
+  },
+  {
+    "id": "k_n1_0937",
+    "character": "唇",
+    "meaning_en": "lips",
+    "meaning_bn": "ঠোঁট"
+  },
+  {
+    "id": "k_n1_0938",
+    "character": "睦",
+    "meaning_en": "intimate, friendly, harmonious",
+    "meaning_bn": "বন্ধুত্ব"
+  },
+  {
+    "id": "k_n1_0940",
+    "character": "胡",
+    "meaning_en": "barbarian, foreign",
+    "meaning_bn": "বিদেশী"
+  },
+  {
+    "id": "k_n1_0942",
+    "character": "峻",
+    "meaning_en": "high, steep",
+    "meaning_bn": "খাড়া"
+  },
+  {
+    "id": "k_n1_0943",
+    "character": "曹",
+    "meaning_en": "office, official, comrade, fellow",
+    "meaning_bn": "কার্যালয়"
+  },
+  {
+    "id": "k_n1_0944",
+    "character": "詠",
+    "meaning_en": "recitation, poem, song, composing",
+    "meaning_bn": "আবৃত্তি"
+  },
+  {
+    "id": "k_n1_0947",
+    "character": "鋳",
+    "meaning_en": "casting, mint",
+    "meaning_bn": "কাস্টিং"
+  },
+  {
+    "id": "k_n1_0948",
+    "character": "抹",
+    "meaning_en": "rub, paint, erase",
+    "meaning_bn": "ঘষা"
+  },
+  {
+    "id": "k_n1_0949",
+    "character": "尉",
+    "meaning_en": "military officer, jailer, old man, rank",
+    "meaning_bn": "কর্মকর্তা"
+  },
+  {
+    "id": "k_n1_0950",
+    "character": "槻",
+    "meaning_en": "Zelkova tree",
+    "meaning_bn": "গাছ"
+  },
+  {
+    "id": "k_n1_0951",
+    "character": "隷",
+    "meaning_en": "slave, servant, prisoner, criminal, follower",
+    "meaning_bn": "দাস"
+  },
+  {
+    "id": "k_n1_0952",
+    "character": "禍",
+    "meaning_en": "calamity, misfortune, evil, curse",
+    "meaning_bn": "দুর্ঘটনা"
+  },
+  {
+    "id": "k_n1_0954",
+    "character": "酪",
+    "meaning_en": "dairy products, whey, broth, fruit juice",
+    "meaning_bn": "দুগ্ধ"
+  },
+  {
+    "id": "k_n1_0956",
+    "character": "汎",
+    "meaning_en": "pan-",
+    "meaning_bn": "বিস্তৃত"
+  },
+  {
+    "id": "k_n1_0957",
+    "character": "帥",
+    "meaning_en": "commander, leading troops, governor",
+    "meaning_bn": "কমান্ডার"
+  },
+  {
+    "id": "k_n1_0958",
+    "character": "逝",
+    "meaning_en": "departed, die",
+    "meaning_bn": "মৃত্যু"
+  },
+  {
+    "id": "k_n1_0960",
+    "character": "琢",
+    "meaning_en": "polish",
+    "meaning_bn": "পালিশ"
+  },
+  {
+    "id": "k_n1_0961",
+    "character": "匿",
+    "meaning_en": "hide, shelter, shield",
+    "meaning_bn": "লুকানো"
+  },
+  {
+    "id": "k_n1_0962",
+    "character": "鍵",
+    "meaning_en": "key",
+    "meaning_bn": "চাবি"
+  },
+  {
+    "id": "k_n1_0964",
+    "character": "蛍",
+    "meaning_en": "lightning-bug, firefly",
+    "meaning_bn": "জোনাকি"
+  },
+  {
+    "id": "k_n1_0965",
+    "character": "蕉",
+    "meaning_en": "banana, plantain",
+    "meaning_bn": "কলা"
+  },
+  {
+    "id": "k_n1_0966",
+    "character": "寡",
+    "meaning_en": "widow, minority, few",
+    "meaning_bn": "বিধবা"
+  },
+  {
+    "id": "k_n1_0967",
+    "character": "琉",
+    "meaning_en": "precious stone, gem, lapis lazuli",
+    "meaning_bn": "রত্ন"
+  },
+  {
+    "id": "k_n1_0969",
+    "character": "庸",
+    "meaning_en": "commonplace, ordinary, employment",
+    "meaning_bn": "সাধারণ"
+  },
+  {
+    "id": "k_n1_0970",
+    "character": "朋",
+    "meaning_en": "companion, friend",
+    "meaning_bn": "বন্ধু"
+  },
+  {
+    "id": "k_n1_0971",
+    "character": "坑",
+    "meaning_en": "pit, hole",
+    "meaning_bn": "গর্ত"
+  },
+  {
+    "id": "k_n1_0972",
+    "character": "藍",
+    "meaning_en": "indigo",
+    "meaning_bn": "নীল"
+  },
+  {
+    "id": "k_n1_0973",
+    "character": "賊",
+    "meaning_en": "burglar, rebel, traitor, robber",
+    "meaning_bn": "চোর"
+  },
+  {
+    "id": "k_n1_0974",
+    "character": "搾",
+    "meaning_en": "squeeze",
+    "meaning_bn": "চাপ"
+  },
+  {
+    "id": "k_n1_0975",
+    "character": "臼",
+    "meaning_en": "mortar",
+    "meaning_bn": "মর্টার"
+  },
+  {
+    "id": "k_n1_0976",
+    "character": "畔",
+    "meaning_en": "paddy ridge, levee",
+    "meaning_bn": "বাঁধ"
+  },
+  {
+    "id": "k_n1_0977",
+    "character": "遼",
+    "meaning_en": "distant",
+    "meaning_bn": "দূরত্ব"
+  },
+  {
+    "id": "k_n1_0978",
+    "character": "唄",
+    "meaning_en": "song, ballad",
+    "meaning_bn": "গান"
+  },
+  {
+    "id": "k_n1_0979",
+    "character": "孔",
+    "meaning_en": "cavity, hole, slit, very, great, exceedingly",
+    "meaning_bn": "ছিদ্র"
+  },
+  {
+    "id": "k_n1_0980",
+    "character": "橘",
+    "meaning_en": "mandarin orange",
+    "meaning_bn": "কমলা"
+  },
+  {
+    "id": "k_n1_0981",
+    "character": "漱",
+    "meaning_en": "gargle, rinse mouth",
+    "meaning_bn": "কুলি"
+  },
+  {
+    "id": "k_n1_0982",
+    "character": "呂",
+    "meaning_en": "spine, backbone",
+    "meaning_bn": "মেরুদণ্ড"
+  },
+  {
+    "id": "k_n1_0983",
+    "character": "拷",
+    "meaning_en": "torture, beat",
+    "meaning_bn": "নির্যাতন"
+  },
+  {
+    "id": "k_n1_0985",
+    "character": "苑",
+    "meaning_en": "garden, farm, park",
+    "meaning_bn": "বাগান"
+  },
+  {
+    "id": "k_n1_0986",
+    "character": "巽",
+    "meaning_en": "southeast",
+    "meaning_bn": "দক্ষিণ-পূর্ব"
+  },
+  {
+    "id": "k_n1_0987",
+    "character": "杜",
+    "meaning_en": "woods, grove",
+    "meaning_bn": "বন"
+  },
+  {
+    "id": "k_n1_0988",
+    "character": "渓",
+    "meaning_en": "mountain stream, valley",
+    "meaning_bn": "উপত্যকা"
+  },
+  {
+    "id": "k_n1_0989",
+    "character": "翁",
+    "meaning_en": "venerable old man",
+    "meaning_bn": "বৃদ্ধ"
+  },
+  {
+    "id": "k_n1_0990",
+    "character": "廉",
+    "meaning_en": "bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peaceful",
+    "meaning_bn": "দর"
+  },
+  {
+    "id": "k_n1_0991",
+    "character": "牙",
+    "meaning_en": "tusk, fang, tusk radical (no. 92)",
+    "meaning_bn": "দাঁত"
+  },
+  {
+    "id": "k_n1_0992",
+    "character": "謹",
+    "meaning_en": "discreet, reverently, humbly",
+    "meaning_bn": "সতর্কতা"
+  },
+  {
+    "id": "k_n1_0993",
+    "character": "瞳",
+    "meaning_en": "pupil (of eye)",
+    "meaning_bn": "চোখ"
+  },
+  {
+    "id": "k_n1_0994",
+    "character": "湧",
+    "meaning_en": "boil, ferment, seethe, uproar, breed",
+    "meaning_bn": "স্ফীত"
+  },
+  {
+    "id": "k_n1_0995",
+    "character": "欣",
+    "meaning_en": "take pleasure in, rejoice",
+    "meaning_bn": "আনন্দ"
+  },
+  {
+    "id": "k_n1_0996",
+    "character": "窯",
+    "meaning_en": "kiln, oven, furnace",
+    "meaning_bn": "চুল্লি"
+  },
+  {
+    "id": "k_n1_0998",
+    "character": "醜",
+    "meaning_en": "ugly, unclean, shame, bad looking",
+    "meaning_bn": "কুৎসিত"
+  },
+  {
+    "id": "k_n1_0999",
+    "character": "升",
+    "meaning_en": "measuring box, 1.8 liter",
+    "meaning_bn": "পরিমাপ"
+  },
+  {
+    "id": "k_n1_1000",
+    "character": "殉",
+    "meaning_en": "martyrdom, follow by resigning",
+    "meaning_bn": "আত্মত্যাগ"
+  },
+  {
+    "id": "k_n1_1002",
+    "character": "巴",
+    "meaning_en": "comma-design",
+    "meaning_bn": "ডিজাইন"
+  },
+  {
+    "id": "k_n1_1003",
+    "character": "禎",
+    "meaning_en": "happiness, blessed, good fortune, auspicious",
+    "meaning_bn": "সৌভাগ্য"
+  },
+  {
+    "id": "k_n1_1004",
+    "character": "劾",
+    "meaning_en": "censure, criminal investigation",
+    "meaning_bn": "নিন্দা"
+  },
+  {
+    "id": "k_n1_1005",
+    "character": "堕",
+    "meaning_en": "degenerate, descend to, lapse into",
+    "meaning_bn": "পতন"
+  },
+  {
+    "id": "k_n1_1006",
+    "character": "租",
+    "meaning_en": "tariff, crop tax, borrowing",
+    "meaning_bn": "শুল্ক"
+  },
+  {
+    "id": "k_n1_1007",
+    "character": "稜",
+    "meaning_en": "angle, edge, corner, power, majesty",
+    "meaning_bn": "প্রান্ত"
+  },
+  {
+    "id": "k_n1_1009",
+    "character": "惧",
+    "meaning_en": "fear, be afraid of, dread",
+    "meaning_bn": "ভয়"
+  },
+  {
+    "id": "k_n1_1010",
+    "character": "倭",
+    "meaning_en": "Yamato, ancient Japan",
+    "meaning_bn": "জাপান"
+  },
+  {
+    "id": "k_n1_1011",
+    "character": "婿",
+    "meaning_en": "bridegroom, son-in-law",
+    "meaning_bn": "জামাই"
+  },
+  {
+    "id": "k_n1_1013",
+    "character": "斐",
+    "meaning_en": "beautiful, patterned",
+    "meaning_bn": "সুন্দর"
+  },
+  {
+    "id": "k_n1_1014",
+    "character": "罷",
+    "meaning_en": "quit, stop, leave, withdraw, go",
+    "meaning_bn": "ত্যাগ"
+  },
+  {
+    "id": "k_n1_1015",
+    "character": "矯",
+    "meaning_en": "rectify, straighten, correct, reform, cure, control, pretend, falsify",
+    "meaning_bn": "সংশোধন"
+  },
+  {
+    "id": "k_n1_1016",
+    "character": "某",
+    "meaning_en": "so-and-so, one, a certain, that person",
+    "meaning_bn": "একটি"
+  },
+  {
+    "id": "k_n1_1017",
+    "character": "囚",
+    "meaning_en": "captured, criminal, arrest, catch",
+    "meaning_bn": "বন্দী"
+  },
+  {
+    "id": "k_n1_1018",
+    "character": "魁",
+    "meaning_en": "charging ahead of others",
+    "meaning_bn": "নেতৃত্ব"
+  },
+  {
+    "id": "k_n1_1019",
+    "character": "虹",
+    "meaning_en": "rainbow",
+    "meaning_bn": "রামধনু"
+  },
+  {
+    "id": "k_n1_1020",
+    "character": "鴻",
+    "meaning_en": "large bird, wild goose, large, great, powerful, prosperous",
+    "meaning_bn": "বিশাল"
+  },
+  {
+    "id": "k_n1_1021",
+    "character": "泌",
+    "meaning_en": "ooze, flow, soak in, penetrate, secrete",
+    "meaning_bn": "নিঃসরণ"
+  },
+  {
+    "id": "k_n1_1022",
+    "character": "於",
+    "meaning_en": "at, in, on, as for",
+    "meaning_bn": "এ"
+  },
+  {
+    "id": "k_n1_1023",
+    "character": "赳",
+    "meaning_en": "strong and brave",
+    "meaning_bn": "শক্তিশালী"
+  },
+  {
+    "id": "k_n1_1024",
+    "character": "漸",
+    "meaning_en": "steadily, gradually advancing, finally, barely",
+    "meaning_bn": "ধীরে"
+  },
+  {
+    "id": "k_n1_1026",
+    "character": "蚊",
+    "meaning_en": "mosquito",
+    "meaning_bn": "মশা"
+  },
+  {
+    "id": "k_n1_1027",
+    "character": "葵",
+    "meaning_en": "hollyhock",
+    "meaning_bn": "ফুল"
+  },
+  {
+    "id": "k_n1_1028",
+    "character": "厄",
+    "meaning_en": "unlucky, misfortune, bad luck, disaster",
+    "meaning_bn": "দুর্ভাগ্য"
+  },
+  {
+    "id": "k_n1_1029",
+    "character": "藻",
+    "meaning_en": "seaweed, duckweed",
+    "meaning_bn": "শ্যাওলা"
+  },
+  {
+    "id": "k_n1_1031",
+    "character": "孟",
+    "meaning_en": "chief, beginning",
+    "meaning_bn": "প্রধান"
+  },
+  {
+    "id": "k_n1_1032",
+    "character": "嫡",
+    "meaning_en": "legitimate wife, direct descent (non-bastard)",
+    "meaning_bn": "বৈধ"
+  },
+  {
+    "id": "k_n1_1033",
+    "character": "呪",
+    "meaning_en": "spell, curse, charm, malediction",
+    "meaning_bn": "অভিশাপ"
+  },
+  {
+    "id": "k_n1_1034",
+    "character": "尭",
+    "meaning_en": "high, far",
+    "meaning_bn": "উচ্চ"
+  },
+  {
+    "id": "k_n1_1035",
+    "character": "怨",
+    "meaning_en": "grudge, show resentment, be jealous",
+    "meaning_bn": " resentment"
+  },
+  {
+    "id": "k_n1_1036",
+    "character": "串",
+    "meaning_en": "spit, skewer",
+    "meaning_bn": "কাঠি"
+  },
+  {
+    "id": "k_n1_1037",
+    "character": "嚇",
+    "meaning_en": "menacing, dignity, majesty, threaten",
+    "meaning_bn": "হুমকি"
+  },
+  {
+    "id": "k_n1_1038",
+    "character": "巳",
+    "meaning_en": "sign of the snake or serpent, 9-11AM, sixth sign of Chinese zodiac",
+    "meaning_bn": "সাপ"
+  },
+  {
+    "id": "k_n1_1039",
+    "character": "凸",
+    "meaning_en": "convex, beetle brow, uneven",
+    "meaning_bn": "উঁচু"
+  },
+  {
+    "id": "k_n1_1040",
+    "character": "暢",
+    "meaning_en": "stretch",
+    "meaning_bn": "প্রসারণ"
+  },
+  {
+    "id": "k_n1_1042",
+    "character": "韻",
+    "meaning_en": "rhyme, elegance, tone",
+    "meaning_bn": "তাল"
+  },
+  {
+    "id": "k_n1_1043",
+    "character": "霜",
+    "meaning_en": "frost",
+    "meaning_bn": "তুষার"
+  },
+  {
+    "id": "k_n1_1044",
+    "character": "硝",
+    "meaning_en": "nitrate, saltpeter",
+    "meaning_bn": "নাইট্রেট"
+  },
+  {
+    "id": "k_n1_1045",
+    "character": "箸",
+    "meaning_en": "chopsticks",
+    "meaning_bn": "চপস্টিক"
+  },
+  {
+    "id": "k_n1_1046",
+    "character": "勅",
+    "meaning_en": "imperial order",
+    "meaning_bn": "আদেশ"
+  },
+  {
+    "id": "k_n1_1047",
+    "character": "芹",
+    "meaning_en": "parsley",
+    "meaning_bn": "শাক"
+  },
+  {
+    "id": "k_n1_1048",
+    "character": "杏",
+    "meaning_en": "apricot",
+    "meaning_bn": "এপ্রিকট"
+  },
+  {
+    "id": "k_n1_1049",
+    "character": "棺",
+    "meaning_en": "coffin, casket",
+    "meaning_bn": "কফিন"
+  },
+  {
+    "id": "k_n1_1050",
+    "character": "儒",
+    "meaning_en": "Confucian",
+    "meaning_bn": "কনফুসীয়"
+  },
+  {
+    "id": "k_n1_1051",
+    "character": "鳳",
+    "meaning_en": "male mythical bird",
+    "meaning_bn": "ফিনিক্স"
+  },
+  {
+    "id": "k_n1_1052",
+    "character": "馨",
+    "meaning_en": "fragrant, balmy, favourable",
+    "meaning_bn": "সুগন্ধ"
+  },
+  {
+    "id": "k_n1_1053",
+    "character": "斑",
+    "meaning_en": "spot, blemish, speck, patches",
+    "meaning_bn": "দাগ"
+  },
+  {
+    "id": "k_n1_1054",
+    "character": "慧",
+    "meaning_en": "wise",
+    "meaning_bn": "জ্ঞানী"
+  },
+  {
+    "id": "k_n1_1055",
+    "character": "摯",
+    "meaning_en": "gift, seriousness",
+    "meaning_bn": "গুরুত্ব"
+  },
+  {
+    "id": "k_n1_1057",
+    "character": "楼",
+    "meaning_en": "watchtower, lookout, high building",
+    "meaning_bn": "টাওয়ার"
+  },
+  {
+    "id": "k_n1_1058",
+    "character": "彬",
+    "meaning_en": "refined, gentle",
+    "meaning_bn": "মার্জিত"
+  },
+  {
+    "id": "k_n1_1059",
+    "character": "匡",
+    "meaning_en": "correct, save, assist",
+    "meaning_bn": "সংশোধন"
+  },
+  {
+    "id": "k_n1_1061",
+    "character": "欽",
+    "meaning_en": "respect, revere, long for",
+    "meaning_bn": "শ্রদ্ধা"
+  },
+  {
+    "id": "k_n1_1062",
+    "character": "薪",
+    "meaning_en": "fuel, firewood, kindling",
+    "meaning_bn": "জ্বালানি"
+  },
+  {
+    "id": "k_n1_1063",
+    "character": "堆",
+    "meaning_en": "piled high",
+    "meaning_bn": "স্তূপ"
+  },
+  {
+    "id": "k_n1_1064",
+    "character": "褐",
+    "meaning_en": "brown, woollen kimono",
+    "meaning_bn": "বাদামী"
+  },
+  {
+    "id": "k_n1_1066",
+    "character": "嵯",
+    "meaning_en": "steep, craggy, rugged",
+    "meaning_bn": "খাড়া"
+  },
+  {
+    "id": "k_n1_1067",
+    "character": "綜",
+    "meaning_en": "rule, synthesize",
+    "meaning_bn": "নিয়ম"
+  },
+  {
+    "id": "k_n1_1069",
+    "character": "栓",
+    "meaning_en": "plug, bolt, cork, bung, stopper",
+    "meaning_bn": "স্টপার"
+  },
+  {
+    "id": "k_n1_1070",
+    "character": "翠",
+    "meaning_en": "green, kingfisher",
+    "meaning_bn": "সবুজ"
+  },
+  {
+    "id": "k_n1_1071",
+    "character": "鮎",
+    "meaning_en": "freshwater trout, smelt",
+    "meaning_bn": "মাছ"
+  },
+  {
+    "id": "k_n1_1073",
+    "character": "榛",
+    "meaning_en": "hazelnut, filbert",
+    "meaning_bn": "বাদাম"
+  },
+  {
+    "id": "k_n1_1074",
+    "character": "凹",
+    "meaning_en": "concave, hollow, sunken",
+    "meaning_bn": "অবতল"
+  },
+  {
+    "id": "k_n1_1075",
+    "character": "艶",
+    "meaning_en": "glossy, luster, glaze, polish, charm, colorful, captivating",
+    "meaning_bn": "চকচকে"
+  },
+  {
+    "id": "k_n1_1076",
+    "character": "惣",
+    "meaning_en": "all",
+    "meaning_bn": "সব"
+  },
+  {
+    "id": "k_n1_1078",
+    "character": "蔦",
+    "meaning_en": "vine, ivy",
+    "meaning_bn": "লতা"
+  },
+  {
+    "id": "k_n1_1079",
+    "character": "玩",
+    "meaning_en": "play, take pleasure in, trifle with, make sport of",
+    "meaning_bn": "খেলনা"
+  },
+  {
+    "id": "k_n1_1080",
+    "character": "錬",
+    "meaning_en": "tempering, refine, drill, train, polish",
+    "meaning_bn": "পরিশোধন"
+  },
+  {
+    "id": "k_n1_1082",
+    "character": "隼",
+    "meaning_en": "falcon",
+    "meaning_bn": "বাজ"
+  },
+  {
+    "id": "k_n1_1083",
+    "character": "渚",
+    "meaning_en": "strand, beach, shore",
+    "meaning_bn": "উপকূল"
+  },
+  {
+    "id": "k_n1_1084",
+    "character": "衷",
+    "meaning_en": "inmost, heart, mind, inside",
+    "meaning_bn": "অন্তর"
+  },
+  {
+    "id": "k_n1_1085",
+    "character": "逐",
+    "meaning_en": "pursue, drive away, chase, accomplish, attain, commit",
+    "meaning_bn": "পিছু"
+  },
+  {
+    "id": "k_n1_1086",
+    "character": "斥",
+    "meaning_en": "reject, retreat, recede, withdraw, repel, repulse",
+    "meaning_bn": "প্রত্যাখ্যান"
+  },
+  {
+    "id": "k_n1_1087",
+    "character": "稀",
+    "meaning_en": "rare, phenomenal, dilute (acid)",
+    "meaning_bn": "বিরল"
+  },
+  {
+    "id": "k_n1_1088",
+    "character": "芙",
+    "meaning_en": "lotus, Mt Fuji",
+    "meaning_bn": "পদ্ম"
+  },
+  {
+    "id": "k_n1_1089",
+    "character": "詔",
+    "meaning_en": "imperial edict",
+    "meaning_bn": "ঘোষণা"
+  },
+  {
+    "id": "k_n1_1090",
+    "character": "皐",
+    "meaning_en": "swamp, shore, fifth month",
+    "meaning_bn": "উপকূল"
+  },
+  {
+    "id": "k_n1_1092",
+    "character": "椅",
+    "meaning_en": "chair",
+    "meaning_bn": "চেয়ার"
+  },
+  {
+    "id": "k_n1_1093",
+    "character": "惟",
+    "meaning_en": "consider, reflect, think",
+    "meaning_bn": "বিবেচনা"
+  },
+  {
+    "id": "k_n1_1094",
+    "character": "佑",
+    "meaning_en": "help, assist",
+    "meaning_bn": "সাহায্য"
+  },
+  {
+    "id": "k_n1_1095",
+    "character": "耀",
+    "meaning_en": "shine, sparkle, gleam, twinkle",
+    "meaning_bn": "উজ্জ্বল"
+  },
+  {
+    "id": "k_n1_1096",
+    "character": "黛",
+    "meaning_en": "blackened eyebrows",
+    "meaning_bn": "আইল্যানার"
+  },
+  {
+    "id": "k_n1_1097",
+    "character": "渥",
+    "meaning_en": "kindness, moisten",
+    "meaning_bn": "অনুগ্রহ"
+  },
+  {
+    "id": "k_n1_1099",
+    "character": "宵",
+    "meaning_en": "wee hours, evening, early night",
+    "meaning_bn": "সন্ধ্যা"
+  },
+  {
+    "id": "k_n1_1100",
+    "character": "妄",
+    "meaning_en": "delusion, unnecessarily, without authority, reckless",
+    "meaning_bn": "বিভ্রান্তি"
+  },
+  {
+    "id": "k_n1_1101",
+    "character": "惇",
+    "meaning_en": "sincere, kind, considerate",
+    "meaning_bn": "আন্তরিক"
+  },
+  {
+    "id": "k_n1_1102",
+    "character": "脩",
+    "meaning_en": "dried meat",
+    "meaning_bn": "মাংস"
+  },
+  {
+    "id": "k_n1_1103",
+    "character": "甫",
+    "meaning_en": "for the first time, not until",
+    "meaning_bn": "প্রথম"
+  },
+  {
+    "id": "k_n1_1104",
+    "character": "酌",
+    "meaning_en": "bar-tending, serving sake, the host, draw (water), ladle, scoop, pump",
+    "meaning_bn": "পরিবেশন"
+  },
+  {
+    "id": "k_n1_1105",
+    "character": "蚕",
+    "meaning_en": "silkworm",
+    "meaning_bn": "রেশম"
+  },
+  {
+    "id": "k_n1_1106",
+    "character": "嬉",
+    "meaning_en": "glad, pleased, rejoice",
+    "meaning_bn": "আনন্দ"
+  },
+  {
+    "id": "k_n1_1107",
+    "character": "蒼",
+    "meaning_en": "blue, pale",
+    "meaning_bn": "নীল"
+  },
+  {
+    "id": "k_n1_1108",
+    "character": "暉",
+    "meaning_en": "shine, light",
+    "meaning_bn": "উজ্জ্বল"
+  },
+  {
+    "id": "k_n1_1109",
+    "character": "頒",
+    "meaning_en": "distribute, disseminate, partition, understand",
+    "meaning_bn": "বিতরণ"
+  },
+  {
+    "id": "k_n1_1110",
+    "character": "只",
+    "meaning_en": "only, free, in addition",
+    "meaning_bn": "কেবল"
+  },
+  {
+    "id": "k_n1_1111",
+    "character": "肢",
+    "meaning_en": "limb, arms & legs",
+    "meaning_bn": "অঙ্গ"
+  },
+  {
+    "id": "k_n1_1112",
+    "character": "檀",
+    "meaning_en": "cedar, sandalwood, spindle tree",
+    "meaning_bn": "চন্দন"
+  },
+  {
+    "id": "k_n1_1113",
+    "character": "凱",
+    "meaning_en": "victory song",
+    "meaning_bn": "জয়"
+  },
+  {
+    "id": "k_n1_1114",
+    "character": "彗",
+    "meaning_en": "comet, broom",
+    "meaning_bn": "ধূমকেতু"
+  },
+  {
+    "id": "k_n1_1115",
+    "character": "謄",
+    "meaning_en": "mimeograph, copy",
+    "meaning_bn": "কপি"
+  }
+]
