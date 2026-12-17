@@ -4177,6 +4177,11 @@ function renderQuizActive() {
               <span>খুব সহজ</span>
               <small style="font-size:9px;opacity:0.8">Easy · দূরে যাবে</small>
             </button>
+            <button type="button" class="srs-info-btn" data-action="toggle-srs-info" aria-label="রিভিশন অ্যালগরিদম সম্পর্কে জানুন" title="রিভিশন অ্যালগরিদম">ℹ️</button>
+          </div>
+          <div class="srs-info-box" id="srs-info-box" hidden>
+            <p><strong>আমাদের অফলাইন FSRS অ্যালগরিদম</strong> — তোমার প্রতিটি উত্তরের (আবার / কঠিন / ভালো / সহজ) ভিত্তিতে প্রতিটি কাঞ্জির <em>স্মৃতি শক্তি (Stability)</em> ও <em>কাঠিন্য (Difficulty)</em> গাণিতিকভাবে আপডেট হয়, তারপর হিসাব করে বলে দেয় পরবর্তী রিভিশন ঠিক কত দিন পর লাগবে — যাতে তুমি ভুলে যাওয়ার ঠিক আগের সময়টুকুতেই মনে করতে পারো। দেরিতে রিভিশন দিলেও ঠিক মনে রাখলে Stability-তে +২০% পর্যন্ত বোনাস। আর যথেষ্ট রিভিশন জমলে অ্যালগরিদমটি নিজেই তোমার retention rate-এর ভিত্তিতে প্যারামিটার অটো-টিউন করে (লক্ষ্য: ৯০% স্মৃতিশক্তি)। পুরো হিসাব ডিভাইসেই চলে, কোনো ইন্টারনেট লাগে না।</p>
+            <button type="button" class="srs-info-close" data-action="toggle-srs-info">বন্ধ করুন ✕</button>
           </div>
         ` : `
           <p class="quiz-foot">স্মৃতি থেকে কাঞ্জিটির অর্থ ও উচ্চারণ মনে করুন, তারপর কার্ডে ট্যাপ করুন।</p>

@@ -4769,6 +4769,79 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
   gap: 8px;
   margin-top: 16px;
   width: 100%;
+  position: relative;
+}
+
+.srs-info-btn {
+  position: absolute;
+  top: -34px;
+  right: 0;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 50%;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-2);
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.srs-info-btn:hover,
+.srs-info-btn:focus-visible {
+  background: var(--surface-2, rgba(255, 255, 255, 0.06));
+  border-color: var(--primary);
+  outline: none;
+  transform: scale(1.08);
+}
+
+.srs-info-box {
+  margin-top: 10px;
+  padding: 12px 14px;
+  background: rgba(124, 92, 255, 0.08);
+  border: 1px solid rgba(124, 92, 255, 0.25);
+  border-radius: 12px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--text-2);
+  animation: srs-info-pop 0.18s ease;
+}
+
+.srs-info-box strong {
+  color: var(--text-1);
+}
+
+.srs-info-box em {
+  color: var(--primary);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.srs-info-close {
+  margin-top: 10px;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-2);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.srs-info-close:hover {
+  background: var(--surface-2, rgba(255, 255, 255, 0.06));
+  color: var(--text-1);
+}
+
+@keyframes srs-info-pop {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .flashcard-rate-row .btn {

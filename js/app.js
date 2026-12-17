@@ -4233,6 +4233,12 @@ function handleAction(event) {
       submitFlashcardRating(rating);
       break;
     }
+    case "toggle-srs-info": {
+      const box = document.getElementById("srs-info-box");
+      if (!box) break;
+      box.hidden = !box.hidden;
+      break;
+    }
     case "speak":
       speakJapanese(target.dataset.text, target);
       break;
