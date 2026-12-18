@@ -3,6 +3,7 @@
    ========================================================= */
 
 const STORAGE_KEY = "kanji-dark-v1";
+const QUIZ_PERSIST_KEY = "kanji-dark-v1-active-quiz";
 const LEVEL_NAMES = {
   N5: "Beginner",
   N4: "Elementary",
@@ -2939,27 +2940,33 @@ function snapshotQuiz() {
   }
 }
 
-function restoreQuizSnapshot() {
-  if (!quizSnapshot) return false;
-  quiz = (typeof structuredClone === "function")
-    ? structuredClone(quizSnapshot)
-    : JSON.parse(JSON.stringify(quizSnapshot));
-  if (quiz.active && quiz.mode === "mock") {
-    clearInterval(mockInterval);
-    mockInterval = setInterval(() => {
-      if (!quiz || !quiz.active || quiz.mode !== "mock") {
-        clearInterval(mockInterval);
-        return;
-      }
-      quiz.timeLeft = (typeof quiz.timeLeft === "number" ? quiz.timeLeft : 0) - 1;
-      const el = document.getElementById("mock-timer-display");
-      if (el) el.textContent = `⏱ ${formatMockTime(quiz.timeLeft)}`;
-      if (quiz.timeLeft <= 0) {
-        clearInterval(mockInterval);
-        finishMockExam();
-      }
-    }, 1000);
+/* চলমান কুইজ localStorage-এ সেভ করে — পেজ রিলোড হলেও কুইজ হারায় না */
+function persistActiveQuiz() {
+  if (!quiz || !quiz.active) return;
+  try {
+    localStorage.setItem(QUIZ_PERSIST_KEY, JSON.stringify(quiz));
+  } catch {}
+}
+
+function clearPersistedQuiz() {
+  try {
+    localStorage.removeItem(QUIZ_PERSIST_KEY);
+  } catch {}
+}
+
+function restorePersistedQuiz() {
+  let saved = null;
+  try {
+    saved = JSON.parse(localStorage.getItem(QUIZ_PERSIST_KEY) || "null");
+  } catch {
+    saved = null;
   }
+  if (!saved || !saved.active) {
+    clearPersistedQuiz();
+    return false;
+  }
+  quiz = saved;
+  persistQuizInterval();
   if (quiz.active && quiz.selected !== null) {
     quizTimer = setTimeout(() => {
       if (!quiz || !quiz.active) return;
@@ -2969,7 +2976,59 @@ function restoreQuizSnapshot() {
         clearInterval(mockInterval);
         quiz.active = false;
         quiz.done = true;
-        if (quiz.mode !== "mock") state.best = Math.max(state.best, quiz.score);
+        state.best = Math.max(state.best, quiz.score);
+        clearPersistedQuiz();
+        saveState();
+        render(true);
+        window.scrollTo(0, 0);
+      } else {
+        persistActiveQuiz();
+        render(true);
+        const nextQ = quiz.questions[quiz.index];
+        if (quiz.mode === "listening" && nextQ && nextQ.tts) {
+          setTimeout(() => speakJapanese(nextQ.tts), 300);
+        }
+      }
+    }, 900);
+  }
+  return true;
+}
+
+function persistQuizInterval() {
+  if (!quiz || !quiz.active || quiz.mode !== "mock") return;
+  clearInterval(mockInterval);
+  mockInterval = setInterval(() => {
+    if (!quiz || !quiz.active || quiz.mode !== "mock") {
+      clearInterval(mockInterval);
+      return;
+    }
+    quiz.timeLeft = (typeof quiz.timeLeft === "number" ? quiz.timeLeft : 0) - 1;
+    const el = document.getElementById("mock-timer-display");
+    if (el) el.textContent = `⏱ ${formatMockTime(quiz.timeLeft)}`;
+    persistActiveQuiz();
+    if (quiz.timeLeft <= 0) {
+      clearInterval(mockInterval);
+      finishMockExam();
+    }
+  }, 1000);
+}
+
+function restoreQuizSnapshot() {
+  if (!quizSnapshot) return false;
+  quiz = (typeof structuredClone === "function")
+    ? structuredClone(quizSnapshot)
+    : JSON.parse(JSON.stringify(quizSnapshot));
+  persistQuizInterval();
+  if (quiz.active && quiz.selected !== null) {
+    quizTimer = setTimeout(() => {
+      if (!quiz || !quiz.active) return;
+      quiz.index += 1;
+      quiz.selected = null;
+      if (quiz.index >= quiz.questions.length) {
+        clearInterval(mockInterval);
+        quiz.active = false;
+        quiz.done = true;
+        state.best = Math.max(state.best, quiz.score);
         saveState();
         render(true);
         window.scrollTo(0, 0);
@@ -3017,7 +3076,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
     if (hiraPool.length >= 4) pool = hiraPool;
   }
 
-  const questionCount = mode === "mock" ? 25 : mode === "flashcard" ? (quizDeckSize || 10) : 10;
+  const questionCount = mode === "mock" ? 25 : (quizDeckSize || 10);
   pool = shuffle(pool).slice(0, questionCount);
   if (!pool.length) return;
 
@@ -3235,24 +3294,10 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
     selected: null,
     answers: [],
     timeLeft: mode === "mock" ? 25 * 60 : null,
+    poolChars: pool.map((k) => k.char),
   };
 
-  if (mode === "mock") {
-    clearInterval(mockInterval);
-    mockInterval = setInterval(() => {
-      if (!quiz || !quiz.active || quiz.mode !== "mock") {
-        clearInterval(mockInterval);
-        return;
-      }
-      quiz.timeLeft -= 1;
-      const el = document.getElementById("mock-timer-display");
-      if (el) el.textContent = `⏱ ${formatMockTime(quiz.timeLeft)}`;
-      if (quiz.timeLeft <= 0) {
-        clearInterval(mockInterval);
-        finishMockExam();
-      }
-    }, 1000);
-  }
+  if (mode === "mock") persistQuizInterval();
 
   render(true);
   window.scrollTo(0, 0);
@@ -3286,6 +3331,7 @@ function answerQuestion(selected) {
   });
 
   saveState();
+  persistActiveQuiz();
   render(false);
 
   clearTimeout(quizTimer);
@@ -3298,9 +3344,8 @@ function answerQuestion(selected) {
       clearInterval(mockInterval);
       quiz.active = false;
       quiz.done = true;
-      if (quiz.mode !== "mock") {
-        state.best = Math.max(state.best, quiz.score);
-      }
+      state.best = Math.max(state.best, quiz.score);
+      clearPersistedQuiz();
       saveState();
       render(true);
       window.scrollTo(0, 0);
@@ -3343,11 +3388,12 @@ function submitFlashcardRating(rating) {
   if (quiz.index >= quiz.questions.length) {
     quiz.active = false;
     quiz.done = true;
-    state.best = Math.max(state.best, quiz.score);
+    clearPersistedQuiz();
     saveState();
     render(true);
     window.scrollTo(0, 0);
   } else {
+    persistActiveQuiz();
     saveState();
     render(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -3361,6 +3407,7 @@ function finishMockExam() {
   quiz.active = false;
   quiz.done = true;
   state.best = Math.max(state.best, quiz.score);
+  clearPersistedQuiz();
   saveState();
   render(true);
   window.scrollTo(0, 0);
@@ -3369,6 +3416,7 @@ function finishMockExam() {
 function quitQuiz() {
   clearTimeout(quizTimer);
   clearInterval(mockInterval);
+  clearPersistedQuiz();
   quiz = null;
   render(true);
   snackbar("Quiz ended — no worries", "info");
@@ -4282,10 +4330,26 @@ function handleAction(event) {
       quitQuiz();
       break;
     case "quiz-again":
-      startQuiz(quiz ? quiz.level : quizLevel, quiz ? quiz.mode : quizMode, quiz ? quiz.category : quizCategory);
+      startQuiz(
+        quiz ? quiz.level : quizLevel,
+        quiz ? quiz.mode : quizMode,
+        quiz ? quiz.category : quizCategory,
+        quiz && Array.isArray(quiz.poolChars) ? quiz.poolChars.map((c) => byChar[c]).filter(Boolean) : null
+      );
       break;
+    case "quiz-redo-wrong": {
+      const wrongChars = quiz && Array.isArray(quiz.answers)
+        ? quiz.answers.filter((a) => !a.correct).map((a) => a.char)
+        : [];
+      const wrongPool = [...new Set(wrongChars)].map((c) => byChar[c]).filter(Boolean);
+      if (wrongPool.length) {
+        startQuiz(quiz.level, quiz.mode, quiz.category, wrongPool);
+      }
+      break;
+    }
     case "back-home":
       quiz = null;
+      clearPersistedQuiz();
       setView("home");
       break;
     case "open-shortcuts":
@@ -4755,12 +4819,18 @@ function handleKeydown(event) {
   if (quiz && quiz.done) {
     if (event.key.toLowerCase() === "r" || event.key === "Enter") {
       event.preventDefault();
-      startQuiz(quiz.level, quiz.mode, quiz.category);
+      startQuiz(
+        quiz.level,
+        quiz.mode,
+        quiz.category,
+        Array.isArray(quiz.poolChars) ? quiz.poolChars.map((c) => byChar[c]).filter(Boolean) : null
+      );
       return;
     }
     if (event.key.toLowerCase() === "h") {
       event.preventDefault();
       quiz = null;
+      clearPersistedQuiz();
       setView("home");
       return;
     }
@@ -5333,6 +5403,9 @@ function init() {
   syncInstallButtonVisibility();
   updateTopAvatar();
   applyDisplayPrefs();
+  if (restorePersistedQuiz()) {
+    currentView = "quiz";
+  }
   render(true);
 
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

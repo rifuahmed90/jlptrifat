@@ -4753,17 +4753,18 @@ function renderQuizSetup() {
         }).join("")}
       </div>
 
-      ${quizMode === "flashcard" ? `
+      ${quizMode !== "mock" ? `
         <div class="quiz-suboptions-box">
-          <span class="eyebrow">🃏 ফ্ল্যাশকার্ড সেটিংস (Flashcard Options)</span>
+          <span class="eyebrow">⚙️ কুইজ সেটিংস (Quiz Options)</span>
           <div class="qso-row">
-            <span class="qso-label">কার্ড সংখ্যা:</span>
+            <span class="qso-label">প্রশ্ন সংখ্যা:</span>
             <div class="chips soft-chips">
               ${[10, 20, 35, 50].map((n) => `
-                <button type="button" class="chip ${deckSize === n ? "active" : ""}" data-action="quiz-deck-size" data-size="${n}">${n}টি কার্ড</button>
+                <button type="button" class="chip ${deckSize === n ? "active" : ""}" data-action="quiz-deck-size" data-size="${n}">${n}টি প্রশ্ন</button>
               `).join("")}
             </div>
           </div>
+                    ${quizMode === "flashcard" ? `
           <div class="qso-row">
             <span class="qso-label">কার্ডের সামনে কী থাকবে:</span>
             <div class="chips soft-chips">
@@ -4771,6 +4772,7 @@ function renderQuizSetup() {
               <button type="button" class="chip ${frontMode === "meaning" ? "active" : ""}" data-action="flashcard-front-mode" data-front="meaning">অ বাংলা অর্থ সামনে (অর্থ ➔ Kanji)</button>
             </div>
           </div>
+            ` : ""}
         </div>
       ` : ""}
 
@@ -5125,6 +5127,7 @@ function renderQuizResults() {
 
       <div class="results-actions">
         <button class="btn tonal" data-action="quiz-again">${icon("refresh", 17)} Retry</button>
+        ${quiz.answers.some((a) => !a.correct) ? `<button class="btn tonal" data-action="quiz-redo-wrong">${icon("refresh", 17)} ভুলগুলো আবার দাও</button>` : ""}
         <button class="btn primary" data-action="back-home">${icon("home", 17)} Home</button>
       </div>
     </div>
