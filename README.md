@@ -15,25 +15,38 @@
 
 ---
 
+## 📊 ডাটা (সব সংখ্যা কোড থেকে যাচাইকৃত — Verified from the codebase)
+
+| ডাটা | সংখ্যা |
+|---|---|
+| কানজি (N5 → N1) | **২,৩৭৭** (N5: ৮০ · N4: ১৬৭ · N3: ৩৮৭ · N2: ৩৯৮ · N1: ১,৩৪৫) |
+| শব্দভাণ্ডার (Vocabulary) | **৮,৫৫৫** |
+| উদাহরণ বাক্য (Example Sentences) | **৩,৬৬৮** (প্রতিটি কানজিতে) |
+| র্যাডিকেল (Radicals) | **২১৪** |
+| Confusing Kanji গ্রুপ (類似漢字) | **১৩৭** (N5–N1 সব লেভেলে) |
+| গ্রামার প্যাটার্ন (বাংলা ব্যাখ্যাসহ) | **২৭৫** |
+
+---
+
 ## ✨ প্রধান বৈশিষ্ট্যসমূহ (Key Features)
 
 - 📚 **২,৩৭৭টি কানজি (N5–N1) বাংলা ও ইংরেজি অর্থসহ:** প্রতিটি কানজিতে বাংলা অর্থ, ওন'ইওমি (On'yomi), কুন'ইওমি (Kun'yomi), স্ট্রোক কাউন্ট ও জেএলপিটি লেভেল অনুযায়ী সম্পূর্ণ ডাটাবেস। *(All 2,377 kanji from N5 to N1 with Bengali + English meanings, readings, stroke counts.)*
-- 🧠 **FSRS-অনুপ্রাণিত স্পেসড রিপিটিশন:** বিজ্ঞানভিত্তিক Free Spaced Repetition Scheduler — স্মৃতির স্থায়িত্বের জন্য সুনির্দিষ্ট টাইম-ইন্টারভালে অটোমেটিক রিভিশন ট্র্যাকিং ও ফ্ল্যাশকার্ড রেটিং (ভুলে গেছি / কষ্টে / মনে আছে / খুব সহজ)।
+- 🧠 **FSRS-অনুপ্রাণিত স্পেসড রিপিটিশন (FSRS Lite):** FSRS-এর stability/difficulty মডেল থেকে অনুপ্রাণিত সহজ অ্যালগরিদম — ৭টি SRS স্টেজ (নতুন → Apprentice → Guru → Master → Enlightened → Burned) এবং **৪-গ্রেড ফ্ল্যাশকার্ড রেটিং (১–৪): ভুলে গেছি / কষ্টে / মনে আছে / খুব সহজ**। প্রতিটি গ্রেড stability ও difficulty আলাদাভাবে আপডেট করে।
 - ✍️ **স্ট্রোক ড্রয়িং হিউরিস্টিক ভ্যালিডেশনসহ (সব লেভেল):** KanjiVG ভেক্টর অ্যানিমেশনে নিখুঁত স্ট্রোক অর্ডার দেখা (Watch Mode), ক্যানভাসে হাতে আঁকা (Draw Mode) এবং স্ট্রোক অর্ডার ও দিক যাচাই করা হয় — N5 থেকে N1 পর্যন্ত সব কানজিতে।
-- 🎯 **৪-ওয়ে অ্যাকটিভ টেস্টিং:** ফ্ল্যাশকার্ড (Flashcard), লিসেনিং (Listening), রিডিং (Reading) এবং স্ট্রোক (Stroke) — চার ধরনের সক্রিয় পরীক্ষা পদ্ধতি।
-- 📖 **৮,৩২৫+ শব্দভাণ্ডার ও ৩,৬৬৮+ উদাহরণ বাক্য:** বাস্তব জাপানি বাক্যে কানজির ব্যবহার দেখুন — ফুরিগানা, বাংলা ও ইংরেজি অর্থসহ।
+- 🎯 **৬টি কুইজ মোড + মক JLPT পরীক্ষা:** Meaning, Reading, Reverse, Listening, Flashcards এবং আসল JLPT-র মতো Mock Exam — ৬ ধরনের সক্রিয় পরীক্ষা পদ্ধতি।
+- 📖 **৮,৫৫৫ শব্দভাণ্ডার ও ৩,৬৬৮ উদাহরণ বাক্য:** বাস্তব জাপানি বাক্যে কানজির ব্যবহার দেখুন — ফুরিগানা, বাংলা ও ইংরেজি অর্থসহ।
+- 📐 **২৭৫টি গ্রামার প্যাটার্ন:** N5 থেকে N1 পর্যন্ত প্যাটার্ন, গঠন (formation), রোমাজি, বাংলা ও ইংরেজি ব্যাখ্যা এবং উদাহরণসহ গ্রামার রেফারেন্স।
 - 🎨 **ডুয়াল কোডিং (Dual Coding):** ২১৪টি র্যাডিকেল + প্রতিটি কানজির বাংলা মনোনাইট স্টোরি (mnemonic story) + ইমোজি ভিজ্যুয়াল — দ্বৈত কোডিং কৌশলে দীর্ঘস্থায়ী স্মৃতি।
 - 👁️ **প্রগ্রেসিভ ডিসক্লোজার:** নতুন শিক্ষার্থীর জন্য তথ্য ধাপে ধাপে প্রকাশ — একবারে সব না দেখিয়ে ধীরে ধীরে গভীরতায় যাওয়া।
-- 🔍 **সিমিলার কানজি (Confusable Pairs):** বিভ্রান্তিকর কানজি জোড়া (যেমন 見/貝, 待/侍) N1 পর্যন্ত — কিউরেটেড লিস্ট, র্যাডিকেল ম্যাচ, স্ট্রোক কাউন্ট ও লেভেল ভিত্তিক ৪-স্তরের স্মার্ট ম্যাচিং।
+- 🔍 **সিমিলার কানজি স্টুডিও (Confusing Kanji):** **১৩৭টি কিউরেটেড বিভ্রান্তিকর কানজি গ্রুপ** (যেমন 見/貝, 待/侍) N5–N1 সব লেভেল জুড়ে — লেভেল ফিল্টার, র্যাডিকেল ম্যাচ, স্ট্রোক কাউন্ট তুলনা ও পার্থক্যের ব্যাখ্যা।
 - 🌐 **১০০% অফলাইন-ফার্স্ট PWA (Service Worker):** ইন্টারনেট ছাড়াই বিমান বা পাতালরেলেও সম্পূর্ণ কাজ করে; Android, Windows, Mac এবং iOS-এ ইন্সটল করা যায়।
 - ♿ **অ্যাক্সেসিবিলিটি (ARIA):** সব সেটিংস টগলে `role="switch"` + `aria-checked` + `aria-label`, স্ক্রিন রিডার সাপোর্ট।
-- 🔊 **TTS উচ্চারণ ও গ্রেসফুল ফলব্যাক:** জাপানি ভয়েস না থাকলে ব্যবহারকারীর কাছে বাংলায় বন্ধুত্বপূর্ণ সতর্কতা — কোনো কনসোল এরর নয়।
-- 🎮 **৬টি কুইজ মোড + মক JLPT পরীক্ষা:** ফ্ল্যাশকার্ড, মিনিং, রিডিং, লিসেনিং, স্ট্রোকসহ ৬ মোড এবং আসল JLPT-র মতো মক এক্সাম।
+- 🔊 **TTS উচ্চারণ ও গ্রেসফুল ফলব্যাক:** Web Speech API (ja-JP) দিয়ে জাপানি উচ্চারণ; জাপানি ভয়েস না থাকলে ব্যবহারকারীর কাছে বাংলায় বন্ধুত্বপূর্ণ সতর্কতা — কোনো কনসোল এরর নয়। *(নিচে ভয়েস প্যাক সেটআপ দেখুন।)*
 - 📝 **জাপানি স্কুল ওয়ার্কশীট (漢字練習帳):** জাপানের প্রাথমিক বিদ্যালয়ের আসল খাতার স্টাইলে প্র্যাকটিস শিট জেনারেটর — মাস্টার বক্স, ১০টি প্র্যাকটিস সেল, ফুরিগানা/ওকুরিগানা সারি, A4 পেজে PNG ডাউনলোড ও ডিরেক্ট প্রিন্ট।
 - ✂️ **অটো-কানজি এক্সট্রাক্টর (Auto Cleaner):** যেকোনো জাপানি অনুচ্ছেদ পেস্ট করলে হিরাগানা/কাতাকানা বাদ দিয়ে কানজি ফিল্টার করে কাস্টম প্র্যাকটিস শিট।
-- 🔎 **টেক্সট রিডার ও অ্যানালাইজার (Text Reader):** জাপানি বাক্যের উপর অটো ফুরিগানা ও কানজি মিনিং পপআপ।
+- 📑 **টেক্সট রিডার (Text Reader):** জাপানি বাক্যের উপর অটো ফুরিগানা ও কানজি মিনিং পপআপ।
 - ⌨️ **সম্পূর্ণ কিবোর্ড ন্যাভিগেশন:** মাউস ছাড়াই পুরো অ্যাপ ব্যবহার (নিচে শর্টকাট টেবিল দেখুন)।
-- ☁️ **Google একাউন্ট দিয়ে ক্লাউড সিঙ্ক (Firebase):** যেকোনো ফোন, ট্যাবলেট বা কম্পিউটারে প্রগ্রেস ও FSRS হিস্ট্রি অটোমেটিক সিঙ্ক।
+- ☁️ **Google একাউন্ট দিয়ে ক্লাউড সিঙ্ক (Firebase):** যেকোনো ফোন, ট্যাবলেট বা কম্পিউটারে প্রগ্রেস ও FSRS হিস্ট্রি অটোমেটিক সিঙ্ক — ফিল্ড-লেভেল merge, অফলাইনেও লেখা কিউ হয়ে পরে অটো-সিঙ্ক। *(বিস্তারিত নিচে।)*
 
 ---
 
@@ -43,11 +56,11 @@
 |---|---|
 | **Vanilla JavaScript** | কোনো ফ্রেমওয়ার্ক ছাড়াই — দ্রুত, হালকা, নির্ভরতামুক্ত |
 | **PWA (manifest + Service Worker)** | ইন্সটলেবল অ্যাপ ও ১০০% অফলাইন ক্যাশিং |
-| **IndexedDB / LocalStorage** | প্রগ্রেস, FSRS রিভিউ হিস্ট্রি ও সেটিংস লোকাল স্টোরেজ |
+| **LocalStorage** | প্রগ্রেস, FSRS রিভিউ হিস্ট্রি ও সেটিংস লোকাল স্টোরেজ |
 | **Service Worker** | অফলাইন-ফার্স্ট ক্যাশ স্ট্র্যাটেজি |
 | **KanjiVG** | সব ২,৩৭৭টি কানজির ভেক্টর স্ট্রোক অর্ডার ডাটা |
 | **Web Speech API** | জাপানি TTS উচ্চারণ (গ্রেসফুল ফলব্যাকসহ) |
-| **Firebase Firestore** (ঐচ্ছিক) | মাল্টি-ডিভাইস ক্লাউড সিঙ্ক |
+| **Firebase Firestore** (ঐচ্ছিক) | মাল্টি-ডিভাইস ক্লাউড সিঙ্ক (IndexedDB অফলাইন ক্যাশসহ) |
 
 ---
 
@@ -75,6 +88,17 @@ npm start
 ```
 
 অথবা সরাসরি `index.html` ফাইলটি যেকোনো ব্রাউজারে ডাবল ক্লিক করে রান করতে পারেন।
+
+---
+
+## 🔊 অফলাইন জাপানি উচ্চারণ (TTS ভয়েস প্যাক সেটআপ)
+
+অ্যাপ Web Speech API (ja-JP) ব্যবহার করে — ইন্টারনেট ছাড়াই উচ্চারণ শুনতে হলে ডিভাইসে জাপানি ভয়েস ইন্সটল থাকতে হবে:
+
+- **Android:** Settings → Accessibility / Language & input → **Text-to-speech output** → Google TTS → **Install voice data → 日本語 (Japanese)** ডাউনলোড করুন।
+- **iOS:** Settings → **Accessibility → Spoken Content → Voices → Japanese** — একটি জাপানি ভয়েস (যেমন O-Ren / Kyoko) ডাউনলোড করুন।
+- **Windows:** Settings → Time & Language → Speech → **Add voices → Japanese**।
+- ভয়েস না পেলে অ্যাপ বাংলায় বন্ধুত্বপূর্ণ বার্তা দেখায় — কোনো এরর নয়।
 
 ---
 
@@ -128,16 +152,23 @@ npm start
 ├── css/
 │   ├── styles.css          # Design system, dark theme & components
 │   └── responsive.css      # Desktop, tablet and mobile responsive rules
-├── data/                   # Source JLPT N5–N1 kanji, vocab, radicals & grammar datasets
+├── data/                   # Source JLPT N5–N1 datasets
+│   ├── kanji_n5.json … kanji_n1.json   # Per-level kanji, vocabulary & examples
+│   ├── radicals.json       # 214 radicals
+│   ├── grammar.json        # 275 grammar patterns
+│   └── n1.json … n5.json   # Legacy per-level aggregate files
 ├── js/
 │   ├── app.js              # State engine, FSRS calculations, shortcuts & audio
+│   ├── app-controller.js   # Main controller wiring data loader to the app
 │   ├── data.js             # Compiled, ultra-fast linguistic dataset
-│   ├── firebase-config.js  # Optional Firebase authentication config
+│   ├── data-loader.js      # Lazy per-level JSON loader with cache
+│   ├── firebase-config.js  # Firebase authentication config (credentials)
 │   ├── firebase-sync.js    # Offline-first Firebase Firestore cloud sync
 │   └── views.js            # UI screens, worksheets, canvas & flashcards
 ├── scripts/
 │   ├── build-data.js       # Dataset compiler script
-│   └── verify-build.js     # Verification and build test script
+│   ├── verify-build.js     # Verification and build test script
+│   └── …                   # Data preparation & enrichment utilities
 ├── icons/                  # PWA icons (Android, iOS, Favicons)
 ├── index.html              # Core application entry point
 ├── manifest.json           # Progressive Web App manifest
@@ -148,13 +179,32 @@ npm start
 
 ---
 
-## 🔒 মাল্টি-ডিভাইস ক্লাউড সিঙ্ক (Optional Firebase Cloud Sync)
+## ☁️ মাল্টি-ডিভাইস ক্লাউড সিঙ্ক (Optional Firebase Cloud Sync)
 
-আপনার গুগল একাউন্ট দিয়ে ফোন এবং কম্পিউটারের মাঝে প্রগ্রেস সিঙ্ক করতে:
+Google একাউন্ট দিয়ে সাইন-ইন করলে প্রগ্রেস অটোমেটিক Firestore-এ সিঙ্ক হয়:
+
+- **রিয়েল-টাইম সিঙ্ক:** প্রতিটি ডিভাইসে `users/{uid}` ডকুমেন্টের `onSnapshot` লিসেনার — অন্য ডিভাইসে পরিবর্তন হলে সাথে সাথেই এখানে merge হয়।
+- **ফিল্ড-লেভেল merge (কনফ্লিক্ট রেজলিউশন):** learned/favorites ইউনিয়ন, SRS-এ বেশি stability জেতে (সমান হলে সাম্প্রতিক রিভিউ), নোটে local জেতে, সেটিংসে remote জেতে, কাউন্ট max/sum। ডাটা হারায় না।
+- **ব্যাচড রাইট (ফ্রি-টিয়ার সেফ):** দ্রুত অ্যাকশনগুলো ৩ সেকেন্ড ডিবাউন্স করে এক রাইটে ব্যাচ হয়; কোনো পরিবর্তন না থাকলে রাইটই হয় না (ফিঙ্গারপ্রিন্ট ডিডুপ); ট্যাব লুকালে pending রাইট সাথে সাথে ফ্লাশ হয়।
+- **অফলাইন-ফার্স্ট:** Firestore ডাটা IndexedDB-তে ক্যাশ হয় (multi-tab সাপোর্টসহ) — অফলাইনে লেখা কিউ হয়ে পরে ইন্টারনেট এলে অটো-সিঙ্ক হয়। লোকাল প্রগ্রেস সবসময় LocalStorage-এও থাকে, তাই সাইন-ইন ছাড়াও কিছুই হারায় না।
+
+### নিজের Firebase প্রজেক্ট সেটআপ (Manual Console Setup)
+
 1. [Firebase Console](https://console.firebase.google.com)-এ একটি ফ্রি প্রজেক্ট তৈরি করুন।
-2. **Authentication** থেকে Google সাইন-ইন চালু করুন।
-3. **Firestore Database** তৈরি করুন।
-4. প্রজেক্টের Web Config কপি করে অ্যাপের **Profile** পেজে "Firebase কনফিগ সেট করুন" বক্সে পেস্ট করে দিন (অথবা `js/firebase-config.js` ফাইলে পেস্ট করুন)।
+2. **Authentication → Sign-in method** থেকে **Google** সাইন-ইন চালু করুন, এবং **Settings → Authorized domains**-এ আপনার ডোমেইন (যেমন `rifuahmed90.github.io`) যোগ করুন।
+3. **Firestore Database** তৈরি করুন (named database ID ব্যবহার করলে `js/firebase-config.js`-এর `firestoreDatabaseId`-এর সাথে মিলতে হবে)।
+4. **Firestore Rules** সেট করুন — প্রত্যেকে শুধু নিজের ডকুমেন্ট পড়/লিখতে পারে:
+   ```
+   rules_version = '2';
+   service cloud.firestore {
+     match /databases/{database}/documents {
+       match /users/{userId} {
+         allow read, write: if request.auth != null && request.auth.uid == userId;
+       }
+     }
+   }
+   ```
+5. প্রজেক্টের Web Config কপি করে `js/firebase-config.js` ফাইলে পেস্ট করুন।
 *(কোনো কনফিগ না দিলেও অ্যাপটি পুরোপুরি অফলাইনে লোকাল স্টোরেজে আজীবন চলবে!)*
 
 ---

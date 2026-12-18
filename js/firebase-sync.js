@@ -130,9 +130,24 @@
           const sdk = await loadModularSdk();
           app = sdk.getApps().length ? sdk.getApp() : sdk.initializeApp(config);
           auth = sdk.getAuth(app);
-          db = config.firestoreDatabaseId
-            ? sdk.getFirestore(app, config.firestoreDatabaseId)
-            : sdk.getFirestore(app);
+          // Offline-first: cache Firestore data in IndexedDB so reads/writes queue
+          // while offline and sync automatically when back online. Falls back to
+          // in-memory cache if IndexedDB is unavailable (e.g. private browsing).
+          const settings = {
+            localCache: sdk.persistentLocalCache({
+              tabManager: sdk.persistentMultipleTabManager(),
+            }),
+          };
+          try {
+            db = config.firestoreDatabaseId
+              ? sdk.initializeFirestore(app, settings, config.firestoreDatabaseId)
+              : sdk.initializeFirestore(app, settings);
+          } catch (cacheErr) {
+            console.warn("Persistent cache unavailable, using memory cache:", cacheErr);
+            db = config.firestoreDatabaseId
+              ? sdk.getFirestore(app, config.firestoreDatabaseId)
+              : sdk.getFirestore(app);
+          }
 
           sdk.onAuthStateChanged(auth, (user) => {
             this.currentUser = user
