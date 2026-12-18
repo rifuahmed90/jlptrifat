@@ -5,7 +5,7 @@
     "jlpt_level": "N3",
     "kanji_count": 387,
     "vocab_count": 1659,
-    "generated": "2026-12-18T13:56:41.359Z"
+    "generated": "2026-12-18T14:07:21.556Z"
   },
   "taxonomy": {
     "kanjiCategories": {
@@ -1148,7 +1148,7 @@
           "japanese": "君は政治に関心をもっているかい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রাজনীতি নিয়ে আপনার কি কোনো মাথাব্যথা আছে?",
+          "meaning_bn": "রাজনীতি নিয়ে আপনার কি আগ্রহ আছে?",
           "meaningEn": "Are you concerned with politics?"
         }
       ],
@@ -2763,7 +2763,7 @@
           "japanese": "ロンドンはもはや霧の都ではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "লন্ডন এখন আর কুয়াশার শহর নেই।",
+          "meaning_bn": "লন্ডন এখন আর কুয়াশার শহর নয়।",
           "meaningEn": "London is no longer a city of fog."
         },
         {
@@ -3559,7 +3559,7 @@
           "japanese": "彼女はどちらの医者を指したのか分からない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে কোন ডাক্তারের কথা বুঝিয়েছিল তা আমি জানি না।",
+          "meaning_bn": "সে কোন ডাক্তারের কথা বলেছিল তা আমি জানি না।",
           "meaningEn": "I don't know which doctor she meant."
         }
       ],
@@ -3620,14 +3620,14 @@
           "japanese": "あなたにはそこに行く権利がない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার ওখানে যাওয়ার কোনো অধিকার নেই।",
+          "meaning_bn": "তোমার ওখানে যাওয়ার অধিকার নেই।",
           "meaningEn": "You have no right to go there."
         },
         {
           "japanese": "君にそんなことをする権利はない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার এরকম করার কোনো অধিকার নেই।",
+          "meaning_bn": "এসব করার তোমার কোনো অধিকার নেই।",
           "meaningEn": "You have no business doing it."
         }
       ],
@@ -3705,14 +3705,14 @@
           "japanese": "私たちは制服を支給された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমাদেরকে ইউনিফর্ম সরবরাহ করা হয়েছিল।",
+          "meaning_bn": "আমাদের পোশাক (ইউনিফর্ম) দেওয়া হয়েছিল।",
           "meaningEn": "We were supplied with uniforms."
         },
         {
           "japanese": "彼は彼らに食べ物と金を支給した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি তাদেরকে খাবার ও টাকা সরবরাহ করেছিলেন।",
+          "meaning_bn": "সে তাদের খাবার ও টাকা জোগাড় করে দিয়েছিল।",
           "meaningEn": "He supplied food and money to them."
         }
       ],
@@ -3765,14 +3765,14 @@
           "japanese": "ミスで財産を失った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ভুলের কারণে আমার সম্পদ উধাও হয়ে গেছে।",
+          "meaning_bn": "একটা ভুলের কারণে আমার সম্পদ নষ্ট হয়ে গেল।",
           "meaningEn": "My mistake cost me my fortune."
         },
         {
           "japanese": "彼は財産があっても幸福ではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সম্পদ থাকা সত্ত্বেও তিনি সুখী নন।",
+          "meaning_bn": "প্রচুর সম্পদ থাকলেও তিনি সুখী নন।",
           "meaningEn": "His wealth has not made him happy."
         }
       ],
@@ -3841,14 +3841,14 @@
           "japanese": "欠点があるけどやはり彼が好きです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাঁর ছোটখাটো ত্রুটি সত্ত্বেও আমি তাকে ভালোবাসি।",
+          "meaning_bn": "তার দোষত্রুটি থাকলেও আমি তবু তাকে ভালোবাসি।",
           "meaningEn": "I love him despite his faults."
         },
         {
           "japanese": "彼女は夫の欠点ばかり探している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে সবসময় স্বামীর ত্রুটি খুঁজে বেড়াচ্ছে।",
+          "meaning_bn": "সে সবসময় শুধু স্বামীর দোষ খুঁজে বেড়ায়।",
           "meaningEn": "She is always finding fault with her husband."
         }
       ],
@@ -3908,14 +3908,14 @@
           "japanese": "この情報は正しいか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই তথ্যটি কি সঠিক?",
+          "meaning_bn": "এই তথ্যটা কি সঠিক?",
           "meaningEn": "Is this information right?"
         },
         {
           "japanese": "今週の映画情報を教えてください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই সপ্তাহে কীসব চলচ্চিত্র দেখাচ্ছে?",
+          "meaning_bn": "এই সপ্তাহে কোন কোন সিনেমা চলছে বলুন তো।",
           "meaningEn": "What movies are playing this week?"
         }
       ],
@@ -3989,14 +3989,14 @@
           "japanese": "私はまだ朝食を済ませていません。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এখনো নাস্তা শেষ করিনি।",
+          "meaning_bn": "আমি এখনো সকালের নাস্তা শেষ করিনি।",
           "meaningEn": "I have not finished breakfast yet."
         },
         {
           "japanese": "メアリーは国語の宿題を済ませた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ম্যারি তাঁর জাপানি অ্যাসাইনমেন্ট শেষ করেছেন।",
+          "meaning_bn": "মেরি জাপানি ভাষার হোমওয়ার্ক শেষ করেছে।",
           "meaningEn": "Mary has finished her Japanese assignment."
         }
       ],
@@ -4062,14 +4062,14 @@
           "japanese": "その街は活気にあふれていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শহরটিতে প্রচুর গতিবিরত।",
+          "meaning_bn": "শহরটা ছিল প্রাণচঞ্চলতায় ভরা।",
           "meaningEn": "The town was full of activity."
         },
         {
           "japanese": "若者はたいてい活気に満ちている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যুবকরা সাধারণত গতিপূর্ণ হয়ে থাকে।",
+          "meaning_bn": "তরুণরা সাধারণত প্রাণোচ্ছল থাকে।",
           "meaningEn": "Young people are usually full of energy."
         }
       ],
@@ -4127,7 +4127,7 @@
           "japanese": "私達がよく野球をして遊んだ原は今すっかり家が建て込んでしまった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই খেলার মাঠে এখন সব জমিতে বাড়িঘর হয়ে গেছে।",
+          "meaning_bn": "যে মাঠে আমরা বল খেলে খেলতাম, সেখানে এখন সব জায়গায় ঘরবাড়ি হয়ে গেছে।",
           "meaningEn": "The field where we used to play ball is now all built up."
         }
       ],
@@ -4191,7 +4191,7 @@
           "japanese": "私と彼は共通することが多い。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ও তাঁর মধ্যে অনেক মিল আছে।",
+          "meaning_bn": "আমার আর তার মধ্যে অনেক মিল আছে।",
           "meaningEn": "I have much in common with him."
         },
         {
@@ -4253,14 +4253,14 @@
           "japanese": "１０チームが賞を得ようと争った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দশটি দল পুরস্কারের জন্য প্রতিযোগিতা করেছিল।",
+          "meaning_bn": "দশটা দল পুরস্কার পাওয়ার জন্য লড়েছিল।",
           "meaningEn": "Ten teams competed for the prize."
         },
         {
           "japanese": "読書からくつろぎを得る人もいる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কিছু মানুষ পড়ার মাধ্যমে বিশ্রাম নেয়।",
+          "meaning_bn": "কেউ কেউ পড়াশোনা করে বিশ্রাম নেয়।",
           "meaningEn": "Some people relax by reading."
         }
       ],
@@ -4335,14 +4335,14 @@
           "japanese": "その問題はまだ解決されていない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সমস্যাটি এখনো সমাধান হয়নি।",
+          "meaning_bn": "সমস্যাটা এখনো মেটেনি।",
           "meaningEn": "The problem is not settled yet."
         },
         {
           "japanese": "彼女は容易にその問題を解決した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে সমস্যাটি খুব সহজেই সমাধান করেছে।",
+          "meaning_bn": "সে খুব সহজেই সমস্যাটা সমাধান করে ফেলেছিল।",
           "meaningEn": "She solved the problem with ease."
         }
       ],
@@ -4419,14 +4419,14 @@
           "japanese": "英語は外交や観光事業に有効である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিদেশী ব্যবহারে ও পর্যটনে ইংরেজি ভাষা উপকারী।",
+          "meaning_bn": "কূটনীতি আর পর্যটনে ইংরেজি ভাষা কাজে লাগে।",
           "meaningEn": "English is useful in diplomacy and tourism."
         },
         {
           "japanese": "国際問題は戦争ではなく外交で解決されなければならない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আন্তর্জাতিক সমস্যাগুলো যুদ্ধের মাধ্যমে নয়, বন্ধনীর মাধ্যমে সমাধান করতে হবে।",
+          "meaning_bn": "আন্তর্জাতিক সমস্যা যুদ্ধে নয়, কূটনীতি দিয়ে সমাধান করতে হবে।",
           "meaningEn": "International problems must be solved by diplomacy, not war."
         }
       ],
@@ -4477,14 +4477,14 @@
           "japanese": "海は各種の資源を与えてくれる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সমুদ্র আমাদের নানা রকম সম্পদ দান করে।",
+          "meaning_bn": "সমুদ্র আমাদের নানা ধরনের সম্পদ এনে দেয়।",
           "meaningEn": "The ocean affords various kinds of resources."
         },
         {
           "japanese": "戦争が国の資源と労働力を使い果たしてしまった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যুদ্ধে দেশের সম্পদ ও শ্রমশক্তি উধাও হয়ে গেছে।",
+          "meaning_bn": "যুদ্ধে দেশের সম্পদ আর মানবশক্তি শেষ হয়ে গিয়েছিল।",
           "meaningEn": "War bankrupted the nation's resources and manpower."
         }
       ],
@@ -4554,14 +4554,14 @@
           "japanese": "ここでお目に掛かれるとは全然予期しませんでした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার কিছুই ভাবিনি তোমাকে এখানে দেখা যাবে।",
+          "meaning_bn": "এখানে আপনার সঙ্গে দেখা হবে, কখনো ভাবিনি।",
           "meaningEn": "I little expected to see you here."
         },
         {
           "japanese": "彼がくることを予期している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার আশা আছে সে আসবে।",
+          "meaning_bn": "সে আসবে — এমন প্রত্যাশাই আমার আছে।",
           "meaningEn": "I expect him to come."
         }
       ],
@@ -4623,14 +4623,14 @@
           "japanese": "その傾向はアメリカ人に強いようですね。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই প্রবণতাটি মার্কিনদের মধ্যে বেশ দেখা যায়।",
+          "meaning_bn": "ওই প্রবণতা আমেরিকানদের মধ্যে বেশি দেখা যায় বলে মনে হয়।",
           "meaningEn": "That tendency is strong among Americans."
         },
         {
           "japanese": "彼女はしゃべりすぎる傾向がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার বেশি কথা বলা প্রবণতা আছে।",
+          "meaning_bn": "সে অতিরিক্ত কথা বলতে চায়।",
           "meaningEn": "She tends to talk too much."
         }
       ],
@@ -4685,14 +4685,14 @@
           "japanese": "火事の際は１１９番に電話してください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আগুন লাগলে ১১৯ নম্বরে কল করুন।",
+          "meaning_bn": "আগুন লাগলে ১১৯ নম্বরে ফোন করুন।",
           "meaningEn": "In the case of fire, dial 119."
         },
         {
           "japanese": "上京する際には前もってお知らせ下さい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তোকিওতে আসার আগে জানিয়ে দিন।",
+          "meaning_bn": "ঢাকায় (টোকিওতে) ওঠার আগে আগেই জানিয়ে দিন।",
           "meaningEn": "Allow me to know in advance when you are coming up to Tokyo."
         }
       ],
@@ -4765,14 +4765,14 @@
           "japanese": "試合は彼の勝ちに終わった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই ম্যাচটিতে তাঁর জয় হয়েছে।",
+          "meaning_bn": "খেলাটা তার জয়েই শেষ হলো।",
           "meaningEn": "The match ended in victory for him."
         },
         {
           "japanese": "早まって喜ぶな、最後に笑える者が勝ち。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যে সবার শেষে হাসে, সে-ই সেরে হাসে।",
+          "meaning_bn": "তাড়াহুড়া করে খুশি হও না — শেষে যে হাসে, সে-ই ভালো হাসে।",
           "meaningEn": "He laughs best who laughs last."
         }
       ],
@@ -4842,14 +4842,14 @@
           "japanese": "その男はトラの面をかぶっていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই মানুষটি ব্যালিং মাস্ক পরেছিল।",
+          "meaning_bn": "লোকটা ছাগলের (বাঘের) মুখোশ পরে ছিল।",
           "meaningEn": "The man wore a mask of a tiger."
         },
         {
           "japanese": "二人の男が面と向かい合った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দুইজন মুখোমুখি দেখা করেছিল।",
+          "meaning_bn": "দুইজন লোক মুখোমুখি দাঁড়াল।",
           "meaningEn": "Two men met face to face."
         }
       ],
@@ -4909,14 +4909,14 @@
           "japanese": "彼は私の警告に全く注意を払わなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে আমার সতর্কতা উপেক্ষা করেছে।",
+          "meaning_bn": "আমার সতর্কবাণীতে সে কোনো কান দেয়নি।",
           "meaningEn": "He paid no attention to my warning."
         },
         {
           "japanese": "彼らは警告に注意を払わなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা সতর্কতার কথা গুরুত্ব দিয়ে নেনি।",
+          "meaning_bn": "তারা সতর্কবার্তার দিকে খেয়াল করেনি।",
           "meaningEn": "They did not regard the warning."
         }
       ],
@@ -4978,14 +4978,14 @@
           "japanese": "それはルール違反です。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটি নিয়মের বিরুদ্ধে।",
+          "meaning_bn": "এটা নিয়ম ভঙ্গ।",
           "meaningEn": "It's against the rules."
         },
         {
           "japanese": "規則に違反してはいけない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি নিয়ম ভঙ্গ করবেন না।",
+          "meaning_bn": "নিয়মকানুন ভাঙা যাবে না।",
           "meaningEn": "You must not violate the regulations."
         }
       ],
@@ -5038,14 +5038,14 @@
           "japanese": "裁判は公明正大であることが要求される。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিচারে নিপক্ষতা আবশ্যক।",
+          "meaning_bn": "বিচারে নিরপেক্ষতা থাকা চাই।",
           "meaningEn": "Judgment requires impartiality."
         },
         {
           "japanese": "裁判はこちらの負けにおわりそうだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই মামলাটি আমাদের হারানোয় শেষ হবে মনে হচ্ছে।",
+          "meaning_bn": "মামলাটা আমাদের হারের দিকেই যাচ্ছে বলে মনে হচ্ছে।",
           "meaningEn": "The lawsuit is likely to end in our defeat."
         }
       ],
@@ -5102,14 +5102,14 @@
           "japanese": "予約は確認されています。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার একটি নিশ্চিত বুকিং আছে।",
+          "meaning_bn": "আমার বুকিং নিশ্চিত করা আছে।",
           "meaningEn": "I have a confirmed reservation."
         },
         {
           "japanese": "時計を確認すると、２１時ジャスト。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ঘড়ি দেখে দেখলাম, ঠিক রাত ৯টা।",
+          "meaning_bn": "ঘড়ি দেখলাম — ঠিক রাত ৯টা।",
           "meaningEn": "Checking the clock it was exactly 21:00."
         }
       ],
@@ -5182,7 +5182,7 @@
           "japanese": "あなたは競技に参加しましたか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি সেই খেলায় অংশ নিয়েছেন?",
+          "meaning_bn": "আপনি কি খেলায় অংশ নিয়েছিলেন?",
           "meaningEn": "Did you take part in the game?"
         },
         {
@@ -5249,14 +5249,14 @@
           "japanese": "あなたにはそこに行く権利がない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার ওখানে যাওয়ার কোনো অধিকার নেই।",
+          "meaning_bn": "তোমার ওখানে যাওয়ার অধিকার নেই।",
           "meaningEn": "You have no right to go there."
         },
         {
           "japanese": "君にそんなことをする権利はない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার এরকম করার কোনো অধিকার নেই।",
+          "meaning_bn": "এসব করার তোমার কোনো অধিকার নেই।",
           "meaningEn": "You have no business doing it."
         }
       ],
@@ -5315,14 +5315,14 @@
           "japanese": "もうひと組の観光客が到着した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আরেক দল পর্যটক এসে গেছে।",
+          "meaning_bn": "আরেকটা পর্যটকদল পৌঁছেছে।",
           "meaningEn": "Another lot of tourists arrived."
         },
         {
           "japanese": "彼はその組の首席だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে দলটির একনং।",
+          "meaning_bn": "সে ক্লাসের সেরা ছাত্র।",
           "meaningEn": "He is at the head of the class."
         }
       ],
@@ -5387,14 +5387,14 @@
           "japanese": "キリスト教を信仰していますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি খ্রিস্টান ধর্মের বিশ্বাসী?",
+          "meaning_bn": "আপনি কি খ্রিস্টধর্মে বিশ্বাস করেন?",
           "meaningEn": "Do you believe in Christianity?"
         },
         {
           "japanese": "彼らは信仰の自由のために戦った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা ধর্ম্মস্বাধীনতার জন্য সংগ্রাম করেছিল।",
+          "meaning_bn": "তারা ধর্মীয় স্বাধীনতার জন্য লড়াই করেছিল।",
           "meaningEn": "They fought for freedom of religion."
         }
       ],
@@ -5454,14 +5454,14 @@
           "japanese": "私は現在の地位に満足している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি আমার বর্তমান অবস্থায় সন্তুষ্ট।",
+          "meaning_bn": "আমি আমার বর্তমান পদে সন্তুষ্ট।",
           "meaningEn": "I am content with my current position."
         },
         {
           "japanese": "彼は現在の給料に満足していない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তাঁর বর্তমান বেতনে সন্তুষ্ট নয়।",
+          "meaning_bn": "তার বর্তমান বেতনে সে সন্তুষ্ট নয়।",
           "meaningEn": "He is not content with his present salary."
         }
       ],
@@ -5514,14 +5514,14 @@
           "japanese": "この事件に手を貸してください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই মামলায় আমার সাহায্য করুন।",
+          "meaning_bn": "এই কাজে একটু হাত দিন তো।",
           "meaningEn": "Give me a hand with this case."
         },
         {
           "japanese": "彼はその事件のことを妻に話した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে ঘটনাটি তাঁর স্ত্রীকে জানিয়েছিল।",
+          "meaning_bn": "সে ঘটনাটার কথা স্ত্রীকে বলেছিল।",
           "meaningEn": "He mentioned the incident to his wife."
         }
       ],
@@ -5640,14 +5640,14 @@
           "japanese": "けんかは両方に責任がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দুইজনে মিলেই জ্বালোটা হয়।",
+          "meaning_bn": "ঝগড়ার জন্য দুজনকেই দায়ী করা যায়।",
           "meaningEn": "It takes two to make a quarrel."
         },
         {
           "japanese": "息子の失敗は私が責任を負います。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ছেলের ব্যর্থতার দায় আমার।",
+          "meaning_bn": "ছেলের ব্যর্থতার দায় আমি নেব।",
           "meaningEn": "I am to blame for my son's failure."
         }
       ],
@@ -5702,14 +5702,14 @@
           "japanese": "彼は商売をたたんで引退した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার ব্যবসা বিক্রি করে অবসর নিয়েছে।",
+          "meaning_bn": "সে ব্যবসা বেচে দিয়ে অবসর নিয়েছিল।",
           "meaningEn": "He sold his business and retired."
         },
         {
           "japanese": "私は引退しようと決心しています。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি অবসর নেওয়ার সিদ্ধান্ত নিয়েছি।",
+          "meaning_bn": "আমি অবসর নেওয়ার সিদ্ধান্ত নিয়ে ফেলেছি।",
           "meaningEn": "I have decided to retire."
         }
       ],
@@ -5760,14 +5760,14 @@
           "japanese": "われわれは彼の借金の支払いを請求した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমরা তার ঋণ পরিশোধের দাবি করেছি।",
+          "meaning_bn": "আমরা তার ঋণ শোধের দাবি জানিয়েছিলাম।",
           "meaningEn": "We asked for the payment of his debt."
         },
         {
           "japanese": "旅行にかかった経費は払い戻しを請求できます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি আপনার ভ্রমণের খরচ ফেরত দাবি করতে পারেন।",
+          "meaning_bn": "ভ্রমণের খরচ ফেরত পাওয়ার দাবি করা যায়।",
           "meaningEn": "You can claim back your traveling expenses."
         }
       ],
@@ -5824,14 +5824,14 @@
           "japanese": "バスの停留所まで競争しよう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি তোমাকে বাসের থাম পর্যন্ত দৌড় দেব।",
+          "meaning_bn": "বাসস্ট্যান্ড পর্যন্ত দৌড় প্রতিযোগিতা দেখি।",
           "meaningEn": "I'll race you to the bus stop."
         },
         {
           "japanese": "近くにバスの停留所があります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কাছেই একটি বাসের থাম আছে।",
+          "meaning_bn": "কাছেই একটা বাসস্ট্যান্ড আছে।",
           "meaningEn": "There is a bus stop near by."
         }
       ],
@@ -5890,14 +5890,14 @@
           "japanese": "空港に着き次第、電話します。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি পৌঁছে গেলেই কল করব।",
+          "meaning_bn": "বিমানবন্দরে পৌঁছেই ফোন করব।",
           "meaningEn": "I'll phone you as soon as I get to the airport."
         },
         {
           "japanese": "こういう次第だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সব এভাবেই হয়ে গেছে।",
+          "meaning_bn": "ব্যাপারটা এরকমই দাঁড়াল।",
           "meaningEn": "This is how it stands."
         }
       ],
@@ -5947,14 +5947,14 @@
           "japanese": "彼は昨シーズンで野球をやめました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে গত সিজনে ক্রিকেট খেলা থেমেছে।",
+          "meaning_bn": "গত মৌসুমেই সে বেসবল ছেড়ে দিয়েছিল।",
           "meaningEn": "He stopped playing baseball last season."
         },
         {
           "japanese": "私は昨シーズンで野球を辞めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি গত সিজনে ক্রিকেট খেলা থেমেছি।",
+          "meaning_bn": "গত মৌসুমেই আমি বেসবল ছেড়ে দিয়েছি।",
           "meaningEn": "I stopped playing baseball last season."
         }
       ],
@@ -6016,14 +6016,14 @@
           "japanese": "彼らは議論をやめることに決めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা বিতর্ক শেষ করার সিদ্ধান্ত নিয়েছে।",
+          "meaning_bn": "তারা আলোচনা বন্ধ করার সিদ্ধান্ত নিল।",
           "meaningEn": "They decided to put an end to the discussion."
         },
         {
           "japanese": "私たちはその議論に参加しました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমরা সেই বিতর্কে অংশ নিয়েছি।",
+          "meaning_bn": "আমরা আলোচনায় অংশ নিয়েছিলাম।",
           "meaningEn": "We took part in the discussion."
         }
       ],
@@ -6151,14 +6151,14 @@
           "japanese": "旅行者の数が近年大きく増加した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সাম্প্রতিক বছরগুলোতে পর্যটক সংখ্যা বেশি বেড়েছে।",
+          "meaning_bn": "সাম্প্রতিক বছরগুলোতে পর্যটকের সংখ্যা অনেক বেড়েছে।",
           "meaningEn": "The number of tourists has increased greatly in recent years."
         },
         {
           "japanese": "人口の増加こそが貧困を招いた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জনসংখ্যা বৃদ্ধিই দারিদ্র্যের মূল কারণ।",
+          "meaning_bn": "জনসংখ্যা বাড়াটাই দারিদ্র্যের কারণ হয়েছিল।",
           "meaningEn": "It was the increase in population that caused the poverty."
         }
       ],
@@ -6229,14 +6229,14 @@
           "japanese": "今、誰か係りの者を差し向けます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এখনই কেউ পাঠিয়ে দিচ্ছি, সে আপনাকে সাহায্য করবে।",
+          "meaning_bn": "এখনই একজন কর্মীকে পাঠাচ্ছি।",
           "meaningEn": "I'll send someone up to help you now."
         },
         {
           "japanese": "こちら国際電話の係りです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমরা বিদেশী কল পরিষেবা দিচ্ছি।",
+          "meaning_bn": "এই যে, আমি আন্তর্জাতিক কলের বিভাগ থেকে কথা বলছি।",
           "meaningEn": "Overseas service here."
         }
       ],
@@ -6298,14 +6298,14 @@
           "japanese": "私は指に感覚が無かった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার আঙুলে কোনো অনুভূতি ছিল না।",
+          "meaning_bn": "আঙুলে কোনো অনুভূতি ছিল না।",
           "meaningEn": "I had no feeling in my fingers."
         },
         {
           "japanese": "彼は死ぬまでユーモアの感覚を持ち続けた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে মৃত্যু পর্যন্ত তাঁর ব্যঙ্গবল্মক ধারণা ধরে রেখেছিল।",
+          "meaning_bn": "মৃত্যুর দিন পর্যন্ত সে তার রসিকতার বোধ ধরে রেখেছিল।",
           "meaningEn": "He kept his sense of humor until the day he died."
         }
       ],
@@ -6377,14 +6377,14 @@
           "japanese": "とりわけ子供たちは愛情を必要とする。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সবচেয়ে বেশি শিশুদের ভালোবাসা দরকার।",
+          "meaning_bn": "সবচেয়ে বেশি দরকার বাচ্চাদের — তারা ভালোবাসা চায়।",
           "meaningEn": "Above all, children need love."
         },
         {
           "japanese": "愛情だけでは生きてはいけない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শুধু ভালোবাসা দিয়ে বাসা যায় না।",
+          "meaning_bn": "শুধু ভালোবাসায় বাঁচা যায় না।",
           "meaningEn": "You cannot live by love alone."
         }
       ],
@@ -6447,14 +6447,14 @@
           "japanese": "２０歳になっていれば、投票できるのに。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি যদি ২০ বছরের হতাম, আমি ভোট দিতাম।",
+          "meaning_bn": "বছর বিশ হলে ভোট দিতে পারতাম।",
           "meaningEn": "If I were twenty, I could vote."
         },
         {
           "japanese": "彼はもう成人なので投票できる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে এখন প্রাপ্তবয়স্ক, তাই সে ভোট দিতে পারে।",
+          "meaning_bn": "সে এখন প্রাপ্তবয়স্ক, তাই ভোট দিতে পারে।",
           "meaningEn": "As he is already of age, he can vote."
         }
       ],
@@ -6510,14 +6510,14 @@
           "japanese": "掲示には「全席予約済み」とあった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিজ্ঞপ্তিতে 'সব আসন বুক করা' লেখা ছিল।",
+          "meaning_bn": "বিজ্ঞপ্তিতে লেখা ছিল — 'সব আসন বুক হয়ে গেছে'।",
           "meaningEn": "\"Fully booked\" was on the notice."
         },
         {
           "japanese": "掲示文は学生にはわからなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শিক্ষার্থীরা বিজ্ঞপ্তি বুঝতে পারেনি।",
+          "meaning_bn": "ছাত্ররা বিজ্ঞপ্তির লেখা পড়তে পারেনি।",
           "meaningEn": "The notice could not be made out by the students."
         }
       ],
@@ -6570,14 +6570,14 @@
           "japanese": "言語は人間と同じように変化する。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ভাষা মানুষের মতোই বদলায়।",
+          "meaning_bn": "ভাষা মানুষের মতোই বদলে যায়।",
           "meaningEn": "Language changes as human beings do."
         },
         {
           "japanese": "この動詞の変化を言えますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি এই ক্রিয়ার রূপবিন্যাস বলতে পারবেন?",
+          "meaning_bn": "এই ক্রিয়াপদের রূপভেদগুলো বলতে পারবেন?",
           "meaningEn": "Can you conjugate this verb?"
         }
       ],
@@ -6638,14 +6638,14 @@
           "japanese": "ぶたれて耳鳴りがした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মাথা খেয়ে গেলে আমার কানে ঘণ্টা দেয়।",
+          "meaning_bn": "পিটুনি খেয়ে কান বাজছিল।",
           "meaningEn": "My ears were ringing from being beaten."
         },
         {
           "japanese": "その残酷な男は犬をムチで打った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই নিরুত্তর মানুষটি কুকুরকে বেড়ালে বেটল।",
+          "meaning_bn": "নিষ্ঠুর লোকটা কুকুরকে চাবুক মেরেছিল।",
           "meaningEn": "The cruel man beat the dog with a whip."
         }
       ],
@@ -6706,14 +6706,14 @@
           "japanese": "彼女はじきよくなるだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে শীঘ্রই সুস্থ হয়ে যাবে।",
+          "meaning_bn": "সে দ্রুতই সেরে উঠবে।",
           "meaningEn": "She will get well soon."
         },
         {
           "japanese": "あなたとじかに会ってじっくり話したいことがあるのです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার তোমার মুখোমুখি কিছু কথা আছে।",
+          "meaning_bn": "মুখোমুখি বসে তোমার সঙ্গে ভালো করে কিছু কথা বলতে চাই।",
           "meaningEn": "I have something to talk over with you, face to face."
         }
       ],
@@ -6770,14 +6770,14 @@
           "japanese": "これをドルに両替してください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটা ডলারে বদলে দিন।",
+          "meaning_bn": "এটা ডলারে বদলে দিন প্লিজ।",
           "meaningEn": "Please change this to dollars."
         },
         {
           "japanese": "ペソを両替して欲しいんですけど。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি পেসো বদলাতে চাই, অনুগ্রহ করে।",
+          "meaning_bn": "এই পেসোগুলো বদলে দিতে চাই।",
           "meaningEn": "I'd like to change these pesos, please."
         }
       ],
@@ -6828,14 +6828,14 @@
           "japanese": "彼は事故でその式に出席できなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দুর্ঘটনার কারণে সে সেদিন অনুষ্ঠানে যোগ দিতে পারেনি।",
+          "meaning_bn": "দুর্ঘটনার কারণে সে অনুষ্ঠানে যোগ দিতে পারেনি।",
           "meaningEn": "An accident prohibited his attending the ceremony."
         },
         {
           "japanese": "体育館は式のために使用されます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই জিমে এখন অনুষ্ঠান বন্ধন হয়ে থাকে।",
+          "meaning_bn": "জিমনেসিয়ামটা অনুষ্ঠানের জন্য ব্যবহার হয়।",
           "meaningEn": "The gym is used for the ceremony."
         }
       ],
@@ -6893,14 +6893,14 @@
           "japanese": "これは遅いけど確実な方法だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটি ধীরগতির কিন্তু নিশ্চিত পদ্ধতি।",
+          "meaning_bn": "এটা ধীর, কিন্তু নিরাপদ একটা পথ।",
           "meaningEn": "This is a slow but certain way."
         },
         {
           "japanese": "それはまったく確実というわけではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটি একদম নিশ্চিত নয়।",
+          "meaning_bn": "ব্যাপারটা একদম নিশ্চিত বলা যায় না।",
           "meaningEn": "It's not quite certain."
         }
       ],
@@ -6976,14 +6976,14 @@
           "japanese": "大雪の結果、彼女は遅れた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ভারী বরফের কারণে সে দেরি করল।",
+          "meaning_bn": "ভারী তুষারপাতের কারণে সে দেরি করে ফেলেছিল।",
           "meaningEn": "She was late as a result of the heavy snow."
         },
         {
           "japanese": "結果は気にするな。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ফলাফলের কথা ভেব না।",
+          "meaning_bn": "ফলাফল নিয়ে চিন্তা করো না।",
           "meaningEn": "Don't worry about the results."
         }
       ],
@@ -7040,14 +7040,14 @@
           "japanese": "料理の内容を見せてもらえますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনারা কী পরিবেশন করছেন, দেখাতে পারবেন তো?",
+          "meaning_bn": "আপনারা কী পরিবেশন করছেন, দেখাতে পারবেন কি?",
           "meaningEn": "Could you show me what you're serving?"
         },
         {
           "japanese": "本日のランチの内容はなんですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আজ কী পরিবেশন করছেন?",
+          "meaning_bn": "আজকের লাঞ্চে কী পরিবেশন করছেন?",
           "meaningEn": "What are you serving today?"
         }
       ],
@@ -7108,14 +7108,14 @@
           "japanese": "彼は名声を守ろうと必死だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার খ্যাতি বাঁচানোর জন্য প্রাণপণ হয়েছিল।",
+          "meaning_bn": "তার সুনাম রক্ষা করতে সে মরিয়া হয়ে ছিল।",
           "meaningEn": "He was desperate to defend his reputation."
         },
         {
           "japanese": "彼女は必死になって走った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে প্রাণপণ দৌড় দিল।",
+          "meaning_bn": "সে প্রাণপণে দৌড়েছিল।",
           "meaningEn": "She ran for dear life."
         }
       ],
@@ -7166,14 +7166,14 @@
           "japanese": "彼女は演技の才能がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে অভিনয়ে খুব দক্ষ।",
+          "meaning_bn": "অভিনয়ে তার অসাধারণ প্রতিভা আছে।",
           "meaningEn": "She has a genius for acting."
         },
         {
           "japanese": "確かに彼女は歌はうまいが、演技はだめだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গান সে ভালো করেই, কিন্তু অভিনয় পারবে না।",
+          "meaning_bn": "সত্যি বলতে সে ভালো গান গায়, তবে অভিনয় করতে পারে না।",
           "meaningEn": "She sings well, to be sure, but she can't act."
         }
       ],
@@ -7311,14 +7311,14 @@
           "japanese": "彼は論争すべきことを投げ与えてくるだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে নতুন ঝামেলা করে ফেলবে।",
+          "meaning_bn": "সে আমাকে বিতর্কের সুযোগ একটা দিয়ে দেবে।",
           "meaningEn": "He will cast me a bone to pick."
         },
         {
           "japanese": "その問題はいろいろな論争を呼んだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই প্রশ্ন নিয়ে প্রচুর বিতর্ক উঠেছে।",
+          "meaning_bn": "ওই বিষয়টি নানা রকম বিতর্কের জন্ম দিয়েছে।",
           "meaningEn": "The question excited much controversy."
         }
       ],
@@ -7368,14 +7368,14 @@
           "japanese": "冗談はもうたくさんだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আর রামকথা শেষ করো, অনুগ্রহ করে।",
+          "meaning_bn": "তোমার ঠাট্টা আর নয়, বেশ হয়েছে।",
           "meaningEn": "No more of your jokes, please."
         },
         {
           "japanese": "彼女はその冗談をおもしろがった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে জোকটা ভালো বলে মনে করল।",
+          "meaning_bn": "জোকটা শুনে সে ভালো লাগা অনুভব করেছিল।",
           "meaningEn": "She was amused at the joke."
         }
       ],
@@ -7452,14 +7452,14 @@
           "japanese": "私は能に興味を持つアメリカ人に会いました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি একজন আমেরিকানকে দেখলাম যিনি নো-ড্রামার পক্ষে ছিলেন।",
+          "meaning_bn": "আমি এমন এক আমেরিকানের সঙ্গে দেখা করেছি, যিনি নো নাটকে আগ্রহী ছিলেন।",
           "meaningEn": "I met an American who was interested in Noh plays."
         },
         {
           "japanese": "能は伝統的な日本の芸術である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "নো-ড্রামা জাপানের একটি ঐতিহ্যবাহী শিল্প।",
+          "meaning_bn": "নো জাপানের একটি ঐতিহ্যবাহী শিল্পকলা।",
           "meaningEn": "Noh is a traditional Japanese art."
         }
       ],
@@ -7523,14 +7523,14 @@
           "japanese": "５８１４を千の位に四捨五入すれば何になりますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "৫৮১৪ কে হাজারের দিকে রাউন্ড করলে কত হবে?",
+          "meaning_bn": "৫৮১৪-কে হাজারের ঘরে রাউন্ড করলে কত হয়?",
           "meaningEn": "What is 5814 rounded to the nearest thousand?"
         },
         {
           "japanese": "あなたはお母さんに１ヶ月に何回位手紙を書きますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি মাসে কতবার মায়ের চিঠি লেখো?",
+          "meaning_bn": "তুমি মাসে কতবার মাকে চিঠি লেখো?",
           "meaningEn": "How many times a month do you write a letter to your mother?"
         }
       ],
@@ -7586,14 +7586,14 @@
           "japanese": "私はパレードが見えるいい位置にいた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি পারড দেখার ভালো জায়গায় বসে ছিলাম।",
+          "meaning_bn": "আমি মিছিলটা দেখার জন্য একটা ভালো জায়গায় ছিলাম।",
           "meaningEn": "I was in a good position to see the parade."
         },
         {
           "japanese": "彼の事務所は町の中心部に位置している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার অফিস শহরের মাঝখানে।",
+          "meaning_bn": "তার অফিস শহরের কেন্দ্রে অবস্থিত।",
           "meaningEn": "His office is located in the center of the town."
         }
       ],
@@ -7666,14 +7666,14 @@
           "japanese": "あんな恐ろしい男のために流す涙はない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই ভয়ঙ্কর লোকটির জন্য আমার এক টিড়াও দুখ হয় না।",
+          "meaning_bn": "এত ভয়ংকর লোকের জন্য আমার কান্নার একটা চোখের জলও নেই।",
           "meaningEn": "I cannot shed a tear for that horrible man."
         },
         {
           "japanese": "たくさんの家が洪水で流された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বন্যায় অনেক বাড়ি ভেসে গেছে।",
+          "meaning_bn": "বন্যায় অনেক ঘরবাড়ি ভেসে গেছে।",
           "meaningEn": "A lot of houses were washed away by the flood."
         }
       ],
@@ -7736,14 +7736,14 @@
           "japanese": "最も良い価格で見積もって下さい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি সবচেয়ে কম দামটা বলুন।",
+          "meaning_bn": "আপনার সবচেয়ে ভালো দামটা বলে দিন।",
           "meaningEn": "Would you kindly quote your best price?"
         },
         {
           "japanese": "価格を値引きする店もあります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কিছু দোকানে ছাড় থাকে।",
+          "meaning_bn": "কোনো কোনো দোকান দামে ছাড় দেয়।",
           "meaningEn": "Some stores discount the price."
         }
       ],
@@ -7804,14 +7804,14 @@
           "japanese": "僕の言葉をまだ疑っているんですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার কথায় এখনো সন্দেহ আছে তো?",
+          "meaning_bn": "আমার কথা এখনো সন্দেহ করছেন আপনি?",
           "meaningEn": "Are you still in doubt about what I have said?"
         },
         {
           "japanese": "彼は勝つ事を疑っているのですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি কি সন্দেহ করো সে জিতবে?",
+          "meaning_bn": "তুমি কি সন্দেহ করছ যে সে জিতবে?",
           "meaningEn": "Do you doubt that he will win?"
         }
       ],
@@ -7887,14 +7887,14 @@
           "japanese": "私はいつまでも過去にこだわらないようにと心がけている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি চেষ্টা করি অতীতের কথা ভাবতে না।",
+          "meaning_bn": "আমি চেষ্টা করি অতীতের কথা ভেবে না বসতে।",
           "meaningEn": "I try not to dwell on the past."
         },
         {
           "japanese": "私たちは未来のために過去を学ぶ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ভবিষ্যতের জন্য আমরা অতীতের কথা চিনি।",
+          "meaning_bn": "ভবিষ্যতের জন্যই আমরা অতীত থেকে শিখি।",
           "meaningEn": "We study the past for the sake of the future."
         }
       ],
@@ -7959,14 +7959,14 @@
           "japanese": "この地区では三局受信できます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই এলাকায় তিনটি স্টেশন পাব।",
+          "meaning_bn": "এই এলাকায় তিনটা স্টেশন পাওয়া যায়।",
           "meaningEn": "We can get three stations in this area."
         },
         {
           "japanese": "疫病管理局の報告では、罹患率は１０パーセントだった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রোগ নিয়ন্ত্রণ দপ্তর জানায় সংক্রমণের হার ১০ শতাংশ।",
+          "meaning_bn": "রোগ নিয়ন্ত্রণ অফিসের প্রতিবেদনে বলা হয়েছে, সংক্রমণের হার ১০ শতাংশ।",
           "meaningEn": "The office for disease control reported a 10 percent spread."
         }
       ],
@@ -8025,14 +8025,14 @@
           "japanese": "その犬はボールを放そうとしなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কুকুর বলটা ছাড়ছিল না।",
+          "meaning_bn": "কুকুরটা বলটা ছাড়তে রাজি ছিল না।",
           "meaningEn": "The dog wouldn't let go of the ball."
         },
         {
           "japanese": "犬を放さないよう、ご注意ください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দয়া করে কুকুরকে ছেড়ে না দিতে মনোযোগ দাও।",
+          "meaning_bn": "যেন কুকুর লেরে না দেওয়া হয়, সেদিকে খেয়াল রাখুন।",
           "meaningEn": "Please be careful not to let the dog loose."
         }
       ],
@@ -8093,14 +8093,14 @@
           "japanese": "そんなにたくさん食べるのは異常だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এত খাওয়া স্বাভাবিক নয়।",
+          "meaning_bn": "এত বেশি খাওয়া স্বাভাবিকের বাইরে।",
           "meaningEn": "It is abnormal to eat so much."
         },
         {
           "japanese": "受信異常があったのだと思います。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কিংবা প্রেরণের সময় কোনো ত্রুটি ঘটেছে।",
+          "meaning_bn": "মনে হয় সংকেত গ্রহণে কোনো ত্রুটি হয়েছিল।",
           "meaningEn": "There might have been an error during transmission."
         }
       ],
@@ -8163,14 +8163,14 @@
           "japanese": "彼は現状を大いに嘆いた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে এই পরিস্থিতি নিয়ে গভীর দুখ প্রকাশ করেছে।",
+          "meaning_bn": "তিনি পরিস্থিতিতে গভীরভাবে শোক করেছিলেন।",
           "meaningEn": "He deeply deplored the situation."
         },
         {
           "japanese": "現状では倒産はさけられない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই পরিস্থিতিতে ব্যর্থতা অপরিহার্য।",
+          "meaning_bn": "এই অবস্থায় দেউলিয়া হওয়া আটকানোর নয়।",
           "meaningEn": "Under the circumstances, bankruptcy is inevitable."
         }
       ],
@@ -8225,14 +8225,14 @@
           "japanese": "地球は球のような形をしている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পৃথিবী গোল গঠন।",
+          "meaning_bn": "পৃথিবী গোলকের মতো আকৃতির।",
           "meaningEn": "The earth is shaped like a sphere."
         },
         {
           "japanese": "球は小川の中に転がり込んだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বলটি নদীতে গড়িয়ে পড়ে গেছে।",
+          "meaning_bn": "বলটা ছোট্ট নদীতে গড়িয়ে পড়ল।",
           "meaningEn": "The ball rolled into the stream."
         }
       ],
@@ -8295,14 +8295,14 @@
           "japanese": "職探しはどうなったの？",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তোমার চাকরি খোঁজা কী রকম হচ্ছে?",
+          "meaning_bn": "চাকরি খোঁজা কেমন চলছে?",
           "meaningEn": "How is your job hunting going?"
         },
         {
           "japanese": "彼は職を失うことを心配している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে চাকরি হারাতে পারে এই নিয়ে দুখ করছে।",
+          "meaning_bn": "চাকরি হারানোর ভয়ে সে দুশ্চিন্তায় আছে।",
           "meaningEn": "He is worried about losing his job."
         }
       ],
@@ -8381,14 +8381,14 @@
           "japanese": "彼は娘にたくさんのお金を与えた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার মেয়েকে প্রচুর টাকা দিয়েছিল।",
+          "meaning_bn": "সে তার মেয়েকে বেশ প্রচুর টাকা দিয়েছিল।",
           "meaningEn": "He gave his daughter quite a lot of money."
         },
         {
           "japanese": "彼は多くの才能を与えられている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে প্রচুর দক্ষিতিতে সম্পন্ন।",
+          "meaning_bn": "তাকে অনেক প্রতিভা দেওয়া হয়েছে।",
           "meaningEn": "He is endowed with many talents."
         }
       ],
@@ -8439,14 +8439,14 @@
           "japanese": "水は外側から供給された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বাইরে থেকে পানি সরবরাহ করা হয়েছে।",
+          "meaning_bn": "বাইরে থেকে পানি সরবরাহ করা হয়েছিল।",
           "meaningEn": "Water was supplied from outside."
         },
         {
           "japanese": "市が子供たちに食べ物を供給した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শহরটি শিশুদের খাবার দিচ্ছে।",
+          "meaning_bn": "শহর কর্তৃপক্ষ বাচ্চাদের জন্য খাবার জোগাড় করেছিল।",
           "meaningEn": "The city supplied food for the children."
         }
       ],
@@ -8507,14 +8507,14 @@
           "japanese": "この試験は辞書持ち込み可です。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই পরীক্ষায় ডিকশনারি ব্যবহার করা যাবে।",
+          "meaning_bn": "এই পরীক্ষায় ডিকশনারি নিয়ে ঢোকা যায়।",
           "meaningEn": "You can use a dictionary for this exam."
         },
         {
           "japanese": "数学は何とか可を取った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি গণিতে কীভাবেই না পাস করতে পেরেছি।",
+          "meaning_bn": "কোনোমতে গণিতে পাস পেয়েছি।",
           "meaningEn": "I somehow got a passing grade in mathematics."
         }
       ],
@@ -8564,14 +8564,14 @@
           "japanese": "彼が重要な役を果たした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে গুরুত্বপূর্ণ ভূমিকা পালন করেছে।",
+          "meaning_bn": "তিনি একটা গুরুত্বপূর্ণ ভূমিকা পালন করেছিলেন।",
           "meaningEn": "He played an important part."
         },
         {
           "japanese": "彼の望みはハムレットの役を演じることです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার লক্ষ্য হলো হ্যামলেটের ভূমিকায় অভিনয় করা।",
+          "meaning_bn": "তার স্বপ্ন হ্যামলেটের চরিত্রে অভিনয় করা।",
           "meaningEn": "His ambition is to play the part of Hamlet."
         }
       ],
@@ -8633,7 +8633,7 @@
           "japanese": "これらのものがバランスのとれた食事を構成する。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই খাবারগুলো একটি পুষ্টিকর মণ গঠন করে।",
+          "meaning_bn": "এসব খাবার মিলেই একটা সুষম খাদ্য তৈরি হয়।",
           "meaningEn": "These things constitute a balanced meal."
         }
       ],
@@ -8706,7 +8706,7 @@
           "japanese": "彼は意思決定でほとんど何の役割も演じていない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে সিদ্ধান্ত গ্রহণে খুব কম ভূমিকা রাখে।",
+          "meaning_bn": "সিদ্ধান্ত নেওয়ার ক্ষেত্রে তার ভূমিকা প্রায় নেই বললেই চলে।",
           "meaningEn": "He plays little part in the decision-making."
         },
         {
@@ -8782,14 +8782,14 @@
           "japanese": "重労働は彼の身にこたえはじめた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শারীরিক কাজ তার শরীরের উপর প্রভাব ফেলতে শুরু করেছে।",
+          "meaning_bn": "কঠিন পরিশ্রম তার শরীরে চাপ দিতে শুরু করেছে।",
           "meaningEn": "The hard work began to tell on him."
         },
         {
           "japanese": "ポールの身に何があったのかしら。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পলের সাথে কী হয়েছে, ভেবেছি।",
+          "meaning_bn": "পলের কী হলো, কে জানে।",
           "meaningEn": "I wonder what happened to Paul."
         }
       ],
@@ -8845,14 +8845,14 @@
           "japanese": "その車は多量の燃料を消費する。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গাড়ি প্রচুর জ্বালানি খরচ করে।",
+          "meaning_bn": "গাড়িটা অনেক জ্বালানি খরচ করে।",
           "meaningEn": "The car consumes a lot of fuel."
         },
         {
           "japanese": "消費は心持ち伸びる程度でしょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ব্যয়ের হার সামান্য বাড়বে।",
+          "meaning_bn": "ব্যয় সামান্যই বাড়বে বলে মনে হচ্ছে।",
           "meaningEn": "Spending will grow only a touch faster."
         }
       ],
@@ -8934,14 +8934,14 @@
           "japanese": "彼女は赤十字に寄付した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে রেড ক্রসকে দান করেছে।",
+          "meaning_bn": "সে রেড ক্রসে দান করেছিল।",
           "meaningEn": "She contributed to the Red Cross."
         },
         {
           "japanese": "彼らは教会への寄付を集めている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা চার্চের জন্য অনুদান সংগ্রহ করছে।",
+          "meaning_bn": "তারা গির্জার জন্য দান সংগ্রহ করছে।",
           "meaningEn": "They are collecting contributions for the church."
         }
       ],
@@ -8995,14 +8995,14 @@
           "japanese": "彼はホノルル経由で帰ってきた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে হোনোলুগু টুয়েল হয়ে ফিরেছে।",
+          "meaning_bn": "সে হনোলুলু হয়ে ফিরে এসেছে।",
           "meaningEn": "He came back by way of Honolulu."
         },
         {
           "japanese": "彼はボストンを経由してここにやって来た。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে বস্টন টুয়েল হয়ে এখানে এসেছে।",
+          "meaning_bn": "সে বোস্টন হয়ে এখানে এসেছে।",
           "meaningEn": "He came here by way of Boston."
         }
       ],
@@ -9054,14 +9054,14 @@
           "japanese": "私はこの説を信じることは出来ない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এই মতবাদকে মানতে পারছি না।",
+          "meaning_bn": "এই মতবাদে বিশ্বাস করা আমার পক্ষে সম্ভব নয়।",
           "meaningEn": "I can't accept this theory."
         },
         {
           "japanese": "あなたがなんと言おうと、私はやはりその説が正しいと思う。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি যা বলছ, আমি তবুও মতবাদটির সত্যতা বিশ্বাস করি।",
+          "meaning_bn": "তুমি যা-ই বলো, আমি তবুও মনে করি মতবাদটাই সঠিক।",
           "meaningEn": "For all you say, I still believe in the truth of the theory."
         }
       ],
@@ -9134,14 +9134,14 @@
           "japanese": "彼の言ってる事を理解するのは困難だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে যা বলছিল, বুঝতে কঠিন ছিল।",
+          "meaning_bn": "তিনি যা বলছিলেন তা বোঝা কঠিন হয়েছিল।",
           "meaningEn": "I found it difficult to understand what he was saying."
         },
         {
           "japanese": "仕事がだんだん困難になってきた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কাজ ক্রমশ কঠিন হয়ে পড়েছে।",
+          "meaning_bn": "কাজটা দিন দিন কঠিন হয়ে আসছে।",
           "meaningEn": "The work begins to get more difficult."
         }
       ],
@@ -9224,14 +9224,14 @@
           "japanese": "その女優はせりふを台なしにした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার ডায়ালগ খারাপ করে বলেছে।",
+          "meaning_bn": "অভিনেত্রীটি সংলাপগুলো একেবারে বিগাড়ে ফেলেছিল।",
           "meaningEn": "The actress murdered her lines."
         },
         {
           "japanese": "女優は後ろ向きに舞台から落ちた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে স্টেজ থেকে পিছনে পড়ে গেছে।",
+          "meaning_bn": "অভিনেত্রী পেছনের দিকে ফেলে মঞ্চ থেকে পড়ে গেল।",
           "meaningEn": "The actress fell backward over the stage."
         }
       ],
@@ -9309,14 +9309,14 @@
           "japanese": "ご夫婦でお越しください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি আপনার স্ত্রীকে নিয়ে আসুন।",
+          "meaning_bn": "আপনার বউকে নিয়ে এসো।",
           "meaningEn": "Please come over with your wife."
         },
         {
           "japanese": "強盗は夫婦を地下室にとじこめた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ডাকাত দম্পতিকে আডে আটকে রেখেছে।",
+          "meaning_bn": "ডাকাত দম্পতিকে বেসমেন্টে আটকে রাখল।",
           "meaningEn": "The burglar locked the couple in the basement."
         }
       ],
@@ -9368,14 +9368,14 @@
           "japanese": "この布は水をよく吸収する。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই কাপড় পানি ভালোভাবে শুষে নেয়।",
+          "meaning_bn": "এই কাপড় পানি খুব ভালোভাবে শুষে নেয়।",
           "meaningEn": "This cloth absorbs water well."
         },
         {
           "japanese": "彼は新しい思想を吸収した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে নতুন ধারণা গৃহণ করেছে।",
+          "meaning_bn": "সে নতুন চিন্তাধারা আত্মস্থ করেছিল।",
           "meaningEn": "He absorbed new ideas."
         }
       ],
@@ -9427,14 +9427,14 @@
           "japanese": "彼はヨットで太平洋を横断した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে মাটির মাধ্যমে প্যাসিফিক মহাসাগর পার হয়েছে।",
+          "meaning_bn": "সে একটা নৌযানে করে প্রশান্ত মহাসাগর পার হয়েছিল।",
           "meaningEn": "He crossed the Pacific Ocean in a sailboat."
         },
         {
           "japanese": "道路を横断する時は気を付けなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "স্ট্রিট পার করার সময় সাবধান হও।",
+          "meaning_bn": "রাস্তা পার হওয়ার সময় সাবধান হও।",
           "meaningEn": "Take care when you cross the street."
         }
       ],
@@ -9500,7 +9500,7 @@
           "japanese": "石炭を石油の代わりに使いました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা তেলের বদলে কয়লা ব্যবহার করেছে।",
+          "meaning_bn": "তারা তেলের বদলে কয়লা ব্যবহার করেছিল।",
           "meaningEn": "They substituted coal for oil."
         },
         {
@@ -9565,14 +9565,14 @@
           "japanese": "それはルール違反です。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটা নিয়মের উল্টো।",
+          "meaning_bn": "এটা নিয়ম ভঙ্গ।",
           "meaningEn": "It's against the rules."
         },
         {
           "japanese": "規則に違反してはいけない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "নিয়ম ভঙ্গ করা যাবে না।",
+          "meaning_bn": "নিয়মকানুন ভাঙা যাবে না।",
           "meaningEn": "You must not violate the regulations."
         }
       ],
@@ -9640,14 +9640,14 @@
           "japanese": "その車は多量の燃料を消費する。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গাড়ি প্রচুর জ্বালানি খরচ করে।",
+          "meaning_bn": "গাড়িটা অনেক জ্বালানি খরচ করে।",
           "meaningEn": "The car consumes a lot of fuel."
         },
         {
           "japanese": "消費は心持ち伸びる程度でしょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ব্যয়ের হার সামান্য বাড়বে।",
+          "meaning_bn": "ব্যয় সামান্যই বাড়বে বলে মনে হচ্ছে।",
           "meaningEn": "Spending will grow only a touch faster."
         }
       ],
@@ -9712,14 +9712,14 @@
           "japanese": "人間は神ほど万能ではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মানুষ ঈশ্বরের মতো শক্তিশালী নয়।",
+          "meaning_bn": "মানুষ আল্লাহর মতো সর্বশক্তিমান নয়।",
           "meaningEn": "Man is not as almighty as God."
         },
         {
           "japanese": "彼らは神の手の中にいるのである。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা ঈশ্বরের হাতে।",
+          "meaning_bn": "তারা সব ঈশ্বরের হাতে।",
           "meaningEn": "They are in the hands of the gods."
         }
       ],
@@ -9778,14 +9778,14 @@
           "japanese": "列車は１０番ホームに到着します。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ট্রেন দশম প্ল্যাটফর্মে থামবে।",
+          "meaning_bn": "ট্রেনটা ১০ নম্বর প্ল্যাটফর্মে আসবে।",
           "meaningEn": "The train will come in at platform ten."
         },
         {
           "japanese": "今度はあなたが運転する番だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এবার তোমার গাড়ি চালানোর পালা।",
+          "meaning_bn": "এবার গাড়ি চালানোর পালা তোমার।",
           "meaningEn": "It's your turn to drive."
         }
       ],
@@ -9910,14 +9910,14 @@
           "japanese": "彼は芸術のために大金を寄付した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে শিল্পের জন্য প্রচুর টাকা দান করেছে।",
+          "meaning_bn": "শিল্পকলার জন্য তিনি প্রচুর টাকা দান করেছিলেন।",
           "meaningEn": "He contributed a lot of money for the sake of art."
         },
         {
           "japanese": "彼は芸術にまったく関心がない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে শিল্পে একেবারে আগ্রহী নয়।",
+          "meaning_bn": "শিল্পকলা নিয়ে তার কোনো আগ্রহ নেই।",
           "meaningEn": "He is not interested in art at all."
         }
       ],
@@ -9982,14 +9982,14 @@
           "japanese": "諸設備の費用は払っていただきます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাহলে ইউটিলিটির খরচ পরিশোধ করতে হবে।",
+          "meaning_bn": "পানি-বিদ্যুৎসহ নানা সেবার খরচ আপনাকেই দিতে হবে।",
           "meaningEn": "You have to pay for utilities."
         },
         {
           "japanese": "その実験室には最新式の設備がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ল্যাবের সবচেয়ে আধুনিক যন্ত্রপাতি রয়েছে।",
+          "meaning_bn": "ল্যাবটায় একদম আধুনিক সরঞ্জাম আছে।",
           "meaningEn": "The laboratory has the most up-to-date equipment."
         }
       ],
@@ -10053,14 +10053,14 @@
           "japanese": "ワシントン市の友人宅に泊まります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ওয়াশিংটন সিটিতে আমার বন্ধুর বাড়িতে আছি।",
+          "meaning_bn": "ওয়াশিংটন শহরে বন্ধুর বাড়িতে থাকছি।",
           "meaningEn": "I'm staying at my friend's house in Washington City."
         },
         {
           "japanese": "貴殿宅の水道水は硬水過ぎます。軟水を使用しましょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার ট্যাপের পানি খুব কড়া। একটা পানি মৃদু করার যন্ত্র নিন।",
+          "meaning_bn": "তোমার ট্যাপের পানি অনেক কড়া। একটা পানি নরম করার যন্ত্র ব্যবহার করো।",
           "meaningEn": "Your tap water is too hard. Get a water softener."
         }
       ],
@@ -10113,14 +10113,14 @@
           "japanese": "ワインは本来害にならない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওয়াইন নিজে থেকে ক্ষতিকর নয়।",
+          "meaning_bn": "মদ আসলে স্বাভাবিকে ক্ষতিকর নয়।",
           "meaningEn": "Wine is not harmful in itself."
         },
         {
           "japanese": "害になるような本は読んではいけない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এমন বই পড়বেন যা আপনার ক্ষতি করে।",
+          "meaning_bn": "যে সব বই ক্ষতি করে, সেগুলো পড়া যাবে না।",
           "meaningEn": "You must not read such books as will do you harm."
         }
       ],
@@ -10181,14 +10181,14 @@
           "japanese": "静けさが森を支配していた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বনমধ্যে নিস্তব্ধতা বিদ্যমান ছিল।",
+          "meaning_bn": "নিস্তব্ধতা জঙ্গল জুড়ে ছিল।",
           "meaningEn": "Silence reigned in the forest."
         },
         {
           "japanese": "その王様は何年もその国を支配した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে বছর যুগে দেশের রাজ্যা করেছিল।",
+          "meaning_bn": "বাদশাহ বহু বছর দেশ শাসন করেছিলেন।",
           "meaningEn": "The king ruled the country for years."
         }
       ],
@@ -10248,14 +10248,14 @@
           "japanese": "彼は私の警告に全く注意を払わなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে আমার সতর্কতাকে কোনো মনে করতেনি।",
+          "meaning_bn": "আমার সতর্কবাণীর দিকে সে কোনো খেয়ালই করেনি।",
           "meaningEn": "He paid no attention to my warning."
         },
         {
           "japanese": "彼らは警告に注意を払わなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা সতর্কতাকে গুরুত্ব দেয়নি।",
+          "meaning_bn": "তারা সতর্কবার্তাকে গুরুত্ব দেয়নি।",
           "meaningEn": "They did not regard the warning."
         }
       ],
@@ -10337,14 +10337,14 @@
           "japanese": "子供は放っておいても育つものだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শিশুরা একাও ভালোভাবে বাড়বে।",
+          "meaning_bn": "বাচ্চাদের ছেড়ে দিলেও তারা বড় হয়ে ওঠে।",
           "meaningEn": "Children will grow even if you leave them alone."
         },
         {
           "japanese": "彼はよい家庭で育ったにちがいない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে অবশ্যই একটি সুন্দর পরিবারে বেড়ে ওঠেছে।",
+          "meaning_bn": "সে একটা ভালো পরিবারে বড় হয়েছে, নিশ্চয়ই।",
           "meaningEn": "He must have been brought up in a good family."
         }
       ],
@@ -10401,14 +10401,14 @@
           "japanese": "欠席された友人たちのために、乾杯しましょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আসনহীন বন্ধুদের নামে মজা করে।",
+          "meaning_bn": "ওই বন্ধুদের নামে যারা এখানে নেই, তাদের জন্য চলুন পান করা যাক।",
           "meaningEn": "Let's drink to absent friends."
         },
         {
           "japanese": "彼が学校を欠席するとは不思議だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার স্কুল কামাই করাটা বেশ অদ্ভুত।",
+          "meaning_bn": "তার স্কুলে অনুপস্থিত থাকবে — এটাই আশ্চর্যের বিষয়।",
           "meaningEn": "It is strange for him to be absent from school."
         }
       ],
@@ -10470,14 +10470,14 @@
           "japanese": "私はあなたを訪問するつもりだったができなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি তোমাকে দেখতে আসার পরিকল্পনা করেছিলাম কিন্তু পারিনি।",
+          "meaning_bn": "তোমাকে দেখতে যাওয়ার ইচ্ছে ছিল, কিন্তু পারলাম না।",
           "meaningEn": "I meant to have called on you."
         },
         {
           "japanese": "約束してから彼を訪問すべきだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আগে থেকে সময় নিয়ে তোমার তাকে দেখতে যাওয়া উচিত।",
+          "meaning_bn": "সময় ঠিক করে তার সঙ্গে দেখা করা উচিত।",
           "meaningEn": "You should visit him by appointment."
         }
       ],
@@ -10543,14 +10543,14 @@
           "japanese": "乗客はどちらの側にも４人すわっていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যাত্রীরা দুই পাশেই চারজন করে বসেছিলেন।",
+          "meaning_bn": "যাত্রীরা প্রতি সারিতে চারজন করে বসেছিলেন।",
           "meaningEn": "The passengers sat four aside."
         },
         {
           "japanese": "乗客は今電車に乗り込んで下さい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যাত্রীদের এখন ট্রেনে ওঠার অনুরোধ করা হচ্ছে।",
+          "meaning_bn": "যাত্রীরা এখনই ট্রেনে ওঠুন।",
           "meaningEn": "Passengers should board the train now."
         }
       ],
@@ -10613,14 +10613,14 @@
           "japanese": "これは父が私に残してくれたものが一つある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বাবা আমার জন্য যেসব জিনিস রেখে গেছেন এটি তার মধ্যে একটি।",
+          "meaning_bn": "এটা বাবা আমার জন্য রেখে যাওয়া একটা জিনিস।",
           "meaningEn": "This is one thing my father left to me."
         },
         {
           "japanese": "私達は彼に少しケーキを残してあげた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমরা তার জন্য কিছুটা কেক রেখে দিয়েছিলাম।",
+          "meaning_bn": "আমরা তার জন্য কেকের এক টুকরো রেখে দিয়েছিলাম।",
           "meaningEn": "We left him some cake."
         }
       ],
@@ -10684,14 +10684,14 @@
           "japanese": "彼には思想の理想がかけている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার চিন্তাভাবনায় কোনো সারমর্ম নেই।",
+          "meaning_bn": "তার চিন্তায় কোনো ভাবনা নেই।",
           "meaningEn": "His thoughts are empty of idea."
         },
         {
           "japanese": "思想は言葉によって表現されている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চিন্তাভাবনা শব্দের মাধ্যমে প্রকাশ করা হয়।",
+          "meaning_bn": "ভাবনা প্রকাশিত হয় শব্দের মাধ্যমে।",
           "meaningEn": "Thoughts are expressed by means of words."
         }
       ],
@@ -10811,14 +10811,14 @@
           "japanese": "アメリカ旅行のよい記念になります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটি আমার আমেরিকা ভ্রমণের একটি দারুণ স্মৃতিচিহ্ন হবে।",
+          "meaning_bn": "এটা আমার আমেরিকা সফরের ভালো এক স্মৃতিচিহ্ন হবে।",
           "meaningEn": "This will be a good souvenir of my trip around the United States."
         },
         {
           "japanese": "行事を記念してパレードが行われた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "অনুষ্ঠানটি স্মরণীয় করে রাখতে একটি প্যারেড আয়োজন করা হয়েছিল।",
+          "meaning_bn": "অনুষ্ঠান উপলক্ষে একটা মিছিল হয়েছিল।",
           "meaningEn": "There was a parade to mark the occasion."
         }
       ],
@@ -10880,14 +10880,14 @@
           "japanese": "私は喜んであなたの援助をします。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি তোমাকে সাহায্য করতে পারলে খুশি হব।",
+          "meaning_bn": "আমি আন্তরিকভাবে তোমাকে সাহায্য করব।",
           "meaningEn": "I'd be happy to help you."
         },
         {
           "japanese": "私はもう父の援助を受けていない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এখন আর বাবার ওপর নির্ভরশীল নই।",
+          "meaning_bn": "আমি এখন আর বাবার সাহায্যের ওপর নির্ভর করি না।",
           "meaningEn": "I am now independent of my father."
         }
       ],
@@ -10947,14 +10947,14 @@
           "japanese": "せっかくの苦労もあだになった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার সব কষ্টই বৃথা গেল।",
+          "meaning_bn": "এত কষ্টের সবটাই বৃথা গেল।",
           "meaningEn": "All my pains went for nothing."
         },
         {
           "japanese": "彼は苦労して働いて財産をためた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি কঠোর পরিশ্রম করে সম্পদ গড়ে তুলেছেন।",
+          "meaning_bn": "কঠোর পরিশ্রম করে তিনি সম্পদ জমিয়েছিলেন।",
           "meaningEn": "He accumulated his fortune by hard work."
         }
       ],
@@ -11008,14 +11008,14 @@
           "japanese": "彼は例を示して自分の理論を説明した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি উদাহরণ দিয়ে তার তত্ত্বটি বুঝিয়ে বলেছেন।",
+          "meaning_bn": "তিনি উদাহরণ দিয়ে নিজের তত্ত্বটা ব্যাখ্যা করলেন।",
           "meaningEn": "He illustrated his theory with examples."
         },
         {
           "japanese": "彼女はこれまでに例のないほどの偉大な科学者だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি ছিলেন সর্বকালের অন্যতম সেরা বিজ্ঞানী।",
+          "meaning_bn": "তিনি ছিলেন আজ পর্যন্ত জন্ম নেওয়া সবচেয়ে মহান বিজ্ঞানীদের একজন।",
           "meaningEn": "She was as great a scientist as ever lived."
         }
       ],
@@ -11078,14 +11078,14 @@
           "japanese": "私は道で古い友人と偶然出会った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রাস্তায় হঠাৎ এক পুরনো বন্ধুর সাথে দেখা হয়ে গেল।",
+          "meaning_bn": "রাস্তায় হঠাৎ পুরোনো এক বন্ধুর সঙ্গে আমার দেখা হয়ে গেল।",
           "meaningEn": "I happened across an old friend in the street."
         },
         {
           "japanese": "偶然その単語にであったわけです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শব্দটা আমার মাথায় হঠাৎ করেই এল।",
+          "meaning_bn": "মুহূর্তটা এমনিতেই শব্দটা আমার মনে এলো।",
           "meaningEn": "I just came up with the word."
         }
       ],
@@ -11153,14 +11153,14 @@
           "japanese": "金持ちが必ずしも幸福とは限らない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ধনীরা যে সবসময় সুখী হয় তা কিন্তু নয়।",
+          "meaning_bn": "ধনী হলেই সুখী হতে হবে এমন নয়।",
           "meaningEn": "The rich are not always happy."
         },
         {
           "japanese": "暑い日は冷たいビールに限る。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গরমের দিনে ঠান্ডা বিয়ারের চেয়ে ভালো আর কিছু হয় না।",
+          "meaning_bn": "গরমের দিনে ঠান্ডা বিয়ারের মতো কিছু নেই।",
           "meaningEn": "There is nothing like cold beer on a hot day."
         }
       ],
@@ -11219,14 +11219,14 @@
           "japanese": "今日は時間に追われていてね。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আজ আমি সময়ের অভাবে খুব চাপে আছি!",
+          "meaning_bn": "আজকাল সময়ের ভিতর সময় পাচ্ছি না!",
           "meaningEn": "I've been pressed for time today!"
         },
         {
           "japanese": "その警官は泥棒を追っていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পুলিশ চোরটির পিছু নিয়েছিল।",
+          "meaning_bn": "পুলিশটা চোরটাকে ধরতে ছুটছিল।",
           "meaningEn": "The policeman was after the thief."
         }
       ],
@@ -11286,14 +11286,14 @@
           "japanese": "商人は商品を売り買いする人だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ব্যবসায়ী হলেন এমন একজন ব্যক্তি যিনি পণ্য কেনাবেচা করেন।",
+          "meaning_bn": "ব্যবসায়ী মানে যে মালামাল কেনাবেচা করে।",
           "meaningEn": "A merchant is a person who buys and sells goods."
         },
         {
           "japanese": "彼は政治家というよりもむしろ商人だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি রাজনীতিকের চেয়ে বরং ব্যবসায়ী হিসেবেই বেশি পরিচিত।",
+          "meaning_bn": "তিনি রাজনীতিবিদের চেয়ে বরং ব্যবসায়ী।",
           "meaningEn": "He is not so much a politician as a merchant."
         }
       ],
@@ -11428,14 +11428,14 @@
           "japanese": "古い伝統が消滅しつつある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পুরনো ঐতিহ্যগুলো ধীরে ধীরে হারিয়ে যাচ্ছে।",
+          "meaning_bn": "পুরোনো ঐতিহ্যগুলো ধীরে ধীরে হারিয়ে যাচ্ছে।",
           "meaningEn": "Old traditions are crumbling away."
         },
         {
           "japanese": "伝統はもはや何の意味もない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ঐতিহ্যের এখন আর কোনো গুরুত্ব নেই।",
+          "meaning_bn": "ঐতিহ্য আর কোনো অর্থ বহন করে না।",
           "meaningEn": "Traditions no longer make any sense."
         }
       ],
@@ -11488,14 +11488,14 @@
           "japanese": "働きすぎると体によくないだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "অতিরিক্ত পরিশ্রম তোমার শরীরের ক্ষতি করবে।",
+          "meaning_bn": "অতিরিক্ত কাজ করলে শরীরের ক্ষতি হবে।",
           "meaningEn": "Working to excess will do you harm."
         },
         {
           "japanese": "その図は体の働きを説明している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই চার্টটি শরীর কীভাবে কাজ করে তা বুঝিয়ে বলছে।",
+          "meaning_bn": "ছবিটা শরীর কীভাবে কাজ করে তা ব্যাখ্যা করছে।",
           "meaningEn": "The chart illustrates how the body works."
         }
       ],
@@ -11620,14 +11620,14 @@
           "japanese": "コンピューター業界は景気がいい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কম্পিউটার শিল্প এখন খুব উন্নতির শিখরে আছে।",
+          "meaning_bn": "কম্পিউটার শিল্পের ব্যবসা ভালো চলছে।",
           "meaningEn": "The computer industry is enjoying a boom."
         },
         {
           "japanese": "近頃は景気が良くない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আজকাল ব্যবসা খুব মন্দা যাচ্ছে।",
+          "meaning_bn": "এদিক-সেদিকে ব্যবসা মোটেও ভালো না।",
           "meaningEn": "Business is so slow these days."
         }
       ],
@@ -11762,14 +11762,14 @@
           "japanese": "特にお好みの色とかおありですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার কি বিশেষ কোনো রঙের পছন্দ আছে?",
+          "meaning_bn": "আপনার নির্দিষ্ট কোনো প্রিয় রঙ আছে কি?",
           "meaningEn": "Is there any particular color that you are interested in?"
         },
         {
           "japanese": "彼女は食べ物の好みがうるさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "খাবারের ব্যাপারে তার খুব বাছবিচার আছে।",
+          "meaning_bn": "খাওয়ার ব্যাপারে তিনি খুব বাছবিচার করেন।",
           "meaningEn": "She is very particular about her food."
         }
       ],
@@ -11827,14 +11827,14 @@
           "japanese": "彼は商売をたたんで引退した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি তার ব্যবসা গুটিয়ে অবসরে গেছেন।",
+          "meaning_bn": "ব্যবসা বেচে তিনি অবসর নিলেন।",
           "meaningEn": "He sold his business and retired."
         },
         {
           "japanese": "私は引退しようと決心しています。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি অবসরে যাওয়ার সিদ্ধান্ত নিয়েছি।",
+          "meaning_bn": "আমি অবসর নেওয়ার সিদ্ধান্ত নিয়ে ফেলেছি।",
           "meaningEn": "I have decided to retire."
         }
       ],
@@ -11897,14 +11897,14 @@
           "japanese": "今日は少し頭痛がする。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আজ আমার একটু মাথা ব্যথা করছে।",
+          "meaning_bn": "আজ মাথা একটু ধরেছে।",
           "meaningEn": "I have a slight headache today."
         },
         {
           "japanese": "この薬で頭痛はおさまるでしょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই ওষুধে তোমার মাথা ব্যথা কমে যাবে।",
+          "meaning_bn": "এই ওষুধে মাথাব্যথা কমে যাবে।",
           "meaningEn": "This medicine will soothe your headache."
         }
       ],
@@ -11978,14 +11978,14 @@
           "japanese": "どっちに転んでも君の負けだよ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যেভাবেই হোক, হার তোমারই হবে।",
+          "meaning_bn": "যেদিকেই যাও, হারা তুমিই।",
           "meaningEn": "Either way, you lose."
         },
         {
           "japanese": "彼は負けを認めなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি পরাজয় মেনে নেননি।",
+          "meaning_bn": "সে হার মানতে রাজি হলো না।",
           "meaningEn": "He didn't acknowledge defeat."
         }
       ],
@@ -12114,14 +12114,14 @@
           "japanese": "ミスで財産を失った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার একটি ভুলের জন্য সব সম্পদ খোয়ালাম।",
+          "meaning_bn": "একটা ভুলেই আমার সম্পদ গেল।",
           "meaningEn": "My mistake cost me my fortune."
         },
         {
           "japanese": "彼は職を失うことを心配している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চাকরি হারানোর ভয়ে তিনি উদ্বিগ্ন।",
+          "meaning_bn": "চাকরি হারানোর চিন্তায় তিনি ভুগছেন।",
           "meaningEn": "He is worried about losing his job."
         }
       ],
@@ -12173,14 +12173,14 @@
           "japanese": "やつらに実力の差を見せ付けてやった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাদেরকে যোগ্যতার পার্থক্যটা বুঝিয়ে দিলাম।",
+          "meaning_bn": "তাদের মুখে মুখে দক্ষতার পার্থক্য দেখিয়ে দিয়েছি।",
           "meaningEn": "I showed them the difference of ability."
         },
         {
           "japanese": "２つの意見に大した差はない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দুইটি মতামতের মধ্যে খুব একটা তফাত নেই।",
+          "meaning_bn": "দুই মতের মধ্যে তেমন পার্থক্য নেই।",
           "meaningEn": "There is not much difference between the two opinions."
         }
       ],
@@ -12244,14 +12244,14 @@
           "japanese": "よく考えた末、私は家にいることに決めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "অনেক ভেবেচিন্তে আমি বাড়িতেই থাকার সিদ্ধান্ত নিলাম।",
+          "meaning_bn": "ভালো করে ভেবে আমি বাড়িতে থাকার সিদ্ধান্ত নিলাম।",
           "meaningEn": "After some careful thought, I elected to stay at home."
         },
         {
           "japanese": "彼は来月の末でここに１０年間住むことになる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আগামী মাসের শেষে এখানে তার বসবাসের দশ বছর পূর্ণ হবে।",
+          "meaning_bn": "আগামী মাস শেষে এখানে তার দশ বছর হবে।",
           "meaningEn": "He will have lived here for ten years by the end of next month."
         }
       ],
@@ -12306,14 +12306,14 @@
           "japanese": "いったん約束したのであれば、守らなければならない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "একবার কথা দিলে তা রাখা উচিত।",
+          "meaning_bn": "একবার প্রতিশ্রুতি দিলে তা রাখতেই হবে।",
           "meaningEn": "Once you have made a promise, you must keep it."
         },
         {
           "japanese": "その習慣は守らなくてはならない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই প্রথাটি রক্ষা করা প্রয়োজন।",
+          "meaning_bn": "এই প্রথাটা রক্ষা করতে হবে।",
           "meaningEn": "The institution must be protected."
         }
       ],
@@ -12433,14 +12433,14 @@
           "japanese": "そんなことをすれば笑いものの種なるよ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এমনটা করলে তুমি সবার হাসির পাত্র হবে।",
+          "meaning_bn": "এমনটা করলে মানুষের হাসির খোরাক হবে।",
           "meaningEn": "If you do that, you're going to subject yourself to ridicule."
         },
         {
           "japanese": "彼には不平の種なんか一つもない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার অভিযোগ করার মতো কোনো কারণই নেই।",
+          "meaning_bn": "তার বকুনি দেওয়ার মতো কোনো কারণই নেই।",
           "meaningEn": "He's got nothing to grouse about."
         }
       ],
@@ -12509,14 +12509,14 @@
           "japanese": "スミス夫人は美人で有名だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মিসেস স্মিথ তার সৌন্দর্যের জন্য বিখ্যাত ছিলেন।",
+          "meaning_bn": "স্মিথ দম্পতির স্ত্রী ছিলেন খ্যাতনামা রূপবতী।",
           "meaningEn": "Mrs. Smith was a famous beauty."
         },
         {
           "japanese": "彼女は美人だったと言われている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বলা হয় যে তিনি খুব সুন্দরী ছিলেন।",
+          "meaning_bn": "তিনি সুন্দরী ছিলেন বলে বলা হয়।",
           "meaningEn": "She is said to have been beautiful."
         }
       ],
@@ -12578,14 +12578,14 @@
           "japanese": "その犬は少女の命を救った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কুকুরটি মেয়েটির জীবন বাঁচিয়েছিল।",
+          "meaning_bn": "কুকুরটা মেয়েটার জীবন বাঁচিয়েছিল।",
           "meaningEn": "The dog saved the girl's life."
         },
         {
           "japanese": "彼女は国のために命をなげうった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি দেশের জন্য নিজের প্রাণ বিসর্জন দিয়েছিলেন।",
+          "meaning_bn": "তিনি দেশের জন্য জীবন উৎসর্গ করেছিলেন।",
           "meaningEn": "She laid down her life for her country."
         }
       ],
@@ -12639,14 +12639,14 @@
           "japanese": "金持ちが必ずしも幸福とは限らない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ধনীরা যে সবসময় সুখী হয় তা কিন্তু নয়।",
+          "meaning_bn": "ধনী হলেই সুখী নয়।",
           "meaningEn": "The rich are not always happy."
         },
         {
           "japanese": "富は幸福をもたらすとは限らない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সম্পদ সবসময় সুখ বয়ে আনে না।",
+          "meaning_bn": "অর্থ-সম্পদ সবসময় সুখ এনে দেয় না।",
           "meaningEn": "Wealth does not always bring us happiness."
         }
       ],
@@ -12717,14 +12717,14 @@
           "japanese": "これが彼のたった一つの希望であった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটিই ছিল তার একমাত্র আশা।",
+          "meaning_bn": "এটাই ছিল তার একমাত্র আশা।",
           "meaningEn": "This was his one and only hope."
         },
         {
           "japanese": "空港の近くのホテルを希望します。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি বিমানবন্দরের কাছের কোনো হোটেল পছন্দ করব।",
+          "meaning_bn": "বিমানবন্দরের কাছের হোটেলটাই আমি চাই।",
           "meaningEn": "I prefer a hotel by the airport."
         }
       ],
@@ -12786,14 +12786,14 @@
           "japanese": "非常の場合は警察を呼びなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জরুরি প্রয়োজনে পুলিশকে ডাকুন।",
+          "meaning_bn": "জরুরি পরিস্থিতিতে পুলিশে ফোন করো।",
           "meaningEn": "Call the police in an emergency."
         },
         {
           "japanese": "彼は非常ボタンをおした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি জরুরি অবস্থার বোতামটি টিপেছিলেন।",
+          "meaning_bn": "তিনি জরুরি বোতামটা চাপলেন।",
           "meaningEn": "He pushed the emergency button."
         }
       ],
@@ -12852,14 +12852,14 @@
           "japanese": "そのショーで観客は大喜びだった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দর্শকরা শোটি দেখে খুব আনন্দ পেয়েছিলেন।",
+          "meaning_bn": "শোটা দেখে দর্শকরা দুর্দান্তভাবে মজা পেয়েছিল।",
           "meaningEn": "The audience was very much entertained by the show."
         },
         {
           "japanese": "観客は金切り声を上げて逃げ去った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চিৎকার করতে করতে দর্শকরা চারিদিকে ছড়িয়ে পড়ল।",
+          "meaning_bn": "দর্শকরা চিৎকার তুলে ছুটে পালাল।",
           "meaningEn": "With a scream, the spectators scattered."
         }
       ],
@@ -12934,14 +12934,14 @@
           "japanese": "科学は観察に基づいている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিজ্ঞান পর্যবেক্ষণের ওপর ভিত্তি করে গড়ে ওঠে।",
+          "meaning_bn": "বিজ্ঞানের ভিত্তি হলো পর্যবেক্ষণ।",
           "meaningEn": "Science rests upon observation."
         },
         {
           "japanese": "野鳥を観察するのはとても面白い。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বুনো পাখি পর্যবেক্ষণ করা খুব মজার।",
+          "meaning_bn": "বুনো পাখি দেখা খুবই মজার।",
           "meaningEn": "Watching wild birds is great fun."
         }
       ],
@@ -13010,14 +13010,14 @@
           "japanese": "彼は階段を一度に三段ずつかけあがった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি এক লাফে তিন ধাপ করে সিঁড়ি বেয়ে উঠলেন।",
+          "meaning_bn": "তিনি একবারে তিন ধাপ করে সিঁড়ি ভাঙলেন।",
           "meaningEn": "He jumped up the steps three at a time."
         },
         {
           "japanese": "私は一度に２段駆け上がった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি একবারে দুই ধাপ করে সিঁড়ি দিয়ে উপরে গেলাম।",
+          "meaning_bn": "আমি একবারে দুই ধাপ করে উপরে উঠে গেলাম।",
           "meaningEn": "I ran upstairs two steps at a time."
         }
       ],
@@ -13076,14 +13076,14 @@
           "japanese": "彼はヨットで太平洋を横断した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি পালতোলা নৌকায় করে প্রশান্ত মহাসাগর পাড়ি দিয়েছিলেন।",
+          "meaning_bn": "সে নৌকায় করে প্রশান্ত মহাসাগর পেরিয়েছিল।",
           "meaningEn": "He crossed the Pacific Ocean in a sailboat."
         },
         {
           "japanese": "道路を横断する時は気を付けなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রাস্তা পার হওয়ার সময় সাবধান থেকো।",
+          "meaning_bn": "রাস্তা পার হওয়ার সময় সাবধান হও।",
           "meaningEn": "Take care when you cross the street."
         }
       ],
@@ -13157,14 +13157,14 @@
           "japanese": "事態は非常に深刻である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পরিস্থিতি খুবই গুরুতর।",
+          "meaning_bn": "পরিস্থিতিটা খুবই গুরুতর।",
           "meaningEn": "The situation is very serious."
         },
         {
           "japanese": "彼は負けたことを深刻にうけとめた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি পরাজয়টাকে খুব গুরুত্বের সাথে নিয়েছেন।",
+          "meaning_bn": "হারের বেদনাটা তিনি গভীরভাবে নিয়েছিলেন।",
           "meaningEn": "He took his defeat hard."
         }
       ],
@@ -13229,14 +13229,14 @@
           "japanese": "間違いを犯して申し訳ありません。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ভুলের জন্য আমি আন্তরিকভাবে দুঃখিত।",
+          "meaning_bn": "ভুলটার জন্য দুঃখিত।",
           "meaningEn": "I'm very sorry about the mistake."
         },
         {
           "japanese": "申し訳ありませんが、満席です。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দুঃখিত, সব আসন পূর্ণ হয়ে গেছে।",
+          "meaning_bn": "দুঃখিত, ফ্লাইটটা ভর্তি হয়ে গেছে।",
           "meaningEn": "I'm sorry, the flight is full."
         }
       ],
@@ -13293,14 +13293,14 @@
           "japanese": "彼はそれについて知っている様だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মনে হচ্ছে তিনি এ বিষয়ে জানেন।",
+          "meaning_bn": "বিষয়টা সে জানে বলেই মনে হচ্ছে।",
           "meaningEn": "It seems that he knows about it."
         },
         {
           "japanese": "この様にして、彼は失敗したのだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এভাবেই তিনি ব্যর্থ হয়েছিলেন।",
+          "meaning_bn": "এভাবেই তিনি ব্যর্থ হলেন।",
           "meaningEn": "This is how he failed."
         }
       ],
@@ -13370,14 +13370,14 @@
           "japanese": "ミスで財産を失った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার একটি ভুলের জন্য সব সম্পদ খোয়ালাম।",
+          "meaning_bn": "একটা ভুলেই আমার সম্পদ শেষ।",
           "meaningEn": "My mistake cost me my fortune."
         },
         {
           "japanese": "彼は財産があっても幸福ではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার সম্পদ তাকে সুখী করতে পারেনি।",
+          "meaning_bn": "সম্পদ থাকলেও তিনি সুখী নন।",
           "meaningEn": "His wealth has not made him happy."
         }
       ],
@@ -13506,14 +13506,14 @@
           "japanese": "このお料理は、パリのエスプリを意識して、味付けしてみました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই খাবারে প্যারিসের রান্নার আমেজ দেওয়ার চেষ্টা করা হয়েছে।",
+          "meaning_bn": "প্যারিসের স্বাদটাকে মাথায় রেখেই খাবারটার মসলা মেশানো হয়েছে।",
           "meaningEn": "This cuisine is seasoned to evoke the esprit of Paris."
         },
         {
           "japanese": "彼女は病院で意識を取り戻した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "হাসপাতালে তার জ্ঞান ফিরে এসেছে।",
+          "meaning_bn": "হাসপাতালে তার জ্ঞান ফিরে এলো।",
           "meaningEn": "She came to in hospital."
         }
       ],
@@ -13591,7 +13591,7 @@
           "japanese": "英語の発音の呼吸がなかなか飲み込めない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এখনো ইংরেজি উচ্চারণের কৌশলটা ধরতে পারছি না।",
+          "meaning_bn": "ইংরেজি উচ্চারণের কৌশলটা আমার মাথায় ঢুকছেই না।",
           "meaningEn": "I still can't get the knack of English pronunciation."
         },
         {
@@ -13658,14 +13658,14 @@
           "japanese": "君の英語は上達している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তোমার ইংরেজি উন্নতির দিকে।",
+          "meaning_bn": "তোমার ইংরেজি এগিয়ে যাচ্ছে।",
           "meaningEn": "Your English is improving."
         },
         {
           "japanese": "彼もやがて英語が上達するであろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সময়ের সাথে সাথে তার ইংরেজি আরও ভালো হবে।",
+          "meaning_bn": "সময়ের সঙ্গে তার ইংরেজিও উন্নতি করবে।",
           "meaningEn": "His English will improve in the course of time."
         }
       ],
@@ -13786,14 +13786,14 @@
           "japanese": "その国は気候が温和だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই দেশের আবহাওয়া খুব মনোরম।",
+          "meaning_bn": "ওই দেশের আবহাওয়া মৃদু।",
           "meaningEn": "That country has a mild climate."
         },
         {
           "japanese": "当地の気候は英国と非常に似ている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এখানকার আবহাওয়া ইংল্যান্ডের আবহাওয়ার মতোই।",
+          "meaning_bn": "এখানকার আবহাওয়া ইংল্যান্ডের সঙ্গে অনেকটাই মিলে যায়।",
           "meaningEn": "The climate here is very similar to that of England."
         }
       ],
@@ -13854,14 +13854,14 @@
           "japanese": "この程度のお金じゃ長くは持たないだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এত অল্প টাকায় বেশিদিন চলবে না।",
+          "meaning_bn": "এই টাকায় বেশিদিন চলবে না।",
           "meaningEn": "This sum of money won't go far."
         },
         {
           "japanese": "どの程度まで彼を信用できるのか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাকে কতটুকু বিশ্বাস করা যায়?",
+          "meaning_bn": "তাকে কোন পর্যন্ত ভরসা করা যায়?",
           "meaningEn": "To what extent can he be trusted?"
         }
       ],
@@ -13930,14 +13930,14 @@
           "japanese": "何がそんなに不満ですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি কী নিয়ে এত অসন্তুষ্ট?",
+          "meaning_bn": "তোমার এত অসন্তোষের কারণ কী?",
           "meaningEn": "What made you so dissatisfied?"
         },
         {
           "japanese": "彼女は不満そうに私をチラッと見た。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে আমার দিকে বিরক্তির দৃষ্টিতে তাকাল।",
+          "meaning_bn": "অসন্তুষ্ট চোখে তিনি আমাকে তাকালেন।",
           "meaningEn": "She threw a disapproving glance at me."
         }
       ],
@@ -14064,14 +14064,14 @@
           "japanese": "この本にはある程度の価値はあります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই বইটির একটি নির্দিষ্ট মূল্য আছে।",
+          "meaning_bn": "এই বইটার কিছু মূল্য আছে।",
           "meaningEn": "This book has a certain value."
         },
         {
           "japanese": "彼は非常に価値のある発見をした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি খুব মূল্যবান একটি আবিষ্কার করেছিলেন।",
+          "meaning_bn": "তিনি খুবই মূল্যবান এক আবিষ্কার করেছিলেন।",
           "meaningEn": "He made a very valuable discovery."
         }
       ],
@@ -14133,14 +14133,14 @@
           "japanese": "日米の利害がこの点で衝突した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এ বিষয়ে জাপান ও আমেরিকার স্বার্থের সংঘাত হয়েছিল।",
+          "meaning_bn": "এই বিষয়ে জাপান ও আমেরিকার স্বার্থ ঠিক মুখোমুখি এসে পড়েছিল।",
           "meaningEn": "Japanese and American interests clashed on this point."
         },
         {
           "japanese": "車がトラックに衝突した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গাড়িটি একটি ট্রাকের সাথে ধাক্কা খেয়েছিল।",
+          "meaning_bn": "গাড়িটা ট্রাকের সঙ্গে ধাক্কা খেল।",
           "meaningEn": "The car collided with a truck."
         }
       ],
@@ -14199,14 +14199,14 @@
           "japanese": "観光ガイドは雇えますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কোনো ট্যুর গাইড কি পাওয়া যাবে?",
+          "meaning_bn": "ভ্রমণ গাইড পাওয়া যাবে কি?",
           "meaningEn": "Is there a tour guide available?"
         },
         {
           "japanese": "カナダは観光にはすばらしい所だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কানাডা ভ্রমণের জন্য চমৎকার একটি জায়গা।",
+          "meaning_bn": "ভ্রমণের জন্য কানাডা দারুণ জায়গা।",
           "meaningEn": "Canada is a great place for sightseeing."
         }
       ],
@@ -14260,14 +14260,14 @@
           "japanese": "その崖は道路の上に突き出ている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পাহাড়ের চূড়াটি রাস্তার ওপর ঝুলে আছে।",
+          "meaning_bn": "খাড়া পাহাড়টা রাস্তার উপর ঝুঁকে আছে।",
           "meaningEn": "The cliff hangs over the road."
         },
         {
           "japanese": "ニューヨークの道路はとても広い。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "নিউইয়র্কের সড়কগুলো খুবই প্রশস্ত।",
+          "meaning_bn": "নিউইয়র্কের রাস্তাগুলো খুবই প্রশস্ত।",
           "meaningEn": "The streets of New York are very wide."
         }
       ],
@@ -14332,14 +14332,14 @@
           "japanese": "どの科目が一番好きですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কোন বিষয়টি সবচেয়ে বেশি পছন্দ করেন?",
+          "meaning_bn": "কোন বিষয়টা তোমার সবচেয়ে পছন্দের?",
           "meaningEn": "Which subject do you like best?"
         },
         {
           "japanese": "学校ではどんな科目を勉強しますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "স্কুলে আপনি কোন কোন বিষয় পড়েন?",
+          "meaning_bn": "স্কুলে তুমি কোন কোন বিষয় পড়ো?",
           "meaningEn": "What subjects do you study at school?"
         }
       ],
@@ -14401,14 +14401,14 @@
           "japanese": "彼に父の持っている積極的が全然ない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাহার মধ্যে তার বাবার মতো কিছু আক্রমণাত্মকতা নেই।",
+          "meaning_bn": "তার মধ্যে বাবার সেই ঝোঁকটুকুও নেই।",
           "meaningEn": "He has none of his father's aggressiveness."
         },
         {
           "japanese": "あの学生はとても積極的だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই ছাত্রটি খুবই সক্রিয়।",
+          "meaning_bn": "ওই ছাত্রটা খুবই উদ্যমী।",
           "meaningEn": "That student is very active."
         }
       ],
@@ -14481,14 +14481,14 @@
           "japanese": "彼女は彼を他の誰かとまちがえた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তাকে অন্য কারও সঙ্গে গুলিয়ে ফেলেছে।",
+          "meaning_bn": "সে তাকে অন্য কারো সঙ্গে গুলিয়ে ফেলেছিল।",
           "meaningEn": "She mixed him up with someone else."
         },
         {
           "japanese": "彼女はもっと他人の言うことを聞くべきだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে মানুষের কথা বেশি শুনতে শোনত।",
+          "meaning_bn": "তার উচিত ছিল অন্যদের কথা বেশি শোনা।",
           "meaningEn": "She should listen more to other people."
         }
       ],
@@ -14540,14 +14540,14 @@
           "japanese": "あなたはあの車をどう処理したのですか？",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি ওই গাড়িটা দিয়ে কী করলেন?",
+          "meaning_bn": "ওই গাড়িটার সঙ্গে তুমি কী করলে?",
           "meaningEn": "What did you do with that car?"
         },
         {
           "japanese": "彼は難問をうまく処理するだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে কঠিন সমস্যাগুলো দায়ের মতো সামলে নেবে।",
+          "meaning_bn": "কঠিন সমস্যাগুলো সে সামলে নেবে।",
           "meaningEn": "He'll cope with difficult problems."
         }
       ],
@@ -14599,7 +14599,7 @@
           "japanese": "マリーゴールドは太陽とともに起きる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গাঁধা সূর্যের সঙ্গে জেগে ওঠে।",
+          "meaning_bn": "গাঁদা ফুল সূর্যের সঙ্গে সঙ্গে ফোটে।",
           "meaningEn": "The marigold rises with the sun."
         },
         {
@@ -14654,14 +14654,14 @@
           "japanese": "そのショーで観客は大喜びだった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দর্শকরা সেই অনুষ্ঠানে চমৎকার ভাবে উপভোগ করেছিল।",
+          "meaning_bn": "শোটা দেখে দর্শকরা মাতোয়ারা হয়ে গিয়েছিল।",
           "meaningEn": "The audience was very much entertained by the show."
         },
         {
           "japanese": "観客は金切り声を上げて逃げ去った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চিৎকার করতে করতে দর্শকরা চারদিকে ছড়িয়ে পড়ল।",
+          "meaning_bn": "দর্শকরা চিৎকার করে ছুটে পালাল।",
           "meaningEn": "With a scream, the spectators scattered."
         }
       ],
@@ -14721,14 +14721,14 @@
           "japanese": "いや、当初の考えはそうでした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "না, প্রথমটা তাই ভেবেছিলাম।",
+          "meaning_bn": "না, শুরুতে ভাবনাটা এমনই ছিল।",
           "meaningEn": "Or that was the idea."
         },
         {
           "japanese": "いや、今は持ってない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "না, এখন সঙ্গে নেই।",
+          "meaning_bn": "না, এখন আমার কাছে নেই।",
           "meaningEn": "No, I don't have it with me."
         }
       ],
@@ -14784,14 +14784,14 @@
           "japanese": "彼は医師になるために勉強している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে চিকিৎসক হতে চাইলে পড়াশুনা করছে।",
+          "meaning_bn": "ডাক্তার হওয়ার জন্য সে পড়াশোনা করছে।",
           "meaningEn": "He studies with a view to becoming a doctor."
         },
         {
           "japanese": "医師はすぐに手術をする事に決めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চিকিৎসক সঙ্গে সঙ্গে অপারেশন করার সিদ্ধান্ত নিলেন।",
+          "meaning_bn": "ডাক্তার সাথে সাথে অস্ত্রোপচারের সিদ্ধান্ত নিলেন।",
           "meaningEn": "The doctor decided to operate at once."
         }
       ],
@@ -14856,14 +14856,14 @@
           "japanese": "その靴は登山には向かないよ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই জুতা পাহাড় চড়াতে ব্যবহার করা যায় না।",
+          "meaning_bn": "ওই জুতো পাহাড়ে ওঠার উপযোগী নয়।",
           "meaningEn": "Those shoes won't do for climbing."
         },
         {
           "japanese": "一行はその山の登山に失敗した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দলটি সেই পাহাড়ে উঠতে সক্ষম হতে পারে নি।",
+          "meaning_bn": "দলটা পাহাড়ে ওঠায় ব্যর্থ হয়েছিল।",
           "meaningEn": "The party did not succeed in climbing the mountain."
         }
       ],
@@ -14929,14 +14929,14 @@
           "japanese": "ココの知能指数を調べるのは容易ではない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কোকোর মেধা পরীক্ষা করাটা সহজ নয়।",
+          "meaning_bn": "কোকোর বুদ্ধিমত্তা মাপা সহজ কাজ নয়।",
           "meaningEn": "Testing Koko's IQ is not easy."
         },
         {
           "japanese": "彼女は容易に試験にとおると思う。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি মনে করি সে সহজেই পরীক্ষায় উত্তীর্ণ হবে।",
+          "meaning_bn": "সে সহজেই পরীক্ষায় পাস করবে বলে আমি মনে করি।",
           "meaningEn": "I expect her to pass the examination easily."
         }
       ],
@@ -14997,14 +14997,14 @@
           "japanese": "コンピューターは急速な進化を遂げた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কম্পিউটার দ্রুত উন্নতি করেছে।",
+          "meaning_bn": "কম্পিউটার দ্রুত এগিয়েছে।",
           "meaningEn": "Computers have made rapid progress."
         },
         {
           "japanese": "彼女は急速に英語力が伸びた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার ইংরেজি দক্ষতা দ্রুত উন্নতি করেছে।",
+          "meaning_bn": "তার ইংরেজি দক্ষতা দ্রুত বেড়েছে।",
           "meaningEn": "Her proficiency in English rapidly improved."
         }
       ],
@@ -15069,14 +15069,14 @@
           "japanese": "神は存在すると思いますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি মনে করেন ভগবান আছেন?",
+          "meaning_bn": "আপনি কি মনে করেন আল্লাহ-খোদার অস্তিত্ব আছে?",
           "meaningEn": "Do you believe that God exists?"
         },
         {
           "japanese": "彼は私にとって父親のような存在だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি আমার কাছে বাবার মতো।",
+          "meaning_bn": "আমার কাছে তিনি বাবার মতোই।",
           "meaningEn": "He has been like a father to me."
         }
       ],
@@ -15132,14 +15132,14 @@
           "japanese": "彼女は初めての飛行にたいへん神経質になっていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তরল তার প্রথম উড্ডয়ন নিয়ে বেশি দুশ্চিন্তায় পড়েছিল।",
+          "meaning_bn": "প্রথম ফ্লাইটের জন্য তিনি বেশ ভীতু হয়ে গিয়েছিলেন।",
           "meaningEn": "She was quite nervous about her first flight."
         },
         {
           "japanese": "リンドバーグは大西洋を横断飛行した最初の人だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "লিন্ডবার্গই পূর্বাত্মকে পার হয়ে যাত্রার প্রথম ব্যক্তি ছিলেন।",
+          "meaning_bn": "লিন্ডবার্গই প্রথম মানুষ যিনি আটলান্টিক পেরিয়ে উড়েছিলেন।",
           "meaningEn": "Lindbergh was the first man to fly across the Atlantic."
         }
       ],
@@ -15203,14 +15203,14 @@
           "japanese": "おまえはオレを殺そうとしている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি আমাকে মেরে ফেলতে চাও।",
+          "meaning_bn": "তুমি আমাকে মারতে চাচ্ছ।",
           "meaningEn": "You are trying to kill me."
         },
         {
           "japanese": "彼はおろかにもがちょうを殺した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে মুখভাতে হাঁসটি মেরে ফেলেছে।",
+          "meaning_bn": "বোকার মতো সে রাজহাঁসটা মেরে ফেলল।",
           "meaningEn": "He killed the goose, foolishly."
         }
       ],
@@ -15271,14 +15271,14 @@
           "japanese": "信号が青に変わったわよ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সветофор সবুজ হয়ে গেছে।",
+          "meaning_bn": "সিগন্যাল সবুজ হয়ে গেছে দেখো!",
           "meaningEn": "The traffic light turned green."
         },
         {
           "japanese": "信号が青に変わるまで待ちなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সветофор সবুজ না হওয়া পর্যন্ত অপেক্ষা করো।",
+          "meaning_bn": "সিগন্যাল সবুজ না হওয়া পর্যন্ত অপেক্ষা করো।",
           "meaningEn": "Wait until the light changes to green."
         }
       ],
@@ -15332,7 +15332,7 @@
           "japanese": "この科目は何単位ですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই কোর্সের কত ইউনিট?",
+          "meaning_bn": "এই কোর্সটার ক্রেডিট কত?",
           "meaningEn": "How many credits is this course?"
         },
         {
@@ -15397,14 +15397,14 @@
           "japanese": "鞄を座席の下に置いてください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ব্যাগটি সিটের নিচে রাখুন।",
+          "meaning_bn": "ব্যাগটা আসনের নিচে রাখুন।",
           "meaningEn": "Stick the bag down under the seat."
         },
         {
           "japanese": "座席をつめていただけませんか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার জন্য একটু জায়গা করে দিতে পারবেন?",
+          "meaning_bn": "আসনটা একটু ছেঁটে দিতে পারবেন কি?",
           "meaningEn": "Would you make room for me?"
         }
       ],
@@ -15467,14 +15467,14 @@
           "japanese": "かけごとのために彼は破産した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জুয়াখেলায়ই তার পতন ঘটেছে।",
+          "meaning_bn": "জুয়া খেলার কারণে তিনি দিশাহারা হয়ে গিয়েছিলেন।",
           "meaningEn": "Gambling brought about his ruin."
         },
         {
           "japanese": "彼が破産したというのは本当だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে ব্যাংক রুপসারি হয়েছে, এটা সত্যি।",
+          "meaning_bn": "তিনি দেউলিয়া হয়ে গেছেন — কথাটা সত্যি।",
           "meaningEn": "It is true that he went bankrupt."
         }
       ],
@@ -15536,14 +15536,14 @@
           "japanese": "医者は彼の苦痛を除いてやった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চিকিৎসক তাকে কষ্ট থেকে মুক্ত করেছেন।",
+          "meaning_bn": "ডাক্তার তাকে কষ্ট থেকে মুক্তি দিলেন।",
           "meaningEn": "The doctor released him from his pain."
         },
         {
           "japanese": "発音の点を除けば、みんな上手なフランス語を話す。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "উচ্চারণ ছাড়া সবাই ভাল ফরাসি বলতে পারে।",
+          "meaning_bn": "উচ্চারণ বাদ দিলে সবাই ভালো ফরাসি বলতে পারে।",
           "meaningEn": "Except for pronunciation, everyone can speak good French."
         }
       ],
@@ -15603,14 +15603,14 @@
           "japanese": "新しい鉄道はまだ完成していない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "নতুন রেলপথ এখনও নির্মাণাধীন।",
+          "meaning_bn": "নতুন রেলপথটা এখনো সম্পূর্ণ হয়নি।",
           "meaningEn": "The new railway is not completed yet."
         },
         {
           "japanese": "私はこの計画をぜひ完成させたい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি এই প্রকল্পটি অবশ্যই সম্পন্ন করতে চাই।",
+          "meaning_bn": "আমি এই পরিকল্পনাটা যেভাবেই হোক শেষ করতে চাই।",
           "meaningEn": "I intend to carry this project through to completion."
         }
       ],
@@ -15670,14 +15670,14 @@
           "japanese": "あの信号の手前で降ろしてください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই সিগনালের আগেই নামিয়ে দেন।",
+          "meaning_bn": "ওই সিগন্যালের আগেই আমাকে নামিয়ে দিন।",
           "meaningEn": "Please let me off on this side of that traffic light."
         },
         {
           "japanese": "このあたりで降ろしてください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এইখানে নামিয়ে দিন।",
+          "meaning_bn": "এই কাছাকাছিতেই আমাকে নামিয়ে দিন।",
           "meaningEn": "Please let me off here."
         }
       ],
@@ -15738,14 +15738,14 @@
           "japanese": "けんかは両方に責任がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জবরদস্তির দায়দায়িত্ব দুই দফারই।",
+          "meaning_bn": "ঝগড়ার জন্য দুজনেরই দায় আছে।",
           "meaningEn": "It takes two to make a quarrel."
         },
         {
           "japanese": "息子の失敗は私が責任を負います。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ছেলের ব্যর্থতার দায় আমিই বহন করব।",
+          "meaning_bn": "ছেলের ব্যর্থতার দায়টা আমারই।",
           "meaningEn": "I am to blame for my son's failure."
         }
       ],
@@ -15814,14 +15814,14 @@
           "japanese": "その男性はスパイとして逮捕された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই পুরুষটিকে গুপ্তচর বলে গ্রেপ্তার করা হয়েছে।",
+          "meaning_bn": "লোকটাকে গুপ্তচর সন্দেহে গ্রেপ্তার করা হয়েছিল।",
           "meaningEn": "The man was arrested as a spy."
         },
         {
           "japanese": "彼らは男を逮捕すべく追いかけた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তাকে গ্রেপ্তার করতে পিছন ধরে পড়েছে।",
+          "meaning_bn": "লোকটাকে ধরার জন্য তারা তার পেছনে ছুটেছিল।",
           "meaningEn": "They chased the man to arrest him."
         }
       ],
@@ -15940,14 +15940,14 @@
           "japanese": "労働者が給料をもらうのは当然だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কর্মীদের বেতন দেওয়াটা স্বাভাবিক।",
+          "meaning_bn": "শ্রমিকরা মজুরি পাওয়াটাই স্বাভাবিক।",
           "meaningEn": "It stands to reason that workers are paid."
         },
         {
           "japanese": "彼は現在の給料に満足していない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার বর্তমান বেতনে সন্তুষ্ট নয়।",
+          "meaning_bn": "বর্তমান বেতনে তিনি সন্তুষ্ট নন।",
           "meaningEn": "He is not content with his present salary."
         }
       ],
@@ -16020,14 +16020,14 @@
           "japanese": "苦痛で彼の顔が歪んでいる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কষ্টে তার মুখ বিকৃত হয়ে গেছে।",
+          "meaning_bn": "কষ্টে তার মুখ বিকৃত হয়ে আছে।",
           "meaningEn": "His face is distorted by pain."
         },
         {
           "japanese": "彼は苦痛で頭がどうかなっている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সুখযন্ত্রণায় তার মন ভেঙে যাচ্ছে।",
+          "meaning_bn": "ব্যথায় তার মাথা ঠিকঠাক চলছে না।",
           "meaningEn": "He's out of his mind with pain."
         }
       ],
@@ -16084,14 +16084,14 @@
           "japanese": "あなたはうちのクラスで歓迎されています。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমাদের ক্লাসে তোমাকে স্বাগতম।",
+          "meaning_bn": "আমাদের ক্লাসে আপনাকে স্বাগত জানানো হচ্ছে।",
           "meaningEn": "You are welcomed in our class."
         },
         {
           "japanese": "彼を訪れるたびに私は歓迎された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তাকে দেখার সময় তাকে স্বাগত জানাত।",
+          "meaning_bn": "তার কাছে গেলেই আমাকে আপ্যায়ন করা হতো।",
           "meaningEn": "I was welcomed whenever I visited him."
         }
       ],
@@ -16214,14 +16214,14 @@
           "japanese": "部屋には家具がない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কক্ষটি খালি, আসবাবপত্র নেই।",
+          "meaning_bn": "ঘরটায় আসবাবপত্রের নামগন্ধ নেই।",
           "meaningEn": "The room was bare of furniture."
         },
         {
           "japanese": "部屋にはほとんど家具がなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কক্ষে খুব কম আসবাবপত্র ছিল।",
+          "meaning_bn": "ঘরটায় প্রায় কোনো আসবাব ছিল না।",
           "meaningEn": "There was little furniture in the room."
         }
       ],
@@ -16278,14 +16278,14 @@
           "japanese": "彼は首相を辞めざるを得なかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাকে প্রধানমন্ত্রী পদের থেকে অবসর নেওয়াতে বাধ্য করা হয়েছে।",
+          "meaning_bn": "তাকে প্রধানমন্ত্রীর পদ ছাড়তেই হয়েছিল।",
           "meaningEn": "He was forced to resign as prime minister."
         },
         {
           "japanese": "今は仕事を辞めたいとは思わない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই মুহূর্তে চাকরি ছেড়ে দিতে চাই না।",
+          "meaning_bn": "এই মুহূর্তে চাকরি ছাড়তে ইচ্ছে করছে না।",
           "meaningEn": "I don't want to resign my job at present."
         }
       ],
@@ -16410,14 +16410,14 @@
           "japanese": "馬に乗ることができますか？",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি ঘোড়া চালান শিখেছেন?",
+          "meaning_bn": "তুমি কি ঘোড়ায় চড়তে পারো?",
           "meaningEn": "Can you ride a horse?"
         },
         {
           "japanese": "もらい者の馬の口の中をのぞくな。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দান করার পুরস্কারের ঘোড়ার মুখে চোখ ফোটানো না।",
+          "meaning_bn": "উপহার পাওয়া ঘোড়ার মুখের ভেতরে তাকাতে যেয়ো না।",
           "meaningEn": "Don't look a gift horse in the mouth."
         }
       ],
@@ -16483,14 +16483,14 @@
           "japanese": "愛とは夢にまで彼女を見ることだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "প্রেম মানেই স্বপ্নে তাকে পাওয়া।",
+          "meaning_bn": "ভালোবাসা মানে স্বপ্নেও যাকে দেখতে থাকা।",
           "meaningEn": "Love is seeing her in your dreams."
         },
         {
           "japanese": "彼への愛はもう冷めてしまった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার প্রেমের আগুন আর নেই।",
+          "meaning_bn": "তার প্রতি আমার ভালোবাসা আগেই ঠান্ডা হয়ে গেছে।",
           "meaningEn": "My love for him has already cooled."
         }
       ],
@@ -16558,14 +16558,14 @@
           "japanese": "その国は石油が豊富である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই দেশে তেলের সম্পদ উত্তর।",
+          "meaning_bn": "ওই দেশে তেলের ভাণ্ডার প্রচুর।",
           "meaningEn": "Oil is abundant in that country."
         },
         {
           "japanese": "英語はイディオムが豊富である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ইংরেজি ভাষা উপমা ভাষায় ভরা।",
+          "meaning_bn": "ইংরেজি ভাষায় বাগধারার অভাব নেই।",
           "meaningEn": "English abounds in idioms."
         }
       ],
@@ -16691,14 +16691,14 @@
           "japanese": "あなたの未来に乾杯！",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তোমার ভবিষ্যতের জন্য টোস্ট!",
+          "meaning_bn": "তোমার ভবিষ্যতের জন্য শুভকামনা!",
           "meaningEn": "To your future!"
         },
         {
           "japanese": "彼はいつも未来に目をむけている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে সবসময় ভবিষ্যতের দিকে তাকিয়ে থাকে।",
+          "meaning_bn": "তিনি সবসময় ভবিষ্যতের দিকেই তাকিয়ে থাকেন।",
           "meaningEn": "He is always looking to the future."
         }
       ],
@@ -16751,14 +16751,14 @@
           "japanese": "最高の舞台だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আয়োজনটি চমৎকার ছিল।",
+          "meaning_bn": "মঞ্চায়নটা দুর্দান্ত ছিল।",
           "meaningEn": "The performance was excellent."
         },
         {
           "japanese": "その物語の舞台は明治末期の日本である。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গল্পের দৃশ্যটি শিঙ্গির সমাপ্তির জাপান।",
+          "meaning_bn": "গল্পটার পটভূমি মেইজি যুগের শেষ দিকের জাপান।",
           "meaningEn": "The setting of the story is Japan in the late Meiji period."
         }
       ],
@@ -16833,14 +16833,14 @@
           "japanese": "彼は母親が死亡したという電報を受け取った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে তার মা মারা গেছেন এমন টেলিগ্রাম পেয়েছে।",
+          "meaning_bn": "মা মারা গেছেন জানিয়ে তিনি একটা টেলিগ্রাম পেলেন।",
           "meaningEn": "He received a telegram saying that his mother had died."
         },
         {
           "japanese": "死亡により人口は減少しつつある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মৃত্যুর কারণে জনসংখ্যা কমাতে থাকছে।",
+          "meaning_bn": "মৃত্যুর কারণে জনসংখ্যা কমছে।",
           "meaningEn": "The population is dying off."
         }
       ],
@@ -16893,14 +16893,14 @@
           "japanese": "君はもっと冷静に行動すべきだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তুমি আরো শান্তভাবে আচরণ করা উচিত।",
+          "meaning_bn": "তুমি আরও শান্ত হয়ে আচরণ করা উচিত।",
           "meaningEn": "You should act more calmly."
         },
         {
           "japanese": "彼女は知らせを冷静に受け止めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে খবরটি শান্তভাবে গৃহণ করেছিল।",
+          "meaning_bn": "খবরটা তিনি শান্ত মাথায় নিলেন।",
           "meaningEn": "She took the news calmly."
         }
       ],
@@ -16958,14 +16958,14 @@
           "japanese": "この家は住むのにとても快適だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই বাড়িতে বাস করা খুবই আরামদায়ক।",
+          "meaning_bn": "এই বাড়িটায় থাকা খুবই আরামদায়ক।",
           "meaningEn": "This house is very comfortable to live in."
         },
         {
           "japanese": "帰りの旅はとても快適だった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ফেরার যাত্রাটি খুবই আরামদায়ক ছিল।",
+          "meaning_bn": "ফেরার পথের যাত্রাটা খুবই আরামদায়ক ছিল।",
           "meaningEn": "The trip back was very comfortable."
         }
       ],
@@ -17035,14 +17035,14 @@
           "japanese": "主婦は節約に努めるべきである。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গৃহিণী অর্থের সাশ্রয়ী থাকা উচিত।",
+          "meaning_bn": "গৃহিণীর উচিত সঞ্চয়ী হওয়া।",
           "meaningEn": "A housewife should be economical."
         },
         {
           "japanese": "主婦は家庭の仕事がたくさんある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "গৃহিণীর ঘরের কাজ বহু।",
+          "meaning_bn": "গৃহিণীর উপর ঘরের অনেক কাজের দায় থাকে।",
           "meaningEn": "A housewife has many domestic duties."
         }
       ],
@@ -17107,14 +17107,14 @@
           "japanese": "彼女は赤十字に寄付した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে লাল চাকের জন্য অনুসরণ করেছে।",
+          "meaning_bn": "তিনি রেড ক্রিসেন্টে অনুদান দিয়েছিলেন।",
           "meaningEn": "She contributed to the Red Cross."
         },
         {
           "japanese": "彼らは教会への寄付を集めている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা চার্চের জন্য অনুসরণ সংগ্রহ করছে।",
+          "meaning_bn": "তারা গির্জার জন্য অনুদান জোগাড় করছে।",
           "meaningEn": "They are collecting contributions for the church."
         }
       ],
@@ -17179,14 +17179,14 @@
           "japanese": "私は人込みを割って前進した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ভিড় পার করে এগিয়ে গেছিলাম।",
+          "meaning_bn": "মানুষের ভিড় ঠেলে আমি এগিয়ে গেলাম।",
           "meaningEn": "I made my way through the crowd."
         },
         {
           "japanese": "彼は人込みの中で友人を見失った。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে ভিড়ের মধ্যে বন্ধুকে হারাতে পেরেছে।",
+          "meaning_bn": "ভিড়ের মধ্যে তিনি বন্ধুকে চোখের আড়ালে হারিয়ে ফেললেন।",
           "meaningEn": "He lost sight of his friend in the crowd."
         }
       ],
@@ -17236,14 +17236,14 @@
           "japanese": "彼らは私を笑顔で迎えてくれた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা হাসিমুখে আমার অভ্যর্থনা জানিয়েছে।",
+          "meaning_bn": "তারা হাসিমুখে আমাকে বরণ করল।",
           "meaningEn": "They greeted me with a smile."
         },
         {
           "japanese": "ナンシーはなかなか笑顔を見せない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ন্যান্সি খুব কমই হাসে।",
+          "meaning_bn": "ন্যান্সি হাসেই না প্রায় কখনো।",
           "meaningEn": "Nancy seldom smiles."
         }
       ],
@@ -17321,14 +17321,14 @@
           "japanese": "動物園にはたくさんの種類の動物がいる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জুড়ের মধ্যে অনেক ধরনের প্রাণী আছে।",
+          "meaning_bn": "চিড়িয়াখানায় বিভিন্ন জাতের পশু আছে।",
           "meaningEn": "There are many kinds of animals in the zoo."
         },
         {
           "japanese": "どんな種類のビールがありますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কোন কোন ধরনের বিয়ার থাকে?",
+          "meaning_bn": "তোমাদের কাছে কোন কোন ধরনের বিয়ার আছে?",
           "meaningEn": "What kinds of beers do you have?"
         }
       ],
@@ -17408,14 +17408,14 @@
           "japanese": "私たちは余分に１０ドル必要だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমাদের আর দশ ডলার লাগবে।",
+          "meaning_bn": "আমাদের আরও ১০ ডলার লাগবে।",
           "meaningEn": "We'll need an extra ten dollars."
         },
         {
           "japanese": "余分の時間がたくさんある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমাদের খুব বেশি সময় আছে।",
+          "meaning_bn": "আমাদের হাতে বাড়তি অনেক সময় আছে।",
           "meaningEn": "We have plenty of time to spare."
         }
       ],
@@ -17471,14 +17471,14 @@
           "japanese": "彼らは王の殺害をたくらんでいる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা রাজাকে মারার সূচনা করেছে।",
+          "meaning_bn": "তারা রাজাকে হত্যার ষড়যন্ত্র করছে।",
           "meaningEn": "They are plotting to kill the king."
         },
         {
           "japanese": "王はその音楽を大いに楽しまれた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রাজ সেই গানটিতে বিশেষভাবে উৎসুক ছিলেন।",
+          "meaning_bn": "রাজা সেই সুরে দারুণভাবে আনন্দিত হলেন।",
           "meaningEn": "The king was greatly entertained by the music."
         }
       ],
@@ -17529,14 +17529,14 @@
           "japanese": "「いいえ」とイギリス人は繰り返しました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "\"না\", ইংরেজি লোকটি বলতে লাগল।",
+          "meaning_bn": "ইংরেজ লোকটা বলল, “না”।",
           "meaningEn": "\"No,\" repeated the Englishman."
         },
         {
           "japanese": "先生は私にその文を繰り返させた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শিক্ষক আমাকে সেই বাক্যটি হাতের দিয়ে বলেছিল।",
+          "meaning_bn": "শিক্ষক আমাকে বাক্যটা আবার বলালেন।",
           "meaningEn": "The teacher made me repeat the sentence."
         }
       ],
@@ -17708,14 +17708,14 @@
           "japanese": "あの島は熱帯性気候です。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সেই দ্বীপটির জলবায়ু উষ্ণ।",
+          "meaning_bn": "ওই দ্বীপের আবহাওয়া গ্রীষ্মমণ্ডলীয়।",
           "meaningEn": "That island has a tropical climate."
         },
         {
           "japanese": "この種の植物は熱帯地方にのみ育ちます。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই ধরনের গাছটি শুধুই গাছের দেশের উপর উল্লম্ব।",
+          "meaning_bn": "এই জাতের গাছ শুধু ক্রান্তীয় অঞ্চলেই জন্মায়।",
           "meaningEn": "This kind of plant grows only in the tropical regions."
         }
       ],
@@ -17788,14 +17788,14 @@
           "japanese": "宿の主人は召使い達にがなりたてた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রোববার সে চাচারদের উপর তীব্রভাবে চিৎকার করেছে।",
+          "meaning_bn": "সরাইখানার মালিক কাজের লোকদের উপর চিৎকার করে বকছিল।",
           "meaningEn": "The landlord barked at his servants."
         },
         {
           "japanese": "旅行者は一夜の宿を求めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সফল্যসমাপ্তিটি একজন রাতের আশ্রয় চাইল।",
+          "meaning_bn": "ভ্রমণকারী এক রাতের থাকার জায়গা চাইলেন।",
           "meaningEn": "The tourist asked for lodging for the night."
         }
       ],
@@ -17929,14 +17929,14 @@
           "japanese": "何の冒険もしないなら、何も得られない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কোনো হাত নিক্ষেপ নকললে, ফলও নকল।",
+          "meaning_bn": "ঝুঁকি না নিলে লাভও নেই।",
           "meaningEn": "Nothing ventured, nothing gained."
         },
         {
           "japanese": "私は去年の夏の冒険を覚えている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার গত গ্রীষ্মের অভিযানের কথা মনে আছে।",
+          "meaning_bn": "আমি গত গ্রীষ্মের অ্যাডভেঞ্চারটা মনে করছি।",
           "meaningEn": "I remember last summer's adventure."
         }
       ],
@@ -18002,14 +18002,14 @@
           "japanese": "彼女は彼に資金を集めるように依頼した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি তাকে তহবিল সংগ্রহের জন্য অনুরোধ করেছিলেন।",
+          "meaning_bn": "তিনি তাকে টাকা জোগাড় করার অনুরোধ করলেন।",
           "meaningEn": "She asked him to raise the funds."
         },
         {
           "japanese": "私が依頼すべきでしょうね。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমারই তো জিজ্ঞাসা করা উচিত ছিল, তাই না?",
+          "meaning_bn": "অনুরোধটা তো আমারই করা উচিত।",
           "meaningEn": "I ought to ask, oughtn't I?"
         }
       ],
@@ -18087,14 +18087,14 @@
           "japanese": "私はすでに覚悟はできています。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ইতিমধ্যে প্রস্তুত।",
+          "meaning_bn": "আমি ইতিমধ্যে মানসিক প্রস্তুতি নিয়ে ফেলেছি।",
           "meaningEn": "I am already prepared."
         },
         {
           "japanese": "最悪の場合の覚悟はできていますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি সবচেয়ে খারাপ পরিস্থিতির জন্য প্রস্তুত?",
+          "meaning_bn": "সবচেয়ে খারাপ পরিস্থিতির জন্য কি তোমার প্রস্তুতি আছে?",
           "meaningEn": "Are you prepared for the worst?"
         }
       ],
@@ -18159,14 +18159,14 @@
           "japanese": "彼らは船を岸に引き上げた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা তাদের নৌকা তীরে টেনে আনল।",
+          "meaning_bn": "তারা নৌকাটা তীরে টেনে তুলল।",
           "meaningEn": "They drew their boat on the beach."
         },
         {
           "japanese": "彼は通りかかった船に助けられた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "একটি পাশ দিয়ে যাওয়া জাহাজ তাকে উদ্ধার করেছিল।",
+          "meaning_bn": "পথ চলতে থাকা একটা জাহাজ তাকে উদ্ধার করেছিল।",
           "meaningEn": "He was picked up by a passing ship."
         }
       ],
@@ -18228,14 +18228,14 @@
           "japanese": "これをきいたとたん、彼は真っ青になった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটি শোনার সাথে সাথে তার মুখ ফ্যাকাশে হয়ে গেল।",
+          "meaning_bn": "এটা শুনেই তার মুখ ফ্যাসাঁ হয়ে গেল।",
           "meaningEn": "On hearing this, he turned pale."
         },
         {
           "japanese": "母はその知らせを聞いた途端青ざめた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "খবরটা শোনার সাথে সাথে আমার মায়ের মুখ ফ্যাকাশে হয়ে গেল।",
+          "meaning_bn": "খবরটা শুনে মা ফ্যাসিয়ে গেলেন।",
           "meaningEn": "My mother grew pale on hearing the news."
         }
       ],
@@ -18298,14 +18298,14 @@
           "japanese": "ここでの喫煙は許可されていません。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এখানে ধূমপান করা নিষিদ্ধ।",
+          "meaning_bn": "এখানে ধূমপান করার অনুমতি নেই।",
           "meaningEn": "Smoking is not permitted here."
         },
         {
           "japanese": "彼はその学校に入学を許可された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাকে স্কুলে ভর্তি করা হয়েছিল।",
+          "meaning_bn": "তাকে সেই স্কুলে ভর্তির অনুমতি দেওয়া হয়েছিল।",
           "meaningEn": "He was admitted to the school."
         }
       ],
@@ -18375,14 +18375,14 @@
           "japanese": "最後まで戦い抜こう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আসুন শেষ পর্যন্ত লড়াই করি।",
+          "meaning_bn": "শেষ মুহূর্ত পর্যন্ত লড়াই চালিয়ে যাই।",
           "meaningEn": "Let's fight to the last."
         },
         {
           "japanese": "たまに朝飯を抜いたって、別に悪いことじゃないよ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মাঝে মাঝে সকালের নাস্তা না খাওয়া তেমন কোনো অপরাধ নয়।",
+          "meaning_bn": "মাঝে মাঝে সকালের খাবার না খেলে দোষের কিছু নেই।",
           "meaningEn": "It's no crime to skip breakfast once in a while."
         }
       ],
@@ -18439,14 +18439,14 @@
           "japanese": "バスの便はもっと良くて当然だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বাসের সুবিধা আরও ভালো হওয়া উচিত।",
+          "meaning_bn": "বাস সার্ভিসটা আরও ভালো হওয়াই উচিত ছিল।",
           "meaningEn": "There ought to be a better bus service."
         },
         {
           "japanese": "その便に座席を２つ予約できますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি কি ওই ফ্লাইটে দুটো সিট বুক করতে পারি?",
+          "meaning_bn": "ওই ফ্লাইটে কি দুটো আসন বুক করা যাবে?",
           "meaningEn": "Can I book two seats on that flight?"
         }
       ],
@@ -18511,14 +18511,14 @@
           "japanese": "私は自分の力で留学するつもりだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি নিজের চেষ্টায় বিদেশে পড়তে যাব।",
+          "meaning_bn": "আমি নিজের চেষ্টায় বিদেশে পড়তে যাব।",
           "meaningEn": "I will study abroad on my own."
         },
         {
           "japanese": "私は両親と留学のことを相談した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি আমার বাবা-মায়ের সাথে বিদেশে পড়াশোনার বিষয়ে কথা বলেছি।",
+          "meaning_bn": "আমি বাবা-মায়ের সঙ্গে বিদেশে পড়ার ব্যাপারে আলোচনা করেছি।",
           "meaningEn": "I talked with my parents about my studying abroad."
         }
       ],
@@ -18579,14 +18579,14 @@
           "japanese": "ビルはその罪を犯していなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিল ওই অপরাধটি করেনি।",
+          "meaning_bn": "বিল এই অপরাধটা করেনি।",
           "meaningEn": "Bill did not commit the crime."
         },
         {
           "japanese": "彼は罪の気持ちがなくなっていった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার অপরাধবোধ ধীরে ধীরে কমে গিয়েছিল।",
+          "meaning_bn": "তার ভেতরের অপরাধবোধটা ধীরে ধীরে কমে গেল।",
           "meaningEn": "His sense of guilt was diminished."
         }
       ],
@@ -18652,14 +18652,14 @@
           "japanese": "彼はその問題を解こうと努力した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি সমস্যাটি সমাধানের জন্য আপ্রাণ চেষ্টা করেছিলেন।",
+          "meaning_bn": "সমস্যাটা সমাধানের চেষ্টায় তিনি প্রাণপণ পরিশ্রম করেছিলেন।",
           "meaningEn": "He exerted himself to solve the problem."
         },
         {
           "japanese": "彼は努力が足りないので失敗した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "চেষ্টার অভাবে তিনি ব্যর্থ হয়েছেন।",
+          "meaning_bn": "পরিশ্রমের অভাবের কারণে তিনি ব্যর্থ হলেন।",
           "meaningEn": "He failed due to lack of effort."
         }
       ],
@@ -18716,14 +18716,14 @@
           "japanese": "精神は肉体とともに発達させるべきである。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "শরীরের পাশাপাশি মনেরও বিকাশ ঘটানো উচিত।",
+          "meaning_bn": "শরীরের সঙ্গে সঙ্গে মনেরও বিকাশ ঘটানো উচিত।",
           "meaningEn": "The mind should be developed along with the body."
         },
         {
           "japanese": "読書は精神を育てる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বই পড়া মানসিক বিকাশ ঘটায়।",
+          "meaning_bn": "বই পড়া মনকে লালন করে।",
           "meaningEn": "Reading develops the mind."
         }
       ],
@@ -18866,14 +18866,14 @@
           "japanese": "君はもっと冷静に行動すべきだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার আরও শান্তভাবে কাজ করা উচিত।",
+          "meaning_bn": "তুমি আরও শান্তভাবে আচরণ করা উচিত।",
           "meaningEn": "You should act more calmly."
         },
         {
           "japanese": "彼女は知らせを冷静に受け止めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি শান্তভাবে খবরটি গ্রহণ করেছিলেন।",
+          "meaning_bn": "খবরটা তিনি শান্তভাবে গ্রহণ করলেন।",
           "meaningEn": "She took the news calmly."
         }
       ],
@@ -18940,14 +18940,14 @@
           "japanese": "とうとう私の姉は婚約した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "অবশেষে আমার বোনের বাগদান হলো।",
+          "meaning_bn": "অবশেষে আমার বোনের বাগদান হয়ে গেল।",
           "meaningEn": "Finally, my sister got engaged."
         },
         {
           "japanese": "彼女は婚約したら幸福になるでしょう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বাগদান হলে তিনি খুশি হবেন।",
+          "meaning_bn": "বাগদান হলে তিনি সুখী হবেন।",
           "meaningEn": "She will be happy when she gets engaged."
         }
       ],
@@ -19010,14 +19010,14 @@
           "japanese": "読書の喜びほど大きな喜びはない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বই পড়ার আনন্দের চেয়ে বড় কোনো আনন্দ নেই।",
+          "meaning_bn": "বই পড়ার আনন্দের চেয়ে বড় আনন্দ আর নেই।",
           "meaningEn": "No pleasure is greater than that of reading."
         },
         {
           "japanese": "山頂から日の出を見るのは喜びだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পাহাড়ের চূড়া থেকে সূর্যোদয় দেখা এক দারুণ আনন্দের বিষয়।",
+          "meaning_bn": "পাহাড়ের চূড়া থেকে সূর্যোদয় দেখা এক আনন্দের ব্যাপার।",
           "meaningEn": "To see the sunrise from a mountaintop is a delight."
         }
       ],
@@ -19145,14 +19145,14 @@
           "japanese": "アーア、絶対うまくいくと思ったのになあ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আরে ধুর! আমি ভেবেছিলাম এটা নিশ্চিতভাবে কাজ করবে।",
+          "meaning_bn": "আরে বাবা! মনে হচ্ছিল এটা অবশ্যই কাজে দেবে।",
           "meaningEn": "Oh man! I was sure this was going to work out."
         },
         {
           "japanese": "急がないと絶対電車に間に合わないぞ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তাড়াতাড়ি করো, নাহলে আমরা কোনোভাবেই ট্রেন ধরতে পারব না!",
+          "meaning_bn": "তাড়াতাড়ি না করলে ট্রেনটা ধরতে পারব না কোনোভাবেই!",
           "meaningEn": "Hurry or we'll never make the train!"
         }
       ],
@@ -19222,14 +19222,14 @@
           "japanese": "私は幸運にもよい席がとれました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ভাগ্যের জোরে আমি একটি ভালো সিট পেয়েছি।",
+          "meaning_bn": "ভাগ্যের বিন্দু মাত্র আমি ভালো আসন পেয়েছি।",
           "meaningEn": "I was lucky enough to get a good seat."
         },
         {
           "japanese": "私は幸運にもよい仕事を見つけた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ভাগ্য ভালো ছিল যে আমি একটি ভালো কাজ খুঁজে পেয়েছি।",
+          "meaning_bn": "সৌভাগ্যক্রমে আমি ভালো একটা কাজ খুঁজে পেয়েছি।",
           "meaningEn": "I had the luck to find a good job."
         }
       ],
@@ -19352,14 +19352,14 @@
           "japanese": "シート横にあるノブを前に動かし、シートを倒します。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সিটের পাশের নবটি সামনের দিকে ঘুরিয়ে সিটটি হেলিয়ে দিন।",
+          "meaning_bn": "আসনের পাশের নবটা সামনে সরিয়ে আসনটা ভাঁজ করুন।",
           "meaningEn": "Move the knob at the side of the seat forwards, collapse the seat."
         },
         {
           "japanese": "座席の背を倒してもいいですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি কি আমার সিটটি পেছনে হেলাতে পারি?",
+          "meaning_bn": "আমার আসনের পেছনটা ভাঁজ করতে পারি কি?",
           "meaningEn": "May I put my seat back?"
         }
       ],
@@ -19423,14 +19423,14 @@
           "japanese": "どうしてこんな上等のぶどう酒を今まで取って置いたのか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কেন এতদিন ধরে এমন চমৎকার মদ জমিয়ে রেখেছেন?",
+          "meaning_bn": "এত চমৎকার ওয়াইন এতদিন জমিয়ে রেখেছিলে কেন?",
           "meaningEn": "Why have you kept such an excellent wine back till now?"
         },
         {
           "japanese": "もっと上等なのを見せてくれ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমাকে এর চেয়ে ভালো একটা দেখান।",
+          "meaning_bn": "আরও উন্নত মানেরটা দেখাও আমাকে।",
           "meaningEn": "Show me a better one."
         }
       ],
@@ -19496,14 +19496,14 @@
           "japanese": "少年老い易く学成り難し。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বিদ্যা অনন্ত, কিন্তু সময় অতি সংক্ষিপ্ত।",
+          "meaning_bn": "শিল্প অনেক বড়, আর জীবন খুবই ক্ষণস্থায়ী।",
           "meaningEn": "Art is long, time is fleeting."
         },
         {
           "japanese": "あの老人は食べ物に難しい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই বৃদ্ধ লোকটির খাবারের বিষয়ে অনেক বায়নাক্কা আছে।",
+          "meaning_bn": "ওই বুড়ো মানুষটা খাওয়া-দাওয়ায় বড় বাছবিচার করেন।",
           "meaningEn": "That old man is a fussy eater."
         }
       ],
@@ -19557,14 +19557,14 @@
           "japanese": "この音楽はバッハによって作曲された。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই সুরটি বাখ তৈরি করেছেন।",
+          "meaning_bn": "এই সুরটা বাখ রচনা করেছিলেন।",
           "meaningEn": "This music was composed by Bach."
         },
         {
           "japanese": "私が彼女の歌を作曲しました。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি তার জন্য গানটি লিখেছিলাম।",
+          "meaning_bn": "তার জন্য গানটা আমিই বানিয়েছিলাম।",
           "meaningEn": "I wrote the song for her."
         }
       ],
@@ -19621,14 +19621,14 @@
           "japanese": "どのような支払方法がありますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "পেমেন্ট করার কী কী উপায় আছে?",
+          "meaning_bn": "পেমেন্টের কী কী উপায় আছে?",
           "meaningEn": "What payment options are available?"
         },
         {
           "japanese": "料金はここでお支払いください。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনার ভাড়া এখানে পরিশোধ করুন।",
+          "meaning_bn": "ভাড়া এখানে দিয়ে দিন।",
           "meaningEn": "Pay your fare here."
         }
       ],
@@ -19804,14 +19804,14 @@
           "japanese": "お勤めはどちらですか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কোথায় কাজ করেন?",
+          "meaning_bn": "আপনি কোথায় কাজ করেন?",
           "meaningEn": "Who do you work for?"
         },
         {
           "japanese": "母は勤めの帰りに買い物をします。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার মা অফিস থেকে ফেরার পথে বাজার করেন।",
+          "meaning_bn": "অফিসের ফেরত পথে মা দোকানদোয়ার করেন।",
           "meaningEn": "My mother does her usual shopping on her way home from work."
         }
       ],
@@ -19877,14 +19877,14 @@
           "japanese": "遅刻するのではないかと心配した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ভয় পাচ্ছিলাম যে আমার দেরি হয়ে যেতে পারে।",
+          "meaning_bn": "দেরি হয়ে যাচ্ছে কি না তা নিয়ে আমি চিন্তিত ছিলাম।",
           "meaningEn": "I was afraid I might be late."
         },
         {
           "japanese": "彼は二度と遅刻しないと約束した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে কথা দিয়েছে যে সে আর কখনো দেরি করবে না।",
+          "meaning_bn": "আর কোনোদিন দেরি করবে না বলে সে প্রতিশ্রুতি দিয়েছিল।",
           "meaningEn": "He has promised never to be late again."
         }
       ],
@@ -20019,14 +20019,14 @@
           "japanese": "その道は車で混雑している。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "রাস্তাগুলো গাড়িতে ঠাসা।",
+          "meaning_bn": "ওই রাস্তাটা গাড়িতে জ্যামে ভরা।",
           "meaningEn": "The roads are jammed with cars."
         },
         {
           "japanese": "その列車は高校生で混雑していた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ট্রেনটি হাই স্কুলের ছাত্রছাত্রীদের ভিড়ে ঠাসা ছিল।",
+          "meaning_bn": "ট্রেনটা স্কুলছাত্রদের ভিড়ে ভরা ছিল।",
           "meaningEn": "The train was crowded with high school students."
         }
       ],
@@ -20094,14 +20094,14 @@
           "japanese": "私たちはジェーンとエレンを招くつもりだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমরা জেন এবং এলেনকে আমন্ত্রণ জানাব।",
+          "meaning_bn": "আমরা জেন আর এলেনকে দাওয়াত দেব।",
           "meaningEn": "We are going to invite Jane and Ellen."
         },
         {
           "japanese": "私の誤りは彼の怒りを招いた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ভুল তার রাগকে বাড়িয়ে দিয়েছে।",
+          "meaning_bn": "আমার ভুলের জন্য তার রাগ মেটেনি।",
           "meaningEn": "My mistake incurred his anger."
         }
       ],
@@ -20157,14 +20157,14 @@
           "japanese": "彼の言ってる事を理解するのは困難だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে কী বলছিল তা বোঝা আমার জন্য কঠিন ছিল।",
+          "meaning_bn": "সে যা বলছে তা বোঝা আমার কঠিন হচ্ছিল।",
           "meaningEn": "I found it difficult to understand what he was saying."
         },
         {
           "japanese": "仕事がだんだん困難になってきた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "কাজটি দিন দিন কঠিন হয়ে উঠছে।",
+          "meaning_bn": "কাজটা ধীরে ধীরে কঠিন হয়ে আসছে।",
           "meaningEn": "The work begins to get more difficult."
         }
       ],
@@ -20223,14 +20223,14 @@
           "japanese": "このシステムには明らかな欠陥がある。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই সিস্টেমে স্পষ্ট কিছু ত্রুটি আছে।",
+          "meaning_bn": "এই ব্যবস্থায় স্পষ্ট ত্রুটি আছে।",
           "meaningEn": "This system has obvious defects."
         },
         {
           "japanese": "この制度は欠陥だらけだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই ব্যবস্থাটি ত্রুটি ও অসুবিধায় পরিপূর্ণ।",
+          "meaning_bn": "এই ব্যবস্থা তো ত্রুটি আর দোষে ভরপুর।",
           "meaningEn": "This system is bristling with defects and drawbacks."
         }
       ],
@@ -20282,14 +20282,14 @@
           "japanese": "その小説は彼の名声を更に高めた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "উপন্যাসটি তার সুনাম আরও বাড়িয়ে দিয়েছিল।",
+          "meaning_bn": "উপন্যাসটা তার সুনামকে আরও বাড়িয়ে দিল।",
           "meaningEn": "The novel added to his reputation."
         },
         {
           "japanese": "この木は高いがあの木は更に高い。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই গাছটি লম্বা, কিন্তু ওইটি আরও বেশি লম্বা।",
+          "meaning_bn": "এই গাছটা লম্বা, কিন্তু ওইটা আরও লম্বা।",
           "meaningEn": "This tree is tall, but that one is even taller."
         }
       ],
@@ -20346,14 +20346,14 @@
           "japanese": "そろそろ寝る時刻だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এখন ঘুমানোর সময় হয়ে এসেছে।",
+          "meaning_bn": "ঘুমানোর সময় হয়ে আসছে।",
           "meaningEn": "It's almost time to go to bed."
         },
         {
           "japanese": "私はちょうど夕食の時刻についた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ঠিক রাতের খাবারের সময় পৌঁছেছিলাম।",
+          "meaning_bn": "আমি ঠিক রাতের খাবারের সময়ে পৌঁছেছি।",
           "meaningEn": "I was on time for dinner."
         }
       ],
@@ -20410,14 +20410,14 @@
           "japanese": "私たちの計画に賛成してくれますか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আপনি কি আমাদের পরিকল্পনায় একমত?",
+          "meaning_bn": "আমাদের পরিকল্পনায় আপনি কি একমত হবেন?",
           "meaningEn": "Are you agreeable to our plan?"
         },
         {
           "japanese": "彼女が賛成するかどうかが問題だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি রাজি হবেন কি না সেটাই বড় প্রশ্ন।",
+          "meaning_bn": "সে রাজি হবে কি হবে না, এটাই প্রশ্ন।",
           "meaningEn": "Whether she agrees or not is the question."
         }
       ],
@@ -20490,14 +20490,14 @@
           "japanese": "彼は両手に大きな箱を抱えていた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তার দুই হাতে একটি বড় বাক্স ছিল।",
+          "meaning_bn": "তার দুই হাতে একটা বড় বাক্স ছিল।",
           "meaningEn": "He had a big box in his arms."
         },
         {
           "japanese": "彼は大きな花束を抱えてやって来た。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি একগুচ্ছ বড় ফুল নিয়ে এসেছিলেন।",
+          "meaning_bn": "তিনি বুকে বড় এক ফুলের তোড়া নিয়ে এলেন।",
           "meaningEn": "He came bearing a large bunch of flowers."
         }
       ],
@@ -20555,14 +20555,14 @@
           "japanese": "戦争は人類に対する犯罪だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "যুদ্ধ মানবতার বিরুদ্ধে এক অপরাধ।",
+          "meaning_bn": "যুদ্ধ মানবতার বিরুদ্ধে অপরাধ।",
           "meaningEn": "War is a crime against humanity."
         },
         {
           "japanese": "貧困はしばしば犯罪の原因となる。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দারিদ্র্য প্রায়শই অপরাধের জন্ম দেয়।",
+          "meaning_bn": "দারিদ্র্য প্রায়ই অপরাধের জন্ম দেয়।",
           "meaningEn": "Poverty often engenders crime."
         }
       ],
@@ -20618,14 +20618,14 @@
           "japanese": "私は恐怖で気も狂わんばかりだった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি ভয়ে প্রায় পাগল হয়ে যাচ্ছিলাম।",
+          "meaning_bn": "ভয়ে আমার মাথা প্রায় কেমন করে গিয়েছিল।",
           "meaningEn": "I almost went crazy with fear."
         },
         {
           "japanese": "その子は何の恐怖も示さなかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই ছেলেটি কোনো ভীতি দেখায়নি।",
+          "meaning_bn": "ওই ছেলেটার চোখে কোনো ভয় দেখা গেল না।",
           "meaningEn": "That boy showed no fear."
         }
       ],
@@ -20685,14 +20685,14 @@
           "japanese": "おぼれかけた人は息を吹き返した。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "প্রায় ডুবে যাওয়া লোকটি আবার শ্বাস নিতে শুরু করেছে।",
+          "meaning_bn": "ডুবে যাওয়া মানুষটা শ্বাস-প্রশ্বাস ফিরে পেল।",
           "meaningEn": "The man who nearly drowned began to breathe."
         },
         {
           "japanese": "彼らは息がぴたりと合っている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা একে অপরের জন্য একদম উপযুক্ত।",
+          "meaning_bn": "তাদের দুজনের মধ্যে অসাধারণ মানসম্মতি আছে।",
           "meaningEn": "They are a perfect match for each other."
         }
       ],
@@ -20753,14 +20753,14 @@
           "japanese": "その画家は、いわば永遠の少年だ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ওই শিল্পী চিরকালই একজন বালকের মতো।",
+          "meaning_bn": "ওই শিল্পী এক কথায় চিরকালের কিশোর।",
           "meaningEn": "The artist is eternally a boy."
         },
         {
           "japanese": "若さは永遠ではないということを忘れてはならない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মনে রাখবেন যে তারুণ্য চিরস্থায়ী নয়।",
+          "meaning_bn": "ভুলে যেয়ো না, যৌবন চিরস্থায়ী নয়।",
           "meaningEn": "Keep in mind that youth is not eternal."
         }
       ],
@@ -20827,14 +20827,14 @@
           "japanese": "その本を棚に戻しておきなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বইটি তাকে রেখে দাও।",
+          "meaning_bn": "বইটা তাকে ফিরিয়ে রাখো।",
           "meaningEn": "Put the book back on the shelf."
         },
         {
           "japanese": "もとの場所へ戻しておきなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এটা যেখান থেকে নিয়েছিলে সেখানেই রেখে দাও।",
+          "meaning_bn": "যেখানে পেয়েছ সেখানেই ফিরিয়ে রাখো।",
           "meaningEn": "Put it back where you found it."
         }
       ],
@@ -20890,14 +20890,14 @@
           "japanese": "市長は私達の願いを聞き入れてくれた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "মেয়র আমাদের অনুরোধ গ্রহণ করেছেন।",
+          "meaning_bn": "মেয়র আমাদের আবেদন কবুল করলেন।",
           "meaningEn": "The mayor granted our request."
         },
         {
           "japanese": "私の願いはパリで絵の勉強をすることです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার ইচ্ছা হলো প্যারিসে চিত্রাঙ্কন শেখা।",
+          "meaning_bn": "আমার স্বপ্ন প্যারিসে গিয়ে ছবি আঁকা শেখা।",
           "meaningEn": "My wish is to study painting in Paris."
         }
       ],
@@ -20974,14 +20974,14 @@
           "japanese": "その絵画を見たらおもしろかった。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমার কাছে ছবিটি বেশ আকর্ষণীয় লেগেছে।",
+          "meaning_bn": "ছবিটা দেখে বেশ মজা পেয়েছিলাম।",
           "meaningEn": "I found the picture interesting."
         },
         {
           "japanese": "たくさんの絵画がその店にかかっている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "দোকানটিতে অনেক ছবি ঝোলানো আছে।",
+          "meaning_bn": "দোকানটায় অনেকগুলো ছবি টানানো আছে।",
           "meaningEn": "Many paintings hang in the shop."
         }
       ],
@@ -21051,14 +21051,14 @@
           "japanese": "船は今夜赤道を越すだろう。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "জাহাজটি আজ রাতে বিষুবরেখা অতিক্রম করবে।",
+          "meaning_bn": "জাহাজটা আজ রাতে বিষুবরেখা পেরোবে।",
           "meaningEn": "The ship will cross the equator tonight."
         },
         {
           "japanese": "どうやって彼らはあのテントで寒い冬を越せるのだろうか。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা ওই তাঁবুতে কীভাবে এই হাড়কাঁপানো শীত পার করবে?",
+          "meaning_bn": "ওই তাঁবুতে থেকে তারা শীতের ঠান্ডাটা কীভাবে পার করবে বলো তো?",
           "meaningEn": "How will they get through the cold winter in that tent?"
         }
       ],
@@ -21123,14 +21123,14 @@
           "japanese": "最近食欲がないんです。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আজকাল আমার একদম ক্ষুধা নেই।",
+          "meaning_bn": "সম্প্রতি আমার ক্ষুধার জোর নেই।",
           "meaningEn": "Recently I have had no appetite."
         },
         {
           "japanese": "彼は運動不足であまり食欲がない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ব্যায়ামের অভাবে তার তেমন ক্ষুধা নেই।",
+          "meaning_bn": "শারীরিক পরিশ্রম কম হওয়ায় তার ক্ষুধা কম।",
           "meaningEn": "He has little appetite for lack of exercise."
         }
       ],
@@ -21197,14 +21197,14 @@
           "japanese": "ここにしつこい痛みがあります。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এখানে আমার একটা একটানা ব্যথা হচ্ছে।",
+          "meaning_bn": "এখানে বারবার ব্যথা করছে।",
           "meaningEn": "I have a persistent pain here."
         },
         {
           "japanese": "私は急にわきばらに痛みを感じた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "আমি হঠাৎ আমার পাঁজরে ব্যথা অনুভব করলাম।",
+          "meaning_bn": "পাশের কাঁটায় হঠাৎ ব্যথা অনুভব করলাম।",
           "meaningEn": "I felt a sudden pain in my side."
         }
       ],
@@ -21271,14 +21271,14 @@
           "japanese": "彼らは私を笑顔で迎えてくれた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তারা আমাকে হাসিমুখে স্বাগত জানাল।",
+          "meaning_bn": "তারা হাসিমুখে আমাকে স্বাগত জানাল।",
           "meaningEn": "They greeted me with a smile."
         },
         {
           "japanese": "ナンシーはなかなか笑顔を見せない。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "ন্যান্সি খুব কমই হাসে।",
+          "meaning_bn": "ন্যান্সি রীতিমতো হাসেই না।",
           "meaningEn": "Nancy seldom smiles."
         }
       ],
@@ -21340,14 +21340,14 @@
           "japanese": "この二人の兄弟は互いに似ている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই দুই ভাই একে অপরের মতো দেখতে।",
+          "meaning_bn": "এই দুই ভাইয়ের চেহারায় একটার সঙ্গে আরেকটার মিল আছে।",
           "meaningEn": "These two brothers resemble each other."
         },
         {
           "japanese": "テレビと新聞は互いの機能を補完しあっている。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "টেলিভিশন এবং সংবাদপত্র একে অপরের পরিপূরক হিসেবে কাজ করে।",
+          "meaning_bn": "টেলিভিশন আর সংবাদপত্র একে অন্যের ভূমিকা পরিপূরক হিসেবে কাজ করে।",
           "meaningEn": "Television and newspapers play complementary roles."
         }
       ],
@@ -21398,14 +21398,14 @@
           "japanese": "彼は古い手紙を束にした。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "তিনি পুরনো চিঠিগুলো এক জায়গায় বেঁধে রাখলেন।",
+          "meaning_bn": "তিনি পুরোনো চিঠিগুলো এক বান্ডিলে বেঁধে ফেললেন।",
           "meaningEn": "He bound old letters into a bundle."
         },
         {
           "japanese": "彼が忘れていった書類の束を抱えて彼の後を追いかけた。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "সে যে কাগজগুলো ফেলে গিয়েছিল, সেগুলো নিয়ে আমি তার পিছু পিছু ছুটলাম।",
+          "meaning_bn": "তার রেখে যাওয়া খাতাপত্রের বান্ডিল বুকে নিয়ে আমি তার পেছনে দৌড়েছিলাম।",
           "meaningEn": "I ran after him with a pile of papers that he'd left behind."
         }
       ],
@@ -21461,14 +21461,14 @@
           "japanese": "この鳥は人の声を真似できるんだ。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই পাখিটি মানুষের কণ্ঠস্বর নকল করতে পারে।",
+          "meaning_bn": "এই পাখিটা মানুষের কণ্ঠস্বর নকল করতে পারে।",
           "meaningEn": "This bird can imitate the human voice."
         },
         {
           "japanese": "子供みたいな真似はやめなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "বাচ্চাদের মতো আচরণ করা বন্ধ করুন।",
+          "meaning_bn": "বাচ্চার মতো আচরণ করা বাদ দাও।",
           "meaningEn": "Stop acting like a child."
         }
       ],
@@ -21522,7 +21522,7 @@
           "japanese": "この数字の列を合計しなさい。",
           "reading": "",
           "romaji": "",
-          "meaning_bn": "এই সংখ্যার কলামটি যোগ করুন।",
+          "meaning_bn": "সংখ্যাগুলোর এই কলামটা যোগ করো।",
           "meaningEn": "Add up this column of figures."
         },
         {
