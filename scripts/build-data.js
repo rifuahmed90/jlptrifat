@@ -32,7 +32,7 @@ for (const item of allVocabList) {
     reading: item.reading || "",
     romaji: item.romaji || "",
     meaning: item.meaning_en || item.meaning_bn || "",
-    meaningBn: item.meaning_bn || "",
+    meaning_bn: item.meaning_bn || "",
     meaningEn: item.meaning_en || "",
     type: item.word_type || item.type || "",
     pos: item.part_of_speech || "",
@@ -51,7 +51,7 @@ function convert(entry) {
     id: entry.id,
     char: entry.character,
     meaning: entry.meaning_en || entry.meaning_bn || "",
-    meaningBn: entry.meaning_bn || "",
+    meaning_bn: entry.meaning_bn || "",
     meaningEn: entry.meaning_en || "",
     level: entry.jlpt_level,
     listSource: entry.list_source || "core",
@@ -72,7 +72,7 @@ function convert(entry) {
     } : null,
     components: (entry.components || []).map((part) => ({
       char: part.component,
-      meaningBn: part.meaning_bn || "",
+      meaning_bn: part.meaning_bn || "",
       roleBn: part.role_bn || "",
     })),
     storyBn: entry.story_bn || "",
@@ -85,13 +85,13 @@ function convert(entry) {
       word: first.word,
       reading: first.reading,
       meaning: first.meaning,
-      meaningBn: first.meaningBn,
+      meaning_bn: first.meaning_bn,
     } : { word: entry.character, reading: entry.kun_reading || entry.on_reading || "", meaning: entry.meaning_en || "" },
     examples: (entry.examples || []).map((ex) => ({
       japanese: ex.japanese || "",
       reading: ex.reading || "",
       romaji: ex.romaji || "",
-      meaningBn: ex.meaning_bn || "",
+      meaning_bn: ex.meaning_bn || "",
       meaningEn: ex.meaning_en || "",
       ruby: ex.japanese_ruby || "",
       tts: ex.tts || ex.reading || ex.japanese || "",
@@ -109,7 +109,7 @@ const rich = allRichKanji.map(convert);
 const legacy = legacyN3.map((entry, index) => ({
   ...entry,
   id: entry.id || `k_legacy_n3_${String(index + 1).padStart(4, "0")}`,
-  meaningBn: entry.meaningBn || "",
+  meaning_bn: entry.meaning_bn || "",
   meaningEn: entry.meaningEn || entry.meaning || "",
   vocabIds: [],
   examples: [],
@@ -187,7 +187,7 @@ srcRadicals.forEach((row, index) => {
   }
 });
 
-/* RADICALS: source is an array of objects {number, char, variant, strokes, reading, romaji, meaningBn}.
+/* RADICALS: source is an array of objects {number, char, variant, strokes, reading, romaji, meaning_bn}.
    Tolerate legacy array-of-arrays rows [char, variant, strokes, reading, romaji, meaning_bn, [kanji refs]] too. */
 const radicalsArr = Array.isArray(radicalsRaw) ? radicalsRaw : radicalsRaw.radicals || [];
 const radicals = radicalsArr.map((row, index) => {
@@ -199,7 +199,7 @@ const radicals = radicalsArr.map((row, index) => {
       strokes: Number(row[2]) || 0,
       reading: row[3] || "",
       romaji: row[4] || "",
-      meaningBn: row[5] || "",
+      meaning_bn: row[5] || "",
       kanji: (row[6] || []).map((item) => ({ char: item[0], level: item[1] || "" })),
     };
   }
@@ -210,7 +210,7 @@ const radicals = radicalsArr.map((row, index) => {
     strokes: Number(row.strokes) || 0,
     reading: row.reading || "",
     romaji: row.romaji || "",
-    meaningBn: row.meaningBn || row.meaning_bn || "",
+    meaning_bn: row.meaning_bn || row.meaning_bn || "",
     kanji: Array.isArray(row.kanji) && row.kanji.length
       ? row.kanji.map((item) => ({
           char: typeof item === "string" ? item : item.char || item[0],

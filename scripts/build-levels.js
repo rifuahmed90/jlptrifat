@@ -26,7 +26,7 @@ function convert(entry, vocabMap) {
     id: entry.id,
     char: entry.character,
     meaning: entry.meaning_en || entry.meaning_bn || "",
-    meaningBn: entry.meaning_bn || "",
+    meaning_bn: entry.meaning_bn || "",
     meaningEn: entry.meaning_en || "",
     level: entry.jlpt_level,
     strokes: entry.strokes,
@@ -45,7 +45,7 @@ function convert(entry, vocabMap) {
       japanese: ex.japanese || "",
       reading: ex.reading || "",
       romaji: ex.romaji || "",
-      meaningBn: ex.meaning_bn || "",
+      meaning_bn: ex.meaning_bn || "",
       meaningEn: ex.meaning_en || "",
     })),
     strokeOrder: entry.stroke_order?.paths?.length
@@ -80,20 +80,21 @@ for (const item of allVocabList) {
     word: item.word,
     reading: item.reading || "",
     meaning: item.meaning_en || item.meaning_bn || "",
-    meaningBn: item.meaning_bn || "",
+    meaning_bn: item.meaning_bn || "",
     meaningEn: item.meaning_en || "",
   });
 }
 
 // Build radicals
-const radicals = radicalsRaw.map((row, index) => ({
+const radicalsSrc = Array.isArray(radicalsRaw) ? radicalsRaw : radicalsRaw.radicals || [];
+const radicals = radicalsSrc.map((row, index) => ({
   number: index + 1,
   char: row[0] || "",
   variant: row[1] || "",
   strokes: Number(row[2]) || 0,
   reading: row[3] || "",
   romaji: row[4] || "",
-  meaningBn: row[5] || "",
+  meaning_bn: row[5] || "",
 }));
 
 // Taxonomies
@@ -126,7 +127,7 @@ for (const { name, data, meta } of levels) {
       reading: item.reading || "",
       romaji: item.romaji || "",
       meaning: item.meaning_en || item.meaning_bn || "",
-      meaningBn: item.meaning_bn || "",
+      meaning_bn: item.meaning_bn || "",
       meaningEn: item.meaning_en || "",
       jlpt: item.jlpt || null,
       topics: item.topics || [],

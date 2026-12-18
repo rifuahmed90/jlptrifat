@@ -48,14 +48,14 @@ for (const lv of ["N5", "N4", "N3"]) {
     const tk = tokens(item.pattern);
     if (tk.length && tk.every((t) => seen.has(t))) { skipped++; skippedList.push(`${lv}:${item.id}`); continue; }
     for (const t of tk) seen.add(t);
-    const meaningBn = BN[lv][item.id] || "";
-    if (!meaningBn) console.warn(`!! বাংলা অর্থ নেই: ${item.id}`);
+    const meaning_bn = BN[lv][item.id] || "";
+    if (!meaning_bn) console.warn(`!! বাংলা অর্থ নেই: ${item.id}`);
     out.push({
       id: `g_ref_${item.id.replace(/[^a-z0-9-]/gi, "_")}`,
       pattern: item.pattern,
       romaji: item.romaji || "",
       level: lv,
-      meaningBn,
+      meaning_bn,
       meaningEn: item.meaning || "",
       formation: item.formation || "",
       explanationBn: "",
@@ -67,7 +67,7 @@ for (const lv of ["N5", "N4", "N3"]) {
           japanese: ex.ja,
           reading: reading.replace(/\s+/g, " ").trim(),
           ruby: toRuby(ex.furigana) || ex.ja,
-          meaningBn: "",
+          meaning_bn: "",
           meaningEn: ex.en || "",
           tts: reading.replace(/[\s。、]/g, ""),
         };

@@ -866,7 +866,7 @@ function renderGrammar() {
       return (
         g.pattern.toLowerCase().includes(q) ||
         g.romaji.toLowerCase().includes(q) ||
-        g.meaningBn.toLowerCase().includes(q) ||
+        g.meaning_bn.toLowerCase().includes(q) ||
         g.meaningEn.toLowerCase().includes(q) ||
         (g.explanationBn && g.explanationBn.toLowerCase().includes(q))
       );
@@ -926,7 +926,7 @@ function renderGrammar() {
             </div>
 
             <div style="font-size:14px;font-weight:600;color:var(--primary);margin-bottom:8px">
-              \${escapeHtml(g.meaningBn)} <span style="font-size:12px;font-weight:400;color:var(--text-2)">(\${escapeHtml(g.meaningEn)})</span>
+              \${escapeHtml(g.meaning_bn)} <span style="font-size:12px;font-weight:400;color:var(--text-2)">(\${escapeHtml(g.meaningEn)})</span>
             </div>
 
             <div style="background:var(--surface-2);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--text);margin-bottom:10px;border-left:3px solid var(--primary)">
@@ -943,7 +943,7 @@ function renderGrammar() {
                       <div style="font-family:var(--font-jp);font-size:15px;line-height:1.5" lang="ja">\${ex.ruby || escapeHtml(ex.japanese)}</div>
                       <button class="speak-btn" data-action="speak" data-text="\${escapeHtml(ex.japanese)}" aria-label="Listen">\${icon("volume", 13)}</button>
                     </div>
-                    <div style="font-size:12.5px;color:var(--muted);margin-top:2px">\${escapeHtml(ex.meaningBn)}</div>
+                    <div style="font-size:12.5px;color:var(--muted);margin-top:2px">\${escapeHtml(ex.meaning_bn)}</div>
                   </div>
                 \`).join("")}
               </div>

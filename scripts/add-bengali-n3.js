@@ -12,7 +12,7 @@ const radicalsPath = path.join(ROOT, "data", "radicals.json");
 const n3 = JSON.parse(fs.readFileSync(n3Path, "utf8"));
 const radicalsRaw = JSON.parse(fs.readFileSync(radicalsPath, "utf8"));
 
-// Radical map: char -> meaningBn
+// Radical map: char -> meaning_bn
 const radMap = new Map();
 for (const row of radicalsRaw) {
   if (row[0]) radMap.set(row[0], row[5] || "");

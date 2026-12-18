@@ -143,7 +143,7 @@ This table covers all three, plus a legacy-shape split noted below.
   a `meaning_en` but no `meaning_bn`).
 - There are **715** example entries at N3. 715 = 657 + 58:
   - **657** use the `meaning_bn` (snake_case) field, and **all 657 are empty** — this is exactly the user's number.
-  - **58** are a *legacy camelCase* shape that has `meaningBn` instead of `meaning_bn`, and all 58 of those already carry a filled Bengali value.
+  - **58** are a *legacy camelCase* shape that has `meaning_bn` instead of `meaning_bn`, and all 58 of those already carry a filled Bengali value.
 - So the number of empty `meaning_bn` fields = **657**, matching the requested N3 figure. The 715 is the total number of example entries; the 58 camel ones are *not* empty and are not part of the `meaning_bn` (snake) count.
 
 5 example sentences with empty `meaning_bn`, per level:

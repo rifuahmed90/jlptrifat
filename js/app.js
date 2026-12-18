@@ -2498,7 +2498,7 @@ function resolveQuizContextForKanji(k) {
       sentencePromptReading: ex.japanese.replace(surface, underlinedSurface),
       sentencePromptReverse: ex.japanese.replace(surface, reverseSurface),
       sentencePromptMeaning: ex.japanese.replace(surface, surface.replace(k.char, `<u>${k.char}</u>`)),
-      sentenceBn: ex.meaningBn || ex.meaningEn || "",
+      sentenceBn: ex.meaning_bn || ex.meaningEn || "",
       verified: true,
     };
   };

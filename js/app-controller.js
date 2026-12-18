@@ -183,7 +183,7 @@ function renderReview() {
       <h1>Review ${appState.currentLevel.toUpperCase()}</h1>
       <div class="kanji-card">
         <span class="kanji-char">${currentKanji.char || currentKanji.character || ''}</span>
-        <span class="kanji-meaning">${currentKanji.meaningBn || currentKanji.meaning || ''}</span>
+        <span class="kanji-meaning">${currentKanji.meaning_bn || currentKanji.meaning || ''}</span>
       </div>
       <button data-action="show-browse">Browse Kanji</button>
     </div>
