@@ -1,5 +1,76 @@
 # Bengali meaning_bn audit (report only)
 
+## Display-fix diagnosis: N3 example Bengali not visible on live site (2026-12-19)
+
+**Symptom:** after 4aad84e (715 N3 examples filled), the live site still showed
+Japanese + English only for 政 / 議 / 民 / 連 / 対 — no Bengali line.
+
+**Cause found: DEPLOYMENT (stale `origin/main`), not data, render, or app cache.**
+Evidence, checked layer by layer (nothing was changed in data or render code):
+
+| Layer | Check | Result |
+|-------|-------|--------|
+| 1. DATA | `data/kanji_n3.json` 政 examples `meaning_bn` | Non-empty (e.g. 政府は倒された。 → সরকার উৎখাত হয়েছে।) |
+| 1. DATA | built bundle `js/data.js`, 政's examples | Carries same `meaning_bn` — build script not stripping anything |
+| 2. RENDER | `js/views.js` `sentenceMarkup()` (line 191) | **Already renders** `ex.meaning_bn` at line 200: `${ex.meaning_bn ? '<span class="sentence-meaning-bn">…' : ''}` |
+| 2. RENDER | CSS gating (styles.css 3402) | `body.pref-no-bangla .sentence-meaning-bn { display:none }` — shows by default (বাংলা pref defaults to `true` in app.js:176) |
+| 2. RENDER | Simulated render of 政's 2 examples with bundle values | Bengali + English both produced (exact lines quoted below) |
+| 3. DEPLOY | `git ls-remote origin` | Commit 4aad84e had been pushed only to `origin/master`; Pages serves `origin/main`, which was behind |
+| 3. DEPLOY | after fast-forward `master:main` | Live `js/data.js` now contains সরকার উৎখাত হয়েছে। (verified via curl); live `views.js` line 200 renders it |
+
+So the render code never needed a change — the Bengali example line feature
+(`sentence-meaning-bn` span under the English span) already existed and was correct;
+the filled data simply had not reached the branch GitHub Pages serves.
+
+**Cache hardening applied anyway** (so clients drop any cached copies):
+- `index.html`: script tags `?v=38` → **`?v=39`** (all 5: firebase-config, firebase-sync, data, views, app)
+- `sw.js`: `CACHE_NAME` `kanji-dark-v39` → **`kanji-dark-v40`** (old v39 cache deleted on activate)
+- CSS `?v=` left at 37 (styles.css unchanged by this work)
+
+**Rendered lines now visible for 政 (verified on live bundle values):**
+
+| Kanji | Japanese | English | Bengali (live) |
+|-------|----------|---------|----------------|
+| 政 | 政府は倒された。 | The government was overthrown. | সরকার উৎখাত হয়েছে। |
+| 政 | 彼は政府の高官に多少面識がある。 | He has some acquaintance with the government people. | সরকারি কর্মকর্তাদের সাথে তার কিছু জানাশোনা আছে। |
+| 議 | 私もまた、議員の一人です。 | I am one of the assemblymen, too. | আমিও একজন কাউন্সিলর। |
+| 議 | 市の議員だったらよくやっていることだよ。 | That often happens among city assemblymen. | সিটি কর্মকর্তাদের অনেকেরই হাতটান স্বভাব আছে। |
+
+**Sample of 20 N3 example translations (every ~35th of 715) — for human quality check:**
+
+| Kanji | Japanese | English (as in file) | Bengali (as filled) |
+|-------|----------|----------------------|---------------------|
+| 政 | 政府は倒された。 | The government was overthrown. | সরকার উৎখাত হয়েছে। |
+| 戦 | 戦いは人間の獣性をよびおこす。 | War arouses the animal in man. | যুদ্ধ মানুষের ভেতরের পশুবৃত্তিকে জাগিয়ে তোলে। |
+| 都 | 住めば都。 | Wherever you live is the best place. | যেখানে আপনি শান্তিতে থাকবেন সেটাই সেরা জায়গা। |
+| 共 | 彼らは共通した物をもっていない。 | They have nothing in common. | তাদের মধ্যে কোনো মিল নেই। |
+| 件 | この事件に手を貸してください。 | Give me a hand with this case. | এই কাজে একটু হাত দিন তো। |
+| 式 | 彼は事故でその式に出席できなかった。 | An accident prohibited his attending the ceremony. | দুর্ঘটনার কারণে সে অনুষ্ঠানে যোগ দিতে পারেনি। |
+| 状 | 彼は現状を大いに嘆いた。 | He deeply deplored the situation. | তিনি পরিস্থিতিতে গভীরভাবে শোক করেছিলেন। |
+| 石 | 石炭を石油の代わりに使いました。 | They substituted coal for oil. | তারা তেলের বদলে কয়লা ব্যবহার করেছিল। |
+| 助 | 私は喜んであなたの援助をします。 | I'd be happy to help you. | আমি আন্তরিকভাবে তোমাকে সাহায্য করব। |
+| 末 | 彼は来月の末でここに１０年間住むことになる。 | He will have lived here for ten years by the end of next month. | আগামী মাস শেষে এখানে তার দশ বছর হবে। |
+| 達 | 彼もやがて英語が上達するであろう。 | His English will improve in the course of time. | সময়ের সঙ্গে তার ইংরেজিও উন্নতি করবে। |
+| 速 | コンピューターは急速な進化を遂げた。 | Computers have made rapid progress. | কম্পিউটার দ্রুত এগিয়েছে। |
+| 因 | 事故の原因を調べています。 | — (empty meaning_en; legacy 58) | দুর্ঘটনার কারণ অনুসন্ধান করা হচ্ছে। |
+| 宿 | 宿の主人は召使い達にがなりたてた。 | The landlord barked at his servants. | সরাইখানার মালিক কাজের লোকদের উপর চিৎকার করে বকছিল। |
+| 幸 | 私は幸運にもよい席がとれました。 | I was lucky enough to get a good seat. | ভাগ্যের বিন্দু মাত্র আমি ভালো আসন পেয়েছি। |
+| 犯 | 貧困はしばしば犯罪の原因となる。 | Poverty often engenders crime. | দারিদ্র্য প্রায়ই অপরাধের জন্ম দেয়। |
+| 閉 | 彼は目を閉じて彼女にキスをした。 | He kissed her, with his eyes closed. | সে চোখ বন্ধ করে তাকে চুমু দিল। |
+| 畑 | 彼は教育畑で育った。 | He has had a long teaching career. | সে দীর্ঘকাল ধরে শিক্ষকতা করে আসছে। |
+| 粧 | 彼女はいつもうまく化粧している。 | She is always well made up. | সে সবসময় সাজসজ্জা করে থাকে। |
+| 籠 | 籠の中のリンゴの数を数えなさい。 | Count the apples in the basket. | খামারের মধ্যে কতগুলো আপেল, গুনে দেখো। |
+
+Notes for the human reviewer of this sample:
+- 715/715 N3 examples now carry non-empty Bengali; 58 of 715 (the legacy camelCase
+  entries) still have an empty English (`meaning_en`) — Bengali-only, shown above at
+  row 因. Those 58 were pre-existing and were not touched.
+- Two literal-accuracy items worth a human eye: 籠 (খামার = farm; the Japanese says
+  籠 "basket", English "basket" — Bengali says farm) and 住めば都 (Bengali reads
+  naturally but loosely). Not changed — display-only session.
+
+# Original audit (report only)
+
 Scope: `data/kanji_n3.json`, `data/kanji_n2.json`, `data/kanji_n1.json`.
 This file is a read-only audit. **No data, code, or README was changed.**
 Suspects are flagged only — none are fixed here.
