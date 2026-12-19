@@ -2967,30 +2967,6 @@ function restorePersistedQuiz() {
   }
   quiz = saved;
   persistQuizInterval();
-  if (quiz.active && quiz.selected !== null) {
-    quizTimer = setTimeout(() => {
-      if (!quiz || !quiz.active) return;
-      quiz.index += 1;
-      quiz.selected = null;
-      if (quiz.index >= quiz.questions.length) {
-        clearInterval(mockInterval);
-        quiz.active = false;
-        quiz.done = true;
-        state.best = Math.max(state.best, quiz.score);
-        clearPersistedQuiz();
-        saveState();
-        render(true);
-        window.scrollTo(0, 0);
-      } else {
-        persistActiveQuiz();
-        render(true);
-        const nextQ = quiz.questions[quiz.index];
-        if (quiz.mode === "listening" && nextQ && nextQ.tts) {
-          setTimeout(() => speakJapanese(nextQ.tts), 300);
-        }
-      }
-    }, 900);
-  }
   return true;
 }
 
@@ -3019,28 +2995,6 @@ function restoreQuizSnapshot() {
     ? structuredClone(quizSnapshot)
     : JSON.parse(JSON.stringify(quizSnapshot));
   persistQuizInterval();
-  if (quiz.active && quiz.selected !== null) {
-    quizTimer = setTimeout(() => {
-      if (!quiz || !quiz.active) return;
-      quiz.index += 1;
-      quiz.selected = null;
-      if (quiz.index >= quiz.questions.length) {
-        clearInterval(mockInterval);
-        quiz.active = false;
-        quiz.done = true;
-        state.best = Math.max(state.best, quiz.score);
-        saveState();
-        render(true);
-        window.scrollTo(0, 0);
-      } else {
-        render(true);
-        const nextQ = quiz.questions[quiz.index];
-        if (quiz.mode === "listening" && nextQ && nextQ.tts) {
-          setTimeout(() => speakJapanese(nextQ.tts), 300);
-        }
-      }
-    }, 900);
-  }
   return true;
 }
 
@@ -3333,30 +3287,33 @@ function answerQuestion(selected) {
   saveState();
   persistActiveQuiz();
   render(false);
+}
 
+function advanceQuizNext() {
+  if (!quiz || !quiz.active || quiz.selected === null) return;
   clearTimeout(quizTimer);
-  quizTimer = setTimeout(() => {
-    if (!quiz || !quiz.active) return;
-    quiz.index += 1;
-    quiz.selected = null;
+  quizTimer = null;
+  quiz.index += 1;
+  quiz.selected = null;
 
-    if (quiz.index >= quiz.questions.length) {
-      clearInterval(mockInterval);
-      quiz.active = false;
-      quiz.done = true;
-      state.best = Math.max(state.best, quiz.score);
-      clearPersistedQuiz();
-      saveState();
-      render(true);
-      window.scrollTo(0, 0);
-    } else {
-      render(true);
-      const nextQ = quiz.questions[quiz.index];
-      if (quiz.mode === "listening" && nextQ && nextQ.tts) {
-        setTimeout(() => speakJapanese(nextQ.tts), 300);
-      }
+  if (quiz.index >= quiz.questions.length) {
+    clearInterval(mockInterval);
+    quiz.active = false;
+    quiz.done = true;
+    state.best = Math.max(state.best, quiz.score);
+    clearPersistedQuiz();
+    saveState();
+    render(true);
+    window.scrollTo(0, 0);
+  } else {
+    persistActiveQuiz();
+    render(true);
+    window.scrollTo(0, 0);
+    const nextQ = quiz.questions[quiz.index];
+    if (quiz.mode === "listening" && nextQ && nextQ.tts) {
+      setTimeout(() => speakJapanese(nextQ.tts), 300);
     }
-  }, 900);
+  }
 }
 
 function submitFlashcardRating(rating) {
@@ -4300,6 +4257,9 @@ function handleAction(event) {
       break;
     case "answer":
       answerQuestion(target.dataset.answer);
+      break;
+    case "quiz-next":
+      advanceQuizNext();
       break;
     case "flashcard-reveal":
       if (quiz && quiz.active) {

@@ -4994,7 +4994,7 @@ function renderQuizActive() {
       <span class="quiz-mondai-badge">${q.mondaiType || "問題２ · 表記"}</span>
       ${q.sentencePrompt ? `
         <div class="quiz-sentence" lang="ja">${q.sentencePrompt}</div>
-        ${q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
+        ${answered && q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · দাগ দেওয়া শব্দের সঠিক কাঞ্জি রূপ বাছাই করুন</div>
       ` : `
         <div class="quiz-char" ${isJpPrompt ? 'lang="ja" style="font-family:var(--font-jp);font-size:46px;font-weight:700;margin:16px 0 8px"' : 'style="font-size:32px;line-height:1.3;margin:18px 0 10px"'}>${escapeHtml(q.promptText)}</div>
@@ -5013,7 +5013,7 @@ function renderQuizActive() {
       <span class="quiz-mondai-badge">${q.mondaiType || "問題１ · 漢字読み"}</span>
       ${q.sentencePrompt ? `
         <div class="quiz-sentence" lang="ja">${q.sentencePrompt}</div>
-        ${q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
+        ${answered && q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · দাগ দেওয়া কাঞ্জিটির সঠিক রিডিং বাছাই করুন</div>
       ` : `
         <div class="quiz-char" lang="ja">${q.char}</div>
@@ -5026,7 +5026,7 @@ function renderQuizActive() {
       <span class="quiz-mondai-badge">${q.mondaiType || "কাঞ্জির অর্থ"}</span>
       ${q.sentencePrompt ? `
         <div class="quiz-sentence" lang="ja">${q.sentencePrompt}</div>
-        ${q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
+        ${answered && q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · দাগ দেওয়া কাঞ্জিটির সঠিক অর্থ বাছাই করুন</div>
       ` : `
         <div class="quiz-char" lang="ja">${q.char}</div>
@@ -5075,6 +5075,13 @@ function renderQuizActive() {
             : `ভুল হয়েছে! সঠিক উত্তর: “<strong>${escapeHtml(q.answer)}</strong>” (${escapeHtml(q.meaning)}).`)
         : "সঠিক উত্তরটি বাছাই করতে ট্যাপ করুন বা কিবোর্ডে 1–4 চাপুন।"}</p>
 
+      ${answered ? `
+        <div style="text-align:center;margin-top:14px">
+          <button class="stage-pill-btn primary" data-action="quiz-next">
+            ${quiz.index + 1 >= total ? "ফলাফল দেখুন" : "পরবর্তী"} ${icon("chevron", 14)}
+          </button>
+        </div>
+      ` : ""}
       ${isMock ? `
         <div style="text-align:center;margin-top:14px">
           <button class="btn ghost small" data-action="mock-submit" style="color:var(--muted);font-size:11.5px">
