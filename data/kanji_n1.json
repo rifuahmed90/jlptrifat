@@ -21971,13 +21971,13 @@
         },
         {
           "id": "k_n1_0213_s2",
-          "japanese": "トムによって、メアリー様は利益を約束する略奪の尊師の一つしかありません。",
-          "reading": "",
-          "romaji": "",
-          "meaning_bn": "টমের কথায়, মেরি আসলে লাভের লোভ দেখিয়ে লুণ্ঠনকারী এক ভৃগু শিক্ষক মাত্র।",
-          "meaning_en": "According to Tom, Mary is just a predatory guru who promises gain.",
-          "japanese_ruby": "トムによって、メアリー様は利益を約束する略奪の尊師の一つしかありません。",
-          "tts": "トムによって、メアリー様は利益を約束する略奪の尊師の一つしかありません。"
+          "japanese": "彼は私の財布を奪った。",
+          "reading": "かれは わたしの さいふを うばった。",
+          "romaji": "Kare wa watashi no saifu o ubatta.",
+          "meaning_bn": "সে আমার টাকার ব্যাগ ছিনিয়ে নিয়েছে।",
+          "meaning_en": "He robbed me of my purse.",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>財布<rt>さいふ</rt></ruby>を<ruby>奪<rt>うば</rt></ruby>った。",
+          "tts": "彼は私の財布を奪った。"
         }
       ],
       "stroke_order": {
