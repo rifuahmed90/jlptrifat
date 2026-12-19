@@ -15630,8 +15630,8 @@
         {
           "id": "k_n4_0107_s2",
           "japanese": "世界中のいろいろな国を旅行したいです。",
-          "reading": "せかいじゅうのいろいろな国をりょこうしたいです。",
-          "romaji": "Sekaijuu no iroiro na 国 o ryokou shitai desu.",
+          "reading": "せかいじゅうのいろいろなくにをりょこうしたいです。",
+          "romaji": "Sekaijuu no iroiro na kuni o ryokou shitai desu.",
           "meaning_bn": "সারা বিশ্বের নানা দেশে ভ্রমণ করতে চাই।",
           "meaning_en": "I want to travel to various countries all over the world.",
           "situation_bn": "দ্বিতীয় উদাহরণ বাক্য (তোমার enriched file থেকে)",
@@ -15645,7 +15645,7 @@
             "国",
             "行"
           ],
-          "japanese_ruby": "<ruby>世界中<rt>せかいじゅう</rt></ruby>のいろいろな<ruby>国<rt>国</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>したいです。",
+          "japanese_ruby": "<ruby>世界中<rt>せかいじゅう</rt></ruby>のいろいろな<ruby>国<rt>くに</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>したいです。",
           "tts": "せかいじゅうのいろいろな国をりょこうしたいです。"
         }
       ],
@@ -16078,8 +16078,8 @@
         {
           "id": "k_n4_0110_s2",
           "japanese": "このかばんは本がたくさん入っていて重いです。",
-          "reading": "このかばんはほんがたくさん入っていておもいです。",
-          "romaji": "Kono kaban wa hon ga takusan 入tte ite omoi desu.",
+          "reading": "このかばんはほんがたくさんはいっていておもいです。",
+          "romaji": "Kono kaban wa hon ga takusan haitte ite omoi desu.",
           "meaning_bn": "এই ব্যাগটিতে অনেক বই থাকায় বেশ ভারী।",
           "meaning_en": "This bag has many books in it and is heavy.",
           "situation_bn": "দ্বিতীয় উদাহরণ বাক্য (তোমার enriched file থেকে)",
@@ -16090,7 +16090,7 @@
             "本",
             "入"
           ],
-          "japanese_ruby": "このかばんは<ruby>本<rt>ほん</rt></ruby>がたくさん<ruby>入<rt>入</rt></ruby>っていて<ruby>重<rt>おも</rt></ruby>いです。",
+          "japanese_ruby": "このかばんは<ruby>本<rt>ほん</rt></ruby>がたくさん<ruby>入<rt>はい</rt></ruby>っていて<ruby>重<rt>おも</rt></ruby>いです。",
           "tts": "このかばんはほんがたくさん入っていておもいです。"
         }
       ],
