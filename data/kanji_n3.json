@@ -11440,13 +11440,13 @@
    "examples": [
     {
      "id": "k_n3_0095_s1",
-     "japanese": "ぶたれて耳鳴りがした。",
+     "japanese": "打たれて耳鳴りがした。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "পিটুনি খেয়ে কান বাজছিল।",
      "meaning_en": "My ears were ringing from being beaten.",
-     "japanese_ruby": "ぶたれて<ruby>耳鳴<rt>みみな</rt></ruby>りがした。",
-     "tts": "ぶたれて耳鳴りがした。"
+     "japanese_ruby": "<ruby>打<rt>う</rt></ruby>たれて<ruby>耳鳴<rt>みみな</rt></ruby>りがした。",
+     "tts": "打たれて耳鳴りがした。"
     },
     {
      "id": "k_n3_0095_s2",
@@ -11579,13 +11579,13 @@
     },
     {
      "id": "k_n3_0096_s2",
-     "japanese": "あなたとじかに会ってじっくり話したいことがあるのです。",
+     "japanese": "あなたと直に会ってじっくり話したいことがあるのです。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "মুখোমুখি বসে তোমার সঙ্গে ভালো করে কিছু কথা বলতে চাই।",
      "meaning_en": "I have something to talk over with you, face to face.",
-     "japanese_ruby": "あなたとじかに<ruby>会<rt>あ</rt></ruby>ってじっくり<ruby>話<rt>はな</rt></ruby>したいことがあるのです。",
-     "tts": "あなたとじかに会ってじっくり話したいことがあるのです。"
+     "japanese_ruby": "あなたと<ruby>直<rt>じか</rt></ruby>に<ruby>会<rt>あ</rt></ruby>ってじっくり<ruby>話<rt>はな</rt></ruby>したいことがあるのです。",
+     "tts": "あなたと直に会ってじっくり話したいことがあるのです。"
     }
    ],
    "stroke_order": {
@@ -36508,13 +36508,13 @@
    "examples": [
     {
      "id": "k_n3_0326_s1",
-     "japanese": "家内もお目にかかることを楽しみにしておりますから。",
+     "japanese": "家内もお目に掛かることを楽しみにしておりますから。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "আমার স্ত্রীও আপনাকে দেখতে খুশি হবেন।",
      "meaning_en": "My wife will be glad to see you, too.",
-     "japanese_ruby": "<ruby>家内<rt>かない</rt></ruby>もお<ruby>目<rt>め</rt></ruby>にかかることを<ruby>楽<rt>たの</rt></ruby>しみにしておりますから。",
-     "tts": "家内もお目にかかることを楽しみにしておりますから。"
+     "japanese_ruby": "<ruby>家内<rt>かない</rt></ruby>もお<ruby>目<rt>め</rt></ruby>に<ruby>掛<rt>か</rt></ruby>かることを<ruby>楽<rt>たの</rt></ruby>しみにしておりますから。",
+     "tts": "家内もお目に掛かることを楽しみにしておりますから。"
     },
     {
      "id": "k_n3_0326_s2",
@@ -42178,13 +42178,13 @@
    "examples": [
     {
      "id": "k_n3_0382_s1",
-     "japanese": "その少年は死んだものとしてあきらめられた。",
+     "japanese": "その少年は死んだものとして諦められた。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সেই শিশুটিকে মনে করা হতে লাগলো সে মারা গেছে।",
      "meaning_en": "The boy was given up for dead.",
-     "japanese_ruby": "その<ruby>少年<rt>しょうねん</rt></ruby>は<ruby>死<rt>し</rt></ruby>んだものとしてあきらめられた。",
-     "tts": "その少年は死んだものとしてあきらめられた。"
+     "japanese_ruby": "その<ruby>少年<rt>しょうねん</rt></ruby>は<ruby>死<rt>し</rt></ruby>んだものとして<ruby>諦<rt>あきら</rt></ruby>められた。",
+     "tts": "その少年は死んだものとして諦められた。"
     },
     {
      "id": "k_n3_0382_s2",
