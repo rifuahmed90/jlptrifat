@@ -11136,7 +11136,7 @@
      "romaji": "",
      "meaning_bn": "বছর বিশ হলে ভোট দিতে পারতাম।",
      "meaning_en": "If I were twenty, I could vote.",
-     "japanese_ruby": "２０歳になっていれば、投票できるのに。",
+     "japanese_ruby": "２０<ruby>歳<rt>はたち</rt></ruby>になっていれば、<ruby>投票<rt>とうひょう</rt></ruby>できるのに。",
      "tts": "２０歳になっていれば、投票できるのに。"
     },
     {
@@ -12966,7 +12966,7 @@
      "romaji": "",
      "meaning_bn": "তুমি মাসে কতবার মাকে চিঠি লেখো?",
      "meaning_en": "How many times a month do you write a letter to your mother?",
-     "japanese_ruby": "あなたはお母さんに１ヶ月に何回位手紙を書きますか。",
+     "japanese_ruby": "あなたは<ruby>お母<rt>おかあ</rt></ruby>さんに<ruby>１ヶ月<rt>いっかげつ</rt></ruby>に<ruby>何回位<rt>なんかいくらい</rt></ruby><ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きますか。",
      "tts": "あなたはお母さんに１ヶ月に何回位手紙を書きますか。"
     }
    ],
@@ -13695,7 +13695,7 @@
      "romaji": "",
      "meaning_bn": "রোগ নিয়ন্ত্রণ অফিসের প্রতিবেদনে বলা হয়েছে, সংক্রমণের হার ১০ শতাংশ।",
      "meaning_en": "The office for disease control reported a 10 percent spread.",
-     "japanese_ruby": "疫病管理局の報告では、罹患率は１０パーセントだった。",
+     "japanese_ruby": "<ruby>疫病<rt>えきびょう</rt></ruby><ruby>管理局<rt>かんりきょく</rt></ruby>の<ruby>報告<rt>ほうこく</rt></ruby>では、<ruby>罹患率<rt>りかんりつ</rt></ruby>は１０パーセントだった。",
      "tts": "疫病管理局の報告では、罹患率は１０パーセントだった。"
     }
    ],
@@ -17075,7 +17075,7 @@
      "romaji": "",
      "meaning_bn": "তোমার ট্যাপের পানি অনেক কড়া। একটা পানি নরম করার যন্ত্র ব্যবহার করো।",
      "meaning_en": "Your tap water is too hard. Get a water softener.",
-     "japanese_ruby": "貴殿宅の水道水は硬水過ぎます。軟水を使用しましょう。",
+     "japanese_ruby": "<ruby>貴殿<rt>きでん</rt></ruby><ruby>宅<rt>たく</rt></ruby>の<ruby>水道水<rt>すいどうすい</rt></ruby>は<ruby>硬水<rt>こうすい</rt></ruby><ruby>過<rt>す</rt></ruby>ぎます。<ruby>軟水<rt>なんすい</rt></ruby>を<ruby>使用<rt>しよう</rt></ruby>しましょう。",
      "tts": "貴殿宅の水道水は硬水過ぎます。軟水を使用しましょう。"
     }
    ],
@@ -31827,7 +31827,7 @@
      "romaji": "",
      "meaning_bn": "শিল্প অনেক বড়, আর জীবন খুবই ক্ষণস্থায়ী।",
      "meaning_en": "Art is long, time is fleeting.",
-     "japanese_ruby": "少年老い易く学成り難し。",
+     "japanese_ruby": "<ruby>少年<rt>しょうねん</rt></ruby><ruby>老<rt>お</rt></ruby>い<ruby>易<rt>やす</rt></ruby>く<ruby>学<rt>がく</rt></ruby><ruby>成<rt>な</rt></ruby>り<ruby>難<rt>がた</rt></ruby>し。",
      "tts": "少年老い易く学成り難し。"
     },
     {
@@ -40842,7 +40842,7 @@
      "romaji": "",
      "meaning_bn": "ইউরিকো মাঝেমধ্যে প্রেমিকের সাথে সাক্ষাৎ পেয়ে খুশি হতো।",
      "meaning_en": "Yuriko thoroughly enjoyed her occasional secret meetings with her lover.",
-     "japanese_ruby": "友理子はたまの逢瀬を心行くまで楽しんでしまいました。",
+     "japanese_ruby": "友理子はたまの<ruby>逢瀬<rt>おうせ</rt></ruby>を<ruby>心<rt>こころ</rt></ruby><ruby>行<rt>い</rt></ruby>くまで<ruby>楽<rt>たの</rt></ruby>しんでしまいました。",
      "tts": "友理子はたまの逢瀬を心行くまで楽しんでしまいました。"
     },
     {
