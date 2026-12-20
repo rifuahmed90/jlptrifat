@@ -1639,7 +1639,11 @@
      "meaningEn": "Japanese people often eat rice.",
      "ruby": "<ruby>日本人<rt>にほんじん</rt></ruby>は<ruby>米<rt>こめ</rt></ruby>をよく<ruby>食<rt>た</rt></ruby>べます。",
      "tts": "にほんじんはこめをよくたべます",
-     "situationBn": "খাবার ও খাদ্যাভ্যাস"
+     "situationBn": "খাবার ও খাদ্যাভ্যাস",
+     "id": "k_n3_0014_s1",
+     "meaning_en": "Japanese people often eat rice.",
+     "japanese_ruby": "<ruby>日本人<rt>にほんじん</rt></ruby>は<ruby>米<rt>こめ</rt></ruby>をよく<ruby>食<rt>た</rt></ruby>べます。",
+     "situation_bn": "খাবার ও খাদ্যাভ্যাস"
     }
    ],
    "stroke_order": {
@@ -4159,7 +4163,11 @@
      "meaningEn": "The illness has completely healed.",
      "ruby": "<ruby>病気<rt>びょうき</rt></ruby>がすっかり<ruby>治<rt>なお</rt></ruby>りました。",
      "tts": "びょうきがすっかりなおりました",
-     "situationBn": "স্বাস্থ্য ও আরোগ্য"
+     "situationBn": "স্বাস্থ্য ও আরোগ্য",
+     "id": "k_n3_0034_s1",
+     "meaning_en": "The illness has completely healed.",
+     "japanese_ruby": "<ruby>病気<rt>びょうき</rt></ruby>がすっかり<ruby>治<rt>なお</rt></ruby>りました。",
+     "situation_bn": "স্বাস্থ্য ও আরোগ্য"
     }
    ],
    "stroke_order": {
@@ -6082,7 +6090,11 @@
      "meaningEn": "I went to Japan for the first time.",
      "ruby": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
      "tts": "はじめてにほんへいきました",
-     "situationBn": "ভ্রমণ ও প্রথম অভিজ্ঞতা"
+     "situationBn": "ভ্রমণ ও প্রথম অভিজ্ঞতা",
+     "id": "k_n3_0049_s1",
+     "meaning_en": "I went to Japan for the first time.",
+     "japanese_ruby": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+     "situation_bn": "ভ্রমণ ও প্রথম অভিজ্ঞতা"
     }
    ],
    "stroke_order": {
@@ -9643,7 +9655,11 @@
      "meaningEn": "Please walk on the right side of the road.",
      "ruby": "<ruby>道<rt>みち</rt></ruby>の<ruby>右側<rt>みぎがわ</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いてください。",
      "tts": "みちのみぎがわをあるいてください",
-     "situationBn": "পথনির্দেশ"
+     "situationBn": "পথনির্দেশ",
+     "id": "k_n3_0079_s1",
+     "meaning_en": "Please walk on the right side of the road.",
+     "japanese_ruby": "<ruby>道<rt>みち</rt></ruby>の<ruby>右側<rt>みぎがわ</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いてください。",
+     "situation_bn": "পথনির্দেশ"
     }
    ],
    "stroke_order": {
@@ -10506,7 +10522,11 @@
      "meaningEn": "He became a judge.",
      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>裁判官<rt>さいばんかん</rt></ruby>になりました。",
      "tts": "かれはさいばんかんになりました",
-     "situationBn": "পেশা ও আইন"
+     "situationBn": "পেশা ও আইন",
+     "id": "k_n3_0087_s1",
+     "meaning_en": "He became a judge.",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>裁判官<rt>さいばんかん</rt></ruby>になりました。",
+     "situation_bn": "পেশা ও আইন"
     }
    ],
    "stroke_order": {
@@ -12455,7 +12475,11 @@
      "meaningEn": "My younger sister turns twenty this year.",
      "ruby": "<ruby>妹<rt>いもうと</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby><ruby>二十歳<rt>はたち</rt></ruby>になります。",
      "tts": "いもうとはことしはたちになります",
-     "situationBn": "বয়স ও পরিবার"
+     "situationBn": "বয়স ও পরিবার",
+     "id": "k_n3_0104_s1",
+     "meaning_en": "My younger sister turns twenty this year.",
+     "japanese_ruby": "<ruby>妹<rt>いもうと</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby><ruby>二十歳<rt>はたち</rt></ruby>になります。",
+     "situation_bn": "বয়স ও পরিবার"
     }
    ],
    "stroke_order": {
@@ -16715,7 +16739,11 @@
      "meaningEn": "You must follow school rules.",
      "ruby": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>規則<rt>きそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>らなければなりません。",
      "tts": "がっこうのきそくをまもらなければなりません",
-     "situationBn": "স্কুল ও নিয়ম"
+     "situationBn": "স্কুল ও নিয়ম",
+     "id": "k_n3_0141_s1",
+     "meaning_en": "You must follow school rules.",
+     "japanese_ruby": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>規則<rt>きそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>らなければなりません。",
+     "situation_bn": "স্কুল ও নিয়ম"
     }
    ],
    "stroke_order": {
@@ -18130,7 +18158,11 @@
      "meaningEn": "Please speak in a loud voice.",
      "ruby": "<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>してください。",
      "tts": "おおきなこえではなしてください",
-     "situationBn": "কথোপকথন"
+     "situationBn": "কথোপকথন",
+     "id": "k_n3_0154_s1",
+     "meaning_en": "Please speak in a loud voice.",
+     "japanese_ruby": "<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>してください。",
+     "situation_bn": "কথোপকথন"
     }
    ],
    "stroke_order": {
@@ -19098,7 +19130,11 @@
      "meaningEn": "In autumn, the leaves turn red.",
      "ruby": "<ruby>秋<rt>あき</rt></ruby>になると<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなります。",
      "tts": "あきになるときのはがあかくなります",
-     "situationBn": "প্রকৃতি ও ঋতু"
+     "situationBn": "প্রকৃতি ও ঋতু",
+     "id": "k_n3_0163_s1",
+     "meaning_en": "In autumn, the leaves turn red.",
+     "japanese_ruby": "<ruby>秋<rt>あき</rt></ruby>になると<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなります。",
+     "situation_bn": "প্রকৃতি ও ঋতু"
     }
    ],
    "stroke_order": {
@@ -19418,7 +19454,11 @@
      "meaningEn": "This cloud is shaped like a fish.",
      "ruby": "この<ruby>雲<rt>くも</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>をしています。",
      "tts": "このくもはさなのかたちをしています",
-     "situationBn": "আকৃতি ও পর্যবেক্ষণ"
+     "situationBn": "আকৃতি ও পর্যবেক্ষণ",
+     "id": "k_n3_0166_s1",
+     "meaning_en": "This cloud is shaped like a fish.",
+     "japanese_ruby": "この<ruby>雲<rt>くも</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>をしています。",
+     "situation_bn": "আকৃতি ও পর্যবেক্ষণ"
     }
    ],
    "stroke_order": {
@@ -19625,7 +19665,11 @@
      "meaningEn": "I accidentally dropped my wallet on the street.",
      "ruby": "<ruby>財布<rt>さいふ</rt></ruby>を<ruby>道<rt>みち</rt></ruby>に<ruby>落<rt>お</rt></ruby>としてしまいました。",
      "tts": "さいふをみちにおとしてしまいました",
-     "situationBn": "ভুল ও দুর্ঘটনা"
+     "situationBn": "ভুল ও দুর্ঘটনা",
+     "id": "k_n3_0168_s1",
+     "meaning_en": "I accidentally dropped my wallet on the street.",
+     "japanese_ruby": "<ruby>財布<rt>さいふ</rt></ruby>を<ruby>道<rt>みち</rt></ruby>に<ruby>落<rt>お</rt></ruby>としてしまいました。",
+     "situation_bn": "ভুল ও দুর্ঘটনা"
     }
    ],
    "stroke_order": {
@@ -20159,7 +20203,11 @@
      "meaningEn": "Let's cross the pedestrian crossing when the signal turns green.",
      "ruby": "<ruby>信号<rt>しんごう</rt></ruby>が<ruby>青<rt>あお</rt></ruby>になったら<ruby>横断歩道<rt>おうだんほどう</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>りましょう。",
      "tts": "しんごうがあおになったらおうだんほどうをわたりましょう",
-     "situationBn": "রাস্তা পারাপার"
+     "situationBn": "রাস্তা পারাপার",
+     "id": "k_n3_0173_s1",
+     "meaning_en": "Let's cross the pedestrian crossing when the signal turns green.",
+     "japanese_ruby": "<ruby>信号<rt>しんごう</rt></ruby>が<ruby>青<rt>あお</rt></ruby>になったら<ruby>横断歩道<rt>おうだんほどう</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>りましょう。",
+     "situation_bn": "রাস্তা পারাপার"
     }
    ],
    "stroke_order": {
@@ -20672,7 +20720,11 @@
      "meaningEn": "She looks very young.",
      "ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>はとても<ruby>若<rt>わか</rt></ruby>く<ruby>見<rt>み</rt></ruby>えます。",
      "tts": "かのじょはとてもわかくみえます",
-     "situationBn": "চেহারা ও বয়স"
+     "situationBn": "চেহারা ও বয়স",
+     "id": "k_n3_0178_s1",
+     "meaning_en": "She looks very young.",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>はとても<ruby>若<rt>わか</rt></ruby>く<ruby>見<rt>み</rt></ruby>えます。",
+     "situation_bn": "চেহারা ও বয়স"
     }
    ],
    "stroke_order": {
@@ -22353,7 +22405,11 @@
      "meaningEn": "A large ship is docked at the harbor.",
      "ruby": "<ruby>港<rt>みなと</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>船<rt>ふね</rt></ruby>が<ruby>泊<rt>と</rt></ruby>まっています。",
      "tts": "みなとにおおきなふねがとまっています",
-     "situationBn": "বন্দর ও যাতায়াত"
+     "situationBn": "বন্দর ও যাতায়াত",
+     "id": "k_n3_0193_s1",
+     "meaning_en": "A large ship is docked at the harbor.",
+     "japanese_ruby": "<ruby>港<rt>みなと</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>船<rt>ふね</rt></ruby>が<ruby>泊<rt>と</rt></ruby>まっています。",
+     "situation_bn": "বন্দর ও যাতায়াত"
     }
    ],
    "stroke_order": {
@@ -22793,7 +22849,11 @@
      "meaningEn": "The weather is very good today.",
      "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がとても<ruby>良<rt>よ</rt></ruby>いです。",
      "tts": "きょうはてんきがとてもよいです",
-     "situationBn": "আবহাওয়া"
+     "situationBn": "আবহাওয়া",
+     "id": "k_n3_0197_s1",
+     "meaning_en": "The weather is very good today.",
+     "japanese_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がとても<ruby>良<rt>よ</rt></ruby>いです。",
+     "situation_bn": "আবহাওয়া"
     }
    ],
    "stroke_order": {
@@ -23213,7 +23273,11 @@
      "meaningEn": "Our team was defeated in the match.",
      "ruby": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>試合<rt>しあい</rt></ruby>に<ruby>敗<rt>やぶ</rt></ruby>れました。",
      "tts": "わたしたちのちーむはしあいにやぶれました",
-     "situationBn": "খেলাধুলা"
+     "situationBn": "খেলাধুলা",
+     "id": "k_n3_0201_s1",
+     "meaning_en": "Our team was defeated in the match.",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>試合<rt>しあい</rt></ruby>に<ruby>敗<rt>やぶ</rt></ruby>れました。",
+     "situation_bn": "খেলাধুলা"
     }
    ],
    "stroke_order": {
@@ -26145,7 +26209,11 @@
      "meaningEn": "It is dangerous to play on the street.",
      "ruby": "<ruby>道路<rt>どうろ</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>ぶのは<ruby>危険<rt>きけん</rt></ruby>です。",
      "tts": "どうろであそぶのはきけんです",
-     "situationBn": "নিরাপত্তা"
+     "situationBn": "নিরাপত্তা",
+     "id": "k_n3_0229_s1",
+     "meaning_en": "It is dangerous to play on the street.",
+     "japanese_ruby": "<ruby>道路<rt>どうろ</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>ぶのは<ruby>危険<rt>きけん</rt></ruby>です。",
+     "situation_bn": "নিরাপত্তা"
     }
    ],
    "stroke_order": {
@@ -26585,7 +26653,11 @@
      "meaningEn": "I went to the zoo on the weekend.",
      "ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>動物園<rt>どうぶつえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
      "tts": "しゅうまつにどうぶつえんへいきました",
-     "situationBn": "ছুটি ও বিনোদন"
+     "situationBn": "ছুটি ও বিনোদন",
+     "id": "k_n3_0233_s1",
+     "meaning_en": "I went to the zoo on the weekend.",
+     "japanese_ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>動物園<rt>どうぶつえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+     "situation_bn": "ছুটি ও বিনোদন"
     }
    ],
    "stroke_order": {
@@ -26890,7 +26962,11 @@
      "meaningEn": "They are investigating the cause of the accident.",
      "ruby": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
      "tts": "じこのげんいんをしらべています",
-     "situationBn": "তদন্ত ও কারণ"
+     "situationBn": "তদন্ত ও কারণ",
+     "id": "k_n3_0236_s1",
+     "meaning_en": "They are investigating the cause of the accident.",
+     "japanese_ruby": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+     "situation_bn": "তদন্ত ও কারণ"
     }
    ],
    "stroke_order": {
@@ -27321,7 +27397,11 @@
      "meaningEn": "He runs every morning.",
      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走<rt>はし</rt></ruby>っています。",
      "tts": "かれはまいあさはしっています",
-     "situationBn": "দৈনন্দিন অভ্যাস"
+     "situationBn": "দৈনন্দিন অভ্যাস",
+     "id": "k_n3_0240_s1",
+     "meaning_en": "He runs every morning.",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走<rt>はし</rt></ruby>っています。",
+     "situation_bn": "দৈনন্দিন অভ্যাস"
     }
    ],
    "stroke_order": {
@@ -28814,7 +28894,11 @@
      "meaningEn": "I went to the supermarket with my wife.",
      "ruby": "<ruby>妻<rt>つま</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>にスーパーへ<ruby>行<rt>い</rt></ruby>きました。",
      "tts": "つまとしょにすーぱーへいきました",
-     "situationBn": "পরিবার ও কেনাকাটা"
+     "situationBn": "পরিবার ও কেনাকাটা",
+     "id": "k_n3_0254_s1",
+     "meaning_en": "I went to the supermarket with my wife.",
+     "japanese_ruby": "<ruby>妻<rt>つま</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>にスーパーへ<ruby>行<rt>い</rt></ruby>きました。",
+     "situation_bn": "পরিবার ও কেনাকাটা"
     }
    ],
    "stroke_order": {
@@ -28902,7 +28986,11 @@
      "meaningEn": "My younger brother is tall.",
      "ruby": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いです。",
      "tts": "おとうとはせがたかいです",
-     "situationBn": "শারীরিক বর্ণনা"
+     "situationBn": "শারীরিক বর্ণনা",
+     "id": "k_n3_0255_s1",
+     "meaning_en": "My younger brother is tall.",
+     "japanese_ruby": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いです。",
+     "situation_bn": "শারীরিক বর্ণনা"
     }
    ],
    "stroke_order": {
@@ -29215,7 +29303,11 @@
      "meaningEn": "Please take this medicine after meals.",
      "ruby": "<ruby>食後<rt>しょくご</rt></ruby>にこの<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでください。",
      "tts": "しょくごにこのくすりをのんでください",
-     "situationBn": "ওষুধ ও চিকিৎসা"
+     "situationBn": "ওষুধ ও চিকিৎসা",
+     "id": "k_n3_0258_s1",
+     "meaning_en": "Please take this medicine after meals.",
+     "japanese_ruby": "<ruby>食後<rt>しょくご</rt></ruby>にこの<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでください。",
+     "situation_bn": "ওষুধ ও চিকিৎসা"
     }
    ],
    "stroke_order": {
@@ -30654,7 +30746,11 @@
      "meaningEn": "I take a walk in the park in the evening.",
      "ruby": "<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>公園<rt>こうえん</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>します。",
      "tts": "ゆうがたにこうえんをさんぽします",
-     "situationBn": "হাঁটাহাঁটি"
+     "situationBn": "হাঁটাহাঁটি",
+     "id": "k_n3_0271_s1",
+     "meaning_en": "I take a walk in the park in the evening.",
+     "japanese_ruby": "<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>公園<rt>こうえん</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>します。",
+     "situation_bn": "হাঁটাহাঁটি"
     }
    ],
    "stroke_order": {
@@ -31064,7 +31160,11 @@
      "meaningEn": "Leaves are floating on the water.",
      "ruby": "<ruby>水<rt>みず</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>浮<rt>う</rt></ruby>かんでいます。",
      "tts": "みずのうえにきのはがうかんでいます",
-     "situationBn": "প্রকৃতি"
+     "situationBn": "প্রকৃতি",
+     "id": "k_n3_0275_s1",
+     "meaning_en": "Leaves are floating on the water.",
+     "japanese_ruby": "<ruby>水<rt>みず</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>浮<rt>う</rt></ruby>かんでいます。",
+     "situation_bn": "প্রকৃতি"
     }
    ],
    "stroke_order": {
@@ -31401,7 +31501,11 @@
      "meaningEn": "Press this button to open the door.",
      "ruby": "このボタンを<ruby>押<rt>お</rt></ruby>すとドアが<ruby>開<rt>あ</rt></ruby>きます。",
      "tts": "このぼたんをおすとどあがあきます",
-     "situationBn": "যন্ত্রপাতি পরিচালনা"
+     "situationBn": "যন্ত্রপাতি পরিচালনা",
+     "id": "k_n3_0278_s1",
+     "meaning_en": "Press this button to open the door.",
+     "japanese_ruby": "このボタンを<ruby>押<rt>お</rt></ruby>すとドアが<ruby>開<rt>あ</rt></ruby>きます。",
+     "situation_bn": "যন্ত্রপাতি পরিচালনা"
     }
    ],
    "stroke_order": {
@@ -32015,7 +32119,11 @@
      "meaningEn": "Beautiful flowers are blooming in the garden.",
      "ruby": "<ruby>庭<rt>にわ</rt></ruby>にきれいな<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>いています。",
      "tts": "にわにきれいなはながさいています",
-     "situationBn": "বাগান ও ফুল"
+     "situationBn": "বাগান ও ফুল",
+     "id": "k_n3_0284_s1",
+     "meaning_en": "Beautiful flowers are blooming in the garden.",
+     "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>にきれいな<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>いています。",
+     "situation_bn": "বাগান ও ফুল"
     }
    ],
    "stroke_order": {
@@ -32105,7 +32213,11 @@
      "meaningEn": "The teacher is teaching Japanese to students.",
      "ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>生徒<rt>せいと</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えています。",
      "tts": "せんせいがせいとににほんごをおしえています",
-     "situationBn": "শ্রেণিকক্ষ"
+     "situationBn": "শ্রেণিকক্ষ",
+     "id": "k_n3_0285_s1",
+     "meaning_en": "The teacher is teaching Japanese to students.",
+     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>生徒<rt>せいと</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えています。",
+     "situation_bn": "শ্রেণিকক্ষ"
     }
    ],
    "stroke_order": {
@@ -34941,7 +35053,11 @@
      "meaningEn": "I am looking for the lost key.",
      "ruby": "なくした<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しています。",
      "tts": "なくしたかぎをさがしています",
-     "situationBn": "খোঁজাখুঁজি"
+     "situationBn": "খোঁজাখুঁজি",
+     "id": "k_n3_0312_s1",
+     "meaning_en": "I am looking for the lost key.",
+     "japanese_ruby": "なくした<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しています。",
+     "situation_bn": "খোঁজাখুঁজি"
     }
    ],
    "stroke_order": {
@@ -35042,7 +35158,11 @@
      "meaningEn": "The bird fled into the sky.",
      "ruby": "<ruby>鳥<rt>とり</rt></ruby>が<ruby>空<rt>そら</rt></ruby>へ<ruby>逃<rt>に</rt></ruby>げました。",
      "tts": "とりがそらへにげました",
-     "situationBn": "পশুপাখি"
+     "situationBn": "পশুপাখি",
+     "id": "k_n3_0313_s1",
+     "meaning_en": "The bird fled into the sky.",
+     "japanese_ruby": "<ruby>鳥<rt>とり</rt></ruby>が<ruby>空<rt>そら</rt></ruby>へ<ruby>逃<rt>に</rt></ruby>げました。",
+     "situation_bn": "পশুপাখি"
     }
    ],
    "stroke_order": {
@@ -35138,7 +35258,11 @@
      "meaningEn": "Children are playing in the park.",
      "ruby": "<ruby>公園<rt>こうえん</rt></ruby>で<ruby>子供<rt>こども</rt></ruby>たちが<ruby>遊<rt>あそ</rt></ruby>んでいます。",
      "tts": "こうえんでこどもたちがあそんでいます",
-     "situationBn": "খেলাধুলা"
+     "situationBn": "খেলাধুলা",
+     "id": "k_n3_0314_s1",
+     "meaning_en": "Children are playing in the park.",
+     "japanese_ruby": "<ruby>公園<rt>こうえん</rt></ruby>で<ruby>子供<rt>こども</rt></ruby>たちが<ruby>遊<rt>あそ</rt></ruby>んでいます。",
+     "situation_bn": "খেলাধুলা"
     }
    ],
    "stroke_order": {
@@ -35444,7 +35568,11 @@
      "meaningEn": "What is your name?",
      "ruby": "<ruby>君<rt>きみ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
      "tts": "きみのなまえはなんですか",
-     "situationBn": "পরিচয়"
+     "situationBn": "পরিচয়",
+     "id": "k_n3_0317_s1",
+     "meaning_en": "What is your name?",
+     "japanese_ruby": "<ruby>君<rt>きみ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+     "situation_bn": "পরিচয়"
     }
    ],
    "stroke_order": {
@@ -35641,7 +35769,11 @@
      "meaningEn": "Let's eat lunch together.",
      "ruby": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>昼ご飯<rt>ひるごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べましょう。",
      "tts": "いっしょにひるごはんをたべましょう",
-     "situationBn": "খাবার ও আমন্ত্রণ"
+     "situationBn": "খাবার ও আমন্ত্রণ",
+     "id": "k_n3_0319_s1",
+     "meaning_en": "Let's eat lunch together.",
+     "japanese_ruby": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>昼ご飯<rt>ひるごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べましょう。",
+     "situation_bn": "খাবার ও আমন্ত্রণ"
     }
    ],
    "stroke_order": {
@@ -35838,7 +35970,11 @@
      "meaningEn": "I pulled the weeds in the garden.",
      "ruby": "<ruby>庭<rt>にわ</rt></ruby>の<ruby>草<rt>くさ</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>きました。",
      "tts": "にわのくさをぬきました",
-     "situationBn": "বাগান পরিচর্যা"
+     "situationBn": "বাগান পরিচর্যা",
+     "id": "k_n3_0321_s1",
+     "meaning_en": "I pulled the weeds in the garden.",
+     "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>の<ruby>草<rt>くさ</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>きました。",
+     "situation_bn": "বাগান পরিচর্যা"
     }
    ],
    "stroke_order": {
@@ -36269,7 +36405,11 @@
      "meaningEn": "It will probably be sunny tomorrow.",
      "ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるでしょう。",
      "tts": "あしたははれるでしょう",
-     "situationBn": "আবহাওয়া পূর্বাভাস"
+     "situationBn": "আবহাওয়া পূর্বাভাস",
+     "id": "k_n3_0325_s1",
+     "meaning_en": "It will probably be sunny tomorrow.",
+     "japanese_ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるでしょう。",
+     "situation_bn": "আবহাওয়া পূর্বাভাস"
     }
    ],
    "stroke_order": {
@@ -36581,7 +36721,11 @@
      "meaningEn": "I go to bed at eleven every night.",
      "ruby": "<ruby>毎晩<rt>まいばん</rt></ruby><ruby>十一時<rt>じゅういちじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。",
      "tts": "まいばんじゅういちじにねます",
-     "situationBn": "দৈনন্দিন রুটিন"
+     "situationBn": "দৈনন্দিন রুটিন",
+     "id": "k_n3_0328_s1",
+     "meaning_en": "I go to bed at eleven every night.",
+     "japanese_ruby": "<ruby>毎晩<rt>まいばん</rt></ruby><ruby>十一時<rt>じゅういちじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。",
+     "situation_bn": "দৈনন্দিন রুটিন"
     }
    ],
    "stroke_order": {
@@ -37312,7 +37456,11 @@
      "meaningEn": "I forgot my homework.",
      "ruby": "<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れました。",
      "tts": "しゅくだいをわすれました",
-     "situationBn": "স্কুল"
+     "situationBn": "স্কুল",
+     "id": "k_n3_0335_s1",
+     "meaning_en": "I forgot my homework.",
+     "japanese_ruby": "<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れました。",
+     "situation_bn": "স্কুল"
     }
    ],
    "stroke_order": {
@@ -37395,7 +37543,11 @@
      "meaningEn": "A lot of snow falls in winter.",
      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>にはたくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ります。",
      "tts": "ふゆにはたくさんのゆきがふります",
-     "situationBn": "শীতকাল ও বরফ"
+     "situationBn": "শীতকাল ও বরফ",
+     "id": "k_n3_0336_s1",
+     "meaning_en": "A lot of snow falls in winter.",
+     "japanese_ruby": "<ruby>冬<rt>ふゆ</rt></ruby>にはたくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ります。",
+     "situation_bn": "শীতকাল ও বরফ"
     }
    ],
    "stroke_order": {
@@ -37486,7 +37638,11 @@
      "meaningEn": "A cold wind is blowing.",
      "ruby": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いています。",
      "tts": "つめたいかぜがふいています",
-     "situationBn": "আবহাওয়া ও বাতাস"
+     "situationBn": "আবহাওয়া ও বাতাস",
+     "id": "k_n3_0337_s1",
+     "meaning_en": "A cold wind is blowing.",
+     "japanese_ruby": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いています。",
+     "situation_bn": "আবহাওয়া ও বাতাস"
     }
    ],
    "stroke_order": {
@@ -37570,7 +37726,11 @@
      "meaningEn": "My daughter is practicing the piano.",
      "ruby": "<ruby>娘<rt>むすめ</rt></ruby>はピアノを<ruby>練習<rt>れんしゅう</rt></ruby>しています。",
      "tts": "むすめはぴあのをれんしゅうしています",
-     "situationBn": "পরিবার ও শখ"
+     "situationBn": "পরিবার ও শখ",
+     "id": "k_n3_0338_s1",
+     "meaning_en": "My daughter is practicing the piano.",
+     "japanese_ruby": "<ruby>娘<rt>むすめ</rt></ruby>はピアノを<ruby>練習<rt>れんしゅう</rt></ruby>しています。",
+     "situation_bn": "পরিবার ও শখ"
     }
    ],
    "stroke_order": {
@@ -37788,7 +37948,11 @@
      "meaningEn": "Let's wash our hands before eating.",
      "ruby": "ご飯を<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いましょう。",
      "tts": "ごはんをたべるまえにてをあらいましょう",
-     "situationBn": "পরিচ্ছন্নতা"
+     "situationBn": "পরিচ্ছন্নতা",
+     "id": "k_n3_0340_s1",
+     "meaning_en": "Let's wash our hands before eating.",
+     "japanese_ruby": "ご飯を<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いましょう。",
+     "situation_bn": "পরিচ্ছন্নতা"
     }
    ],
    "stroke_order": {
@@ -37980,7 +38144,11 @@
      "meaningEn": "I have gotten used to life in Japan.",
      "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れました。",
      "tts": "にほんのせいかつになれました",
-     "situationBn": "জীবন ও অভিজ্ঞতা"
+     "situationBn": "জীবন ও অভিজ্ঞতা",
+     "id": "k_n3_0342_s1",
+     "meaning_en": "I have gotten used to life in Japan.",
+     "japanese_ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れました。",
+     "situation_bn": "জীবন ও অভিজ্ঞতা"
     }
    ],
    "stroke_order": {
@@ -38175,7 +38343,11 @@
      "meaningEn": "Let's open the window and let in the cool breeze.",
      "ruby": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けて<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れましょう。",
      "tts": "まどをあけてすずしいかぜをいれましょう",
-     "situationBn": "ঘর ও বাতাস"
+     "situationBn": "ঘর ও বাতাস",
+     "id": "k_n3_0344_s1",
+     "meaning_en": "Let's open the window and let in the cool breeze.",
+     "japanese_ruby": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けて<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れましょう。",
+     "situation_bn": "ঘর ও বাতাস"
     }
    ],
    "stroke_order": {
@@ -38267,7 +38439,11 @@
      "meaningEn": "In the past, this town was quiet.",
      "ruby": "<ruby>昔<rt>むかし</rt></ruby>この<ruby>町<rt>まち</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かでした。",
      "tts": "むかしこのまちはしずかでした",
-     "situationBn": "অতীত স্মৃতি"
+     "situationBn": "অতীত স্মৃতি",
+     "id": "k_n3_0345_s1",
+     "meaning_en": "In the past, this town was quiet.",
+     "japanese_ruby": "<ruby>昔<rt>むかし</rt></ruby>この<ruby>町<rt>まち</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かでした。",
+     "situation_bn": "অতীত স্মৃতি"
     }
    ],
    "stroke_order": {
@@ -38456,7 +38632,11 @@
      "meaningEn": "My father was very angry.",
      "ruby": "<ruby>父<rt>ちち</rt></ruby>はとても<ruby>怒<rt>おこ</rt></ruby>っていました。",
      "tts": "ちちはとてもおこっていました",
-     "situationBn": "আবেগ ও অনুভূতি"
+     "situationBn": "আবেগ ও অনুভূতি",
+     "id": "k_n3_0347_s1",
+     "meaning_en": "My father was very angry.",
+     "japanese_ruby": "<ruby>父<rt>ちち</rt></ruby>はとても<ruby>怒<rt>おこ</rt></ruby>っていました。",
+     "situation_bn": "আবেগ ও অনুভূতি"
     }
    ],
    "stroke_order": {
@@ -38650,7 +38830,11 @@
      "meaningEn": "My grandfather takes a walk every morning.",
      "ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>散歩<rt>さんぽ</rt></ruby>をします。",
      "tts": "そふはまいあささんぽをします",
-     "situationBn": "পরিবার ও প্রবীণ"
+     "situationBn": "পরিবার ও প্রবীণ",
+     "id": "k_n3_0349_s1",
+     "meaning_en": "My grandfather takes a walk every morning.",
+     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>散歩<rt>さんぽ</rt></ruby>をします。",
+     "situation_bn": "পরিবার ও প্রবীণ"
     }
    ],
    "stroke_order": {
@@ -38729,7 +38913,11 @@
      "meaningEn": "Would you like another cup of tea?",
      "ruby": "お<ruby>茶<rt>ちゃ</rt></ruby>をもう<ruby>一杯<rt>いっぱい</rt></ruby>いかがですか。",
      "tts": "おちゃをもういっぱいかがですか",
-     "situationBn": "আতিথেয়তা"
+     "situationBn": "আতিথেয়তা",
+     "id": "k_n3_0350_s1",
+     "meaning_en": "Would you like another cup of tea?",
+     "japanese_ruby": "お<ruby>茶<rt>ちゃ</rt></ruby>をもう<ruby>一杯<rt>いっぱい</rt></ruby>いかがですか。",
+     "situation_bn": "আতিথেয়তা"
     }
    ],
    "stroke_order": {
@@ -38923,7 +39111,11 @@
      "meaningEn": "Good morning, everyone.",
      "ruby": "<ruby>皆<rt>みな</rt></ruby>さん、おはようございます。",
      "tts": "みなさんおはようございます",
-     "situationBn": "অভিবাদন"
+     "situationBn": "অভিবাদন",
+     "id": "k_n3_0352_s1",
+     "meaning_en": "Good morning, everyone.",
+     "japanese_ruby": "<ruby>皆<rt>みな</rt></ruby>さん、おはようございます。",
+     "situation_bn": "অভিবাদন"
     }
    ],
    "stroke_order": {
@@ -39026,7 +39218,11 @@
      "meaningEn": "Little birds are singing early in the morning.",
      "ruby": "<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>小鳥<rt>ことり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>いています。",
      "tts": "あさはやくことりがないています",
-     "situationBn": "প্রকৃতি ও সকাল"
+     "situationBn": "প্রকৃতি ও সকাল",
+     "id": "k_n3_0353_s1",
+     "meaning_en": "Little birds are singing early in the morning.",
+     "japanese_ruby": "<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>小鳥<rt>ことり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>いています。",
+     "situation_bn": "প্রকৃতি ও সকাল"
     }
    ],
    "stroke_order": {
@@ -39555,7 +39751,11 @@
      "meaningEn": "I listened carefully to the music.",
      "ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
      "tts": "みみをすましておんがくをききました",
-     "situationBn": "শ্রবণ ও গান"
+     "situationBn": "শ্রবণ ও গান",
+     "id": "k_n3_0358_s1",
+     "meaning_en": "I listened carefully to the music.",
+     "japanese_ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
+     "situation_bn": "শ্রবণ ও গান"
     }
    ],
    "stroke_order": {
@@ -39738,7 +39938,11 @@
      "meaningEn": "There is a present inside this box.",
      "ruby": "この<ruby>箱<rt>はこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にプレゼントが<ruby>入<rt>はい</rt></ruby>っています。",
      "tts": "このはこのなかにぷれぜんとがはいっています",
-     "situationBn": "উপহার ও বাক্স"
+     "situationBn": "উপহার ও বাক্স",
+     "id": "k_n3_0360_s1",
+     "meaning_en": "There is a present inside this box.",
+     "japanese_ruby": "この<ruby>箱<rt>はこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にプレゼントが<ruby>入<rt>はい</rt></ruby>っています。",
+     "situation_bn": "উপহার ও বাক্স"
     }
    ],
    "stroke_order": {
@@ -39849,7 +40053,11 @@
      "meaningEn": "I will make delicious food tonight.",
      "ruby": "<ruby>今晩<rt>こんばん</rt></ruby>おいしい<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
      "tts": "こんばんおいしいりょうりをつくります",
-     "situationBn": "রান্না ও রাত"
+     "situationBn": "রান্না ও রাত",
+     "id": "k_n3_0361_s1",
+     "meaning_en": "I will make delicious food tonight.",
+     "japanese_ruby": "<ruby>今晩<rt>こんばん</rt></ruby>おいしい<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
+     "situation_bn": "রান্না ও রাত"
     }
    ],
    "stroke_order": {
@@ -39942,7 +40150,11 @@
      "meaningEn": "It is very cold today, isn't it?",
      "ruby": "<ruby>今日<rt>きょう</rt></ruby>はとても<ruby>寒<rt>さむ</rt></ruby>いですね。",
      "tts": "きょうはとてもさむいですね",
-     "situationBn": "আবহাওয়া ও কথোপকথন"
+     "situationBn": "আবহাওয়া ও কথোপকথন",
+     "id": "k_n3_0362_s1",
+     "meaning_en": "It is very cold today, isn't it?",
+     "japanese_ruby": "<ruby>今日<rt>きょう</rt></ruby>はとても<ruby>寒<rt>さむ</rt></ruby>いですね。",
+     "situation_bn": "আবহাওয়া ও কথোপকথন"
     }
    ],
    "stroke_order": {
@@ -40153,7 +40365,11 @@
      "meaningEn": "I am busy with work this week.",
      "ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>で<ruby>忙<rt>いそが</rt></ruby>しいです。",
      "tts": "こんしゅうはしごとでいそがしいです",
-     "situationBn": "কাজ ও ব্যস্ততা"
+     "situationBn": "কাজ ও ব্যস্ততা",
+     "id": "k_n3_0364_s1",
+     "meaning_en": "I am busy with work this week.",
+     "japanese_ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>で<ruby>忙<rt>いそが</rt></ruby>しいです。",
+     "situation_bn": "কাজ ও ব্যস্ততা"
     }
    ],
    "stroke_order": {
@@ -40425,7 +40641,11 @@
      "meaningEn": "Please take off your shoes at the entrance.",
      "ruby": "<ruby>玄関<rt>げんかん</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>いでください。",
      "tts": "げんかんでくつをぬいでください",
-     "situationBn": "জাপানি শিষ্টাচার"
+     "situationBn": "জাপানি শিষ্টাচার",
+     "id": "k_n3_0367_s1",
+     "meaning_en": "Please take off your shoes at the entrance.",
+     "japanese_ruby": "<ruby>玄関<rt>げんかん</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>いでください。",
+     "situation_bn": "জাপানি শিষ্টাচার"
     }
    ],
    "stroke_order": {
@@ -40523,7 +40743,11 @@
      "meaningEn": "I was very embarrassed when I fell on the street.",
      "ruby": "<ruby>道<rt>みち</rt></ruby>で<ruby>転<rt>ころ</rt></ruby>んでとても<ruby>恥<rt>は</rt></ruby>ずかしかったです。",
      "tts": "みちでころんでとてもはずかしかったです",
-     "situationBn": "অনুভূতি ও ঘটনা"
+     "situationBn": "অনুভূতি ও ঘটনা",
+     "id": "k_n3_0368_s1",
+     "meaning_en": "I was very embarrassed when I fell on the street.",
+     "japanese_ruby": "<ruby>道<rt>みち</rt></ruby>で<ruby>転<rt>ころ</rt></ruby>んでとても<ruby>恥<rt>は</rt></ruby>ずかしかったです。",
+     "situation_bn": "অনুভূতি ও ঘটনা"
     }
    ],
    "stroke_order": {
@@ -40912,7 +41136,11 @@
      "meaningEn": "A cute cat is sleeping in the garden.",
      "ruby": "<ruby>庭<rt>にわ</rt></ruby>でかわいい<ruby>猫<rt>ねこ</rt></ruby>が<ruby>寝<rt>ね</rt></ruby>ています。",
      "tts": "にわでかわいいねこがねています",
-     "situationBn": "পোষা প্রাণী"
+     "situationBn": "পোষা প্রাণী",
+     "id": "k_n3_0372_s1",
+     "meaning_en": "A cute cat is sleeping in the garden.",
+     "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>でかわいい<ruby>猫<rt>ねこ</rt></ruby>が<ruby>寝<rt>ね</rt></ruby>ています。",
+     "situation_bn": "পোষা প্রাণী"
     }
    ],
    "stroke_order": {
@@ -40997,7 +41225,11 @@
      "meaningEn": "How much is this pen?",
      "ruby": "このペンは<ruby>幾<rt>いく</rt></ruby>らですか。",
      "tts": "このぺんはいくらですか",
-     "situationBn": "কেনাকাটা ও দাম"
+     "situationBn": "কেনাকাটা ও দাম",
+     "id": "k_n3_0373_s1",
+     "meaning_en": "How much is this pen?",
+     "japanese_ruby": "このペンは<ruby>幾<rt>いく</rt></ruby>らですか。",
+     "situation_bn": "কেনাকাটা ও দাম"
     }
    ],
    "stroke_order": {
