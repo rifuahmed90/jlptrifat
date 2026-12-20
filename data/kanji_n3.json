@@ -3262,7 +3262,7 @@
      "romaji": "",
      "meaning_bn": "আমি ধারণা করেছিলাম তার বয়স ৪০ হবে।",
      "meaning_en": "I guessed her to be 40.",
-     "japanese_ruby": "私は<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>を４０歳と<ruby>見当<rt>けんとう</rt></ruby>をつけた。",
+     "japanese_ruby": "私は<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>を４０<ruby>歳<rt>さい</rt></ruby>と<ruby>見当<rt>けんとう</rt></ruby>をつけた。",
      "tts": "私は彼女の年を４０歳と見当をつけた。"
     }
    ],
@@ -20530,7 +20530,7 @@
      "romaji": "",
      "meaning_bn": "আগামী মাস শেষে এখানে তার দশ বছর হবে।",
      "meaning_en": "He will have lived here for ten years by the end of next month.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>末<rt>すえ</rt></ruby>でここに１０年間<ruby>住<rt>す</rt></ruby>むことになる。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>末<rt>すえ</rt></ruby>でここに１０<ruby>年間<rt>ねんかん</rt></ruby><ruby>住<rt>す</rt></ruby>むことになる。",
      "tts": "彼は来月の末でここに１０年間住むことになる。"
     }
    ],
