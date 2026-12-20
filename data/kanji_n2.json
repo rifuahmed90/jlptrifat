@@ -365,7 +365,7 @@
      "romaji": "",
      "meaning_bn": "পার্কিং-নিষিদ্ধ এলাকায় গাড়ি রাখা যাবে না।",
      "meaning_en": "You must not park your car in a no parking zone.",
-     "japanese_ruby": "駐車禁止区域に車を止めてはいけません。",
+     "japanese_ruby": "<ruby>駐車<rt>ちゅうしゃ</rt></ruby><ruby>禁止<rt>きんし</rt></ruby><ruby>区域<rt>くいき</rt></ruby>に<ruby>車<rt>くるま</rt></ruby>を<ruby>止<rt>と</rt></ruby>めてはいけません。",
      "tts": "駐車禁止区域に車を止めてはいけません。"
     },
     {
@@ -10651,7 +10651,7 @@
      "romaji": "",
      "meaning_bn": "আমি কাছাকাছি একটি ল্যান্ডমার্ক জানতে চাই যাতে আমি সেখানে যেতে পারি।",
      "meaning_en": "I wish to know a landmark nearby so I can find my way there.",
-     "japanese_ruby": "そこに行く道がわかるように、近くの目印を教えて下さい。",
+     "japanese_ruby": "そこに<ruby>行<rt>い</rt></ruby>く<ruby>道<rt>みち</rt></ruby>がわかるように、<ruby>近<rt>ちか</rt></ruby>くの<ruby>目印<rt>めじるし</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えて<ruby>下<rt>くだ</rt></ruby>さい。",
      "tts": "そこに行く道がわかるように、近くの目印を教えて下さい。"
     },
     {
@@ -10850,7 +10850,7 @@
      "romaji": "",
      "meaning_bn": "চলুন বাতাস চলাচলের জন্য জানালা খুলি।",
      "meaning_en": "Let's open a window to get some fresh air.",
-     "japanese_ruby": "窓を開けて換気をしましょう。",
+     "japanese_ruby": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けて<ruby>換気<rt>かんき</rt></ruby>をしましょう。",
      "tts": "窓を開けて換気をしましょう。"
     },
     {
@@ -11257,7 +11257,7 @@
      "romaji": "",
      "meaning_bn": "সরঞ্জামগুলো অহেতুক রুক্ষভাবে ব্যবহার করবেন না।",
      "meaning_en": "Don't handle the tools roughly.",
-     "japanese_ruby": "道具を乱暴に扱うな。",
+     "japanese_ruby": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>乱暴<rt>らんぼう</rt></ruby>に<ruby>扱<rt>あつか</rt></ruby>うな。",
      "tts": "道具を乱暴に扱うな。"
     }
    ],
@@ -18798,7 +18798,7 @@
      "romaji": "",
      "meaning_bn": "দয়া করে অনুলিপি বা কপির সংখ্যা গণনা করুন।",
      "meaning_en": "Please count the number of copies.",
-     "japanese_ruby": "コピーの枚数を数えてください。",
+     "japanese_ruby": "コピーの<ruby>枚数<rt>まいすう</rt></ruby>を<ruby>数<rt>かぞ</rt></ruby>えてください。",
      "tts": "コピーの枚数を数えてください。"
     }
    ],
@@ -20258,7 +20258,7 @@
      "romaji": "",
      "meaning_bn": "গণিত তার দুর্বল দিক।",
      "meaning_en": "Mathematics is her weak point.",
-     "japanese_ruby": "数学は彼女の弱点です。",
+     "japanese_ruby": "<ruby>数学<rt>すうがく</rt></ruby>は<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>弱点<rt>じゃくてん</rt></ruby>です。",
      "tts": "数学は彼女の弱点です。"
     },
     {
@@ -21163,7 +21163,7 @@
      "romaji": "",
      "meaning_bn": "কিছু ছাত্র নিয়ম অনুসরণ করা কঠিন মনে করে।",
      "meaning_en": "Some pupils find it difficult to follow the rules.",
-     "japanese_ruby": "生徒の中には規律を守るのが大変なものもいる。",
+     "japanese_ruby": "<ruby>生徒<rt>せいと</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には<ruby>規律<rt>きりつ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るのが<ruby>大変<rt>たいへん</rt></ruby>なものもいる。",
      "tts": "生徒の中には規律を守るのが大変なものもいる。"
     }
    ],
@@ -21891,7 +21891,7 @@
      "romaji": "",
      "meaning_bn": "নাশি (জাপানি নাশপাতি) এই কারখানায় ক্যানে ভরা হয়।",
      "meaning_en": "Nashi are tinned in this factory.",
-     "japanese_ruby": "なしはこの工場で缶詰にされます。",
+     "japanese_ruby": "なしはこの<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>缶詰<rt>かんづめ</rt></ruby>にされます。",
      "tts": "なしはこの工場で缶詰にされます。"
     },
     {
@@ -22444,7 +22444,7 @@
      "romaji": "",
      "meaning_bn": "আজ পরিষ্কার আকাশ, তাই আমরা সারা দিন কাজ করতে পারি।",
      "meaning_en": "It's fair today, so we can work all day.",
-     "japanese_ruby": "今日は快晴だ。これで一日中仕事が出来る。",
+     "japanese_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>快晴<rt>かいせい</rt></ruby>だ。これで<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>仕事<rt>しごと</rt></ruby>が<ruby>出来<rt>でき</rt></ruby>る。",
      "tts": "今日は快晴だ。これで一日中仕事が出来る。"
     },
     {
@@ -24933,7 +24933,7 @@
      "romaji": "",
      "meaning_bn": "ছয়টায় ঘুম থেকে উঠলাম, আর সাতটায় বাড়ি ছেড়েছি।",
      "meaning_en": "Got up at six, and left home at seven.",
-     "japanese_ruby": "６時起床、７時家を出る。",
+     "japanese_ruby": "６<ruby>時<rt>じ</rt></ruby><ruby>起床<rt>きしょう</rt></ruby>、７<ruby>時<rt>じ</rt></ruby><ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>る。",
      "tts": "６時起床、７時家を出る。"
     },
     {
