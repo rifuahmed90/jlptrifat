@@ -845,7 +845,7 @@ function levelRows() {
 }
 
 function studyLevelSelectorMarkup(compact = false) {
-  const selected = (typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N5", "N4"];
+  const selected = (typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"];
   const allLevels = ["N5", "N4", "N3", "N2", "N1"];
   return `
     <div class="hero-level-bar ${compact ? "compact" : "full"}" role="group" aria-label="Target JLPT study levels">
@@ -991,7 +991,7 @@ function studySessionHomeCardMarkup() {
 
 function renderHome() {
   const learned = learnedList();
-  const selectedLevels = (typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N5", "N4"];
+  const selectedLevels = (typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"];
   const targetSet = new Set(selectedLevels);
   const targetTotalKanji = KANJI.filter((k) => targetSet.has(k.level));
   const targetLearnedCount = targetTotalKanji.filter((k) => state.learned.includes(k.char)).length;
@@ -1122,7 +1122,7 @@ function renderHome() {
 
 function filteredKanji() {
   const q = searchQuery.trim().toLowerCase();
-  const goalSet = new Set((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N5", "N4"]);
+  const goalSet = new Set((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"]);
   const qHira = q ? kataToHira(romajiToHiragana(q) || q) : "";
 
   // 1. Filter candidates
@@ -1351,7 +1351,7 @@ function renderBrowse() {
         </div>
         <div class="chips" role="tablist" aria-label="Filter kanji">
           <button class="chip ${browseFilter === "goal" ? "active" : ""}" data-action="filter" data-filter="goal" role="tab" aria-selected="${browseFilter === "goal"}">
-            🎯 লক্ষ্য (${((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N5", "N4"]).join("·")})
+            🎯 লক্ষ্য (${((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"]).join("·")})
           </button>
           ${FILTERS.map((f) => `
             <button class="chip ${browseFilter === f.id ? "active" : ""}" data-action="filter" data-filter="${f.id}" role="tab" aria-selected="${browseFilter === f.id}">
@@ -3146,7 +3146,7 @@ function getPrintableKanjiPool() {
     return state.favorites.map((c) => byChar[c]).filter(Boolean);
   }
   if (printableLevel === "target") {
-    const lvls = typeof activeStudyLevels === "function" ? activeStudyLevels() : ["N5", "N4"];
+    const lvls = typeof activeStudyLevels === "function" ? activeStudyLevels() : ["N4"];
     return KANJI.filter((k) => lvls.includes(k.level));
   }
   return KANJI.filter((k) => k.level === printableLevel);

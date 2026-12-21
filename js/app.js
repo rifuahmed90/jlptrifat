@@ -156,9 +156,9 @@ function icon(name, size = 22) {
 const ALL_JLPT_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 
 function normalizeStudyLevels(arr) {
-  if (!Array.isArray(arr)) return ["N5", "N4"];
+  if (!Array.isArray(arr)) return ["N4"];
   const valid = ALL_JLPT_LEVELS.filter((lvl) => arr.includes(lvl));
-  return valid.length ? valid : ["N5", "N4"];
+  return valid.length ? valid : ["N4"];
 }
 
 function freshState() {
@@ -180,7 +180,7 @@ function freshState() {
       kanjiSize: "large",
       audioSlow: false,
       advancedKanji: true,
-      studyLevels: ["N5", "N4"],
+      studyLevels: ["N4"],
     },
     notes: {},
     practicedCounts: {},
@@ -812,9 +812,11 @@ function render(animate = false) {
   document.querySelectorAll(".nav-item").forEach((btn) => {
     const navView = currentView === "settings"
       ? "profile"
-      : ["words", "radicals", "grammar", "reader", "printable", "confusable", "kana"].includes(currentView)
-        ? "browse"
-        : currentView;
+      : currentView === "more"
+        ? "profile"
+        : ["words", "radicals", "grammar", "reader", "printable", "confusable", "kana"].includes(currentView)
+          ? "browse"
+          : currentView;
     const active = btn.dataset.nav === navView;
     btn.classList.toggle("active", active);
     if (active) btn.setAttribute("aria-current", "page");
@@ -833,6 +835,7 @@ function render(animate = false) {
   else if (currentView === "kana") html = renderKana();
   else if (currentView === "quiz") html = renderQuiz();
   else if (currentView === "profile") html = renderProfile();
+  else if (currentView === "more") html = renderProfile();
   else if (currentView === "settings") html = renderSettings();
   else html = renderHome();
 
