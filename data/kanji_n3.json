@@ -56299,6 +56299,7 @@
    "type": "n",
    "part_of_speech": "n, adj-no",
    "word_ruby": "<ruby>中心<rt>ちゅうしん</rt></ruby>",
+"reading_alt": "ちゅうしんかく"
    "tts": "ちゅうしん",
    "jlpt": "N3"
   },
@@ -56313,7 +56314,8 @@
    "part_of_speech": "n, vs, vt, vi",
    "word_ruby": "注目",
    "tts": "ちゅうもく",
-   "jlpt": "N3"
+   "jlpt": "N3",
+   "reading_alt": "ひらめき"
   },
   {
    "id": "w_n3_1042",

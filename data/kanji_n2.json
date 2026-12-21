@@ -1567,7 +1567,7 @@
      "romaji": "Sofu wa yama no naka no mura ni sunde imasu.",
      "meaning_bn": "আমার দাদা পাহাড়ের মধ্যে একটি গ্রামে থাকেন।",
      "meaning_en": "My grandfather lives in a village in the mountains.",
-     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>村<rt>むら</rt></ruby>に<ruby>住<rt>じゅう</rt></ruby>んでいます。",
+     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>村<rt>むら</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
      "tts": "祖父は山の中の村に住んでいます。",
      "situation_bn": "পরিবার"
     }
@@ -3302,7 +3302,7 @@
      "romaji": "Kariforunia-shū ni sumu yūjin ga imasu.",
      "meaning_bn": "ক্যালিফোর্নিয়া রাজ্যে থাকা আমার একজন বন্ধু আছে।",
      "meaning_en": "I have a friend who lives in California.",
-     "japanese_ruby": "カリフォルニア<ruby>州<rt>しゅう</rt></ruby>に<ruby>住<rt>じゅう</rt></ruby>む<ruby>友人<rt>ゆうじん</rt></ruby>がいます。",
+     "japanese_ruby": "カリフォルニア<ruby>州<rt>しゅう</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>友人<rt>ゆうじん</rt></ruby>がいます。",
      "tts": "カリフォルニア州に住む友人がいます。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -23229,7 +23229,7 @@
      "romaji": "Maitsuki sukoshi zutsu ginkō ni chokin shite imasu.",
      "meaning_bn": "প্রতি মাসে একটু একটু করে ব্যাংকে টাকা জমাই।",
      "meaning_en": "I save a little money in the bank every month.",
-     "japanese_ruby": "<ruby>毎月少<rt>まいつきすこ</rt></ruby>しずつ<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>貯金<rt>ちょきん</rt></ruby>しています。",
+     "japanese_ruby": "<ruby>毎月<rt>まいつき</rt></ruby><ruby>少<rt>すこ</rt></ruby>しずつ<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>貯金<rt>ちょきん</rt></ruby>しています。",
      "tts": "毎月少しずつ銀行に貯金しています。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -31551,7 +31551,7 @@
     {
      "id": "k_n2_0330_s1",
      "japanese": "港に漁船が一隻だけ停まっていました。",
-     "reading": "みなとに ぎょせんが いっせいだけ とまっていました。",
+     "reading": "みなとに ぎょせんが いっせきだけ とまっていました。",
      "romaji": "Minato ni gyosen ga issai dake tomatte imashita.",
      "meaning_bn": "বন্দরে একটিমাত্র মাছ ধরার নৌকা নোঙর করে ছিল।",
      "meaning_en": "Only one fishing boat was moored at the port.",
