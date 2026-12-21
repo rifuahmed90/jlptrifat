@@ -480,7 +480,7 @@
           "romaji": "",
           "meaning_bn": "কয়েক বছর আগে যক্ষ্মা হয়েছে জানতে পারা মানেই মৃত্যুদণ্ডের রায় শোনার মতো ছিল।",
           "meaning_en": "Some years ago, learning that one had tuberculosis amounted to hearing a sentence of death.",
-          "japanese_ruby": "<ruby>何年<rt>なんねん</rt></ruby>か<ruby>前<rt>#1392580</rt></ruby>には、<ruby>結核<rt>けっかく</rt></ruby>にかかっていると<ruby>知<rt>し</rt></ruby>らされることは<ruby>死<rt>し</rt></ruby>の<ruby>宣告<rt>せんこく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのに<ruby>等<rt>ひと</rt></ruby>しかった。",
+          "japanese_ruby": "<ruby>何年<rt>なんねん</rt></ruby>か<ruby>前<rt>まえ</rt></ruby>には、<ruby>結核<rt>けっかく</rt></ruby>にかかっていると<ruby>知<rt>し</rt></ruby>らされることは<ruby>死<rt>し</rt></ruby>の<ruby>宣告<rt>せんこく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのに<ruby>等<rt>ひと</rt></ruby>しかった。",
           "tts": "何年か前には、結核にかかっていると知らされることは死の宣告を聞くのに等しかった。"
         },
         {
@@ -5275,7 +5275,7 @@
           "romaji": "",
           "meaning_bn": "কয়েক বছর আগে যক্ষ্মা হয়েছে জানতে পারা মানেই মৃত্যুদণ্ডের রায় শোনার মতো ছিল।",
           "meaning_en": "Some years ago, learning that one had tuberculosis amounted to hearing a sentence of death.",
-          "japanese_ruby": "<ruby>何年<rt>なんねん</rt></ruby>か<ruby>前<rt>#1392580</rt></ruby>には、<ruby>結核<rt>けっかく</rt></ruby>にかかっていると<ruby>知<rt>し</rt></ruby>らされることは<ruby>死<rt>し</rt></ruby>の<ruby>宣告<rt>せんこく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのに<ruby>等<rt>ひと</rt></ruby>しかった。",
+          "japanese_ruby": "<ruby>何年<rt>なんねん</rt></ruby>か<ruby>前<rt>まえ</rt></ruby>には、<ruby>結核<rt>けっかく</rt></ruby>にかかっていると<ruby>知<rt>し</rt></ruby>らされることは<ruby>死<rt>し</rt></ruby>の<ruby>宣告<rt>せんこく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのに<ruby>等<rt>ひと</rt></ruby>しかった。",
           "tts": "何年か前には、結核にかかっていると知らされることは死の宣告を聞くのに等しかった。"
         }
       ],
@@ -6476,7 +6476,7 @@
           "romaji": "",
           "meaning_bn": "তিন বছর আগে তিনি স্নাতকোত্তর ডিগ্রি নিয়েছেন।",
           "meaning_en": "She got a master's degree three years ago.",
-          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は３<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>#1392580</rt></ruby>に<ruby>修士<rt>しゅうし</rt></ruby>の<ruby>学位<rt>がくい</rt></ruby>をとりました。",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は３<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>修士<rt>しゅうし</rt></ruby>の<ruby>学位<rt>がくい</rt></ruby>をとりました。",
           "tts": "彼女は３年前に修士の学位をとりました。"
         }
       ],
@@ -14215,7 +14215,7 @@
           "romaji": "",
           "meaning_bn": "দুই বছর আগে তিনি কর্নেল পদে উন্নীত হন।",
           "meaning_en": "He was raised to the rank of colonel two years ago.",
-          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は２<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>#1392580</rt></ruby>に、<ruby>大佐<rt>たいさ</rt></ruby>の<ruby>階級<rt>かいきゅう</rt></ruby>に<ruby>昇進<rt>しょうしん</rt></ruby>した。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は２<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に、<ruby>大佐<rt>たいさ</rt></ruby>の<ruby>階級<rt>かいきゅう</rt></ruby>に<ruby>昇進<rt>しょうしん</rt></ruby>した。",
           "tts": "彼は２年前に、大佐の階級に昇進した。"
         },
         {
@@ -39842,7 +39842,7 @@
           "romaji": "",
           "meaning_bn": "এখনকার অনেক পরিবারে দুজনেই উপার্জন করেন, স্বামী-স্ত্রী উভয়েই কর্মরত।",
           "meaning_en": "Many families now have two breadwinners with both husbands and wives working.",
-          "japanese_ruby": "<ruby>今<rt>いま</rt></ruby>では<ruby>多<rt>おお</rt></ruby>くの<ruby>家庭<rt>かてい</rt></ruby>が<ruby>共稼<rt>ともかせ</rt></ruby>ぎで、<ruby>夫<rt>おっと</rt></ruby>と<ruby>妻<rt>#1294330</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>いている。",
+          "japanese_ruby": "<ruby>今<rt>いま</rt></ruby>では<ruby>多<rt>おお</rt></ruby>くの<ruby>家庭<rt>かてい</rt></ruby>が<ruby>共稼<rt>ともかせ</rt></ruby>ぎで、<ruby>夫<rt>おっと</rt></ruby>と<ruby>妻<rt>つま</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>いている。",
           "tts": "今では多くの家庭が共稼ぎで、夫と妻の両方が働いている。"
         }
       ],
@@ -50333,7 +50333,7 @@
           "romaji": "",
           "meaning_bn": "সেলসিয়াস ১০০ ডিগ্রিতে পানি ফোটে।",
           "meaning_en": "Water boils at 100 degrees Celsius.",
-          "japanese_ruby": "<ruby>水<rt>みず</rt></ruby>は<ruby>摂氏<rt>せっし</rt></ruby>100<ruby>度<rt>#1445160</rt></ruby>で<ruby>沸騰<rt>ふっとう</rt></ruby>する。",
+          "japanese_ruby": "<ruby>水<rt>みず</rt></ruby>は<ruby>摂氏<rt>せっし</rt></ruby>100<ruby>度<rt>ど</rt></ruby>で<ruby>沸騰<rt>ふっとう</rt></ruby>する。",
           "tts": "水は摂氏100度で沸騰する。"
         },
         {
@@ -56109,7 +56109,7 @@
           "romaji": "",
           "meaning_bn": "স্ত্রীর টাকা অযৌক্তিকভাবে খরচ দেখে তার মুখ খারাপ থাকে।",
           "meaning_en": "He frowns on his wife's wasting money.",
-          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>妻<rt>#1294330</rt></ruby>の<ruby>無駄遣<rt>むだづか</rt></ruby>いに<ruby>渋<rt>しぶ</rt></ruby>い<ruby>顔<rt>かお</rt></ruby>をする。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>妻<rt>つま</rt></ruby>の<ruby>無駄遣<rt>むだづか</rt></ruby>いに<ruby>渋<rt>しぶ</rt></ruby>い<ruby>顔<rt>かお</rt></ruby>をする。",
           "tts": "彼は妻の無駄遣いに渋い顔をする。"
         }
       ],
@@ -67528,7 +67528,7 @@
           "romaji": "",
           "meaning_bn": "তিনি বসে পড়ছেন, পাশে স্ত্রী হাতমোজা বুনছেন।",
           "meaning_en": "He sat reading, with his wife knitting a pair of gloves beside him.",
-          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>読書<rt>どくしょ</rt></ruby>をし、その<ruby>傍<rt>かたわ</rt></ruby>らで<ruby>妻<rt>#1294330</rt></ruby>が<ruby>手袋<rt>てぶくろ</rt></ruby>を<ruby>編<rt>あ</rt></ruby>んでいた。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>読書<rt>どくしょ</rt></ruby>をし、その<ruby>傍<rt>かたわ</rt></ruby>らで<ruby>妻<rt>つま</rt></ruby>が<ruby>手袋<rt>てぶくろ</rt></ruby>を<ruby>編<rt>あ</rt></ruby>んでいた。",
           "tts": "彼は読書をし、その傍らで妻が手袋を編んでいた。"
         },
         {
@@ -67811,7 +67811,7 @@
           "romaji": "",
           "meaning_bn": "স্ত্রী সবসময় এ নিয়ে ও নিয়ে অভিযোগ করেই থাকেন।",
           "meaning_en": "My wife is always complaining about something.",
-          "japanese_ruby": "<ruby>妻<rt>#1294330</rt></ruby>はいつも<ruby>愚痴<rt>ぐち</rt></ruby>ばかりこぼしている。",
+          "japanese_ruby": "<ruby>妻<rt>つま</rt></ruby>はいつも<ruby>愚痴<rt>ぐち</rt></ruby>ばかりこぼしている。",
           "tts": "妻はいつも愚痴ばかりこぼしている。"
         }
       ],
@@ -102622,7 +102622,7 @@
           "romaji": "",
           "meaning_bn": "স্ত্রীর মৃত্যুর খবর শুনেও তার ভুরু নড়েনি।",
           "meaning_en": "He did not even raise an eyebrow at the news of his wife's death.",
-          "japanese_ruby": "<ruby>妻<rt>#1294330</rt></ruby>の<ruby>死<rt>し</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いてもまゆ<ruby>一<rt>ひと</rt></ruby>つ<ruby>動<rt>うご</rt></ruby>かさなかった。",
+          "japanese_ruby": "<ruby>妻<rt>つま</rt></ruby>の<ruby>死<rt>し</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いてもまゆ<ruby>一<rt>ひと</rt></ruby>つ<ruby>動<rt>うご</rt></ruby>かさなかった。",
           "tts": "妻の死の知らせを聞いてもまゆ一つ動かさなかった。"
         },
         {
