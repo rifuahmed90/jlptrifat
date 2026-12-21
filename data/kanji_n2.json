@@ -375,7 +375,7 @@
      "romaji": "",
      "meaning_bn": "প্রিফেকচার (ফু ও কেন) ফ্রান্স ও জাপানের প্রশাসনিক বিভাগ।",
      "meaning_en": "Prefectures are governmental divisions of France and Japan.",
-     "japanese_ruby": "府<ruby>県<rt>けん</rt></ruby>はフランスや日本の行政区域である。",
+     "japanese_ruby": "<ruby>府<rt>ふ</rt></ruby><ruby>県<rt>けん</rt></ruby>はフランスや<ruby>日本<rt>にほん</rt></ruby>の<ruby>行政<rt>ぎょうせい</rt></ruby><ruby>区域<rt>くいき</rt></ruby>である。",
      "tts": "府県はフランスや日本の行政区域である。"
     }
    ],
@@ -565,7 +565,7 @@
      "romaji": "Chiba-ken ni sunde imasu.",
      "meaning_bn": "আমি চিবা প্রদেশে থাকি।",
      "meaning_en": "I live in Chiba Prefecture.",
-     "japanese_ruby": "千葉<ruby>県<rt>けん</rt></ruby>に住んでいます。",
+     "japanese_ruby": "<ruby>千葉<rt>ちば</rt></ruby><ruby>県<rt>けん</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
      "tts": "千葉県に住んでいます。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -649,7 +649,7 @@
      "romaji": "Atarashii eki ga kensetsu-chū desu.",
      "meaning_bn": "নতুন স্টেশনটি নির্মাণাধীন রয়েছে।",
      "meaning_en": "A new station is under construction.",
-     "japanese_ruby": "<ruby>新<rt>しん</rt></ruby>しい<ruby>駅<rt>えき</rt></ruby>が建設<ruby>中<rt>なか</rt></ruby>です。",
+     "japanese_ruby": "<ruby>新<rt>しん</rt></ruby>しい<ruby>駅<rt>えき</rt></ruby>が<ruby>建設<rt>けんせつ</rt></ruby><ruby>中<rt>なか</rt></ruby>です。",
      "tts": "新しい駅が建設中です。",
      "situation_bn": "যাতায়াত"
     }
@@ -841,7 +841,7 @@
      "romaji": "Seifu wa atarashii hōritsu o tsukurimashita.",
      "meaning_bn": "সরকার নতুন আইন তৈরি করেছে।",
      "meaning_en": "The government made a new law.",
-     "japanese_ruby": "政府は<ruby>新<rt>しん</rt></ruby>しい<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>作<rt>さく</rt></ruby>りました。",
+     "japanese_ruby": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>新<rt>しん</rt></ruby>しい<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>作<rt>さく</rt></ruby>りました。",
      "tts": "政府は新しい法律を作りました。",
      "situation_bn": "সংবাদ"
     }
@@ -940,7 +940,7 @@
      "romaji": "",
      "meaning_bn": "পুলিশটি যথারীতি রাতের টহলে ছিল।",
      "meaning_en": "The policeman was on his usual nightly round.",
-     "japanese_ruby": "巡査はいつものように夜間の<ruby>巡回中<rt>じゅんかいちゅう</rt></ruby>だった。",
+     "japanese_ruby": "<ruby>巡査<rt>じゅんさ</rt></ruby>はいつものように<ruby>夜間<rt>やかん</rt></ruby>の<ruby>巡回中<rt>じゅんかいちゅう</rt></ruby>だった。",
      "tts": "巡査はいつものように夜間の巡回中だった。"
     }
    ],
@@ -1023,7 +1023,7 @@
      "romaji": "Kare wa iinkai no iin desu.",
      "meaning_bn": "তিনি কমিটির সদস্য।",
      "meaning_en": "He is a member of the committee.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>委員<rt>いいん</rt></ruby><ruby>会<rt>かい</rt></ruby>の委員です。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>委員<rt>いいん</rt></ruby><ruby>会<rt>かい</rt></ruby>の<ruby>委員<rt>いいん</rt></ruby>です。",
      "tts": "彼は委員会の委員です。",
      "situation_bn": "কাজ"
     }
@@ -1105,7 +1105,7 @@
      "romaji": "Kare no sofu wa mukashi gun ni imashita.",
      "meaning_bn": "তার দাদা একসময় সেনাবাহিনীতে ছিলেন।",
      "meaning_en": "His grandfather was in the army long ago.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>祖父<rt>そふ</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>、軍にいました。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>祖父<rt>そふ</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>、<ruby>軍<rt>ぐん</rt></ruby>にいました。",
      "tts": "彼の祖父は昔、軍にいました。",
      "situation_bn": "পরিবার"
     }
@@ -1198,7 +1198,7 @@
      "romaji": "",
      "meaning_bn": "ফ্ল্যাটগুলোও আগের মতোই আছে।",
      "meaning_en": "Even the apartment buildings were the same as they used to be.",
-     "japanese_ruby": "団地も<ruby>昔<rt>むかし</rt></ruby>と変わっていなかった。",
+     "japanese_ruby": "<ruby>団地<rt>だんち</rt></ruby>も<ruby>昔<rt>むかし</rt></ruby>と<ruby>変<rt>か</rt></ruby>わっていなかった。",
      "tts": "団地も昔と変わっていなかった。"
     },
     {
@@ -1399,7 +1399,7 @@
      "romaji": "",
      "meaning_bn": "এই গ্রীষ্মের ছুটিতে কয়েকজন বন্ধুর সঙ্গে ইজু উপদ্বীপ হেঁটে ঘুরে বেড়ানোর প্রত্যাশায় আছি।",
      "meaning_en": "I am looking forward to walking around the Izu Peninsula with some of my friends during summer vacation.",
-     "japanese_ruby": "<ruby>僕<rt>ぼく</rt></ruby>はこの夏休みに<ruby>数人<rt>すうにん</rt></ruby>の友達と、<ruby>伊豆半島<rt>いずはんとう</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いて<ruby>一周<rt>いっしゅう</rt></ruby>するのを楽しみにしています。",
+     "japanese_ruby": "<ruby>僕<rt>ぼく</rt></ruby>はこの<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>数人<rt>すうにん</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>と、<ruby>伊豆半島<rt>いずはんとう</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いて<ruby>一周<rt>いっしゅう</rt></ruby>するのを<ruby>楽<rt>たの</rt></ruby>しみにしています。",
      "tts": "僕はこの夏休みに数人の友達と、伊豆半島を歩いて一周するのを楽しみにしています。"
     }
    ],
@@ -1567,7 +1567,7 @@
      "romaji": "Sofu wa yama no naka no mura ni sunde imasu.",
      "meaning_bn": "আমার দাদা পাহাড়ের মধ্যে একটি গ্রামে থাকেন।",
      "meaning_en": "My grandfather lives in a village in the mountains.",
-     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の村に<ruby>住<rt>じゅう</rt></ruby>んでいます。",
+     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>村<rt>むら</rt></ruby>に<ruby>住<rt>じゅう</rt></ruby>んでいます。",
      "tts": "祖父は山の中の村に住んでいます。",
      "situation_bn": "পরিবার"
     }
@@ -1663,7 +1663,7 @@
      "romaji": "",
      "meaning_bn": "তিনি আরামের ভঙ্গিতে শুয়ে পড়েন।",
      "meaning_en": "He lay down in a comfortable position.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は楽な姿勢で<ruby>横<rt>よこ</rt></ruby>になった。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>楽<rt>らく</rt></ruby>な<ruby>姿勢<rt>しせい</rt></ruby>で<ruby>横<rt>よこ</rt></ruby>になった。",
      "tts": "彼は楽な姿勢で横になった。"
     }
    ],
@@ -1764,7 +1764,7 @@
      "romaji": "",
      "meaning_bn": "কয়েক বছর ধরে আমার ওজন বাড়েনি বা কমেনি।",
      "meaning_en": "My weight has not increased or decreased for several years.",
-     "japanese_ruby": "この<ruby>数年<rt>すうねん</rt></ruby>、体重は増減していません。",
+     "japanese_ruby": "この<ruby>数年<rt>すうねん</rt></ruby>、<ruby>体重<rt>たいじゅう</rt></ruby>は<ruby>増減<rt>ぞうげん</rt></ruby>していません。",
      "tts": "この数年、体重は増減していません。"
     }
    ],
@@ -1953,7 +1953,7 @@
      "romaji": "",
      "meaning_bn": "ঘোষণা করার মতো কিছু আছে কি? (শুল্কে)",
      "meaning_en": "Do you have anything to declare?",
-     "japanese_ruby": "課税<ruby>品<rt>ひん</rt></ruby>をお持ちですか。",
+     "japanese_ruby": "<ruby>課税<rt>かぜい</rt></ruby><ruby>品<rt>ひん</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちですか。",
      "tts": "課税品をお持ちですか。"
     },
     {
@@ -1963,7 +1963,7 @@
      "romaji": "",
      "meaning_bn": "আমদানি পণ্যের ওপর প্রচুর কর আরোপিত হয়।",
      "meaning_en": "Import goods are subject to high taxes.",
-     "japanese_ruby": "輸入<ruby>品<rt>ひん</rt></ruby>は高い課税対象だ。",
+     "japanese_ruby": "<ruby>輸入<rt>ゆにゅう</rt></ruby><ruby>品<rt>ひん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>い<ruby>課税<rt>かぜい</rt></ruby><ruby>対象<rt>たいしょう</rt></ruby>だ。",
      "tts": "輸入品は高い課税対象だ。"
     }
    ],
@@ -2058,7 +2058,7 @@
      "romaji": "Kono mise wa nichiyōbi mo eigyō shite imasu.",
      "meaning_bn": "এই দোকানটি রবিবারও খোলা থাকে।",
      "meaning_en": "This shop is open on Sundays too.",
-     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>も営業しています。",
+     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>も<ruby>営業<rt>えいぎょう</rt></ruby>しています。",
      "tts": "この店は日曜日も営業しています。",
      "situation_bn": "কেনাকাটা"
     }
@@ -2255,7 +2255,7 @@
      "romaji": "",
      "meaning_bn": "তিনি পশু নির্যাতন প্রতিরোধ সংস্থার সদস্য।",
      "meaning_en": "He belongs to the Society for the Prevention of Cruelty to Animals.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は、動物<ruby>虐待<rt>ぎゃくたい</rt></ruby>防止<ruby>会<rt>かい</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は、<ruby>動物<rt>どうぶつ</rt></ruby><ruby>虐待<rt>ぎゃくたい</rt></ruby><ruby>防止<rt>ぼうし</rt></ruby><ruby>会<rt>かい</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。",
      "tts": "彼は、動物虐待防止会に入っています。"
     }
    ],
@@ -2545,7 +2545,7 @@
      "romaji": "Sensei ga teinei ni shidō shite kuremasu.",
      "meaning_bn": "শিক্ষক যত্নের সাথে পথনির্দেশ করেন।",
      "meaning_en": "The teacher guides us carefully.",
-     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>丁寧<rt>ていねい</rt></ruby>に指導してくれます。",
+     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>指導<rt>しどう</rt></ruby>してくれます。",
      "tts": "先生が丁寧に指導してくれます。",
      "situation_bn": "পড়ালেখা"
     }
@@ -2885,7 +2885,7 @@
      "romaji": "",
      "meaning_bn": "আমার মালামাল পরিবহনের সময় হারিয়ে গেছে।",
      "meaning_en": "My baggage was lost in transit.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>手荷物<rt>てにもつ</rt></ruby>は輸送<ruby>中<rt>ちゅう</rt></ruby>に紛失した。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>手荷物<rt>てにもつ</rt></ruby>は<ruby>輸送<rt>ゆそう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>に<ruby>紛失<rt>ふんしつ</rt></ruby>した。",
      "tts": "私の手荷物は輸送中に紛失した。"
     }
    ],
@@ -2986,7 +2986,7 @@
      "romaji": "Kaigi de kare wa iken o nobemashita.",
      "meaning_bn": "সভায় তিনি তার মতামত ব্যক্ত করেছেন।",
      "meaning_en": "At the meeting, he stated his opinion.",
-     "japanese_ruby": "<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>彼<rt>かれ</rt></ruby>は<ruby>意見<rt>いけん</rt></ruby>を述べました。",
+     "japanese_ruby": "<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>彼<rt>かれ</rt></ruby>は<ruby>意見<rt>いけん</rt></ruby>を<ruby>述<rt>の</rt></ruby>べました。",
      "tts": "会議で彼は意見を述べました。",
      "situation_bn": "কাজ"
     }
@@ -3302,7 +3302,7 @@
      "romaji": "Kariforunia-shū ni sumu yūjin ga imasu.",
      "meaning_bn": "ক্যালিফোর্নিয়া রাজ্যে থাকা আমার একজন বন্ধু আছে।",
      "meaning_en": "I have a friend who lives in California.",
-     "japanese_ruby": "カリフォルニア州に<ruby>住<rt>じゅう</rt></ruby>む<ruby>友人<rt>ゆうじん</rt></ruby>がいます。",
+     "japanese_ruby": "カリフォルニア<ruby>州<rt>しゅう</rt></ruby>に<ruby>住<rt>じゅう</rt></ruby>む<ruby>友人<rt>ゆうじん</rt></ruby>がいます。",
      "tts": "カリフォルニア州に住む友人がいます。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -3401,7 +3401,7 @@
      "romaji": "",
      "meaning_bn": "এডো যুগে সামুরাইরা দুটি তলোয়ার বহন করত।",
      "meaning_en": "A samurai in the Edo era carried two swords.",
-     "japanese_ruby": "<ruby>江戸<rt>えど</rt></ruby>時代、武士は<ruby>刀<rt>かたな</rt></ruby>を２<ruby>本<rt>ほん</rt></ruby><ruby>刺<rt>さ</rt></ruby>していた。",
+     "japanese_ruby": "<ruby>江戸<rt>えど</rt></ruby><ruby>時代<rt>じだい</rt></ruby>、<ruby>武士<rt>ぶし</rt></ruby>は<ruby>刀<rt>かたな</rt></ruby>を２<ruby>本<rt>ほん</rt></ruby><ruby>刺<rt>さ</rt></ruby>していた。",
      "tts": "江戸時代、武士は刀を２本刺していた。"
     }
    ],
@@ -3492,7 +3492,7 @@
      "romaji": "Dōbutsuen de ōkina zō o mimashita.",
      "meaning_bn": "চিড়িয়াখানায় একটি বড় হাতি দেখেছি।",
      "meaning_en": "I saw a big elephant at the zoo.",
-     "japanese_ruby": "動物園で大きな<ruby>象<rt>ぞう</rt></ruby>を見ました。",
+     "japanese_ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>象<rt>ぞう</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
      "tts": "動物園で大きな象を見ました。",
      "situation_bn": "বিনোদন"
     }
@@ -3587,7 +3587,7 @@
      "romaji": "",
      "meaning_bn": "পার্কিং নিষিদ্ধ এলাকায় আপনার গাড়ি পার্ক করবেন না।",
      "meaning_en": "You must not park your car in a no parking zone.",
-     "japanese_ruby": "駐<ruby>車<rt>くるま</rt></ruby>禁止区域に車を止めてはいけません。",
+     "japanese_ruby": "<ruby>駐<rt>ちゅう</rt></ruby><ruby>車<rt>くるま</rt></ruby><ruby>禁止<rt>きんし</rt></ruby><ruby>区域<rt>くいき</rt></ruby>に<ruby>車<rt>くるま</rt></ruby>を<ruby>止<rt>と</rt></ruby>めてはいけません。",
      "tts": "駐車禁止区域に車を止めてはいけません。"
     },
     {
@@ -3597,7 +3597,7 @@
      "romaji": "",
      "meaning_bn": "প্রিফেকচার ফ্রান্স ও জাপানের প্রশাসনিক বিভাগ।",
      "meaning_en": "Prefectures are governmental divisions of France and Japan.",
-     "japanese_ruby": "府<ruby>県<rt>けん</rt></ruby>はフランスや日本の行政区域である。",
+     "japanese_ruby": "<ruby>府<rt>ふ</rt></ruby><ruby>県<rt>けん</rt></ruby>はフランスや<ruby>日本<rt>にほん</rt></ruby>の<ruby>行政<rt>ぎょうせい</rt></ruby><ruby>区域<rt>くいき</rt></ruby>である。",
      "tts": "府県はフランスや日本の行政区域である。"
     }
    ],
@@ -3684,7 +3684,7 @@
      "romaji": "Kabe ni shashin no gaku ga kakatte imasu.",
      "meaning_bn": "দেয়ালে ছবির একটি ফ্রেম ঝোলানো আছে।",
      "meaning_en": "A picture frame hangs on the wall.",
-     "japanese_ruby": "<ruby>壁<rt>かべ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>の額がかかっています。",
+     "japanese_ruby": "<ruby>壁<rt>かべ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>額<rt>がく</rt></ruby>がかかっています。",
      "tts": "壁に写真の額がかかっています。",
      "situation_bn": "ঘর"
     }
@@ -3791,7 +3791,7 @@
      "romaji": "",
      "meaning_bn": "চিকিৎসাবিজ্ঞানে জাপান ইউরোপ ও আমেরিকার সমান পর্যায়ে পৌঁছেছে।",
      "meaning_en": "Japan has caught up with Europe and America in medicine.",
-     "japanese_ruby": "医学では日本は欧米に<ruby>追<rt>お</rt></ruby>いつきました。",
+     "japanese_ruby": "<ruby>医学<rt>いがく</rt></ruby>では<ruby>日本<rt>にほん</rt></ruby>は<ruby>欧米<rt>おうべい</rt></ruby>に<ruby>追<rt>お</rt></ruby>いつきました。",
      "tts": "医学では日本は欧米に追いつきました。"
     },
     {
@@ -4215,7 +4215,7 @@
      "romaji": "",
      "meaning_bn": "আর্কটিক হলো উত্তর মেরুর চারপাশের এলাকা।",
      "meaning_en": "The Arctic is the area round the North Pole.",
-     "japanese_ruby": "北極<ruby>圏<rt>けん</rt></ruby>とは北極周辺の地域の<ruby>事<rt>こと</rt></ruby>である。",
+     "japanese_ruby": "<ruby>北極<rt>ほっきょく</rt></ruby><ruby>圏<rt>けん</rt></ruby>とは<ruby>北極<rt>ほっきょく</rt></ruby><ruby>周辺<rt>しゅうへん</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>の<ruby>事<rt>こと</rt></ruby>である。",
      "tts": "北極圏とは北極周辺の地域の事である。"
     },
     {
@@ -4512,7 +4512,7 @@
      "romaji": "Kare wa subarashii waza o misemashita.",
      "meaning_bn": "তিনি দুর্দান্ত কৌশল দেখিয়েছেন।",
      "meaning_en": "He showed a wonderful technique.",
-     "japanese_ruby": "彼は素晴らしい<ruby>技<rt>わざ</rt></ruby>を見せました。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>技<rt>わざ</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。",
      "tts": "彼は素晴らしい技を見せました。",
      "situation_bn": "খেলাধুলা"
     }
@@ -4898,7 +4898,7 @@
      "romaji": "",
      "meaning_bn": "স্কি করার সময় আমার পা দুটি জায়গায় ভেঙে গেছে।",
      "meaning_en": "I broke my leg in two places during a skiing mishap.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>はスキー<ruby>中<rt>ちゅう</rt></ruby>に２箇所も骨折した。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>はスキー<ruby>中<rt>ちゅう</rt></ruby>に２<ruby>箇所<rt>かしょ</rt></ruby>も<ruby>骨折<rt>こっせつ</rt></ruby>した。",
      "tts": "私はスキー中に２箇所も骨折した。"
     },
     {
@@ -4908,7 +4908,7 @@
      "romaji": "",
      "meaning_bn": "এই হ্রদের এই অংশটি সবচেয়ে গভীর।",
      "meaning_en": "The lake is deepest at this point.",
-     "japanese_ruby": "この<ruby>湖<rt>みずうみ</rt></ruby>はこの箇所が一番深い。",
+     "japanese_ruby": "この<ruby>湖<rt>みずうみ</rt></ruby>はこの<ruby>箇所<rt>かしょ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>深<rt>ふか</rt></ruby>い。",
      "tts": "この湖はこの箇所が一番深い。"
     }
    ],
@@ -5092,7 +5092,7 @@
      "romaji": "",
      "meaning_bn": "আপনার কাছে কি শুল্কযোগ্য কোনো পণ্য আছে?",
      "meaning_en": "Do you have anything to declare?",
-     "japanese_ruby": "課税<ruby>品<rt>ひん</rt></ruby>をお持ちですか。",
+     "japanese_ruby": "<ruby>課税<rt>かぜい</rt></ruby><ruby>品<rt>ひん</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちですか。",
      "tts": "課税品をお持ちですか。"
     },
     {
@@ -5102,7 +5102,7 @@
      "romaji": "",
      "meaning_bn": "আমদানিকৃত পণ্য উচ্চ করের অধীন।",
      "meaning_en": "Import goods are subject to high taxes.",
-     "japanese_ruby": "輸入<ruby>品<rt>ひん</rt></ruby>は高い課税対象だ。",
+     "japanese_ruby": "<ruby>輸入<rt>ゆにゅう</rt></ruby><ruby>品<rt>ひん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>い<ruby>課税<rt>かぜい</rt></ruby><ruby>対象<rt>たいしょう</rt></ruby>だ。",
      "tts": "輸入品は高い課税対象だ。"
     }
    ],
@@ -5516,7 +5516,7 @@
      "romaji": "Sobo no ie ni furui kura ga arimasu.",
      "meaning_bn": "দাদির বাড়িতে একটি পুরনো গুদাম আছে।",
      "meaning_en": "There is an old storehouse at my grandmother's house.",
-     "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に<ruby>古<rt>いにしえ</rt></ruby>い蔵があります。",
+     "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に<ruby>古<rt>いにしえ</rt></ruby>い<ruby>蔵<rt>くら</rt></ruby>があります。",
      "tts": "祖母の家に古い蔵があります。",
      "situation_bn": "পরিবার"
     }
@@ -5725,7 +5725,7 @@
      "romaji": "Kore wa shingata no sumātofon desu.",
      "meaning_bn": "এটি নতুন মডেলের স্মার্টফোন।",
      "meaning_en": "This is a new model smartphone.",
-     "japanese_ruby": "これは<ruby>新<rt>しん</rt></ruby>型のスマートフォンです。",
+     "japanese_ruby": "これは<ruby>新<rt>しん</rt></ruby><ruby>型<rt>がた</rt></ruby>のスマートフォンです。",
      "tts": "これは新型のスマートフォンです。",
      "situation_bn": "কেনাকাটা"
     }
@@ -5811,7 +5811,7 @@
      "romaji": "Densha no naka de kōtsū jōkyō o kakunin shimashita.",
      "meaning_bn": "ট্রেনে যানবাহনের পরিস্থিতি দেখে নিয়েছি।",
      "meaning_en": "I checked the traffic conditions on the train.",
-     "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>交通<rt>こうつう</rt></ruby>状況を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+     "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>交通<rt>こうつう</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
      "tts": "電車の中で交通状況を確認しました。",
      "situation_bn": "যাতায়াত"
     }
@@ -5903,7 +5903,7 @@
      "romaji": "",
      "meaning_bn": "আমরা দুটি খুঁটির মধ্যে একটি তার টেনেছি।",
      "meaning_en": "We extended a wire between two posts.",
-     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>は<ruby>二本<rt>にほん</rt></ruby>の<ruby>柱<rt>はしら</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に針金を<ruby>張<rt>は</rt></ruby>った。",
+     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>は<ruby>二本<rt>にほん</rt></ruby>の<ruby>柱<rt>はしら</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>針金<rt>はりがね</rt></ruby>を<ruby>張<rt>は</rt></ruby>った。",
      "tts": "私達は二本の柱の間に針金を張った。"
     },
     {
@@ -6002,7 +6002,7 @@
      "romaji": "Ane wa daigaku de keizai o senkō shite imasu.",
      "meaning_bn": "আমার বড় বোন বিশ্ববিদ্যালয়ে অর্থনীতি পড়ছে।",
      "meaning_en": "My older sister majors in economics at university.",
-     "japanese_ruby": "<ruby>姉<rt>あね</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>で<ruby>経済<rt>けいざい</rt></ruby>を専攻しています。",
+     "japanese_ruby": "<ruby>姉<rt>あね</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>で<ruby>経済<rt>けいざい</rt></ruby>を<ruby>専攻<rt>せんこう</rt></ruby>しています。",
      "tts": "姉は大学で経済を専攻しています。",
      "situation_bn": "পড়ালেখা"
     }
@@ -6087,7 +6087,7 @@
      "romaji": "Kawa wa fukai tani o nagarete imasu.",
      "meaning_bn": "নদীটি গভীর উপত্যকা দিয়ে বয়ে যাচ্ছে।",
      "meaning_en": "The river flows through a deep valley.",
-     "japanese_ruby": "川は深い<ruby>谷<rt>たに</rt></ruby>を流れています。",
+     "japanese_ruby": "<ruby>川<rt>かわ</rt></ruby>は<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>を<ruby>流<rt>なが</rt></ruby>れています。",
      "tts": "川は深い谷を流れています。",
      "situation_bn": "প্রকৃতি"
     }
@@ -6165,7 +6165,7 @@
      "romaji": "Gakusei jidai ni Nihon no rekishi o benkyō shimashita.",
      "meaning_bn": "ছাত্র অবস্থায় জাপানের ইতিহাস পড়েছি।",
      "meaning_en": "I studied Japanese history when I was a student.",
-     "japanese_ruby": "<ruby>学生<rt>がくせい</rt></ruby><ruby>時代<rt>じだい</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>の歴史を<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+     "japanese_ruby": "<ruby>学生<rt>がくせい</rt></ruby><ruby>時代<rt>じだい</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
      "tts": "学生時代に日本の歴史を勉強しました。",
      "situation_bn": "পড়ালেখা"
     }
@@ -6245,7 +6245,7 @@
      "romaji": "",
      "meaning_bn": "রোগটি এখনও প্রাথমিক পর্যায়ে আছে।",
      "meaning_en": "The disease is still in the primary stage.",
-     "japanese_ruby": "病気はまだ<ruby>初期<rt>しょき</rt></ruby>の段階です。",
+     "japanese_ruby": "<ruby>病気<rt>びょうき</rt></ruby>はまだ<ruby>初期<rt>しょき</rt></ruby>の<ruby>段階<rt>だんかい</rt></ruby>です。",
      "tts": "病気はまだ初期の段階です。"
     },
     {
@@ -6344,7 +6344,7 @@
      "romaji": "Daidokoro no suikan ga kowaremashita.",
      "meaning_bn": "রান্নাঘরের পানির পাইপটি ভেঙে গেছে।",
      "meaning_en": "The water pipe in the kitchen broke.",
-     "japanese_ruby": "台所の水<ruby>管<rt>かん</rt></ruby>が壊れました。",
+     "japanese_ruby": "<ruby>台所<rt>だいどころ</rt></ruby>の<ruby>水<rt>すい</rt></ruby><ruby>管<rt>かん</rt></ruby>が<ruby>壊<rt>こわ</rt></ruby>れました。",
      "tts": "台所の水管が壊れました。",
      "situation_bn": "ঘর"
     }
@@ -6652,7 +6652,7 @@
      "romaji": "Kono uramichi wa totemo hosoi desu.",
      "meaning_bn": "এই গলি রাস্তাটি খুব সরু।",
      "meaning_en": "This back street is very narrow.",
-     "japanese_ruby": "この裏道はとても<ruby>細い<rt>ほそい</rt></ruby>です。",
+     "japanese_ruby": "この<ruby>裏道<rt>うらみち</rt></ruby>はとても<ruby>細い<rt>ほそい</rt></ruby>です。",
      "tts": "この裏道はとても細いです。",
      "situation_bn": "যাতায়াত"
     }
@@ -6839,7 +6839,7 @@
      "romaji": "Kono tsukue wa marui katachi o shite imasu.",
      "meaning_bn": "এই টেবিলটি গোলাকার।",
      "meaning_en": "This desk is round.",
-     "japanese_ruby": "この<ruby>机<rt>つくえ</rt></ruby>は丸い<ruby>形<rt>かたち</rt></ruby>をしています。",
+     "japanese_ruby": "この<ruby>机<rt>つくえ</rt></ruby>は<ruby>丸<rt>まる</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>をしています。",
      "tts": "この机は丸い形をしています。",
      "situation_bn": "ঘর"
     }
@@ -6911,7 +6911,7 @@
      "romaji": "Tōkyō-wan wa totemo hiroi desu.",
      "meaning_bn": "টোকিও উপসাগর খুব বিস্তৃত।",
      "meaning_en": "Tokyo Bay is very wide.",
-     "japanese_ruby": "東京<ruby>湾<rt>わん</rt></ruby>はとても広いです。",
+     "japanese_ruby": "<ruby>東京<rt>とうきょう</rt></ruby><ruby>湾<rt>わん</rt></ruby>はとても<ruby>広<rt>ひろ</rt></ruby>いです。",
      "tts": "東京湾はとても広いです。",
      "situation_bn": "ভ্রমণ"
     }
@@ -7216,7 +7216,7 @@
      "romaji": "Eki de kyūyū ni aimashita.",
      "meaning_bn": "স্টেশনে পুরনো বন্ধুর সাথে দেখা হলো।",
      "meaning_en": "I met an old friend at the station.",
-     "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>で旧友に<ruby>会<rt>かい</rt></ruby>いました。",
+     "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>で<ruby>旧友<rt>きゅうゆう</rt></ruby>に<ruby>会<rt>かい</rt></ruby>いました。",
      "tts": "駅で旧友に会いました。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -7403,7 +7403,7 @@
      "romaji": "Kawa no kishi de tsuri o shimashita.",
      "meaning_bn": "নদীর তীরে মাছ ধরেছি।",
      "meaning_en": "I fished on the riverbank.",
-     "japanese_ruby": "<ruby>川<rt>かわ</rt></ruby>の岸で<ruby>釣<rt>つり</rt></ruby>りをしました。",
+     "japanese_ruby": "<ruby>川<rt>かわ</rt></ruby>の<ruby>岸<rt>きし</rt></ruby>で<ruby>釣<rt>つり</rt></ruby>りをしました。",
      "tts": "川の岸で釣りをしました。",
      "situation_bn": "বিনোদন"
     }
@@ -7492,7 +7492,7 @@
      "romaji": "",
      "meaning_bn": "পরিধির দৈর্ঘ্য বের করার নিয়ম কী ছিল? আমি ভুলে গেছি।",
      "meaning_en": "How do you derive the length of the circumference? I've forgotten.",
-     "japanese_ruby": "円周の長さの<ruby>求<rt>もと</rt></ruby>め<ruby>方<rt>かた</rt></ruby>ってどうでしたっけ？忘れました。",
+     "japanese_ruby": "<ruby>円周<rt>えんしゅう</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さの<ruby>求<rt>もと</rt></ruby>め<ruby>方<rt>かた</rt></ruby>ってどうでしたっけ？<ruby>忘<rt>わす</rt></ruby>れました。",
      "tts": "円周の長さの求め方ってどうでしたっけ？忘れました。"
     },
     {
@@ -7771,7 +7771,7 @@
      "romaji": "Chūō-eki de densha o norikaemashita.",
      "meaning_bn": "কেন্দ্রীয় স্টেশনে ট্রেন বদলেছি।",
      "meaning_en": "I changed trains at the central station.",
-     "japanese_ruby": "<ruby>中央<rt>ちゅうおう</rt></ruby>駅で電車を乗り換えました。",
+     "japanese_ruby": "<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>駅<rt>えき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えました。",
      "tts": "中央駅で電車を乗り換えました。",
      "situation_bn": "যাতায়াত"
     }
@@ -7862,7 +7862,7 @@
      "romaji": "",
      "meaning_bn": "মিস্টার স্মিথ তার মাসিক যাতায়াতের টিকিট নিতে ভুলে গেছেন।",
      "meaning_en": "Mr Smith forgot to take his commuter ticket.",
-     "japanese_ruby": "スミス<ruby>氏<rt>し</rt></ruby>は定期券を<ruby>持<rt>も</rt></ruby>っていくのを忘れた。",
+     "japanese_ruby": "スミス<ruby>氏<rt>し</rt></ruby>は<ruby>定期券<rt>ていきけん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていくのを<ruby>忘<rt>わす</rt></ruby>れた。",
      "tts": "スミス氏は定期券を持っていくのを忘れた。"
     }
    ],
@@ -8068,7 +8068,7 @@
      "romaji": "",
      "meaning_bn": "পুলিশ নিখোঁজ ছেলেটিকে খুঁজেছে।",
      "meaning_en": "The police searched for the lost boy.",
-     "japanese_ruby": "警察は<ruby>行方<rt>ゆくえ</rt></ruby>不明の少年を<ruby>捜<rt>さが</rt></ruby>した。",
+     "japanese_ruby": "<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>行方<rt>ゆくえ</rt></ruby><ruby>不明<rt>ふめい</rt></ruby>の<ruby>少年<rt>しょうねん</rt></ruby>を<ruby>捜<rt>さが</rt></ruby>した。",
      "tts": "警察は行方不明の少年を捜した。"
     },
     {
@@ -8078,7 +8078,7 @@
      "romaji": "",
      "meaning_bn": "চাবির জন্য আমি ড্রয়ারটি খুঁজেছি।",
      "meaning_en": "I searched the drawer for the key.",
-     "japanese_ruby": "<ruby>鍵<rt>かぎ</rt></ruby>を求めて<ruby>机<rt>つくえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>捜<rt>さが</rt></ruby>した。",
+     "japanese_ruby": "<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>求<rt>もと</rt></ruby>めて<ruby>机<rt>つくえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>捜<rt>さが</rt></ruby>した。",
      "tts": "鍵を求めて机の中を捜した。"
     }
    ],
@@ -8381,7 +8381,7 @@
      "romaji": "",
      "meaning_bn": "রাস্তাটি নদীর সমান্তরাল।",
      "meaning_en": "The road is parallel to the river.",
-     "japanese_ruby": "その道路は<ruby>川<rt>かわ</rt></ruby>と並行している。",
+     "japanese_ruby": "その<ruby>道路<rt>どうろ</rt></ruby>は<ruby>川<rt>かわ</rt></ruby>と<ruby>並行<rt>へいこう</rt></ruby>している。",
      "tts": "その道路は川と並行している。"
     }
    ],
@@ -8465,7 +8465,7 @@
      "romaji": "Kono byōin wa iryō ga susunde imasu.",
      "meaning_bn": "এই হাসপাতালে চিকিৎসাসেবা উন্নত।",
      "meaning_en": "This hospital has advanced medical care.",
-     "japanese_ruby": "この病院は<ruby>医療<rt>いりょう</rt></ruby>が進んでいます。",
+     "japanese_ruby": "この<ruby>病院<rt>びょういん</rt></ruby>は<ruby>医療<rt>いりょう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>んでいます。",
      "tts": "この病院は医療が進んでいます。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -8572,7 +8572,7 @@
      "romaji": "",
      "meaning_bn": "আমাদের শিক্ষক পরীক্ষার খাতা কাটছেন।",
      "meaning_en": "Our teacher is marking exam papers.",
-     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>の先生は試験の採点をしている。",
+     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>の<ruby>採点<rt>さいてん</rt></ruby>をしている。",
      "tts": "私達の先生は試験の採点をしている。"
     },
     {
@@ -8789,7 +8789,7 @@
      "romaji": "",
      "meaning_bn": "ডার্বি ঘোড়দৌড়ের দিন হলো আজ থেকে দুই সপ্তাহ পরের বুধবার।",
      "meaning_en": "Derby Day is Wednesday fortnight.",
-     "japanese_ruby": "ダービー競馬の<ruby>日<rt>ひ</rt></ruby>は２週間<ruby>後<rt>ご</rt></ruby>の水曜日だ。",
+     "japanese_ruby": "ダービー<ruby>競馬<rt>けいば</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は２<ruby>週間<rt>しゅうかん</rt></ruby><ruby>後<rt>ご</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>だ。",
      "tts": "ダービー競馬の日は２週間後の水曜日だ。"
     },
     {
@@ -8902,7 +8902,7 @@
      "romaji": "Tomodachi o ryōshin ni shōkai shimashita.",
      "meaning_bn": "বন্ধুকে বাবা-মায়ের সাথে পরিচয় করিয়ে দিয়েছি।",
      "meaning_en": "I introduced my friend to my parents.",
-     "japanese_ruby": "<ruby>友達<rt>ともだち</rt></ruby>を<ruby>両親<rt>りょうしん</rt></ruby>に紹介しました。",
+     "japanese_ruby": "<ruby>友達<rt>ともだち</rt></ruby>を<ruby>両親<rt>りょうしん</rt></ruby>に<ruby>紹介<rt>しょうかい</rt></ruby>しました。",
      "tts": "友達を両親に紹介しました。",
      "situation_bn": "পরিবার"
     }
@@ -9074,7 +9074,7 @@
      "romaji": "Kono mise wa shinseihin o hanbai shite imasu.",
      "meaning_bn": "এই দোকানটি নতুন পণ্য বিক্রি করে।",
      "meaning_en": "This shop sells new products.",
-     "japanese_ruby": "この店は新製品を<ruby>販売<rt>はんばい</rt></ruby>しています。",
+     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>新製品<rt>しんせいひん</rt></ruby>を<ruby>販売<rt>はんばい</rt></ruby>しています。",
      "tts": "この店は新製品を販売しています。",
      "situation_bn": "কেনাকাটা"
     }
@@ -9161,7 +9161,7 @@
      "romaji": "Hakubutsukan de Nihon no rekishi o manabimashita.",
      "meaning_bn": "জাদুঘরে জাপানের ইতিহাস শিখেছি।",
      "meaning_en": "I learned about Japanese history at the museum.",
-     "japanese_ruby": "<ruby>博物館<rt>はくぶつかん</rt></ruby>で<ruby>日本<rt>にほん</rt></ruby>の歴史を<ruby>学<rt>がく</rt></ruby>びました。",
+     "japanese_ruby": "<ruby>博物館<rt>はくぶつかん</rt></ruby>で<ruby>日本<rt>にほん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>学<rt>がく</rt></ruby>びました。",
      "tts": "博物館で日本の歴史を学びました。",
      "situation_bn": "পড়ালেখা"
     }
@@ -9269,7 +9269,7 @@
      "romaji": "",
      "meaning_bn": "আপনি যখনই আসুন না কেন, আমি আপনার সঙ্গে এক হাত শোগি (জাপানি দাবা) খেলব।",
      "meaning_en": "No matter when you come, I'll play a game of Japanese chess with you.",
-     "japanese_ruby": "いつ<ruby>来<rt>き</rt></ruby>てくださっても、将棋の相手をしますよ。",
+     "japanese_ruby": "いつ<ruby>来<rt>き</rt></ruby>てくださっても、<ruby>将棋<rt>しょうぎ</rt></ruby>の<ruby>相手<rt>あいて</rt></ruby>をしますよ。",
      "tts": "いつ来てくださっても、将棋の相手をしますよ。"
     },
     {
@@ -9364,7 +9364,7 @@
      "romaji": "Kono kawa wa haba ga totemo hiroi desu.",
      "meaning_bn": "এই নদীর প্রস্থ খুব চওড়া।",
      "meaning_en": "This river is very wide.",
-     "japanese_ruby": "この川は<ruby>幅<rt>はば</rt></ruby>がとても広いです。",
+     "japanese_ruby": "この<ruby>川<rt>かわ</rt></ruby>は<ruby>幅<rt>はば</rt></ruby>がとても<ruby>広<rt>ひろ</rt></ruby>いです。",
      "tts": "この川は幅がとても広いです。",
      "situation_bn": "প্রকৃতি"
     }
@@ -9456,7 +9456,7 @@
      "romaji": "",
      "meaning_bn": "এই কথাটি সামগ্রিকভাবে মানবজাতির ক্ষেত্রে প্রযোজ্য।",
      "meaning_en": "That can be said of mankind at large.",
-     "japanese_ruby": "そのことは人間全般に<ruby>言<rt>い</rt></ruby>える。",
+     "japanese_ruby": "そのことは<ruby>人間<rt>にんげん</rt></ruby><ruby>全般<rt>ぜんぱん</rt></ruby>に<ruby>言<rt>い</rt></ruby>える。",
      "tts": "そのことは人間全般に言える。"
     }
    ],
@@ -9539,7 +9539,7 @@
      "romaji": "Ani wa bōeki no kaisha de hataraite imasu.",
      "meaning_bn": "আমার ভাই একটি বাণিজ্য কোম্পানিতে কাজ করে।",
      "meaning_en": "My older brother works at a trading company.",
-     "japanese_ruby": "兄は<ruby>貿易<rt>ぼうえき</rt></ruby>の会社で働いています。",
+     "japanese_ruby": "<ruby>兄<rt>あに</rt></ruby>は<ruby>貿易<rt>ぼうえき</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。",
      "tts": "兄は貿易の会社で働いています。",
      "situation_bn": "কাজ"
     }
@@ -9951,7 +9951,7 @@
      "romaji": "Ano sensei wa sho-gaikoku o tabi shimashita.",
      "meaning_bn": "সেই শিক্ষক বিভিন্ন দেশ ভ্রমণ করেছেন।",
      "meaning_en": "That teacher traveled to various foreign countries.",
-     "japanese_ruby": "あの<ruby>先生<rt>せんせい</rt></ruby>は諸<ruby>外国<rt>がいこく</rt></ruby>を<ruby>旅<rt>たび</rt></ruby>しました。",
+     "japanese_ruby": "あの<ruby>先生<rt>せんせい</rt></ruby>は<ruby>諸<rt>しょ</rt></ruby><ruby>外国<rt>がいこく</rt></ruby>を<ruby>旅<rt>たび</rt></ruby>しました。",
      "tts": "あの先生は諸外国を旅しました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -10163,7 +10163,7 @@
      "romaji": "",
      "meaning_bn": "এই জাহাজটি খুব বড়, তাই এটি খাল দিয়ে যেতে পারে না।",
      "meaning_en": "This ship is too big to pass through the canal.",
-     "japanese_ruby": "この<ruby>船<rt>ふね</rt></ruby>は大きすぎて運河を<ruby>通<rt>とお</rt></ruby>れない。",
+     "japanese_ruby": "この<ruby>船<rt>ふね</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きすぎて<ruby>運河<rt>うんが</rt></ruby>を<ruby>通<rt>とお</rt></ruby>れない。",
      "tts": "この船は大きすぎて運河を通れない。"
     },
     {
@@ -10252,7 +10252,7 @@
      "romaji": "Kare wa kōkū gaisha de hataraite imasu.",
      "meaning_bn": "তিনি একটি এয়ারলাইন কোম্পানিতে কাজ করেন।",
      "meaning_en": "He works at an airline company.",
-     "japanese_ruby": "彼は<ruby>航空<rt>こうくう</rt></ruby>会社で働いています。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>航空<rt>こうくう</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。",
      "tts": "彼は航空会社で働いています。",
      "situation_bn": "কাজ"
     }
@@ -10463,7 +10463,7 @@
      "romaji": "",
      "meaning_bn": "খুব কম সংখ্যক পুরুষই শিশু যত্নের ছুটি নিতে চায়।",
      "meaning_en": "Only a handful of men want to take childcare leave.",
-     "japanese_ruby": "ほんの<ruby>一握<rt>ひとにぎ</rt></ruby>りの男性しか育児休暇を<ruby>取<rt>と</rt></ruby>りたがらない。",
+     "japanese_ruby": "ほんの<ruby>一握<rt>ひとにぎ</rt></ruby>りの<ruby>男性<rt>だんせい</rt></ruby>しか<ruby>育児<rt>いくじ</rt></ruby><ruby>休暇<rt>きゅうか</rt></ruby>を<ruby>取<rt>と</rt></ruby>りたがらない。",
      "tts": "ほんの一握りの男性しか育児休暇を取りたがらない。"
     },
     {
@@ -10550,7 +10550,7 @@
      "romaji": "Kono kōen de wa kitsuen ga kinshi desu.",
      "meaning_bn": "এই পার্কে ধূমপান নিষিদ্ধ।",
      "meaning_en": "Smoking is prohibited in this park.",
-     "japanese_ruby": "この公園では喫煙が<ruby>禁止<rt>きんし</rt></ruby>です。",
+     "japanese_ruby": "この<ruby>公園<rt>こうえん</rt></ruby>では<ruby>喫煙<rt>きつえん</rt></ruby>が<ruby>禁止<rt>きんし</rt></ruby>です。",
      "tts": "この公園では喫煙が禁止です。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -10950,7 +10950,7 @@
      "romaji": "Tanaka-san to hisashiburi ni aimashita.",
      "meaning_bn": "অনেকদিন পর তানাকা সানের সাথে দেখা হলো।",
      "meaning_en": "I met Mr. Tanaka after a long time.",
-     "japanese_ruby": "田中さんと<ruby>久<rt>ひさ</rt></ruby>しぶりに会いました。",
+     "japanese_ruby": "<ruby>田中<rt>たなか</rt></ruby>さんと<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>いました。",
      "tts": "田中さんと久しぶりに会いました。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -11045,7 +11045,7 @@
      "romaji": "",
      "meaning_bn": "স্বল্পমেয়াদী চুক্তিভিত্তিক কর্মীরা কোনো নোটিশ ছাড়াই বরখাস্ত হয়েছেন।",
      "meaning_en": "The short term contract employees were dismissed without notice.",
-     "japanese_ruby": "短期契約<ruby>社員達<rt>しゃいんたち</rt></ruby>は<ruby>予告<rt>よこく</rt></ruby>なしに<ruby>解雇<rt>かいこ</rt></ruby>された。",
+     "japanese_ruby": "<ruby>短期<rt>たんき</rt></ruby><ruby>契約<rt>けいやく</rt></ruby><ruby>社員達<rt>しゃいんたち</rt></ruby>は<ruby>予告<rt>よこく</rt></ruby>なしに<ruby>解雇<rt>かいこ</rt></ruby>された。",
      "tts": "短期契約社員達は予告なしに解雇された。"
     }
    ],
@@ -11152,7 +11152,7 @@
      "romaji": "",
      "meaning_bn": "আমি বুঝতে পেরেছি যে আমি অসতর্ক ছিলাম।",
      "meaning_en": "I realized I was off my guard.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は油断していたことに<ruby>気<rt>き</rt></ruby>づいた。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>油断<rt>ゆだん</rt></ruby>していたことに<ruby>気<rt>き</rt></ruby>づいた。",
      "tts": "私は油断していたことに気づいた。"
     }
    ],
@@ -11665,7 +11665,7 @@
      "romaji": "",
      "meaning_bn": "হৃদয় পবিত্র যারা, তারা ধন্য।",
      "meaning_en": "Blessed are the pure in heart.",
-     "japanese_ruby": "<ruby>心<rt>こころ</rt></ruby>の清い<ruby>人<rt>ひと</rt></ruby>たちは幸いである。",
+     "japanese_ruby": "<ruby>心<rt>こころ</rt></ruby>の<ruby>清<rt>きよ</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちは<ruby>幸<rt>さいわ</rt></ruby>いである。",
      "tts": "心の清い人たちは幸いである。"
     },
     {
@@ -11760,7 +11760,7 @@
      "romaji": "Kono mise no nedan wa futsū no nibai desu.",
      "meaning_bn": "এই দোকানের দাম সাধারণের দ্বিগুণ।",
      "meaning_en": "This shop's prices are double the normal.",
-     "japanese_ruby": "この店の値段は普通の二<ruby>倍<rt>ばい</rt></ruby>です。",
+     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は<ruby>普通<rt>ふつう</rt></ruby>の<ruby>二<rt>に</rt></ruby><ruby>倍<rt>ばい</rt></ruby>です。",
      "tts": "この店の値段は普通の二倍です。",
      "situation_bn": "কেনাকাটা"
     }
@@ -11846,7 +11846,7 @@
      "romaji": "Kono gakkō no gakusei no heikin nenrei wa hatachi desu.",
      "meaning_bn": "এই স্কুলের শিক্ষার্থীদের গড় বয়স বিশ।",
      "meaning_en": "The average age of students at this school is twenty.",
-     "japanese_ruby": "この<ruby>学校<rt>がっこう</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>の平均<ruby>年齢<rt>ねんれい</rt></ruby>は<ruby>二十歳<rt>はたち</rt></ruby>です。",
+     "japanese_ruby": "この<ruby>学校<rt>がっこう</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby><ruby>年齢<rt>ねんれい</rt></ruby>は<ruby>二十歳<rt>はたち</rt></ruby>です。",
      "tts": "この学校の学生の平均年齢は二十歳です。",
      "situation_bn": "পড়ালেখা"
     }
@@ -11924,7 +11924,7 @@
      "romaji": "Kono kaisha no rieki wa ichi-okuen desu.",
      "meaning_bn": "এই কোম্পানির মুনাফা দশ কোটি ইয়েন।",
      "meaning_en": "This company's profit is 100 million yen.",
-     "japanese_ruby": "この会社の利益は<ruby>一<rt>いち</rt></ruby><ruby>億<rt>おく</rt></ruby><ruby>円<rt>えん</rt></ruby>です。",
+     "japanese_ruby": "この<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>利益<rt>りえき</rt></ruby>は<ruby>一<rt>いち</rt></ruby><ruby>億<rt>おく</rt></ruby><ruby>円<rt>えん</rt></ruby>です。",
      "tts": "この会社の利益は一億円です。",
      "situation_bn": "কাজ"
     }
@@ -12341,7 +12341,7 @@
      "romaji": "Maiasa, sutoretchi de karada o nobashimasu.",
      "meaning_bn": "প্রতিদিন সকালে স্ট্রেচিং করে শরীর টানটান করি।",
      "meaning_en": "Every morning I stretch my body.",
-     "japanese_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>、ストレッチで<ruby>体<rt>からだ</rt></ruby>を伸ばします。",
+     "japanese_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>、ストレッチで<ruby>体<rt>からだ</rt></ruby>を<ruby>伸<rt>の</rt></ruby>ばします。",
      "tts": "毎朝、ストレッチで体を伸ばします。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -12529,7 +12529,7 @@
      "romaji": "Nyūsu de kazan no bakuhatsu ga hōjiraremashita.",
      "meaning_bn": "সংবাদে আগ্নেয়গিরির বিস্ফোরণের খবর এসেছে।",
      "meaning_en": "The volcano's eruption was reported in the news.",
-     "japanese_ruby": "ニュースで火山の<ruby>爆発<rt>ばくはつ</rt></ruby>が報じられました。",
+     "japanese_ruby": "ニュースで<ruby>火山<rt>かざん</rt></ruby>の<ruby>爆発<rt>ばくはつ</rt></ruby>が<ruby>報<rt>ほう</rt></ruby>じられました。",
      "tts": "ニュースで火山の爆発が報じられました。",
      "situation_bn": "সংবাদ"
     }
@@ -12634,7 +12634,7 @@
      "romaji": "Kare wa rikujō kyōgi no senshu desu.",
      "meaning_bn": "তিনি দৌড়াদৌড়ির খেলার খেলোয়াড়।",
      "meaning_en": "He is a track and field athlete.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は陸上<ruby>競技<rt>きょうぎ</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>です。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>陸上<rt>りくじょう</rt></ruby><ruby>競技<rt>きょうぎ</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>です。",
      "tts": "彼は陸上競技の選手です。",
      "situation_bn": "খেলাধুলা"
     }
@@ -12719,7 +12719,7 @@
      "romaji": "Kodomo-tachi ga kōen de bōru-tama de asonde imasu.",
      "meaning_bn": "শিশুরা পার্কে বল নিয়ে খেলছে।",
      "meaning_en": "The children are playing with a ball in the park.",
-     "japanese_ruby": "子供たちが公園でボール<ruby>玉<rt>たま</rt></ruby>で遊んでいます。",
+     "japanese_ruby": "<ruby>子供<rt>こども</rt></ruby>たちが<ruby>公園<rt>こうえん</rt></ruby>でボール<ruby>玉<rt>たま</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>んでいます。",
      "tts": "子供たちが公園でボール玉で遊んでいます。",
      "situation_bn": "পরিবার"
     }
@@ -12799,7 +12799,7 @@
      "romaji": "",
      "meaning_bn": "তার মোবাইল ফোন রেডিও বিকিরণ তৈরি করেছিল যা অন্যান্য ফোনের কাজে ব্যাঘাত ঘটায়।",
      "meaning_en": "His mobile phone produced radio emissions that interfered with other phones.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の携帯電話は<ruby>他<rt>ほか</rt></ruby>の電話を妨害する電波を<ruby>出<rt>だ</rt></ruby>した。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>携帯<rt>けいたい</rt></ruby><ruby>電話<rt>でんわ</rt></ruby>は<ruby>他<rt>ほか</rt></ruby>の<ruby>電話<rt>でんわ</rt></ruby>を<ruby>妨害<rt>ぼうがい</rt></ruby>する<ruby>電波<rt>でんぱ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
      "tts": "彼の携帯電話は他の電話を妨害する電波を出した。"
     },
     {
@@ -12809,7 +12809,7 @@
      "romaji": "",
      "meaning_bn": "ওগাসাওয়ারা দ্বীপপুঞ্জে শুধু এনএইচকে রেডিও পাওয়া যায়।",
      "meaning_en": "You can get only NHK in the Ogasawara islands.",
-     "japanese_ruby": "<ruby>小笠原諸島<rt>おがさわらしょとう</rt></ruby>では、ＮＨＫの電波しか<ruby>入<rt>はい</rt></ruby>らない。",
+     "japanese_ruby": "<ruby>小笠原諸島<rt>おがさわらしょとう</rt></ruby>では、ＮＨＫの<ruby>電波<rt>でんぱ</rt></ruby>しか<ruby>入<rt>はい</rt></ruby>らない。",
      "tts": "小笠原諸島では、ＮＨＫの電波しか入らない。"
     }
    ],
@@ -13009,7 +13009,7 @@
      "romaji": "",
      "meaning_bn": "আমাদের দেশের জলবায়ু নাতিশীতোষ্ণ।",
      "meaning_en": "Our country's climate is temperate.",
-     "japanese_ruby": "我々のところの気候は温帯<ruby>性<rt>せい</rt></ruby>です。",
+     "japanese_ruby": "<ruby>我々<rt>われわれ</rt></ruby>のところの<ruby>気候<rt>きこう</rt></ruby>は<ruby>温帯<rt>おんたい</rt></ruby><ruby>性<rt>せい</rt></ruby>です。",
      "tts": "我々のところの気候は温帯性です。"
     },
     {
@@ -13205,7 +13205,7 @@
      "romaji": "Tori no hane ga mado no soba ni ochite imashita.",
      "meaning_bn": "পাখির পালক জানালার পাশে পড়ে ছিল।",
      "meaning_en": "A bird's feather had fallen by the window.",
-     "japanese_ruby": "鳥の<ruby>羽<rt>はね</rt></ruby>が窓のそばに落ちていました。",
+     "japanese_ruby": "<ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>が<ruby>窓<rt>まど</rt></ruby>のそばに<ruby>落<rt>お</rt></ruby>ちていました。",
      "tts": "鳥の羽が窓のそばに落ちていました。",
      "situation_bn": "প্রকৃতি"
     }
@@ -13293,7 +13293,7 @@
      "romaji": "",
      "meaning_bn": "এই ঢাকনাটি আমার খোলার জন্য খুব শক্ত।",
      "meaning_en": "This lid is too tight for me to open.",
-     "japanese_ruby": "このふたは<ruby>固<rt>かた</rt></ruby>くて取れないよ。",
+     "japanese_ruby": "このふたは<ruby>固<rt>かた</rt></ruby>くて<ruby>取<rt>と</rt></ruby>れないよ。",
      "tts": "このふたは固くて取れないよ。"
     },
     {
@@ -13702,7 +13702,7 @@
      "romaji": "",
      "meaning_bn": "পরের বছর ২২শে জুন মোট সূর্যগ্রহণ পর্যবেক্ষণ করা যাবে।",
      "meaning_en": "The total solar eclipse can be observed next year on June 22nd.",
-     "japanese_ruby": "来年６月２２日に観測される<ruby>皆既日食<rt>かいきにっしょく</rt></ruby>。",
+     "japanese_ruby": "<ruby>来年<rt>らいねん</rt></ruby>６<ruby>月<rt>つき</rt></ruby>２２<ruby>日<rt>ひ</rt></ruby>に<ruby>観測<rt>かんそく</rt></ruby>される<ruby>皆既日食<rt>かいきにっしょく</rt></ruby>。",
      "tts": "来年６月２２日に観測される皆既日食。"
     },
     {
@@ -13712,7 +13712,7 @@
      "romaji": "",
      "meaning_bn": "জ্যান্সকি যা পর্যবেক্ষণ করেছিলেন তা ছিল মিল্কিওয়ে গ্যালাক্সির কেন্দ্র থেকে আসা ১৪.৬ মিটার তরঙ্গদৈর্ঘ্যের রেডিও তরঙ্গ।",
      "meaning_en": "What Jansky had observed was the 14.6m wavelength radio wave from the Milky Way's core.",
-     "japanese_ruby": "ジャンスキーが観測したのは<ruby>銀河系<rt>ぎんがけい</rt></ruby>の中心核からの<ruby>波長<rt>はちょう</rt></ruby>14.6mの電波であった。",
+     "japanese_ruby": "ジャンスキーが<ruby>観測<rt>かんそく</rt></ruby>したのは<ruby>銀河系<rt>ぎんがけい</rt></ruby>の中心核からの<ruby>波長<rt>はちょう</rt></ruby>14.6mの<ruby>電波<rt>でんぱ</rt></ruby>であった。",
      "tts": "ジャンスキーが観測したのは銀河系の中心核からの波長14.6mの電波であった。"
     }
    ],
@@ -13803,7 +13803,7 @@
      "romaji": "Kono mise wa yasai no shurui ga hōfu desu.",
      "meaning_bn": "এই দোকানে সবজির বড় সমাহার রয়েছে।",
      "meaning_en": "This shop has a wide variety of vegetables.",
-     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>野菜<rt>やさい</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>が豊富です。",
+     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>野菜<rt>やさい</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>です。",
      "tts": "この店は野菜の種類が豊富です。",
      "situation_bn": "কেনাকাটা"
     }
@@ -13999,7 +13999,7 @@
      "romaji": "Mensetsu de nenrei o kikaremashita.",
      "meaning_bn": "সাক্ষাৎকারে আমার বয়স জানতে চাওয়া হয়েছিল।",
      "meaning_en": "I was asked my age at the interview.",
-     "japanese_ruby": "面接で<ruby>年齢<rt>ねんれい</rt></ruby>を聞かれました。",
+     "japanese_ruby": "<ruby>面接<rt>めんせつ</rt></ruby>で<ruby>年齢<rt>ねんれい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>かれました。",
      "tts": "面接で年齢を聞かれました。",
      "situation_bn": "কাজ"
     }
@@ -14101,7 +14101,7 @@
      "romaji": "Kodomo-tachi ga tēburu o kakonde suwarimashita.",
      "meaning_bn": "শিশুরা টেবিল ঘিরে বসেছিল।",
      "meaning_en": "The children sat around the table.",
-     "japanese_ruby": "子供たちはテーブルを<ruby>囲ん<rt>かこん</rt></ruby>で座りました。",
+     "japanese_ruby": "<ruby>子供<rt>こども</rt></ruby>たちはテーブルを<ruby>囲ん<rt>かこん</rt></ruby>で<ruby>座<rt>すわ</rt></ruby>りました。",
      "tts": "子供たちはテーブルを囲んで座りました。",
      "situation_bn": "পরিবার"
     }
@@ -14191,7 +14191,7 @@
      "romaji": "Ane wa raigetsu daigaku o sotsugyō shimasu.",
      "meaning_bn": "আমার বড় বোন আগামী মাসে বিশ্ববিদ্যালয়ে পড়া শেষ করবে।",
      "meaning_en": "My older sister graduates from university next month.",
-     "japanese_ruby": "<ruby>姉<rt>あね</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大学<rt>だいがく</rt></ruby>を卒業します。",
+     "japanese_ruby": "<ruby>姉<rt>あね</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>します。",
      "tts": "姉は来月、大学を卒業します。",
      "situation_bn": "পড়ালেখা"
     }
@@ -14502,7 +14502,7 @@
      "romaji": "",
      "meaning_bn": "সব ছেলে পালাক্রমে কথা বলেছিল।",
      "meaning_en": "All the boys spoke in turn.",
-     "japanese_ruby": "少年たちは<ruby>皆<rt>みな</rt></ruby>順々に<ruby>話<rt>はな</rt></ruby>した。",
+     "japanese_ruby": "<ruby>少年<rt>しょうねん</rt></ruby>たちは<ruby>皆<rt>みな</rt></ruby><ruby>順々<rt>じゅんじゅん</rt></ruby>に<ruby>話<rt>はな</rt></ruby>した。",
      "tts": "少年たちは皆順々に話した。"
     }
    ],
@@ -14687,7 +14687,7 @@
      "romaji": "Mainichi piano no renshū o shite imasu.",
      "meaning_bn": "প্রতিদিন পিয়ানো অনুশীলন করি।",
      "meaning_en": "I practice the piano every day.",
-     "japanese_ruby": "<ruby>毎日<rt>まいにち</rt></ruby>ピアノの練習をしています。",
+     "japanese_ruby": "<ruby>毎日<rt>まいにち</rt></ruby>ピアノの<ruby>練習<rt>れんしゅう</rt></ruby>をしています。",
      "tts": "毎日ピアノの練習をしています。",
      "situation_bn": "পড়ালেখা"
     }
@@ -14785,7 +14785,7 @@
      "romaji": "Ryokō ni wa karui baggu ga benri desu.",
      "meaning_bn": "ভ্রমণের জন্য হালকা ব্যাগ সুবিধাজনক।",
      "meaning_en": "A light bag is convenient for travel.",
-     "japanese_ruby": "<ruby>旅行<rt>りょこう</rt></ruby>には軽いバッグが<ruby>便利<rt>べんり</rt></ruby>です。",
+     "japanese_ruby": "<ruby>旅行<rt>りょこう</rt></ruby>には<ruby>軽<rt>かる</rt></ruby>いバッグが<ruby>便利<rt>べんり</rt></ruby>です。",
      "tts": "旅行には軽いバッグが便利です。",
      "situation_bn": "ভ্রমণ"
     }
@@ -14959,7 +14959,7 @@
      "romaji": "",
      "meaning_bn": "সরকারি অফিসে তার ভালো পদ আছে।",
      "meaning_en": "He has a good position in a government office.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は官庁で相当な<ruby>職<rt>しょく</rt></ruby>についている。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>官庁<rt>かんちょう</rt></ruby>で<ruby>相当<rt>そうとう</rt></ruby>な<ruby>職<rt>しょく</rt></ruby>についている。",
      "tts": "彼は官庁で相当な職についている。"
     }
    ],
@@ -15035,7 +15035,7 @@
      "romaji": "Kankōkyaku ga Ōsaka-jō o kengaku shimashita.",
      "meaning_bn": "পর্যটকরা ওসাকা দুর্গ দেখতে গেল।",
      "meaning_en": "Tourists visited Osaka Castle.",
-     "japanese_ruby": "観光客が大阪<ruby>城<rt>じょう</rt></ruby>を見学しました。",
+     "japanese_ruby": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>大阪<rt>おおさか</rt></ruby><ruby>城<rt>じょう</rt></ruby>を<ruby>見学<rt>けんがく</rt></ruby>しました。",
      "tts": "観光客が大阪城を見学しました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -15119,7 +15119,7 @@
      "romaji": "Isha ga kanja ni kusuri o dashimashita.",
      "meaning_bn": "ডাক্তার রোগীকে ওষুধ দিয়েছেন।",
      "meaning_en": "The doctor gave medicine to the patient.",
-     "japanese_ruby": "医者が<ruby>患者<rt>かんじゃ</rt></ruby>に薬を出しました。",
+     "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>薬<rt>くすり</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
      "tts": "医者が患者に薬を出しました。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -15318,7 +15318,7 @@
      "romaji": "Kono zasshi no shinpan ga demashita.",
      "meaning_bn": "এই ম্যাগাজিনের নতুন সংস্করণ বেরিয়েছে।",
      "meaning_en": "A new edition of this magazine has come out.",
-     "japanese_ruby": "この雑誌の新<ruby>版<rt>はん</rt></ruby>が出ました。",
+     "japanese_ruby": "この<ruby>雑誌<rt>ざっし</rt></ruby>の<ruby>新<rt>しん</rt></ruby><ruby>版<rt>はん</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
      "tts": "この雑誌の新版が出ました。",
      "situation_bn": "পড়ালেখা"
     }
@@ -15398,7 +15398,7 @@
      "romaji": "Sensei wa seito ni shukudai no chūi o meirei shimashita.",
      "meaning_bn": "শিক্ষক শিক্ষার্থীকে হোমওয়ার্কের নির্দেশ দিয়েছেন।",
      "meaning_en": "The teacher ordered the student to pay attention to homework.",
-     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>生徒<rt>せいと</rt></ruby>に<ruby>宿題<rt>しゅくだい</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を命令しました。",
+     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>生徒<rt>せいと</rt></ruby>に<ruby>宿題<rt>しゅくだい</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>命令<rt>めいれい</rt></ruby>しました。",
      "tts": "先生は生徒に宿題の注意を命令しました。",
      "situation_bn": "পড়ালেখা"
     }
@@ -15582,7 +15582,7 @@
      "romaji": "Tōchaku shitara renraku shite kudasai.",
      "meaning_bn": "পৌঁছালে যোগাযোগ করুন।",
      "meaning_en": "Please contact me when you arrive.",
-     "japanese_ruby": "<ruby>到着<rt>とうちゃく</rt></ruby>したら連絡してください。",
+     "japanese_ruby": "<ruby>到着<rt>とうちゃく</rt></ruby>したら<ruby>連絡<rt>れんらく</rt></ruby>してください。",
      "tts": "到着したら連絡してください。",
      "situation_bn": "যোগাযোগ"
     }
@@ -15785,7 +15785,7 @@
      "romaji": "",
      "meaning_bn": "কর্পোরেশন নির্মাণ প্রকল্পের জন্য দরপত্র আহ্বান করেছিল।",
      "meaning_en": "The corporation invited bids for the construction project.",
-     "japanese_ruby": "公団は建設計画の<ruby>入札<rt>にゅうさつ</rt></ruby>を募集した。",
+     "japanese_ruby": "<ruby>公団<rt>こうだん</rt></ruby>は<ruby>建設<rt>けんせつ</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>の<ruby>入札<rt>にゅうさつ</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>した。",
      "tts": "公団は建設計画の入札を募集した。"
     }
    ],
@@ -15983,7 +15983,7 @@
      "romaji": "Sobo wa maiasa butsudan ni omairi shimasu.",
      "meaning_bn": "দাদি প্রতিদিন সকালে বুদ্ধের বেদিতে প্রার্থনা করেন।",
      "meaning_en": "My grandmother prays at the Buddhist altar every morning.",
-     "japanese_ruby": "祖母は毎朝<ruby>仏<rt>ぶつ</rt></ruby>壇にお参りします。",
+     "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>仏<rt>ぶつ</rt></ruby><ruby>壇<rt>だん</rt></ruby>にお<ruby>参<rt>まい</rt></ruby>りします。",
      "tts": "祖母は毎朝仏壇にお参りします。",
      "situation_bn": "পরিবার"
     }
@@ -16171,7 +16171,7 @@
      "romaji": "Ani wa kenchiku gaisha de sekkei o shite imasu.",
      "meaning_bn": "আমার ভাই একটি নির্মাণ কোম্পানিতে নকশা করেন।",
      "meaning_en": "My older brother designs buildings at a construction company.",
-     "japanese_ruby": "<ruby>兄<rt>あに</rt></ruby>は建築<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>設計<rt>せっけい</rt></ruby>をしています。",
+     "japanese_ruby": "<ruby>兄<rt>あに</rt></ruby>は<ruby>建築<rt>けんちく</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>設計<rt>せっけい</rt></ruby>をしています。",
      "tts": "兄は建築会社で設計をしています。",
      "situation_bn": "কাজ"
     }
@@ -16487,7 +16487,7 @@
      "romaji": "Natsu no asa, sanchō o mezashite noborimashita.",
      "meaning_bn": "গ্রীষ্মের সকালে পাহাড়ের চূড়ার লক্ষ্যে উঠেছিলাম।",
      "meaning_en": "On a summer morning, I climbed toward the summit.",
-     "japanese_ruby": "夏の朝、山頂を目指して<ruby>登<rt>のぼ</rt></ruby>りました。",
+     "japanese_ruby": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>山頂<rt>さんちょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して<ruby>登<rt>のぼ</rt></ruby>りました。",
      "tts": "夏の朝、山頂を目指して登りました。",
      "situation_bn": "খেলাধুলা"
     }
@@ -16870,7 +16870,7 @@
      "romaji": "",
      "meaning_bn": "চার ঋতুর মধ্যে বসন্ত আমার প্রিয়।",
      "meaning_en": "Spring is my favourite of the four seasons.",
-     "japanese_ruby": "四季のうちで<ruby>春<rt>はる</rt></ruby>が一番好きだ。",
+     "japanese_ruby": "<ruby>四季<rt>しき</rt></ruby>のうちで<ruby>春<rt>はる</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きだ。",
      "tts": "四季のうちで春が一番好きだ。"
     },
     {
@@ -16963,7 +16963,7 @@
      "romaji": "Sakuya, sora ni takusan no hoshi ga miemashita.",
      "meaning_bn": "গতকাল রাতে আকাশে অনেক তারা দেখা গেছে।",
      "meaning_en": "Last night many stars were visible in the sky.",
-     "japanese_ruby": "昨夜、空にたくさんの<ruby>星<rt>ほし</rt></ruby>が見えました。",
+     "japanese_ruby": "<ruby>昨夜<rt>さくや</rt></ruby>、<ruby>空<rt>そら</rt></ruby>にたくさんの<ruby>星<rt>ほし</rt></ruby>が<ruby>見<rt>み</rt></ruby>えました。",
      "tts": "昨夜、空にたくさんの星が見えました。",
      "situation_bn": "প্রকৃতি"
     }
@@ -17137,7 +17137,7 @@
      "romaji": "",
      "meaning_bn": "বিখ্যাত লেখক আরও একটি বেস্ট-সেলিং বই তৈরি করেছেন।",
      "meaning_en": "The famous author created another best-selling book.",
-     "japanese_ruby": "有名作家はまたベストセラー<ruby>書<rt>しょ</rt></ruby>を著した。",
+     "japanese_ruby": "<ruby>有名<rt>ゆうめい</rt></ruby><ruby>作家<rt>さっか</rt></ruby>はまたベストセラー<ruby>書<rt>しょ</rt></ruby>を<ruby>著<rt>いちじる</rt></ruby>した。",
      "tts": "有名作家はまたベストセラー書を著した。"
     },
     {
@@ -17232,7 +17232,7 @@
      "romaji": "Watashi wa maitsuki kono zasshi o katte imasu.",
      "meaning_bn": "আমি প্রতি মাসে এই ম্যাগাজিনটি কিনি।",
      "meaning_en": "I buy this magazine every month.",
-     "japanese_ruby": "私は毎月、この<ruby>雑誌<rt>ざっし</rt></ruby>を買っています。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>毎月<rt>まいつき</rt></ruby>、この<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>買<rt>か</rt></ruby>っています。",
      "tts": "私は毎月、この雑誌を買っています。",
      "situation_bn": "পড়ালেখা"
     }
@@ -17339,7 +17339,7 @@
      "romaji": "",
      "meaning_bn": "আমি একটি গ্যারেজসহ বাড়ি ভাড়া নিয়েছি।",
      "meaning_en": "I rented a house with a garage.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は車庫付きの<ruby>家<rt>いえ</rt></ruby>を借りた。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>車庫<rt>しゃこ</rt></ruby><ruby>付<rt>つ</rt></ruby>きの<ruby>家<rt>いえ</rt></ruby>を<ruby>借<rt>か</rt></ruby>りた。",
      "tts": "私は車庫付きの家を借りた。"
     },
     {
@@ -17713,7 +17713,7 @@
      "romaji": "Jitensha de kyū na saka o noborimashita.",
      "meaning_bn": "সাইকেল চালিয়ে খাড়া ঢাল উঠেছিলাম।",
      "meaning_en": "I rode my bike up a steep slope.",
-     "japanese_ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>急<rt>きゅう</rt></ruby>な坂を<ruby>上<rt>うえ</rt></ruby>りました。",
+     "japanese_ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>急<rt>きゅう</rt></ruby>な<ruby>坂<rt>さか</rt></ruby>を<ruby>上<rt>うえ</rt></ruby>りました。",
      "tts": "自転車で急な坂を上りました。",
      "situation_bn": "যাতায়াত"
     }
@@ -17798,7 +17798,7 @@
      "romaji": "Ike no soko ni ishi ga miemashita.",
      "meaning_bn": "পুকুরের তলদেশে পাথর দেখা গেল।",
      "meaning_en": "Stones were visible at the bottom of the pond.",
-     "japanese_ruby": "池の<ruby>底<rt>そこ</rt></ruby>に石が見えました。",
+     "japanese_ruby": "<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>に<ruby>石<rt>いし</rt></ruby>が<ruby>見<rt>み</rt></ruby>えました。",
      "tts": "池の底に石が見えました。",
      "situation_bn": "প্রকৃতি"
     }
@@ -17890,7 +17890,7 @@
      "romaji": "",
      "meaning_bn": "এই পোকাগুলো সারা জাপানে বিস্তৃত।",
      "meaning_en": "These insects are widely distributed throughout Japan.",
-     "japanese_ruby": "この<ruby>種<rt>しゅ</rt></ruby>の昆虫は日本に<ruby>広<rt>ひろ</rt></ruby>く分布している。",
+     "japanese_ruby": "この<ruby>種<rt>しゅ</rt></ruby>の<ruby>昆虫<rt>こんちゅう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>く<ruby>分布<rt>ぶんぷ</rt></ruby>している。",
      "tts": "この種の昆虫は日本に広く分布している。"
     },
     {
@@ -18064,7 +18064,7 @@
      "romaji": "Kodomo no koro, uchū ni akogarete imashita.",
      "meaning_bn": "শৈশবে মহাবিশ্বের প্রতি আকর্ষণ ছিল।",
      "meaning_en": "As a child, I longed for space.",
-     "japanese_ruby": "子供の頃、<ruby>宇宙<rt>うちゅう</rt></ruby>に憧れていました。",
+     "japanese_ruby": "<ruby>子供<rt>こども</rt></ruby>の<ruby>頃<rt>ころ</rt></ruby>、<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>憧<rt>あこが</rt></ruby>れていました。",
      "tts": "子供の頃、宇宙に憧れていました。",
      "situation_bn": "শৈশব"
     }
@@ -18140,7 +18140,7 @@
      "romaji": "Kono toshi ni wa kyodai na shoppingu mōru ga arimasu.",
      "meaning_bn": "এই শহরে বিশাল একটি শপিং মল আছে।",
      "meaning_en": "This city has a huge shopping mall.",
-     "japanese_ruby": "この<ruby>都市<rt>とし</rt></ruby>には巨大なショッピングモールがあります。",
+     "japanese_ruby": "この<ruby>都市<rt>とし</rt></ruby>には<ruby>巨大<rt>きょだい</rt></ruby>なショッピングモールがあります。",
      "tts": "この都市には巨大なショッピングモールがあります。",
      "situation_bn": "কেনাকাটা"
     }
@@ -18219,7 +18219,7 @@
      "romaji": "Sakuya, chīsana jishin ga arimashita.",
      "meaning_bn": "গতকাল রাতে একটি ছোট ভূমিকম্প হয়েছিল।",
      "meaning_en": "There was a small earthquake last night.",
-     "japanese_ruby": "<ruby>昨夜<rt>ゆうべ</rt></ruby>、<ruby>小<rt>しょう</rt></ruby>さな地震がありました。",
+     "japanese_ruby": "<ruby>昨夜<rt>ゆうべ</rt></ruby>、<ruby>小<rt>しょう</rt></ruby>さな<ruby>地震<rt>じしん</rt></ruby>がありました。",
      "tts": "昨夜、小さな地震がありました。",
      "situation_bn": "আবহাওয়া"
     }
@@ -18322,7 +18322,7 @@
      "romaji": "Atarashii shigoto ni tsuku kibō ga arimasu.",
      "meaning_bn": "নতুন কাজে যাওয়ার আশা রয়েছে।",
      "meaning_en": "I have hope of getting a new job.",
-     "japanese_ruby": "新しい仕事に就く<ruby>希望<rt>きぼう</rt></ruby>があります。",
+     "japanese_ruby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>に<ruby>就<rt>つ</rt></ruby>く<ruby>希望<rt>きぼう</rt></ruby>があります。",
      "tts": "新しい仕事に就く希望があります。",
      "situation_bn": "কাজ"
     }
@@ -18404,7 +18404,7 @@
      "romaji": "Neko wa yasashiku sawaru to yorokobimasu.",
      "meaning_bn": "বিড়ালকে আলতো করে ছুঁলে খুশি হয়।",
      "meaning_en": "The cat is happy when you touch it gently.",
-     "japanese_ruby": "猫は優しく<ruby>触る<rt>さわる</rt></ruby>と喜びます。",
+     "japanese_ruby": "<ruby>猫<rt>ねこ</rt></ruby>は<ruby>優<rt>やさ</rt></ruby>しく<ruby>触る<rt>さわる</rt></ruby>と<ruby>喜<rt>よろこ</rt></ruby>びます。",
      "tts": "猫は優しく触ると喜びます。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -18497,7 +18497,7 @@
      "romaji": "Buchō ni hōkokusho no shūsei o irai shimashita.",
      "meaning_bn": "বিভাগীয় প্রধানকে রিপোর্ট সংশোধনের অনুরোধ করেছি।",
      "meaning_en": "I asked the department head to revise the report.",
-     "japanese_ruby": "部長に報告書の修正を<ruby>依頼<rt>いらい</rt></ruby>しました。",
+     "japanese_ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>報告書<rt>ほうこくしょ</rt></ruby>の<ruby>修正<rt>しゅうせい</rt></ruby>を<ruby>依頼<rt>いらい</rt></ruby>しました。",
      "tts": "部長に報告書の修正を依頼しました。",
      "situation_bn": "কাজ"
     }
@@ -18894,7 +18894,7 @@
      "romaji": "",
      "meaning_bn": "এশীয় ধর্মগুলো তাকে চমৎকার ভাস্কর্য তৈরিতে অনুপ্রাণিত করে।",
      "meaning_en": "Asian religions inspire him to create splendid sculptures.",
-     "japanese_ruby": "アジアの宗教から閃きを<ruby>得<rt>え</rt></ruby>て、<ruby>彼<rt>かれ</rt></ruby>は複数の素晴らしい彫刻を生み出した。",
+     "japanese_ruby": "アジアの<ruby>宗教<rt>しゅうきょう</rt></ruby>から閃きを<ruby>得<rt>え</rt></ruby>て、<ruby>彼<rt>かれ</rt></ruby>は<ruby>複数<rt>ふくすう</rt></ruby>の素晴らしい<ruby>彫刻<rt>ちょうこく</rt></ruby>を生み出した。",
      "tts": "アジアの宗教から閃きを得て、彼は複数の素晴らしい彫刻を生み出した。"
     }
    ],
@@ -19185,7 +19185,7 @@
      "romaji": "Yasai ni wa hōfu na eiyō ga fukumarete imasu.",
      "meaning_bn": "সবজিতে প্রচুর পুষ্টি থাকে।",
      "meaning_en": "Vegetables are rich in nutrition.",
-     "japanese_ruby": "野菜には豊富な<ruby>栄養<rt>えいよう</rt></ruby>が含まれています。",
+     "japanese_ruby": "<ruby>野菜<rt>やさい</rt></ruby>には<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>栄養<rt>えいよう</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれています。",
      "tts": "野菜には豊富な栄養が含まれています。",
      "situation_bn": "খাবার"
     }
@@ -19444,7 +19444,7 @@
      "romaji": "Sakana ni wa yawarakai hone ga takusan arimasu.",
      "meaning_bn": "মাছে অনেক নরম কাঁটা থাকে।",
      "meaning_en": "Fish have many small soft bones.",
-     "japanese_ruby": "魚には柔らかい<ruby>骨<rt>ほね</rt></ruby>がたくさんあります。",
+     "japanese_ruby": "<ruby>魚<rt>さかな</rt></ruby>には<ruby>柔<rt>やわ</rt></ruby>らかい<ruby>骨<rt>ほね</rt></ruby>がたくさんあります。",
      "tts": "魚には柔らかい骨がたくさんあります。",
      "situation_bn": "খাবার"
     }
@@ -19651,7 +19651,7 @@
      "romaji": "Yūbin ga kesa todokimashita.",
      "meaning_bn": "চিঠি আজ সকালে পৌঁছেছে।",
      "meaning_en": "The mail arrived this morning.",
-     "japanese_ruby": "<ruby>郵便<rt>ゆうびん</rt></ruby>が<ruby>今朝<rt>けさ</rt></ruby>届きました。",
+     "japanese_ruby": "<ruby>郵便<rt>ゆうびん</rt></ruby>が<ruby>今朝<rt>けさ</rt></ruby><ruby>届<rt>とど</rt></ruby>きました。",
      "tts": "郵便が今朝届きました。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -19758,7 +19758,7 @@
      "romaji": "",
      "meaning_bn": "আমি পায়জামা পরে স্কুলে গিয়েছিলাম।",
      "meaning_en": "I went to school in my pajamas.",
-     "japanese_ruby": "寝巻のまま学校に<ruby>行<rt>い</rt></ruby>ってしまった。",
+     "japanese_ruby": "<ruby>寝巻<rt>ねまき</rt></ruby>のまま<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってしまった。",
      "tts": "寝巻のまま学校に行ってしまった。"
     }
    ],
@@ -20155,7 +20155,7 @@
      "romaji": "Sūpā no chūshajō wa muryō desu.",
      "meaning_bn": "সুপারশপের গাড়ি রাখার জায়গা বিনামূল্যে।",
      "meaning_en": "The supermarket's parking lot is free.",
-     "japanese_ruby": "スーパーの駐車<ruby>場<rt>ば</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>です。",
+     "japanese_ruby": "スーパーの<ruby>駐車<rt>ちゅうしゃ</rt></ruby><ruby>場<rt>ば</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>です。",
      "tts": "スーパーの駐車場は無料です。",
      "situation_bn": "যাতায়াত"
     }
@@ -20356,7 +20356,7 @@
      "romaji": "Jiko shōkai o onegai shimasu.",
      "meaning_bn": "আপনার নিজের পরিচয় দিন।",
      "meaning_en": "Please introduce yourself.",
-     "japanese_ruby": "自己<ruby>紹介<rt>しょうかい</rt></ruby>をお願いします。",
+     "japanese_ruby": "<ruby>自己<rt>じこ</rt></ruby><ruby>紹介<rt>しょうかい</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
      "tts": "自己紹介をお願いします。",
      "situation_bn": "কাজ"
     }
@@ -20444,7 +20444,7 @@
      "romaji": "Ano mise de wa natsu ni gakusei o yatoimasu.",
      "meaning_bn": "ওই দোকানে গ্রীষ্মে শিক্ষার্থী নিয়োগ দেয়।",
      "meaning_en": "That shop hires students in the summer.",
-     "japanese_ruby": "あの<ruby>店<rt>みせ</rt></ruby>では<ruby>夏<rt>なつ</rt></ruby>に<ruby>学生<rt>がくせい</rt></ruby>を雇います。",
+     "japanese_ruby": "あの<ruby>店<rt>みせ</rt></ruby>では<ruby>夏<rt>なつ</rt></ruby>に<ruby>学生<rt>がくせい</rt></ruby>を<ruby>雇<rt>やと</rt></ruby>います。",
      "tts": "あの店では夏に学生を雇います。",
      "situation_bn": "কাজ"
     }
@@ -20765,7 +20765,7 @@
      "romaji": "Haha ga sakana o yaite kuremashita.",
      "meaning_bn": "মা মাছ সেঁকে দিয়েছেন।",
      "meaning_en": "My mother grilled fish for me.",
-     "japanese_ruby": "<ruby>母<rt>はは</rt></ruby>が<ruby>魚<rt>さかな</rt></ruby>を焼いてくれました。",
+     "japanese_ruby": "<ruby>母<rt>はは</rt></ruby>が<ruby>魚<rt>さかな</rt></ruby>を<ruby>焼<rt>や</rt></ruby>いてくれました。",
      "tts": "母が魚を焼いてくれました。",
      "situation_bn": "খাবার"
     }
@@ -20857,7 +20857,7 @@
      "romaji": "Kono mondai wa kantan sugite omoshiroku nai desu.",
      "meaning_bn": "এই অঙ্কটি খুব সহজ তাই মজার নয়।",
      "meaning_en": "This problem is too easy and not interesting.",
-     "japanese_ruby": "この問題は<ruby>簡単<rt>かんたん</rt></ruby>すぎて面白くないです。",
+     "japanese_ruby": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>簡単<rt>かんたん</rt></ruby>すぎて<ruby>面白<rt>おもしろ</rt></ruby>くないです。",
      "tts": "この問題は簡単すぎて面白くないです。",
      "situation_bn": "পড়ালেখা"
     }
@@ -20957,7 +20957,7 @@
      "romaji": "Kono hon no dai-sanshō ga toku ni omoshiroi desu.",
      "meaning_bn": "এই বইয়ের তৃতীয় অধ্যায়টি বিশেষভাবে চমৎকার।",
      "meaning_en": "Chapter three of this book is especially interesting.",
-     "japanese_ruby": "この本の第三<ruby>章<rt>しょう</rt></ruby>が特に面白いです。",
+     "japanese_ruby": "この<ruby>本<rt>ほん</rt></ruby>の<ruby>第三<rt>だいさん</rt></ruby><ruby>章<rt>しょう</rt></ruby>が<ruby>特<rt>とく</rt></ruby>に<ruby>面白<rt>おもしろ</rt></ruby>いです。",
      "tts": "この本の第三章が特に面白いです。",
      "situation_bn": "পড়ালেখা"
     }
@@ -21045,7 +21045,7 @@
      "romaji": "Isha ga shinzō no kensa o shimashita.",
      "meaning_bn": "ডাক্তার হৃদপিণ্ডের পরীক্ষা করেছেন।",
      "meaning_en": "The doctor examined the heart.",
-     "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>は心臓の<ruby>検査<rt>けんさ</rt></ruby>をしました。",
+     "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>は<ruby>心臓<rt>しんぞう</rt></ruby>の<ruby>検査<rt>けんさ</rt></ruby>をしました。",
      "tts": "医者は心臓の検査をしました。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -21252,7 +21252,7 @@
      "romaji": "Tanjōbi ni haha ni hana o okurimashita.",
      "meaning_bn": "জন্মদিনে মাকে ফুল উপহার দিয়েছি।",
      "meaning_en": "I gave my mother flowers on her birthday.",
-     "japanese_ruby": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>母<rt>はは</rt></ruby>に<ruby>花<rt>はな</rt></ruby>を贈りました。",
+     "japanese_ruby": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>母<rt>はは</rt></ruby>に<ruby>花<rt>はな</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>りました。",
      "tts": "誕生日に母に花を贈りました。",
      "situation_bn": "পরিবার"
     }
@@ -21482,7 +21482,7 @@
      "romaji": "",
      "meaning_bn": "আমি আবছা আলোতে তার মুখ দেখলাম।",
      "meaning_en": "I saw his face in the dim light.",
-     "japanese_ruby": "薄暗い<ruby>光<rt>ひかり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>彼<rt>かれ</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+     "japanese_ruby": "<ruby>薄暗<rt>うすぐら</rt></ruby>い<ruby>光<rt>ひかり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>彼<rt>かれ</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
      "tts": "薄暗い光の中で彼の顔を見た。"
     },
     {
@@ -21695,7 +21695,7 @@
      "romaji": "Karada o ugokasu no wa sanpunkan dake desu.",
      "meaning_bn": "শরীর নাড়ানো মাত্র তিন মিনিট।",
      "meaning_en": "Moving your body takes only three minutes.",
-     "japanese_ruby": "体を動かすのは三<ruby>分<rt>ぷん</rt></ruby>間だけです。",
+     "japanese_ruby": "<ruby>体<rt>からだ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすのは<ruby>三<rt>さん</rt></ruby><ruby>分<rt>ぷん</rt></ruby><ruby>間<rt>かん</rt></ruby>だけです。",
      "tts": "体を動かすのは三分間だけです。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -21786,7 +21786,7 @@
      "romaji": "Ie no oku ni chīsana heya ga arimasu.",
      "meaning_bn": "বাড়ির ভেতরে একটি ছোট ঘর আছে।",
      "meaning_en": "There is a small room in the back of the house.",
-     "japanese_ruby": "<ruby>家<rt>いえ</rt></ruby>の奥に<ruby>小<rt>しょう</rt></ruby>さな<ruby>部屋<rt>へや</rt></ruby>があります。",
+     "japanese_ruby": "<ruby>家<rt>いえ</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>に<ruby>小<rt>しょう</rt></ruby>さな<ruby>部屋<rt>へや</rt></ruby>があります。",
      "tts": "家の奥に小さな部屋があります。",
      "situation_bn": "ঘর"
     }
@@ -21990,7 +21990,7 @@
      "romaji": "Tonari no ie ni wa futago no shimai ga imasu.",
      "meaning_bn": "পাশের বাড়িতে যমজ দুই বোন আছে।",
      "meaning_en": "There are twin sisters in the next house.",
-     "japanese_ruby": "<ruby>隣<rt>となり</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>には双子の<ruby>姉妹<rt>しまい</rt></ruby>がいます。",
+     "japanese_ruby": "<ruby>隣<rt>となり</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>には<ruby>双子<rt>ふたご</rt></ruby>の<ruby>姉妹<rt>しまい</rt></ruby>がいます。",
      "tts": "隣の家には双子の姉妹がいます。",
      "situation_bn": "পরিবার"
     }
@@ -22259,7 +22259,7 @@
      "romaji": "",
      "meaning_bn": "আমি অবাক যে তুমি এত সরল।",
      "meaning_en": "I'm surprised that you're so naïve.",
-     "japanese_ruby": "<ruby>君<rt>きみ</rt></ruby>って、意外に純情だね。",
+     "japanese_ruby": "<ruby>君<rt>きみ</rt></ruby>って、<ruby>意外<rt>いがい</rt></ruby>に<ruby>純情<rt>じゅんじょう</rt></ruby>だね。",
      "tts": "君って、意外に純情だね。"
     },
     {
@@ -22269,7 +22269,7 @@
      "romaji": "",
      "meaning_bn": "শিশুটির পবিত্র হৃদয় ছিল।",
      "meaning_en": "The child had a pure heart.",
-     "japanese_ruby": "その<ruby>子<rt>こ</rt></ruby>は純粋な<ruby>心<rt>こころ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていた。",
+     "japanese_ruby": "その<ruby>子<rt>こ</rt></ruby>は<ruby>純粋<rt>じゅんすい</rt></ruby>な<ruby>心<rt>こころ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていた。",
      "tts": "その子は純粋な心を持っていた。"
     }
    ],
@@ -22352,7 +22352,7 @@
      "romaji": "Yokujitsu wa ame de shiai ga chūshi ni narimashita.",
      "meaning_bn": "পরদিন বৃষ্টির কারণে খেলা বাতিল হয়ে গেল।",
      "meaning_en": "The next day the match was cancelled due to rain.",
-     "japanese_ruby": "翌日は<ruby>雨<rt>あめ</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>が<ruby>中止<rt>ちゅうし</rt></ruby>になりました。",
+     "japanese_ruby": "<ruby>翌日<rt>よくじつ</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>が<ruby>中止<rt>ちゅうし</rt></ruby>になりました。",
      "tts": "翌日は雨で試合が中止になりました。",
      "situation_bn": "খেলাধুলা"
     }
@@ -22743,7 +22743,7 @@
      "romaji": "Shōrai no koto de nayande imasu.",
      "meaning_bn": "ভবিষ্যতের চিন্তায় দুশ্চিন্তায় আছি।",
      "meaning_en": "I am worried about my future.",
-     "japanese_ruby": "<ruby>将来<rt>しょうらい</rt></ruby>のことで悩んでいます。",
+     "japanese_ruby": "<ruby>将来<rt>しょうらい</rt></ruby>のことで<ruby>悩<rt>なや</rt></ruby>んでいます。",
      "tts": "将来のことで悩んでいます。",
      "situation_bn": "ব্যক্তিগত জীবন"
     }
@@ -23024,7 +23024,7 @@
      "romaji": "",
      "meaning_bn": "দ্বীপটিতে জেলে মানুষ বাস করত।",
      "meaning_en": "The island was inhabited by a fishing people.",
-     "japanese_ruby": "その<ruby>島<rt>しま</rt></ruby>には漁業を営む<ruby>人<rt>ひと</rt></ruby>たちが<ruby>住<rt>す</rt></ruby>んでいた。",
+     "japanese_ruby": "その<ruby>島<rt>しま</rt></ruby>には<ruby>漁業<rt>ぎょぎょう</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>たちが<ruby>住<rt>す</rt></ruby>んでいた。",
      "tts": "その島には漁業を営む人たちが住んでいた。"
     },
     {
@@ -23229,7 +23229,7 @@
      "romaji": "Maitsuki sukoshi zutsu ginkō ni chokin shite imasu.",
      "meaning_bn": "প্রতি মাসে একটু একটু করে ব্যাংকে টাকা জমাই।",
      "meaning_en": "I save a little money in the bank every month.",
-     "japanese_ruby": "毎月少しずつ銀行に<ruby>貯金<rt>ちょきん</rt></ruby>しています。",
+     "japanese_ruby": "<ruby>毎月少<rt>まいつきすこ</rt></ruby>しずつ<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>貯金<rt>ちょきん</rt></ruby>しています。",
      "tts": "毎月少しずつ銀行に貯金しています。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -23319,7 +23319,7 @@
      "romaji": "Isshūkan oita pan wa kataku narimashita.",
      "meaning_bn": "এক সপ্তাহ রাখা রুটিটি শক্ত হয়ে গেছে।",
      "meaning_en": "The bread left for a week became hard.",
-     "japanese_ruby": "一週間置いたパンは<ruby>硬く<rt>かたく</rt></ruby>なりました。",
+     "japanese_ruby": "<ruby>一週間置<rt>いっしゅうかんお</rt></ruby>いたパンは<ruby>硬く<rt>かたく</rt></ruby>なりました。",
      "tts": "一週間置いたパンは硬くなりました。",
      "situation_bn": "খাবার"
     }
@@ -23721,7 +23721,7 @@
      "romaji": "",
      "meaning_bn": "কিমোনো পরলে তাবি (জাপানি মোজা) অপরিহার্য।",
      "meaning_en": "In a kimono, tabi can't be absent.",
-     "japanese_ruby": "着物に足袋は<ruby>欠<rt>か</rt></ruby>かせません。",
+     "japanese_ruby": "<ruby>着物<rt>きもの</rt></ruby>に<ruby>足袋<rt>たび</rt></ruby>は<ruby>欠<rt>か</rt></ruby>かせません。",
      "tts": "着物に足袋は欠かせません。"
     }
    ],
@@ -23831,7 +23831,7 @@
      "romaji": "",
      "meaning_bn": "সে এখন তার উপন্যাসের একটি বোন ভলিউম লিখছে।",
      "meaning_en": "He is now writing a sister volume to his novel.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は小説の姉妹<ruby>編<rt>へん</rt></ruby>を執筆<ruby>中<rt>ちゅう</rt></ruby>だ。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>小説<rt>しょうせつ</rt></ruby>の<ruby>姉妹<rt>しまい</rt></ruby><ruby>編<rt>へん</rt></ruby>を<ruby>執筆<rt>しっぴつ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>だ。",
      "tts": "彼は小説の姉妹編を執筆中だ。"
     }
    ],
@@ -23923,7 +23923,7 @@
      "romaji": "Kanji o kun-yomi de yonde kudasai.",
      "meaning_bn": "কানজিটি জাপানি পড়ার নিয়মে পড়ুন।",
      "meaning_en": "Please read the kanji in its Japanese reading.",
-     "japanese_ruby": "漢字を<ruby>訓読み<rt>くんよみ</rt></ruby>で読んでください。",
+     "japanese_ruby": "<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>訓読み<rt>くんよみ</rt></ruby>で<ruby>読<rt>よ</rt></ruby>んでください。",
      "tts": "漢字を訓読みで読んでください。",
      "situation_bn": "পড়ালেখা"
     }
@@ -24022,7 +24022,7 @@
      "romaji": "",
      "meaning_bn": "টা-ডাহ! তাহলে হারুতা, এখন দেখা যাবে! এটা সবার ইউকাতা আত্মপ্রকাশ।",
      "meaning_en": "Ta-dah! Well then, Haruta, it's OK to look now! It's everybody's yukata debut.",
-     "japanese_ruby": "ジャーン。それじゃ<ruby>春田<rt>はるた</rt></ruby>くん、もう<ruby>見<rt>み</rt></ruby>てもいいわよ。みんなの浴衣、お<ruby>披露目<rt>ひろめ</rt></ruby>ねぇ～。",
+     "japanese_ruby": "ジャーン。それじゃ<ruby>春田<rt>はるた</rt></ruby>くん、もう<ruby>見<rt>み</rt></ruby>てもいいわよ。みんなの<ruby>浴衣<rt>ゆかた</rt></ruby>、お<ruby>披露目<rt>ひろめ</rt></ruby>ねぇ～。",
      "tts": "ジャーン。それじゃ春田くん、もう見てもいいわよ。みんなの浴衣、お披露目ねぇ～。"
     },
     {
@@ -24032,7 +24032,7 @@
      "romaji": "",
      "meaning_bn": "হাওয়াইতে, আমরা সারা বছর সমুদ্রে সাঁতার কাটতে উপভোগ করতে পারি।",
      "meaning_en": "In Hawaii, we can enjoy swimming in the ocean all year round.",
-     "japanese_ruby": "ハワイでは１年中海水浴が<ruby>楽<rt>たの</rt></ruby>しめる。",
+     "japanese_ruby": "ハワイでは１<ruby>年中<rt>ねんじゅう</rt></ruby><ruby>海水浴<rt>かいすいよく</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しめる。",
      "tts": "ハワイでは１年中海水浴が楽しめる。"
     }
    ],
@@ -24223,7 +24223,7 @@
      "romaji": "Tomodachi to no omoide wa watashi no takara desu.",
      "meaning_bn": "বন্ধুদের সাথে কাটানো স্মৃতিই আমার সম্পদ।",
      "meaning_en": "Memories with my friends are my treasure.",
-     "japanese_ruby": "友達との思い出は私の<ruby>宝<rt>たから</rt></ruby>です。",
+     "japanese_ruby": "<ruby>友達<rt>ともだち</rt></ruby>との<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>宝<rt>たから</rt></ruby>です。",
      "tts": "友達との思い出は私の宝です。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -24304,7 +24304,7 @@
      "romaji": "Sono tegami wa furui fūtō ni haitte imashita.",
      "meaning_bn": "সেই চিঠিটি একটি পুরনো খামে ছিল।",
      "meaning_en": "The letter was in an old envelope.",
-     "japanese_ruby": "その手紙は古い<ruby>封<rt>ふう</rt></ruby>筒に入っていました。",
+     "japanese_ruby": "その<ruby>手紙<rt>てがみ</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>封<rt>ふう</rt></ruby><ruby>筒<rt>とう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていました。",
      "tts": "その手紙は古い封筒に入っていました。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -24389,7 +24389,7 @@
      "romaji": "Kinchō shite mune ga dokidoki shimashita.",
      "meaning_bn": "টেনশনে বুক দুরুদুরু করছিল।",
      "meaning_en": "I was nervous and my heart was pounding.",
-     "japanese_ruby": "<ruby>緊張<rt>きんちょう</rt></ruby>して胸がドキドキしました。",
+     "japanese_ruby": "<ruby>緊張<rt>きんちょう</rt></ruby>して<ruby>胸<rt>むね</rt></ruby>がドキドキしました。",
      "tts": "緊張して胸がドキドキしました。",
      "situation_bn": "ব্যক্তিগত জীবন"
     }
@@ -24476,7 +24476,7 @@
      "romaji": "Kodomo ga kōen no suna-asobi ni muchū desu.",
      "meaning_bn": "শিশুটি পার্কে বালিয়ারিতে মেতে আছে।",
      "meaning_en": "The child is absorbed in playing with sand in the park.",
-     "japanese_ruby": "子供が公園の<ruby>砂<rt>すな</rt></ruby>遊びに夢中です。",
+     "japanese_ruby": "<ruby>子供<rt>こども</rt></ruby>が<ruby>公園<rt>こうえん</rt></ruby>の<ruby>砂<rt>すな</rt></ruby><ruby>遊<rt>あそ</rt></ruby>びに<ruby>夢中<rt>むちゅう</rt></ruby>です。",
      "tts": "子供が公園の砂遊びに夢中です。",
      "situation_bn": "পরিবার"
     }
@@ -24658,7 +24658,7 @@
      "romaji": "Kashikoi hito wa shippai kara manabimasu.",
      "meaning_bn": "জ্ঞানী মানুষ ব্যর্থতা থেকে শেখে।",
      "meaning_en": "Wise people learn from their mistakes.",
-     "japanese_ruby": "賢い<ruby>人<rt>ひと</rt></ruby>は<ruby>失敗<rt>しっぱい</rt></ruby>から<ruby>学<rt>がく</rt></ruby>びます。",
+     "japanese_ruby": "<ruby>賢<rt>かしこ</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>は<ruby>失敗<rt>しっぱい</rt></ruby>から<ruby>学<rt>がく</rt></ruby>びます。",
      "tts": "賢い人は失敗から学びます。",
      "situation_bn": "পড়ালেখা"
     }
@@ -24756,7 +24756,7 @@
      "romaji": "Omoi nimotsu o mochiagete ude ga itaku narimashita.",
      "meaning_bn": "ভারী মালপত্র তুলতে গিয়ে হাত ব্যথা হয়ে গেল।",
      "meaning_en": "My arm hurt after lifting the heavy luggage.",
-     "japanese_ruby": "重い荷物を持ち上げて<ruby>腕<rt>うで</rt></ruby>が痛くなりました。",
+     "japanese_ruby": "<ruby>重<rt>おも</rt></ruby>い<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げて<ruby>腕<rt>うで</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くなりました。",
      "tts": "重い荷物を持ち上げて腕が痛くなりました。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -24847,7 +24847,7 @@
      "romaji": "Niwa ni haru no kizashi ga miehajimemashita.",
      "meaning_bn": "বাগানে বসন্তের আগমনের লক্ষণ দেখা দিয়েছে।",
      "meaning_en": "Signs of spring have begun to appear in the garden.",
-     "japanese_ruby": "庭に春の<ruby>兆し<rt>きざし</rt></ruby>が見え始めました。",
+     "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>に<ruby>春<rt>はる</rt></ruby>の<ruby>兆し<rt>きざし</rt></ruby>が<ruby>見<rt>み</rt></ruby>え<ruby>始<rt>はじ</rt></ruby>めました。",
      "tts": "庭に春の兆しが見え始めました。",
      "situation_bn": "আবহাওয়া"
     }
@@ -25203,7 +25203,7 @@
      "romaji": "Senpai wa minna kara sonkei sarete imasu.",
      "meaning_bn": "সিনিয়র সবার কাছ থেকে সম্মান পান।",
      "meaning_en": "The senior is respected by everyone.",
-     "japanese_ruby": "<ruby>先輩<rt>せんぱい</rt></ruby>はみんなから尊敬されています。",
+     "japanese_ruby": "<ruby>先輩<rt>せんぱい</rt></ruby>はみんなから<ruby>尊敬<rt>そんけい</rt></ruby>されています。",
      "tts": "先輩はみんなから尊敬されています。",
      "situation_bn": "কাজ"
     }
@@ -25395,7 +25395,7 @@
      "romaji": "Otōto wa kōkō de jūdō o naratte imasu.",
      "meaning_bn": "ছোট ভাই হাইস্কুলে জুডো শিখছে।",
      "meaning_en": "My younger brother is learning judo at high school.",
-     "japanese_ruby": "弟は高校で<ruby>柔道<rt>じゅうどう</rt></ruby>を習っています。",
+     "japanese_ruby": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>高校<rt>こうこう</rt></ruby>で<ruby>柔道<rt>じゅうどう</rt></ruby>を<ruby>習<rt>なら</rt></ruby>っています。",
      "tts": "弟は高校で柔道を習っています。",
      "situation_bn": "খেলাধুলা"
     }
@@ -25476,7 +25476,7 @@
      "romaji": "Tēma pāku de o-tono-sama no fuku o kite shashin o torimashita.",
      "meaning_bn": "থিম পার্কে জমিদারের পোশাক পরে ছবি তুলেছি।",
      "meaning_en": "I dressed as a feudal lord and took photos at a theme park.",
-     "japanese_ruby": "テーマパークでお<ruby>殿<rt>との</rt></ruby>様の服を着て写真を撮りました。",
+     "japanese_ruby": "テーマパークでお<ruby>殿<rt>との</rt></ruby><ruby>様<rt>さま</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>て<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。",
      "tts": "テーマパークでお殿様の服を着て写真を撮りました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -25572,7 +25572,7 @@
      "romaji": "",
      "meaning_bn": "আমাকে ১০% স্যালাইন দ্রবণ তৈরির উপায় দেখান।",
      "meaning_en": "Show me how to make 10% saline solution.",
-     "japanese_ruby": "濃度10%の<ruby>食塩水<rt>しょくえんすい</rt></ruby>の作り<ruby>方<rt>かた</rt></ruby>を教えてください。",
+     "japanese_ruby": "<ruby>濃度<rt>のうど</rt></ruby>10%の<ruby>食塩水<rt>しょくえんすい</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。",
      "tts": "濃度10%の食塩水の作り方を教えてください。"
     }
    ],
@@ -25776,7 +25776,7 @@
      "romaji": "",
      "meaning_bn": "টা-ডাহ! তাহলে হারুতা, এখন দেখা যাবে! এটা সবার ইউকাতা আত্মপ্রকাশ।",
      "meaning_en": "Ta-dah! Well then, Haruta, it's OK to look now! It's everybody's yukata debut.",
-     "japanese_ruby": "ジャーン。それじゃ<ruby>春田<rt>はるた</rt></ruby>くん、もう<ruby>見<rt>み</rt></ruby>てもいいわよ。みんなの浴衣、お<ruby>披露目<rt>ひろめ</rt></ruby>ねぇ～。",
+     "japanese_ruby": "ジャーン。それじゃ<ruby>春田<rt>はるた</rt></ruby>くん、もう<ruby>見<rt>み</rt></ruby>てもいいわよ。みんなの<ruby>浴衣<rt>ゆかた</rt></ruby>、お<ruby>披露目<rt>ひろめ</rt></ruby>ねぇ～。",
      "tts": "ジャーン。それじゃ春田くん、もう見てもいいわよ。みんなの浴衣、お披露目ねぇ～。"
     },
     {
@@ -25786,7 +25786,7 @@
      "romaji": "",
      "meaning_bn": "বাঁচার জন্য আমাদের খাবার, কাপড় এবং একটি বাড়ির প্রয়োজন।",
      "meaning_en": "We need food, clothes and a home in order to live.",
-     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>が生きていくためには衣食住が必要です。",
+     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>が<ruby>生<rt>い</rt></ruby>きていくためには<ruby>衣食住<rt>いしょくじゅう</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
      "tts": "私達が生きていくためには衣食住が必要です。"
     }
    ],
@@ -25863,7 +25863,7 @@
      "romaji": "Tomodachi ga kata o tataite warawasemashita.",
      "meaning_bn": "বন্ধু কাঁধে হাত রেখে হাসিয়েছে।",
      "meaning_en": "My friend tapped my shoulder and made me laugh.",
-     "japanese_ruby": "友達が<ruby>肩<rt>かた</rt></ruby>をたたいて笑わせました。",
+     "japanese_ruby": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>肩<rt>かた</rt></ruby>をたたいて<ruby>笑<rt>わら</rt></ruby>わせました。",
      "tts": "友達が肩をたたいて笑わせました。",
      "situation_bn": "বন্ধুত্ব"
     }
@@ -26147,7 +26147,7 @@
      "romaji": "Ryokō no nimotsu o tsumemashita.",
      "meaning_bn": "ভ্রমণের মালপত্র গুছিয়ে রেখেছি।",
      "meaning_en": "I packed my luggage for the trip.",
-     "japanese_ruby": "旅行の<ruby>荷物<rt>にもつ</rt></ruby>を詰めました。",
+     "japanese_ruby": "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>詰<rt>つ</rt></ruby>めました。",
      "tts": "旅行の荷物を詰めました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -26238,7 +26238,7 @@
      "romaji": "",
      "meaning_bn": "আমি তোমাকে রাতের জন্য থাকতে দেব।",
      "meaning_en": "I'll put you up for the night.",
-     "japanese_ruby": "<ruby>一晩<rt>ひとばん</rt></ruby>泊めてあげよう。",
+     "japanese_ruby": "<ruby>一晩<rt>ひとばん</rt></ruby><ruby>泊<rt>と</rt></ruby>めてあげよう。",
      "tts": "一晩泊めてあげよう。"
     },
     {
@@ -26331,7 +26331,7 @@
      "romaji": "Aki ni naru to kono kōen no ichō no ko no ha ga kiiro ni narimasu.",
      "meaning_bn": "শরতে পার্কের গিঙ্কো গাছের পাতা হলুদ হয়ে যায়।",
      "meaning_en": "In autumn the ginkgo leaves in this park turn yellow.",
-     "japanese_ruby": "秋になるとこの公園の銀杏の木の葉が<ruby>黄色<rt>きいろ</rt></ruby>になります。",
+     "japanese_ruby": "<ruby>秋<rt>あき</rt></ruby>になるとこの<ruby>公園<rt>こうえん</rt></ruby>の<ruby>銀杏<rt>いちょう</rt></ruby>の<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>黄色<rt>きいろ</rt></ruby>になります。",
      "tts": "秋になるとこの公園の銀杏の木の葉が黄色になります。",
      "situation_bn": "আবহাওয়া"
     }
@@ -26690,7 +26690,7 @@
      "romaji": "Kono kawa wa asai no de kodomo mo oyogemasu.",
      "meaning_bn": "এই নদী অগভীর তাই শিশুরাও সাঁতার কাটতে পারে।",
      "meaning_en": "This river is shallow, so children can swim too.",
-     "japanese_ruby": "この川は<ruby>浅い<rt>あさい</rt></ruby>ので子供も泳げます。",
+     "japanese_ruby": "この<ruby>川<rt>かわ</rt></ruby>は<ruby>浅い<rt>あさい</rt></ruby>ので<ruby>子供<rt>こども</rt></ruby>も<ruby>泳<rt>もおよ</rt></ruby>げます。",
      "tts": "この川は浅いので子供も泳げます。",
      "situation_bn": "প্রকৃতি"
     }
@@ -26875,7 +26875,7 @@
      "romaji": "Yama no chōjō ni shiroi kumo ga kakatte imashita.",
      "meaning_bn": "পাহাড়ের চূড়ায় সাদা মেঘ জমে ছিল।",
      "meaning_en": "White clouds hung over the mountain top.",
-     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>頂上<rt>ちょうじょう</rt></ruby>に<ruby>白<rt>しろ</rt></ruby>い雲がかかっていました。",
+     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>頂上<rt>ちょうじょう</rt></ruby>に<ruby>白<rt>しろ</rt></ruby>い<ruby>雲<rt>くも</rt></ruby>がかかっていました。",
      "tts": "山の頂上に白い雲がかかっていました。",
      "situation_bn": "আবহাওয়া"
     }
@@ -27256,7 +27256,7 @@
      "romaji": "Yūhi ga umi no mukō e shizunde ikimashita.",
      "meaning_bn": "সূর্যাস্ত সমুদ্রের ওপারে ডুবে গেল।",
      "meaning_en": "The setting sun sank beyond the sea.",
-     "japanese_ruby": "夕日が海の向こうへ<ruby>沈ん<rt>しずん</rt></ruby>でいきました。",
+     "japanese_ruby": "<ruby>夕日<rt>ゆうひ</rt></ruby>が<ruby>海<rt>うみ</rt></ruby>の<ruby>向<rt>む</rt></ruby>こうへ<ruby>沈ん<rt>しずん</rt></ruby>でいきました。",
      "tts": "夕日が海の向こうへ沈んでいきました。",
      "situation_bn": "প্রকৃতি"
     }
@@ -27438,7 +27438,7 @@
      "romaji": "Maiasa, gyūnyū o ippai nomimasu.",
      "meaning_bn": "প্রতিদিন সকালে এক গ্লাস দুধ পান করি।",
      "meaning_en": "I drink a glass of milk every morning.",
-     "japanese_ruby": "毎朝、牛<ruby>乳<rt>にゅう</rt></ruby>を一杯飲みます。",
+     "japanese_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>牛<rt>ぎゅう</rt></ruby><ruby>乳<rt>にゅう</rt></ruby>を<ruby>一杯飲<rt>いっぱいの</rt></ruby>みます。",
      "tts": "毎朝、牛乳を一杯飲みます。",
      "situation_bn": "খাবার"
     }
@@ -27720,7 +27720,7 @@
      "romaji": "Kōgai ni atarashii jūtaku-gai ga dekimashita.",
      "meaning_bn": "শহরতলিতে নতুন আবাসিক এলাকা তৈরি হয়েছে।",
      "meaning_en": "A new residential area was built in the suburbs.",
-     "japanese_ruby": "<ruby>郊外<rt>こうがい</rt></ruby>に新しい住宅街ができました。",
+     "japanese_ruby": "<ruby>郊外<rt>こうがい</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>住宅街<rt>じゅうたくがい</rt></ruby>ができました。",
      "tts": "郊外に新しい住宅街ができました。",
      "situation_bn": "যাতায়াত"
     }
@@ -27911,7 +27911,7 @@
      "romaji": "",
      "meaning_bn": "শাখাটি খনি শ্রমিকদের ইউনিয়নের সাথে যুক্ত।",
      "meaning_en": "That branch is affiliated to the miners' union.",
-     "japanese_ruby": "あの<ruby>支部<rt>しぶ</rt></ruby>は炭鉱労働組合に<ruby>属<rt>ぞく</rt></ruby>している。",
+     "japanese_ruby": "あの<ruby>支部<rt>しぶ</rt></ruby>は<ruby>炭鉱<rt>たんこう</rt></ruby><ruby>労働<rt>ろうどう</rt></ruby><ruby>組合<rt>くみあい</rt></ruby>に<ruby>属<rt>ぞく</rt></ruby>している。",
      "tts": "あの支部は炭鉱労働組合に属している。"
     }
    ],
@@ -27989,7 +27989,7 @@
      "romaji": "Matsuri de yukata o kite odorimashita.",
      "meaning_bn": "উৎসবে যুকাতা পরে নেচেছি।",
      "meaning_en": "I danced in a yukata at the festival.",
-     "japanese_ruby": "<ruby>祭<rt>まつり</rt></ruby>りで<ruby>浴衣<rt>ゆかた</rt></ruby>を<ruby>着<rt>ちゃく</rt></ruby>て踊りました。",
+     "japanese_ruby": "<ruby>祭<rt>まつり</rt></ruby>りで<ruby>浴衣<rt>ゆかた</rt></ruby>を<ruby>着<rt>ちゃく</rt></ruby>て<ruby>踊<rt>おど</rt></ruby>りました。",
      "tts": "祭りで浴衣を着て踊りました。",
      "situation_bn": "উৎসব"
     }
@@ -28084,7 +28084,7 @@
      "romaji": "Shoten de zasshi o sansatsu kaimashita.",
      "meaning_bn": "বইয়ের দোকানে তিনটি ম্যাগাজিন কিনেছি।",
      "meaning_en": "I bought three magazines at the bookstore.",
-     "japanese_ruby": "書店で雑誌を三<ruby>冊<rt>さつ</rt></ruby>買いました。",
+     "japanese_ruby": "<ruby>書店<rt>しょてん</rt></ruby>で<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>三<rt>さん</rt></ruby><ruby>冊<rt>さつ</rt></ruby><ruby>買<rt>か</rt></ruby>いました。",
      "tts": "書店で雑誌を三冊買いました。",
      "situation_bn": "কেনাকাটা"
     }
@@ -28343,7 +28343,7 @@
      "romaji": "Yūshoku ni shinsen na yasai o tabemashita.",
      "meaning_bn": "রাতের খাবারে টাটকা সবজি খেয়েছি।",
      "meaning_en": "I ate fresh vegetables for dinner.",
-     "japanese_ruby": "夕食に新鮮な<ruby>野菜<rt>やさい</rt></ruby>を食べました。",
+     "japanese_ruby": "<ruby>夕食<rt>ゆうしょく</rt></ruby>に<ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。",
      "tts": "夕食に新鮮な野菜を食べました。",
      "situation_bn": "খাবার"
     }
@@ -28427,7 +28427,7 @@
      "romaji": "Koko de konna ni ōkina ki o miru no wa mezurashii desu.",
      "meaning_bn": "এখানে এত বড় গাছ দেখা বিরল ব্যাপার।",
      "meaning_en": "It is rare to see such a big tree here.",
-     "japanese_ruby": "ここでこんなに大きな木を見るのは<ruby>珍しい<rt>めずらしい</rt></ruby>です。",
+     "japanese_ruby": "ここでこんなに<ruby>大<rt>おお</rt></ruby>きな<ruby>木<rt>き</rt></ruby>を<ruby>見<rt>み</rt></ruby>るのは<ruby>珍しい<rt>めずらしい</rt></ruby>です。",
      "tts": "ここでこんなに大きな木を見るのは珍しいです。",
      "situation_bn": "প্রকৃতি"
     }
@@ -28506,7 +28506,7 @@
      "romaji": "Asagohan ni tamago o niko tabemashita.",
      "meaning_bn": "সকালের নাস্তায় দুটি ডিম খেয়েছি।",
      "meaning_en": "I ate two eggs for breakfast.",
-     "japanese_ruby": "朝ごはんに<ruby>卵<rt>たまご</rt></ruby>を二個食べました。",
+     "japanese_ruby": "<ruby>朝<rt>あさ</rt></ruby>ごはんに<ruby>卵<rt>たまご</rt></ruby>を<ruby>二個食<rt>にこた</rt></ruby>べました。",
      "tts": "朝ごはんに卵を二個食べました。",
      "situation_bn": "খাবার"
     }
@@ -28666,7 +28666,7 @@
      "romaji": "Eki no mae ni atarashii kissaten ga dekimashita.",
      "meaning_bn": "স্টেশনের সামনে নতুন একটি চা-কফির দোকান হয়েছে।",
      "meaning_en": "A new coffee shop opened in front of the station.",
-     "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>しん</rt></ruby>しい喫茶<ruby>店<rt>みせ</rt></ruby>ができました。",
+     "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>しん</rt></ruby>しい<ruby>喫茶<rt>きっさ</rt></ruby><ruby>店<rt>みせ</rt></ruby>ができました。",
      "tts": "駅の前に新しい喫茶店ができました。",
      "situation_bn": "কেনাকাটা"
     }
@@ -28840,7 +28840,7 @@
      "romaji": "Natsu no yoru, kōen de mushi no koe ga kikoemasu.",
      "meaning_bn": "গ্রীষ্মের রাতে পার্কে পোকার ডাক শোনা যায়।",
      "meaning_en": "On summer nights you can hear insects in the park.",
-     "japanese_ruby": "夏の夜、公園で<ruby>虫<rt>むし</rt></ruby>の声が聞こえます。",
+     "japanese_ruby": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>公園<rt>こうえん</rt></ruby>で<ruby>虫<rt>むし</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえます。",
      "tts": "夏の夜、公園で虫の声が聞こえます。",
      "situation_bn": "প্রকৃতি"
     }
@@ -28925,7 +28925,7 @@
      "romaji": "",
      "meaning_bn": "আমরা আমন্ত্রণপত্রের ৫০টি কপি ছাপিয়েছি।",
      "meaning_en": "We ran off 50 copies of the invitation.",
-     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>は招待状を５０<ruby>通<rt>つう</rt></ruby>刷りました。",
+     "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>は招待状を５０<ruby>通<rt>つう</rt></ruby><ruby>刷<rt>す</rt></ruby>りました。",
      "tts": "私達は招待状を５０通刷りました。"
     }
    ],
@@ -29340,7 +29340,7 @@
      "romaji": "Wakare no toki, kanojo wa namida o nagashimashita.",
      "meaning_bn": "বিদায়ের সময় তিনি কান্নায় ভেঙে পড়েন।",
      "meaning_en": "She shed tears at the time of parting.",
-     "japanese_ruby": "<ruby>別<rt>べつ</rt></ruby>れのとき、<ruby>彼女<rt>かのじょ</rt></ruby>は涙を<ruby>流<rt>りゅう</rt></ruby>しました。",
+     "japanese_ruby": "<ruby>別<rt>べつ</rt></ruby>れのとき、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>涙<rt>なみだ</rt></ruby>を<ruby>流<rt>りゅう</rt></ruby>しました。",
      "tts": "別れのとき、彼女は涙を流しました。",
      "situation_bn": "ব্যক্তিগত জীবন"
     }
@@ -29426,7 +29426,7 @@
      "romaji": "Ie de inu o sanbiki katte imasu.",
      "meaning_bn": "বাড়িতে তিনটি কুকুর পালন করি।",
      "meaning_en": "We keep three dogs at home.",
-     "japanese_ruby": "家で犬を三<ruby>匹<rt>ひき</rt></ruby>飼っています。",
+     "japanese_ruby": "<ruby>家<rt>いえ</rt></ruby>で<ruby>犬<rt>いぬ</rt></ruby>を<ruby>三<rt>さん</rt></ruby><ruby>匹<rt>ひき</rt></ruby><ruby>飼<rt>か</rt></ruby>っています。",
      "tts": "家で犬を三匹飼っています。",
      "situation_bn": "পরিবার"
     }
@@ -29594,7 +29594,7 @@
      "romaji": "Kono naifu wa yoku kirete surudoi desu.",
      "meaning_bn": "এই ছুরিটি তীক্ষ্ণ এবং ভালো কাটে।",
      "meaning_en": "This knife is sharp and cuts well.",
-     "japanese_ruby": "このナイフはよく切れて<ruby>鋭い<rt>するどい</rt></ruby>です。",
+     "japanese_ruby": "このナイフはよく<ruby>切<rt>き</rt></ruby>れて<ruby>鋭い<rt>するどい</rt></ruby>です。",
      "tts": "このナイフはよく切れて鋭いです。",
      "situation_bn": "রান্নাঘর"
     }
@@ -29690,7 +29690,7 @@
      "romaji": "Kaze de ki no eda ga oremashita.",
      "meaning_bn": "ঝড়ে গাছের ডাল ভেঙে গেছে।",
      "meaning_en": "A branch broke in the wind.",
-     "japanese_ruby": "風で木の<ruby>枝<rt>えだ</rt></ruby>が折れました。",
+     "japanese_ruby": "<ruby>風<rt>かぜ</rt></ruby>で<ruby>木<rt>き</rt></ruby>の<ruby>枝<rt>えだ</rt></ruby>が<ruby>折<rt>お</rt></ruby>れました。",
      "tts": "風で木の枝が折れました。",
      "situation_bn": "আবহাওয়া"
     }
@@ -29774,7 +29774,7 @@
      "romaji": "Chichi to issho ni kabe o shiroi iro de nurimashita.",
      "meaning_bn": "বাবার সাথে দেয়াল সাদা রং করেছি।",
      "meaning_en": "I painted the wall white with my father.",
-     "japanese_ruby": "<ruby>父<rt>ちち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>壁<rt>かべ</rt></ruby>を<ruby>白<rt>しろ</rt></ruby>い<ruby>色<rt>いろ</rt></ruby>で塗りました。",
+     "japanese_ruby": "<ruby>父<rt>ちち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>壁<rt>かべ</rt></ruby>を<ruby>白<rt>しろ</rt></ruby>い<ruby>色<rt>いろ</rt></ruby>で<ruby>塗<rt>ぬ</rt></ruby>りました。",
      "tts": "父と一緒に壁を白い色で塗りました。",
      "situation_bn": "ঘর"
     }
@@ -29866,7 +29866,7 @@
      "romaji": "Furui ie no noki ni tsubame no su ga arimasu.",
      "meaning_bn": "পুরনো বাড়ির ছাউনিতে একটি তূর্ণ পাখির বাসা আছে।",
      "meaning_en": "There is a swallow's nest under the eaves of the old house.",
-     "japanese_ruby": "<ruby>古<rt>いにしえ</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>の軒にツバメの<ruby>巣<rt>す</rt></ruby>があります。",
+     "japanese_ruby": "<ruby>古<rt>いにしえ</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>の<ruby>軒<rt>のき</rt></ruby>にツバメの<ruby>巣<rt>す</rt></ruby>があります。",
      "tts": "古い家の軒にツバメの巣があります。",
      "situation_bn": "প্রকৃতি"
     }
@@ -29954,7 +29954,7 @@
      "romaji": "Yama de wa doku no aru kinoko ni chūi shite kudasai.",
      "meaning_bn": "পাহাড়ে বিষাক্ত মাশরুম থেকে সতর্ক থাকুন।",
      "meaning_en": "Be careful of poisonous mushrooms in the mountains.",
-     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>では毒のあるキノコに<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
+     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>では<ruby>毒<rt>どく</rt></ruby>のあるキノコに<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
      "tts": "山では毒のあるキノコに注意してください。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -30036,7 +30036,7 @@
      "romaji": "Kare wa yume no naka de ōgoe de sakebimashita.",
      "meaning_bn": "স্বপ্নে তিনি জোরে চিৎকার করে উঠেছিলেন।",
      "meaning_en": "He shouted loudly in his dream.",
-     "japanese_ruby": "彼は夢の中で大声で<ruby>叫び<rt>さけび</rt></ruby>ました。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>夢<rt>ゆめ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>大声<rt>おおごえ</rt></ruby>で<ruby>叫び<rt>さけび</rt></ruby>ました。",
      "tts": "彼は夢の中で大声で叫びました。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -30202,7 +30202,7 @@
      "romaji": "Koppu no naka no kōri ga tokete kimashita.",
      "meaning_bn": "গ্লাসের বরফ গলে যেতে শুরু করেছে।",
      "meaning_en": "The ice in the glass has started to melt.",
-     "japanese_ruby": "コップの中の<ruby>氷<rt>こおり</rt></ruby>が溶けてきました。",
+     "japanese_ruby": "コップの<ruby>中<rt>なか</rt></ruby>の<ruby>氷<rt>こおり</rt></ruby>が<ruby>溶<rt>と</rt></ruby>けてきました。",
      "tts": "コップの中の氷が溶けてきました。",
      "situation_bn": "খাবার"
     }
@@ -30391,7 +30391,7 @@
      "romaji": "Kodomo ga bō de jimen ni sen o kaite imasu.",
      "meaning_bn": "শিশুটি লাঠি দিয়ে মাটিতে দাগ আঁকছে।",
      "meaning_en": "The child is drawing a line on the ground with a stick.",
-     "japanese_ruby": "子供が<ruby>棒<rt>ぼう</rt></ruby>で地面に線を描いています。",
+     "japanese_ruby": "<ruby>子供<rt>こども</rt></ruby>が<ruby>棒<rt>ぼう</rt></ruby>で<ruby>地面<rt>じめん</rt></ruby>に<ruby>線<rt>せん</rt></ruby>を<ruby>描<rt>か</rt></ruby>いています。",
      "tts": "子供が棒で地面に線を描いています。",
      "situation_bn": "পরিবার"
     }
@@ -30481,7 +30481,7 @@
      "romaji": "Kanojo wa shiken ni gōkaku suru yō ni jinja de inorimashita.",
      "meaning_bn": "তিনি পরীক্ষায় পাসের জন্য মন্দিরে প্রার্থনা করেছেন।",
      "meaning_en": "She prayed at the shrine to pass the exam.",
-     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>するように<ruby>神社<rt>じんじゃ</rt></ruby>で祈りました。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>するように<ruby>神社<rt>じんじゃ</rt></ruby>で<ruby>祈<rt>いの</rt></ruby>りました。",
      "tts": "彼女は試験に合格するように神社で祈りました。",
      "situation_bn": "পড়ালেখা"
     }
@@ -30564,7 +30564,7 @@
      "romaji": "Michi de saifu o hirotte kōban ni todokemashita.",
      "meaning_bn": "রাস্তায় পাওয়া মানিব্যাগ পুলিশ ঘরে জমা দিয়েছি।",
      "meaning_en": "I picked up a wallet on the street and took it to the police box.",
-     "japanese_ruby": "道で財布を<ruby>拾っ<rt>ひろっ</rt></ruby>て交番に届けました。",
+     "japanese_ruby": "<ruby>道<rt>みち</rt></ruby>で<ruby>財布<rt>さいふ</rt></ruby>を<ruby>拾っ<rt>ひろっ</rt></ruby>て<ruby>交番<rt>こうばん</rt></ruby>に<ruby>届<rt>とど</rt></ruby>けました。",
      "tts": "道で財布を拾って交番に届けました。",
      "situation_bn": "দৈনন্দিন জীবন"
     }
@@ -30650,7 +30650,7 @@
      "romaji": "Pan o tsukuru tame ni komugiko o kaimashita.",
      "meaning_bn": "রুটি বানানোর জন্য ময়দা কিনেছি।",
      "meaning_en": "I bought flour to make bread.",
-     "japanese_ruby": "パンを作るために小麦<ruby>粉<rt>こ</rt></ruby>を買いました。",
+     "japanese_ruby": "パンを<ruby>作<rt>つく</rt></ruby>るために<ruby>小麦<rt>こむぎ</rt></ruby><ruby>粉<rt>こ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
      "tts": "パンを作るために小麦粉を買いました。",
      "situation_bn": "রান্নাঘর"
     }
@@ -30822,7 +30822,7 @@
      "romaji": "Kono fuku wa men de dekite iru no de kitogochi ga ii desu.",
      "meaning_bn": "এই পোশাকটি সুতির তাই পরতে আরামদায়ক।",
      "meaning_en": "These clothes are made of cotton, so they are comfortable.",
-     "japanese_ruby": "この服は<ruby>綿<rt>めん</rt></ruby>でできているので着心地がいいです。",
+     "japanese_ruby": "この<ruby>服<rt>ふく</rt></ruby>は<ruby>綿<rt>めん</rt></ruby>でできているので<ruby>着心地<rt>きごこち</rt></ruby>がいいです。",
      "tts": "この服は綿でできているので着心地がいいです。",
      "situation_bn": "কেনাকাটা"
     }
@@ -30916,7 +30916,7 @@
      "romaji": "Natsu no renshū de senshu-tachi wa takusan ase o kakimashita.",
      "meaning_bn": "গ্রীষ্মের অনুশীলনে খেলোয়াড়রা অনেক ঘামেছে।",
      "meaning_en": "The players sweated a lot in summer practice.",
-     "japanese_ruby": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>練習<rt>れんしゅう</rt></ruby>で<ruby>選手<rt>せんしゅ</rt></ruby>たちはたくさん汗をかきました。",
+     "japanese_ruby": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>練習<rt>れんしゅう</rt></ruby>で<ruby>選手<rt>せんしゅ</rt></ruby>たちはたくさん<ruby>汗<rt>あせ</rt></ruby>をかきました。",
      "tts": "夏の練習で選手たちはたくさん汗をかきました。",
      "situation_bn": "খেলাধুলা"
     }
@@ -31219,7 +31219,7 @@
      "romaji": "Kara-bin ni mizu o irete kudasai.",
      "meaning_bn": "খালি বোতলে পানি ভরে দিন।",
      "meaning_en": "Please put water in the empty bottle.",
-     "japanese_ruby": "空の<ruby>瓶<rt>びん</rt></ruby>に水を入れてください。",
+     "japanese_ruby": "<ruby>空<rt>から</rt></ruby>の<ruby>瓶<rt>びん</rt></ruby>に<ruby>水<rt>みず</rt></ruby>を<ruby>入<rt>い</rt></ruby>れてください。",
      "tts": "空の瓶に水を入れてください。",
      "situation_bn": "রান্নাঘর"
     }
@@ -31308,7 +31308,7 @@
      "romaji": "Haru ni naru to niwa no sakura no hana ga sakimasu.",
      "meaning_bn": "বসন্তে বাগানের চেরি ফুল ফোটে।",
      "meaning_en": "In spring the cherry blossoms in the garden bloom.",
-     "japanese_ruby": "<ruby>春<rt>はる</rt></ruby>になると<ruby>庭<rt>にわ</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が咲きます。",
+     "japanese_ruby": "<ruby>春<rt>はる</rt></ruby>になると<ruby>庭<rt>にわ</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きます。",
      "tts": "春になると庭の桜の花が咲きます。",
      "situation_bn": "আবহাওয়া"
     }
@@ -31392,7 +31392,7 @@
      "romaji": "Sensei, dōzo o-meshiagari kudasai.",
      "meaning_bn": "শিক্ষক, অনুগ্রহ করে খেয়ে নিন।",
      "meaning_en": "Teacher, please eat (honorific).",
-     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>、どうぞお召し上がりください。",
+     "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>、どうぞお<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がりください。",
      "tts": "先生、どうぞお召し上がりください。",
      "situation_bn": "খাবার"
     }
@@ -31555,7 +31555,7 @@
      "romaji": "Minato ni gyosen ga issai dake tomatte imashita.",
      "meaning_bn": "বন্দরে একটিমাত্র মাছ ধরার নৌকা নোঙর করে ছিল।",
      "meaning_en": "Only one fishing boat was moored at the port.",
-     "japanese_ruby": "港に漁船が一<ruby>隻<rt>せい</rt></ruby>だけ停まっていました。",
+     "japanese_ruby": "<ruby>港<rt>みなと</rt></ruby>に<ruby>漁船<rt>ぎょせん</rt></ruby>が<ruby>一<rt>いっ</rt></ruby><ruby>隻<rt>せい</rt></ruby>だけ<ruby>停<rt>と</rt></ruby>まっていました。",
      "tts": "港に漁船が一隻だけ停まっていました。",
      "situation_bn": "যাতায়াত"
     }
@@ -32144,7 +32144,7 @@
      "romaji": "Ame no hi ni kutsu ga doro de yogoremashita.",
      "meaning_bn": "বৃষ্টির দিনে জুতা কাদায় ময়লা হয়ে গেল।",
      "meaning_en": "My shoes got muddy on a rainy day.",
-     "japanese_ruby": "雨の日に靴が<ruby>泥<rt>どろ</rt></ruby>で汚れました。",
+     "japanese_ruby": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>靴<rt>くつ</rt></ruby>が<ruby>泥<rt>どろ</rt></ruby>で<ruby>汚<rt>よご</rt></ruby>れました。",
      "tts": "雨の日に靴が泥で汚れました。",
      "situation_bn": "আবহাওয়া"
     }
@@ -32226,7 +32226,7 @@
      "romaji": "Mise no sumi ni chīsana tēburu ga arimashita.",
      "meaning_bn": "দোকানের কোণায় একটি ছোট টেবিল ছিল।",
      "meaning_en": "There was a small table in the corner of the shop.",
-     "japanese_ruby": "<ruby>店<rt>みせ</rt></ruby>の隅に<ruby>小<rt>しょう</rt></ruby>さなテーブルがありました。",
+     "japanese_ruby": "<ruby>店<rt>みせ</rt></ruby>の<ruby>隅<rt>すみ</rt></ruby>に<ruby>小<rt>しょう</rt></ruby>さなテーブルがありました。",
      "tts": "店の隅に小さなテーブルがありました。",
      "situation_bn": "কেনাকাটা"
     }
@@ -32629,7 +32629,7 @@
      "romaji": "",
      "meaning_bn": "সোভা বাকউইট আটা থেকে তৈরি, এবং উদন ও কিশিমেন সাধারণ গমের আটা থেকে তৈরি।",
      "meaning_en": "Soba is made of buckwheat flour, and udon and kishimen are made of plain wheat flour.",
-     "japanese_ruby": "そばはそば<ruby>粉<rt>こ</rt></ruby>から、うどんやきしめんは普通の小麦粉からできてるの。",
+     "japanese_ruby": "そばはそば<ruby>粉<rt>こ</rt></ruby>から、うどんやきしめんは<ruby>普通<rt>ふつう</rt></ruby>の小麦粉からできてるの。",
      "tts": "そばはそば粉から、うどんやきしめんは普通の小麦粉からできてるの。"
     }
    ],
@@ -32895,7 +32895,7 @@
      "romaji": "Samui hi ga tsuzuite hana ga akaku narimashita.",
      "meaning_bn": "ঠান্ডায় নাক লাল হয়ে গেল।",
      "meaning_en": "After days of cold, my nose turned red.",
-     "japanese_ruby": "寒い日が続いて<ruby>鼻<rt>はな</rt></ruby>が赤くなりました。",
+     "japanese_ruby": "<ruby>寒<rt>さむ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなりました。",
      "tts": "寒い日が続いて鼻が赤くなりました。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -32993,7 +32993,7 @@
      "romaji": "",
      "meaning_bn": "তার গাল বেয়ে দুটি অশ্রু গড়িয়ে পড়ল।",
      "meaning_en": "Two tears fell down her cheeks.",
-     "japanese_ruby": "２<ruby>粒<rt>つぶ</rt></ruby>の<ruby>涙<rt>なみだ</rt></ruby>が彼女のほおを流れ落ちた。",
+     "japanese_ruby": "２<ruby>粒<rt>つぶ</rt></ruby>の<ruby>涙<rt>なみだ</rt></ruby>が<ruby>彼女<rt>かのじょ</rt></ruby>のほおを<ruby>流<rt>なが</rt></ruby>れ<ruby>落<rt>お</rt></ruby>ちた。",
      "tts": "２粒の涙が彼女のほおを流れ落ちた。"
     },
     {
@@ -33203,7 +33203,7 @@
      "romaji": "Karai mono o tabesugite i ga itai desu.",
      "meaning_bn": "মসলাযুক্ত খাবার বেশি খেয়ে পেটে ব্যথা হচ্ছে।",
      "meaning_en": "My stomach hurts from eating too much spicy food.",
-     "japanese_ruby": "辛いものを食べすぎて<ruby>胃<rt>い</rt></ruby>が痛いです。",
+     "japanese_ruby": "<ruby>辛<rt>から</rt></ruby>いものを<ruby>食<rt>た</rt></ruby>べすぎて<ruby>胃<rt>い</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
      "tts": "辛いものを食べすぎて胃が痛いです。",
      "situation_bn": "স্বাস্থ্য"
     }
@@ -33388,7 +33388,7 @@
      "romaji": "Tsukue no ue ni jisho to nōto ga arimasu.",
      "meaning_bn": "টেবিলের ওপর অভিধান ও খাতা রাখা আছে।",
      "meaning_en": "There is a dictionary and a notebook on the desk.",
-     "japanese_ruby": "机の<ruby>上<rt>うえ</rt></ruby>に<ruby>辞書<rt>じしょ</rt></ruby>とノートがあります。",
+     "japanese_ruby": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>辞書<rt>じしょ</rt></ruby>とノートがあります。",
      "tts": "机の上に辞書とノートがあります。",
      "situation_bn": "পড়ালেখা"
     }
@@ -33576,7 +33576,7 @@
      "romaji": "Nichiyōbi ni takusan no sentaku o shimashita.",
      "meaning_bn": "রবিবার অনেক কাপড় ধুয়েছি।",
      "meaning_en": "I did a lot of laundry on Sunday.",
-     "japanese_ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>にたくさんの洗濯をしました。",
+     "japanese_ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>にたくさんの<ruby>洗濯<rt>せんたく</rt></ruby>をしました。",
      "tts": "日曜日にたくさんの洗濯をしました。",
      "situation_bn": "ঘর"
     }
@@ -33674,7 +33674,7 @@
      "romaji": "Hoteru no tō kara machi zentai ga miemashita.",
      "meaning_bn": "হোটেলের উঁচু ভবন থেকে পুরো শহর দেখা গেল।",
      "meaning_en": "The whole city was visible from the hotel tower.",
-     "japanese_ruby": "ホテルの<ruby>塔<rt>とう</rt></ruby>から街全体が見えました。",
+     "japanese_ruby": "ホテルの<ruby>塔<rt>とう</rt></ruby>から<ruby>街全体<rt>まちぜんたい</rt></ruby>が<ruby>見<rt>み</rt></ruby>えました。",
      "tts": "ホテルの塔から街全体が見えました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -33765,7 +33765,7 @@
      "romaji": "Oyu ga waita node rāmen o tsukurimasu.",
      "meaning_bn": "পানি ফুটেছে তাই রামেন বানাব।",
      "meaning_en": "The water has boiled, so I will make ramen.",
-     "japanese_ruby": "お<ruby>湯<rt>ゆ</rt></ruby>が沸いたのでラーメンを<ruby>作<rt>さく</rt></ruby>ります。",
+     "japanese_ruby": "お<ruby>湯<rt>ゆ</rt></ruby>が<ruby>沸<rt>わ</rt></ruby>いたのでラーメンを<ruby>作<rt>さく</rt></ruby>ります。",
      "tts": "お湯が沸いたのでラーメンを作ります。",
      "situation_bn": "রান্নাঘর"
     }
@@ -33851,7 +33851,7 @@
      "romaji": "",
      "meaning_bn": "আমার বাবার একটি নীল ও ধূসর রঙের টাই আছে।",
      "meaning_en": "My father has a blue and gray tie.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>は<ruby>青<rt>あお</rt></ruby>と灰色のネクタイを<ruby>持<rt>も</rt></ruby>っている。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>は<ruby>青<rt>あお</rt></ruby>と<ruby>灰色<rt>はいいろ</rt></ruby>のネクタイを<ruby>持<rt>も</rt></ruby>っている。",
      "tts": "私の父は青と灰色のネクタイを持っている。"
     },
     {
@@ -33936,7 +33936,7 @@
      "romaji": "Kono mise no tezukuri no kashi wa yūmei desu.",
      "meaning_bn": "এই দোকানের হাতে বানানো মিষ্টান্ন বিখ্যাত।",
      "meaning_en": "This shop's handmade sweets are famous.",
-     "japanese_ruby": "この店の手作りの<ruby>菓子<rt>かし</rt></ruby>は有名です。",
+     "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>手作<rt>てづく</rt></ruby>りの<ruby>菓子<rt>かし</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>です。",
      "tts": "この店の手作りの菓子は有名です。",
      "situation_bn": "কেনাকাটা"
     }
@@ -34026,7 +34026,7 @@
      "romaji": "Fuyu no sanpo ni wa atatakai bōshi ga hitsuyō desu.",
      "meaning_bn": "শীতের হাঁটার জন্য উষ্ণ টুপি দরকার।",
      "meaning_en": "A warm hat is necessary for a winter walk.",
-     "japanese_ruby": "冬の散歩には暖かい<ruby>帽子<rt>ぼうし</rt></ruby>が必要です。",
+     "japanese_ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>散歩<rt>さんぽ</rt></ruby>には<ruby>暖<rt>あたた</rt></ruby>かい<ruby>帽子<rt>ぼうし</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
      "tts": "冬の散歩には暖かい帽子が必要です。",
      "situation_bn": "কেনাকাটা"
     }
@@ -34322,7 +34322,7 @@
      "romaji": "",
      "meaning_bn": "এটি ভালো বায়ুচলাচলযুক্ত এবং ঠান্ডা হওয়ার জন্য একটি আদর্শ জায়গা।",
      "meaning_en": "It's well-ventilated and an ideal place to cool down.",
-     "japanese_ruby": "ここは<ruby>風通<rt>かぜとお</rt></ruby>しが<ruby>良<rt>よ</rt></ruby>くて、涼むにはもってこいの場所なんだ。",
+     "japanese_ruby": "ここは<ruby>風通<rt>かぜとお</rt></ruby>しが<ruby>良<rt>よ</rt></ruby>くて、<ruby>涼<rt>すず</rt></ruby>むにはもってこいの<ruby>場所<rt>ばしょ</rt></ruby>なんだ。",
      "tts": "ここは風通しが良くて、涼むにはもってこいの場所なんだ。"
     }
    ],
@@ -34406,7 +34406,7 @@
      "romaji": "Kawa o chīsana fune ga yukkuri watarimashita.",
      "meaning_bn": "নদী পার হলো ছোট একটি নৌকা।",
      "meaning_en": "A small boat slowly crossed the river.",
-     "japanese_ruby": "川を小さな<ruby>舟<rt>ふね</rt></ruby>がゆっくり渡りました。",
+     "japanese_ruby": "<ruby>川<rt>かわ</rt></ruby>を<ruby>小<rt>ちい</rt></ruby>さな<ruby>舟<rt>ふね</rt></ruby>がゆっくり<ruby>渡<rt>わた</rt></ruby>りました。",
      "tts": "川を小さな舟がゆっくり渡りました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -34483,7 +34483,7 @@
      "romaji": "",
      "meaning_bn": "আমি আমার হাতে যা ধরেছি তা হলো একটি জীবাশ্মের ঝিনুক।",
      "meaning_en": "What I have in my hand is a fossil seashell.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>が<ruby>手<rt>て</rt></ruby>にしてるのは<ruby>貝<rt>かい</rt></ruby>の化石です。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>が<ruby>手<rt>て</rt></ruby>にしてるのは<ruby>貝<rt>かい</rt></ruby>の<ruby>化石<rt>かせき</rt></ruby>です。",
      "tts": "私が手にしてるのは貝の化石です。"
     },
     {
@@ -34574,7 +34574,7 @@
      "romaji": "Kyōto e iku kippu o nimai kaimashita.",
      "meaning_bn": "কিয়োটো যাওয়ার দুটি টিকিট কিনেছি।",
      "meaning_en": "I bought two tickets to Kyoto.",
-     "japanese_ruby": "京都へ行く<ruby>切符<rt>きっぷ</rt></ruby>を二枚買いました。",
+     "japanese_ruby": "<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>二枚買<rt>にまいか</rt></ruby>いました。",
      "tts": "京都へ行く切符を二枚買いました。",
      "situation_bn": "ভ্রমণ"
     }
@@ -34773,7 +34773,7 @@
      "romaji": "Sara o nimai motte kite kudasai.",
      "meaning_bn": "দুটি প্লেট নিয়ে আসুন।",
      "meaning_en": "Please bring two plates.",
-     "japanese_ruby": "<ruby>皿<rt>さら</rt></ruby>を二枚持ってきてください。",
+     "japanese_ruby": "<ruby>皿<rt>さら</rt></ruby>を<ruby>二枚持<rt>にまいも</rt></ruby>ってきてください。",
      "tts": "皿を二枚持ってきてください。",
      "situation_bn": "খাবার"
     }
@@ -35059,7 +35059,7 @@
      "romaji": "Sofu wa mukashi Hokkaidō de bokuchiku o itonande imashita.",
      "meaning_bn": "দাদা একসময় হকাইডোতে পশুপালন করতেন।",
      "meaning_en": "My grandfather ran a livestock farm in Hokkaido long ago.",
-     "japanese_ruby": "祖父は昔、北海道で<ruby>牧畜<rt>ぼくちく</rt></ruby>を営んでいました。",
+     "japanese_ruby": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>、<ruby>北海道<rt>ほっかいどう</rt></ruby>で<ruby>牧畜<rt>ぼくちく</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>んでいました。",
      "tts": "祖父は昔、北海道で牧畜を営んでいました。",
      "situation_bn": "পরিবার"
     }
@@ -35148,7 +35148,7 @@
      "romaji": "",
      "meaning_bn": "ওই বাড়িটি ইটের তৈরি।",
      "meaning_en": "That house is built of bricks.",
-     "japanese_ruby": "あの<ruby>家<rt>いえ</rt></ruby>はレンガ造りだ。",
+     "japanese_ruby": "あの<ruby>家<rt>いえ</rt></ruby>はレンガ<ruby>造<rt>つく</rt></ruby>りだ。",
      "tts": "あの家はレンガ造りだ。"
     },
     {
@@ -35337,7 +35337,7 @@
      "romaji": "Kyō wa kumori de yama ga yoku miemasen.",
      "meaning_bn": "আজ মেঘলা তাই পাহাড় ভালো দেখা যাচ্ছে না।",
      "meaning_en": "Today is cloudy, so the mountains are hard to see.",
-     "japanese_ruby": "今日は<ruby>曇り<rt>くもり</rt></ruby>で山がよく見えません。",
+     "japanese_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>曇り<rt>くもり</rt></ruby>で<ruby>山<rt>やま</rt></ruby>がよく<ruby>見<rt>み</rt></ruby>えません。",
      "tts": "今日は曇りで山がよく見えません。",
      "situation_bn": "আবহাওয়া"
     }
@@ -35440,7 +35440,7 @@
      "romaji": "",
      "meaning_bn": "যদি আপনার জানালাগুলো বায়ুরোধী না হয়, তবে আর্দ্রতা ভেতরে প্রবেশ করবে।",
      "meaning_en": "If your windows are not airtight, moisture will seep in.",
-     "japanese_ruby": "<ruby>気密性<rt>きみつせい</rt></ruby>でない<ruby>窓<rt>まど</rt></ruby>ならば、水滴ができるだろう。",
+     "japanese_ruby": "<ruby>気密性<rt>きみつせい</rt></ruby>でない<ruby>窓<rt>まど</rt></ruby>ならば、<ruby>水滴<rt>すいてき</rt></ruby>ができるだろう。",
      "tts": "気密性でない窓ならば、水滴ができるだろう。"
     }
    ],
@@ -35719,7 +35719,7 @@
      "romaji": "",
      "meaning_bn": "সে বড় বাটিতে ভাত খেয়েছে।",
      "meaning_en": "He ate rice in a big bowl.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>はご飯を<ruby>丼<rt>どんぶり</rt></ruby>で食べたよ。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>はご<ruby>飯<rt>めし</rt></ruby>を<ruby>丼<rt>どんぶり</rt></ruby>で<ruby>食<rt>た</rt></ruby>べたよ。",
      "tts": "彼はご飯を丼で食べたよ。"
     }
    ],
@@ -35801,7 +35801,7 @@
      "romaji": "Rekishi dorama de samurai ga katana o kiru yō ni furimashita.",
      "meaning_bn": "ঐতিহাসিক নাটকে সামুরাই তরবারি চালাল।",
      "meaning_en": "In a historical drama, a samurai swung his sword to cut.",
-     "japanese_ruby": "歴史ドラマで侍が刀を<ruby>斬る<rt>きる</rt></ruby>ように振りました。",
+     "japanese_ruby": "<ruby>歴史<rt>れきし</rt></ruby>ドラマで<ruby>侍<rt>さむらい</rt></ruby>が<ruby>刀<rt>かたな</rt></ruby>を<ruby>斬る<rt>きる</rt></ruby>ように<ruby>振<rt>ふ</rt></ruby>りました。",
      "tts": "歴史ドラマで侍が刀を斬るように振りました。",
      "situation_bn": "বিনোদন"
     }
@@ -36012,7 +36012,7 @@
      "romaji": "",
      "meaning_bn": "আপনি কি আমাকে মেকানিক্যাল পেন্সিলের কয়েকটি লিড ধার দিতে পারবেন?",
      "meaning_en": "Could you lend me a few mechanical pencil leads?",
-     "japanese_ruby": "シャーペンの芯２・３<ruby>本<rt>ほん</rt></ruby>もらえるかな。",
+     "japanese_ruby": "シャーペンの<ruby>芯<rt>しん</rt></ruby>２・３<ruby>本<rt>ほん</rt></ruby>もらえるかな。",
      "tts": "シャーペンの芯２・３本もらえるかな。"
     }
    ],
@@ -36091,7 +36091,7 @@
      "romaji": "Ashita, shachō no ie ni ukagaimasu.",
      "meaning_bn": "আগামীকাল বসের বাড়িতে যাব (বিনয়ের সাথে)।",
      "meaning_en": "Tomorrow I will visit the company president's home (humble).",
-     "japanese_ruby": "<ruby>明日<rt>あした</rt></ruby>、<ruby>社長<rt>しゃちょう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に伺います。",
+     "japanese_ruby": "<ruby>明日<rt>あした</rt></ruby>、<ruby>社長<rt>しゃちょう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に<ruby>伺<rt>うかが</rt></ruby>います。",
      "tts": "明日、社長の家に伺います。",
      "situation_bn": "কাজ"
     }
@@ -36252,7 +36252,7 @@
      "romaji": "",
      "meaning_bn": "পাহাড়ের পাদদেশে সূর্য উঠতে না উঠতেই সে একা একা পাহাড়ের ঢাল বেয়ে উঠতে শুরু করল।",
      "meaning_en": "The sun had barely risen at the foot of the mountain when she set out alone up the slope.",
-     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>麓<rt>ふもと</rt></ruby>に<ruby>日<rt>ひ</rt></ruby>が昇るが早いかただ一人山を<ruby>登<rt>のぼ</rt></ruby>り始めた。",
+     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>麓<rt>ふもと</rt></ruby>に<ruby>日<rt>ひ</rt></ruby>が<ruby>昇<rt>のぼ</rt></ruby>るが<ruby>早<rt>はや</rt></ruby>いかただ一人山を<ruby>登<rt>のぼ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
      "tts": "山の麓に日が昇るが早いかただ一人山を登り始めた。"
     },
     {
@@ -36370,7 +36370,7 @@
      "romaji": "",
      "meaning_bn": "সে ৬ বছর বয়স থেকে পিয়ানো শিক্ষা শুরু করেছিল।",
      "meaning_en": "She began lessons in piano at age 6.",
-     "japanese_ruby": "彼女は<ruby>六歳<rt>ろくさい</rt></ruby>でピアノのけいこを始めた。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>六歳<rt>ろくさい</rt></ruby>でピアノのけいこを<ruby>始<rt>はじ</rt></ruby>めた。",
      "tts": "彼女は六歳でピアノのけいこを始めた。"
     },
     {
@@ -37504,7 +37504,7 @@
      "romaji": "",
      "meaning_bn": "সে আমার টুপিটি চ্যাপ্টা করে থেঁতলে ফেলেছিল।",
      "meaning_en": "He squashed my hat flat.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の帽子をぺちゃんこにつぶした。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>帽子<rt>ぼうし</rt></ruby>をぺちゃんこにつぶした。",
      "tts": "彼は私の帽子をぺちゃんこにつぶした。"
     }
    ],
@@ -37820,7 +37820,7 @@
      "romaji": "",
      "meaning_bn": "সে আমার কনুইয়ে একটু ধাক্কা দিল।",
      "meaning_en": "She gave my elbow a little jog.",
-     "japanese_ruby": "彼女は<ruby>私<rt>わたし</rt></ruby>の<ruby>肘<rt>ひじ</rt></ruby>をちょっと<ruby>押<rt>お</rt></ruby>した。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>肘<rt>ひじ</rt></ruby>をちょっと<ruby>押<rt>お</rt></ruby>した。",
      "tts": "彼女は私の肘をちょっと押した。"
     },
     {
@@ -37915,7 +37915,7 @@
      "romaji": "",
      "meaning_bn": "তার বিনয় সম্মানের যোগ্য।",
      "meaning_en": "His modesty is worth respecting.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の謙遜さは<ruby>賞賛<rt>しょうさん</rt></ruby>に値する。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>謙遜<rt>けんそん</rt></ruby>さは<ruby>賞賛<rt>しょうさん</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
      "tts": "彼の謙遜さは賞賛に値する。"
     },
     {
@@ -37925,7 +37925,7 @@
      "romaji": "",
      "meaning_bn": "আমি মনে করি এটি দুর্ভাগ্যজনক যে জাপানি বিতর্ককারীদের মধ্যে এই ধরনের বিনম্র মনোভাব খুব কমই আছে।",
      "meaning_en": "I feel it unfortunate that there is little of this kind of humble attitude amongst Japanese debaters.",
-     "japanese_ruby": "日本の<ruby>論者<rt>ろんしゃ</rt></ruby>にはこういう謙遜な態度が少ないのが残念だと<ruby>思<rt>おも</rt></ruby>います。",
+     "japanese_ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>論者<rt>ろんしゃ</rt></ruby>にはこういう<ruby>謙遜<rt>けんそん</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないのが<ruby>残念<rt>ざんねん</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
      "tts": "日本の論者にはこういう謙遜な態度が少ないのが残念だと思います。"
     }
    ],
@@ -38135,7 +38135,7 @@
      "romaji": "",
      "meaning_bn": "তার দাঁতের ফাঁক ছিল।",
      "meaning_en": "His teeth had gaps.",
-     "japanese_ruby": "<ruby>歯<rt>は</rt></ruby>が抜けて隙間が<ruby>空<rt>あ</rt></ruby>いていた。",
+     "japanese_ruby": "<ruby>歯<rt>は</rt></ruby>が<ruby>抜<rt>ぬ</rt></ruby>けて<ruby>隙間<rt>すきま</rt></ruby>が<ruby>空<rt>あ</rt></ruby>いていた。",
      "tts": "歯が抜けて隙間が空いていた。"
     },
     {
