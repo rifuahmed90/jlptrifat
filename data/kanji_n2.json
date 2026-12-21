@@ -18894,7 +18894,7 @@
      "romaji": "",
      "meaning_bn": "এশীয় ধর্মগুলো তাকে চমৎকার ভাস্কর্য তৈরিতে অনুপ্রাণিত করে।",
      "meaning_en": "Asian religions inspire him to create splendid sculptures.",
-     "japanese_ruby": "アジアの<ruby>宗教<rt>しゅうきょう</rt></ruby>から閃きを<ruby>得<rt>え</rt></ruby>て、<ruby>彼<rt>かれ</rt></ruby>は<ruby>複数<rt>ふくすう</rt></ruby>の素晴らしい<ruby>彫刻<rt>ちょうこく</rt></ruby>を生み出した。",
+     "japanese_ruby": "アジアの<ruby>宗教<rt>しゅうきょう</rt></ruby>から<ruby>閃き<rt>ひらめき</rt></ruby>を<ruby>得<rt>え</rt></ruby>て、<ruby>彼<rt>かれ</rt></ruby>は<ruby>素晴らしい<rt>すばらしい</rt></ruby>の<ruby>彫刻<rt>ちょうこく</rt></ruby>を<ruby>生み出した<rt>うみだした</rt></ruby>。",
      "tts": "アジアの宗教から閃きを得て、彼は複数の素晴らしい彫刻を生み出した。"
     }
    ],
@@ -31552,10 +31552,10 @@
      "id": "k_n2_0330_s1",
      "japanese": "港に漁船が一隻だけ停まっていました。",
      "reading": "みなとに ぎょせんが いっせきだけ とまっていました。",
-     "romaji": "Minato ni gyosen ga issai dake tomatte imashita.",
+     "romaji": "Minato ni gyosen ga isseki dake tomatte imashita.",
      "meaning_bn": "বন্দরে একটিমাত্র মাছ ধরার নৌকা নোঙর করে ছিল।",
      "meaning_en": "Only one fishing boat was moored at the port.",
-     "japanese_ruby": "<ruby>港<rt>みなと</rt></ruby>に<ruby>漁船<rt>ぎょせん</rt></ruby>が<ruby>一<rt>いっ</rt></ruby><ruby>隻<rt>せい</rt></ruby>だけ<ruby>停<rt>と</rt></ruby>まっていました。",
+     "japanese_ruby": "<ruby>港<rt>みなと</rt></ruby>に<ruby>漁船<rt>ぎょせん</rt></ruby>が<ruby>一隻<rt>いっせき</rt></ruby>だけ<ruby>停<rt>と</rt></ruby>まっていました。",
      "tts": "港に漁船が一隻だけ停まっていました。",
      "situation_bn": "যাতায়াত"
     }
@@ -36252,7 +36252,7 @@
      "romaji": "",
      "meaning_bn": "পাহাড়ের পাদদেশে সূর্য উঠতে না উঠতেই সে একা একা পাহাড়ের ঢাল বেয়ে উঠতে শুরু করল।",
      "meaning_en": "The sun had barely risen at the foot of the mountain when she set out alone up the slope.",
-     "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>麓<rt>ふもと</rt></ruby>に<ruby>日<rt>ひ</rt></ruby>が<ruby>昇<rt>のぼ</rt></ruby>るが<ruby>早<rt>はや</rt></ruby>いかただ一人山を<ruby>登<rt>のぼ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
+     "japanese_ruby": "やまの<ruby>ふもと<rt>ふもと</rt></ruby>に<ruby>ひ<rt>ひ</rt></ruby>が<ruby>のぼ<rt>のぼ</rt></ruby>るが<ruby>はや<rt>はや</rt></ruby>いかただ<ruby>ひとり<rt>ひとり</rt></ruby>山を<ruby>のぼ<rt>のぼ</rt></ruby>り<ruby>はじ<rt>はじ</rt></ruby>めた。",
      "tts": "山の麓に日が昇るが早いかただ一人山を登り始めた。"
     },
     {
@@ -37603,7 +37603,7 @@
      "romaji": "",
      "meaning_bn": "চিঠিটি স্কুলের প্রতীক দিয়ে এমবস করা (খোদাই করা) হয়েছে।",
      "meaning_en": "The note is embossed with the school emblem.",
-     "japanese_ruby": "その<ruby>便<rt>びん</rt></ruby>せんには校章が<ruby>打<rt>う</rt></ruby>ち<ruby>出<rt>だ</rt></ruby>しにされている。",
+     "japanese_ruby": "その<ruby>便<rt>びん</rt></ruby>せんには<ruby>校章<rt>こうしょう</rt></ruby>が<ruby>打<rt>う</rt></ruby>ち<ruby>出<rt>だ</rt></ruby>しにされている。",
      "tts": "その便せんには校章が打ち出しにされている。"
     },
     {
