@@ -3,51 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>KanjiTomo â€” æ¼¢å­—å‹ Â· JLPT Kanji Trainer</title>
-  <meta name="description" content="KanjiTomo (æ¼¢å­—å‹) â€” your kanji friend. A modern, dark kanji learning app for JLPT N5â€“N1. Study 2,377 kanji with meanings, vocabulary, example sentences, stroke order and a 214-radical reference." />
+  <title>KanjiTomo — 漢字友 · JLPT Kanji Trainer</title>
+  <meta name="description" content="KanjiTomo (漢字友) — your kanji friend. A modern, dark kanji learning app for JLPT N5–N1. Study 2,377 kanji with meanings, vocabulary, example sentences, stroke order and a 214-radical reference." />
   <meta name="theme-color" content="#0a0e12" />
   <meta name="color-scheme" content="dark" />
   <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
-  <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png" />
-  <meta name="msapplication-TileImage" content="icons/icon-512.png" />
-  <meta name="msapplication-TileColor" content="#0a0e12" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=53" />
-  <link rel="stylesheet" href="css/responsive.css?v=53" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=54" />
+  <link rel="stylesheet" href="css/responsive.css?v=54" />
 </head>
 <body>
   <div class="app-shell">
-    <header class="topbar">
-      <div class="brand">
-        <div class="brand-mark" lang="ja" aria-hidden="true">å‹</div>
+    <header class="topbar" role="banner">
+      <div class="brand" data-action="home">
+        <span class="brand-mark" lang="ja">友</span>
         <div class="brand-text">
-          <strong>KanjiTomo</strong>
-          <span>æ¼¢å­—å‹ Â· JLPT à¦•à¦¾à¦žà§à¦œà¦¿ trainer</span>
+          <h1>KanjiTomo</h1>
+          <span class="brand-sub">JLPT Kanji</span>
         </div>
       </div>
-      <button class="topbar-install-btn" id="install-app-btn" data-action="prompt-install" title="à¦…à¦«à¦²à¦¾à¦‡à¦¨à§‡ à¦‡à¦¨à¦¸à§à¦Ÿà¦² à¦•à¦°à§à¦¨ Â· Install App" aria-label="Install App">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M8 21h8M12 17v4M12 7v5M9 9.5l3 3 3-3"/>
-        </svg>
-        <span>à¦‡à¦¨à¦¸à§à¦Ÿà¦²</span>
-      </button>
-      <button class="icon-btn topbar-search" data-action="open-search" aria-label="Search kanji">
-        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="6.4" /><path d="m16 16 4.3 4.3" />
-        </svg>
-      </button>
-      <button class="streak-pill" data-action="open-profile" aria-label="View profile and streak">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3.2c.9 3.1-2.3 4.6-2.3 7.1a2.3 2.3 0 0 0 4.6 0c0-.7-.2-1.3-.5-1.9 2.2 1.5 3.7 3.6 3.7 6a5.5 5.5 0 0 1-11 0c0-4 2.8-6.3 5.5-11.2z" />
-        </svg>
-        <span id="streak-count">0</span>
-      </button>
-      <button class="avatar" lang="ja" data-action="open-profile" aria-label="View profile">å­¦</button>
+      <div class="topbar-actions">
+        <button class="topbar-btn" data-action="open-shortcuts" aria-label="Keyboard Shortcuts" title="Shortcuts (?)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2.5" />
+            <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M18 12h.01M8 16h8" />
+          </svg>
+        </button>
+        <button class="streak-pill" data-action="open-profile" aria-label="View streak">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3.2c.9 3.1-2.3 4.6-2.3 7.1a2.3 2.3 0 0 0 4.6 0c0-.7-.2-1.3-.5-1.9 2.2 1.5 3.7 3.6 3.7 6a5.5 5.5 0 0 1-11 0c0-4 2.8-6.3 5.5-11.2z" />
+          </svg>
+          <span id="streak-count">0</span>
+        </button>
+        <button class="avatar" lang="ja" data-action="open-profile" aria-label="View profile">学</button>
+      </div>
     </header>
 
     <main class="view" id="view"></main>
@@ -57,31 +50,31 @@
         <span class="nav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         </span>
-        <span>à¦†à¦œ</span>
+        <span>আজ</span>
       </button>
       <button class="nav-item" data-nav="browse">
         <span class="nav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
         </span>
-        <span>à¦²à¦¾à¦‡à¦¬à§à¦°à§‡à¦°à¦¿</span>
+        <span>লাইব্রেরি</span>
       </button>
       <button class="nav-item" data-nav="quiz">
         <span class="nav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
         </span>
-        <span>à¦°à¦¿à¦­à¦¿à¦‰</span>
+        <span>রিভিউ</span>
       </button>
       <button class="nav-item" data-nav="reader">
         <span class="nav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
         </span>
-        <span>à¦°à¦¿à¦¡à¦¾à¦°</span>
+        <span>রিডার</span>
       </button>
       <button class="nav-item" data-nav="more">
         <span class="nav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
         </span>
-        <span>à¦†à¦°à¦“</span>
+        <span>আরও</span>
       </button>
     </nav>
   </div>
@@ -107,7 +100,7 @@
           <rect x="2" y="4" width="20" height="16" rx="2.5" />
           <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M18 12h.01M8 16h8" />
         </svg>
-        <span>à¦•à¦¿à¦¬à§‹à¦°à§à¦¡ à¦¶à¦°à§à¦Ÿà¦•à¦¾à¦Ÿ Â· Keyboard Shortcuts</span>
+        <span>কিবোর্ড শর্টকাট · Keyboard Shortcuts</span>
       </h3>
       <button class="icon-btn" data-action="close-shortcuts" aria-label="Close shortcuts">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -118,170 +111,43 @@
 
     <div class="shortcuts-body">
       <div class="shortcuts-group">
-        <div class="shortcuts-group-title">à¦¨à§à¦¯à¦¾à¦­à¦¿à¦—à§‡à¦¶à¦¨ Â· Global Navigation</div>
+        <div class="shortcuts-group-title">ন্যাভিগেশন · Global Navigation</div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¹à§‹à¦® à¦ªà§‡à¦œà§‡ à¦¯à¦¾à¦¨ (Home)</span>
-          <span class="shortcut-keys"><kbd>1</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>H</kbd></span>
+          <span class="shortcut-desc">হোম পেজে যান (Home)</span>
+          <span class="shortcut-keys"><kbd>1</kbd> <span class="shortcut-or">বা</span> <kbd>H</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦•à¦¾à¦žà§à¦œà¦¿ à¦²à¦¾à¦‡à¦¬à§à¦°à§‡à¦°à¦¿ (Library)</span>
-          <span class="shortcut-keys"><kbd>2</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>K</kbd></span>
+          <span class="shortcut-desc">কাঞ্জি লাইব্রেরি (Library)</span>
+          <span class="shortcut-keys"><kbd>2</kbd> <span class="shortcut-or">বা</span> <kbd>K</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦•à§à¦‡à¦œ à¦“ à¦°à¦¿à¦­à¦¿à¦¶à¦¨ (Quiz)</span>
-          <span class="shortcut-keys"><kbd>3</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>Q</kbd></span>
+          <span class="shortcut-desc">কুইজ ও রিভিশন (Quiz)</span>
+          <span class="shortcut-keys"><kbd>3</kbd> <span class="shortcut-or">বা</span> <kbd>H</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦ªà§à¦°à§‹à¦«à¦¾à¦‡à¦² à¦“ à¦ªà§à¦°à¦—à§à¦°à§‡à¦¸ (You)</span>
-          <span class="shortcut-keys"><kbd>4</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>U</kbd></span>
+          <span class="shortcut-desc">প্রোফাইল ও প্রগ্রেস (You)</span>
+          <span class="shortcut-keys"><kbd>4</kbd> <span class="shortcut-or">বা</span> <kbd>U</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦•à¦¾à¦žà§à¦œà¦¿ / à¦¶à¦¬à§à¦¦ à¦¸à¦¾à¦°à§à¦šà§‡ à¦«à§‹à¦•à¦¾à¦¸</span>
+          <span class="shortcut-desc">কাঞ্জি / শব্দ সার্চে ফোকাস</span>
           <span class="shortcut-keys"><kbd>/</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¶à¦°à§à¦Ÿà¦•à¦¾à¦Ÿ à¦¸à¦¹à¦¾à§Ÿà¦¿à¦•à¦¾ à¦Ÿà¦—à¦²</span>
+          <span class="shortcut-desc">শর্টকাট সহায়িকা টগল</span>
           <span class="shortcut-keys"><kbd>?</kbd></span>
         </div>
         <div class="shortcut-row">
-          <span class="shortcut-desc">à¦‰à¦‡à¦¨à§à¦¡à§‹ à¦¬à¦¨à§à¦§ / à¦ªà§‡à¦›à¦¨à§‡ à¦«à§‡à¦°à¦¾</span>
+          <span class="shortcut-desc">উইন্ডো বন্ধ / পেছনে ফেরা</span>
           <span class="shortcut-keys"><kbd>Esc</kbd></span>
         </div>
       </div>
-
-      <div class="shortcuts-group">
-        <div class="shortcuts-group-title">à¦•à¦¾à¦žà§à¦œà¦¿ à¦¡à¦¿à¦Ÿà§‡à¦‡à¦² à¦¶à§€à¦Ÿ Â· Kanji Detail Sheet</div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦†à¦—à§‡à¦° / à¦ªà¦°à§‡à¦° à¦•à¦¾à¦žà§à¦œà¦¿ à¦¦à§‡à¦–à¦¾</span>
-          <span class="shortcut-keys"><kbd>â†</kbd> <kbd>â†’</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>J</kbd> <kbd>K</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦«à§‡à¦­à¦¾à¦°à¦¿à¦Ÿ (Star) à¦Ÿà¦—à¦²</span>
-          <span class="shortcut-keys"><kbd>F</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¶à§‡à¦–à¦¾ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ (Learned / SRS)</span>
-          <span class="shortcut-keys"><kbd>M</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>L</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦‰à¦šà§à¦šà¦¾à¦°à¦£ à¦¶à§à¦¨à§à¦¨ (Speak TTS)</span>
-          <span class="shortcut-keys"><kbd>S</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>V</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¸à§à¦Ÿà§à¦°à§‹à¦• à¦…à§à¦¯à¦¾à¦¨à¦¿à¦®à§‡à¦¶à¦¨ à¦ªà§à¦²à§‡ / à¦ªà¦œ</span>
-          <span class="shortcut-keys"><kbd>Space</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>P</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¸à§à¦Ÿà§à¦°à§‹à¦• à¦à¦• à¦§à¦¾à¦ª à¦†à¦—à§‡ / à¦ªà¦°à§‡</span>
-          <span class="shortcut-keys"><kbd>[</kbd> <kbd>]</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦¹à¦¾à¦¤à§‡à¦° à¦²à§‡à¦–à¦¾à¦° à¦•à§à¦¯à¦¾à¦¨à¦­à¦¾à¦¸ à¦•à§à¦²à¦¿à§Ÿà¦¾à¦°</span>
-          <span class="shortcut-keys"><kbd>C</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">Watch à¦“ Draw à¦®à§‹à¦¡ à¦…à¦¦à¦²à¦¬à¦¦à¦²</span>
-          <span class="shortcut-keys"><kbd>W</kbd></span>
-        </div>
-      </div>
-
-      <div class="shortcuts-group">
-        <div class="shortcuts-group-title">à¦•à§à¦‡à¦œ à¦“ à¦«à§à¦²à§à¦¯à¦¾à¦¶à¦•à¦¾à¦°à§à¦¡ Â· Quiz & Flashcards</div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦•à§à¦‡à¦œà§‡à¦° à¦‰à¦¤à§à¦¤à¦° à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨</span>
-          <span class="shortcut-keys"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>A</kbd>â€“<kbd>D</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦«à§à¦²à§à¦¯à¦¾à¦¶à¦•à¦¾à¦°à§à¦¡ à¦‰à¦²à§à¦Ÿà¦¾à¦¨à§‹ (Reveal)</span>
-          <span class="shortcut-keys"><kbd>Space</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>Enter</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦«à§à¦²à§à¦¯à¦¾à¦¶à¦•à¦¾à¦°à§à¦¡ à¦°à§‡à¦Ÿà¦¿à¦‚ (à¦­à§à¦²à§‡ à¦—à§‡à¦›à¦¿ / à¦®à¦¨à§‡ à¦†à¦›à§‡ / à¦–à§à¦¬ à¦¸à¦¹à¦œ)</span>
-          <span class="shortcut-keys"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦«à¦²à¦¾à¦«à¦² à¦¥à§‡à¦•à§‡ à¦†à¦¬à¦¾à¦° à¦•à§à¦‡à¦œ à¦¶à§à¦°à§</span>
-          <span class="shortcut-keys"><kbd>R</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>Enter</kbd></span>
-        </div>
-      </div>
-
-      <div class="shortcuts-group">
-        <div class="shortcuts-group-title">à¦ªà§à¦°à¦¿à¦¨à§à¦Ÿ à¦“ à¦“à§Ÿà¦¾à¦°à§à¦•à¦¶à§€à¦Ÿ Â· Printable Worksheet</div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦†à¦—à§‡à¦° / à¦ªà¦°à§‡à¦° à¦ªà§ƒà¦·à§à¦ à¦¾</span>
-          <span class="shortcut-keys"><kbd>â†</kbd> <kbd>â†’</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>[</kbd> <kbd>]</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">à¦œà¦¾à¦ªà¦¾à¦¨à¦¿ à¦¸à§à¦•à§à¦² à¦¶à¦¿à¦Ÿ PNG à¦¡à¦¾à¦‰à¦¨à¦²à§‹à¦¡</span>
-          <span class="shortcut-keys"><kbd>D</kbd></span>
-        </div>
-        <div class="shortcut-row">
-          <span class="shortcut-desc">A4 à¦ªà§à¦°à¦¿à¦¨à§à¦Ÿ / PDF à¦¸à¦‚à¦°à¦•à§à¦·à¦£</span>
-          <span class="shortcut-keys"><kbd>P</kbd> <span class="shortcut-or">à¦¬à¦¾</span> <kbd>Ctrl+P</kbd></span>
-        </div>
-      </div>
     </div>
   </dialog>
 
-  <dialog class="install-dialog" id="install-dialog" aria-label="Offline App Installation Guide">
-    <div class="shortcuts-head">
-      <h3>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M8 21h8M12 17v4M12 7v5M9 9.5l3 3 3-3"/>
-        </svg>
-        <span>à¦…à¦«à¦²à¦¾à¦‡à¦¨ à¦…à§à¦¯à¦¾à¦ª à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦‡à¦¨à¦¸à§à¦Ÿà¦² à¦•à¦°à§à¦¨</span>
-      </h3>
-      <button class="icon-btn" data-action="close-install-guide" aria-label="Close dialog">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="install-dialog-body">
-      <div class="install-status-box">
-        <span class="live-dot"></span>
-        <strong>à§§à§¦à§¦% à¦…à¦«à¦²à¦¾à¦‡à¦¨ à¦•à§à¦¯à¦¾à¦¶ à¦¸à¦•à§à¦°à¦¿à§Ÿ!</strong>
-        <p>à¦‡à¦¨à§à¦Ÿà¦¾à¦°à¦¨à§‡à¦Ÿ à¦›à¦¾à§œà¦¾à¦“ à§¨à§«à§­à¦Ÿà¦¿ à¦•à¦¾à¦žà§à¦œà¦¿, à§§à§®à§¦à§¦+ à¦¶à¦¬à§à¦¦, à¦¸à§à¦Ÿà§à¦°à§‹à¦• à¦…à§à¦¯à¦¾à¦¨à¦¿à¦®à§‡à¦¶à¦¨ à¦“ à¦•à§à¦‡à¦œ à¦à¦‡ à¦¡à¦¿à¦­à¦¾à¦‡à¦¸à§‡ à¦¸à¦°à¦¾à¦¸à¦°à¦¿ à¦šà¦²à¦¬à§‡à¥¤</p>
-      </div>
-
-      <div class="install-platform-item">
-        <div class="install-platform-head">
-          <span>ðŸ’»</span>
-          <strong>à¦•à¦®à§à¦ªà¦¿à¦‰à¦Ÿà¦¾à¦° à¦¬à¦¾ à¦ªà¦¿à¦¸à¦¿à¦¤à§‡ (Chrome / Edge / Windows / Mac):</strong>
-        </div>
-        <ol class="install-steps">
-          <li>à¦¬à§à¦°à¦¾à¦‰à¦œà¦¾à¦°à§‡à¦° à¦…à§à¦¯à¦¾à¦¡à§à¦°à§‡à¦¸ à¦¬à¦¾à¦°à§‡à¦° à¦¡à¦¾à¦¨à§‡ (URL-à¦à¦° à¦à¦•à¦¦à¦® à¦¶à§‡à¦·à§‡) à¦¦à§‡à¦–à§à¦¨ à¦à¦•à¦Ÿà¦¿ ðŸ’» à¦¬à¦¾ â¬‡ï¸ <strong>"Install"</strong> à¦†à¦‡à¦•à¦¨ à¦†à¦›à§‡ â€” à¦¸à§‡à¦–à¦¾à¦¨à§‡ à¦•à§à¦²à¦¿à¦• à¦•à¦°à§à¦¨à¥¤</li>
-          <li>à¦…à¦¥à¦¬à¦¾ à¦¬à§à¦°à¦¾à¦‰à¦œà¦¾à¦°à§‡à¦° à¦‰à¦ªà¦°à§‡ à¦¡à¦¾à¦¨à¦¦à¦¿à¦•à§‡à¦° à§©à¦Ÿà¦¿ à¦¡à¦Ÿ (<strong>â‹®</strong>) à¦®à§‡à¦¨à§à¦¤à§‡ à¦¯à¦¾à¦¨ âž” <strong>"Save and share"</strong> âž” <strong>"Install page as app"</strong> à¦šà¦¾à¦ªà§à¦¨à¥¤</li>
-          <li>à¦‡à¦¨à¦¸à§à¦Ÿà¦² à¦¹à§Ÿà§‡ à¦—à§‡à¦²à§‡ à¦†à¦ªà¦¨à¦¾à¦° à¦ªà¦¿à¦¸à¦¿à¦° à¦¡à§‡à¦•à§à¦¸à¦Ÿà¦ªà§‡ à¦†à¦²à¦¾à¦¦à¦¾ à¦‰à¦‡à¦¨à§à¦¡à§‹à¦¤à§‡ à¦«à§à¦²à¦¸à§à¦•à§à¦°à¦¿à¦¨ à¦¸à¦«à¦Ÿà¦“à§Ÿà§à¦¯à¦¾à¦° à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦–à§à¦²à¦¬à§‡à¥¤</li>
-        </ol>
-      </div>
-
-      <div class="install-platform-item">
-        <div class="install-platform-head">
-          <span>ðŸ“±</span>
-          <strong>à¦…à§à¦¯à¦¾à¦¨à§à¦¡à§à¦°à§Ÿà§‡à¦¡ à¦«à§‹à¦¨à§‡ (Android Chrome):</strong>
-        </div>
-        <ol class="install-steps">
-          <li>Chrome à¦¬à§à¦°à¦¾à¦‰à¦œà¦¾à¦°à§‡à¦° à¦‰à¦ªà¦°à§‡à¦° à§©à¦Ÿà¦¿ à¦¡à¦Ÿ (<strong>â‹®</strong>) à¦®à§‡à¦¨à§à¦¤à§‡ à¦šà¦¾à¦ª à¦¦à¦¿à¦¨à¥¤</li>
-          <li><strong>"Install app"</strong> à¦…à¦¥à¦¬à¦¾ <strong>"Add to Home screen"</strong> à¦šà¦¾à¦ªà§à¦¨à¥¤</li>
-        </ol>
-      </div>
-
-      <div class="install-platform-item">
-        <div class="install-platform-head">
-          <span>ðŸŽ</span>
-          <strong>à¦†à¦‡à¦«à§‹à¦¨ à¦¬à¦¾ à¦†à¦‡à¦ªà§à¦¯à¦¾à¦¡à§‡ (iOS Safari):</strong>
-        </div>
-        <ol class="install-steps">
-          <li>Safari à¦¬à§à¦°à¦¾à¦‰à¦œà¦¾à¦°à§‡à¦° à¦¨à¦¿à¦šà§‡ à¦¶à§‡à§Ÿà¦¾à¦° (<strong>Share âŽ‹</strong>) à¦†à¦‡à¦•à¦¨à§‡ à¦šà¦¾à¦ª à¦¦à¦¿à¦¨à¥¤</li>
-          <li>à¦à¦•à¦Ÿà§ à¦¨à¦¿à¦šà§‡ à¦¸à§à¦•à§à¦°à¦² à¦•à¦°à§‡ <strong>"Add to Home Screen"</strong> à¦¬à§‡à¦›à§‡ à¦¨à¦¿à¦¨à¥¤</li>
-        </ol>
-      </div>
-    </div>
-  </dialog>
-
-  <script src="js/firebase-config.js?v=53"></script>
-  <script src="js/firebase-sync.js?v=53"></script>
-  <script src="js/data.js?v=53"></script>
-  <script src="js/views.js?v=53"></script>
-  <script src="js/app.js?v=53"></script>
+  <script src="js/firebase-config.js?v=54"></script>
+  <script src="js/firebase-sync.js?v=54"></script>
+  <script src="js/data.js?v=54"></script>
+  <script src="js/views.js?v=54"></script>
+  <script src="js/app.js?v=54"></script>
 </body>
 </html>

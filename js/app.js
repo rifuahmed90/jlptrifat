@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    KanjiTomo — app state, quiz engine and interactions
    ========================================================= */
 
@@ -180,7 +180,7 @@ function freshState() {
       kanjiSize: "large",
       audioSlow: false,
       advancedKanji: true,
-      studyLevels: ["N4"],
+      studyLevels: ["N5"],
     },
     notes: {},
     practicedCounts: {},

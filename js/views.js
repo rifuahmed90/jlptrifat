@@ -1,4 +1,4 @@
-/* View renderers. Called by app.js after state is loaded. */
+﻿/* View renderers. Called by app.js after state is loaded. */
 
 if (typeof TAXONOMY === "undefined") {
   globalThis.TAXONOMY = {
@@ -1016,7 +1016,7 @@ function renderHome() {
 
     ${heroCardMarkup()}
 
-    ${studySessionHomeCardMarkup()}
+    <!--  -->
 
     <div class="stat-row">
       <div class="stat"><span class="stat-value">${learned.length}</span><span class="stat-label">Learned</span></div>
