@@ -4340,12 +4340,29 @@ function handleAction(event) {
       if (dialog && dialog.open) dialog.close();
       break;
     }
+    case "confirm-reset-all": {
+      const resetDialog = document.getElementById('reset-confirm-dialog');
+      if (resetDialog) {
+        resetDialog.showModal();
+      }
+      break;
+    }
     case "confirm-reset":
       resetProgress();
+      document.getElementById('reset-confirm-dialog').close();
       break;
     case "about":
       snackbar(`A calm, dark kanji trainer for JLPT N5–N3 with ${KANJI.length} kanji and ${RADICALS.length} radicals. Built with plain HTML, CSS and JS.`, "info");
       break;
+    case "show-about": {
+      const aboutDialog = document.getElementById('about-dialog');
+      if (aboutDialog) {
+        aboutDialog.showModal();
+      } else {
+        snackbar("About dialog not found", "x");
+      }
+      break;
+    }
     case "google-signin": {
       if (!window.firebaseSync) {
         snackbar("ক্লাউড সিঙ্ক লোড হচ্ছে, অনুগ্রহ করে আবার চেষ্টা করুন", "x");

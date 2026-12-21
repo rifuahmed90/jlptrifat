@@ -5265,7 +5265,7 @@ function renderProfile() {
 
     <section class="section milestones-section">
       <div class="section-head">
-        <h3>Milestones</h3>
+        <h3>মাইলফলক · Milestones</h3>
         <span class="small muted">${unlocked}/${badges.length}</span>
       </div>
       <div class="badges">
@@ -5278,12 +5278,12 @@ function renderProfile() {
     </section>
 
     <section class="section settings-section">
-      <div class="section-head"><h3>Settings</h3></div>
+      <div class="section-head"><h3>সেটিংস · Settings</h3></div>
       <div class="settings-list">
         <button class="setting-row" data-action="open-settings">
           <span class="setting-icon">${icon("settings", 16)}</span>
           <span class="setting-copy">
-            <strong>Reading display</strong>
+            <strong>রিডিং ডিসপ্লে · Reading display</strong>
             <span>${prefSummary()}</span>
           </span>
           <span class="chev">${icon("chevron", 17)}</span>
@@ -5328,7 +5328,12 @@ function renderProfile() {
           <span>About this app</span>
           <span class="chev">${icon("chevron", 17)}</span>
         </button>
-        <button class="setting-row danger" data-action="reset-data">
+        <button class="setting-row" data-action="show-about">
+          <span class="setting-icon">${icon("info", 16)}</span>
+          <span>About</span>
+          <span class="chev">${icon("chevron", 17)}</span>
+        </button>
+        <button class="setting-row danger" data-action="confirm-reset-all">
           <span class="setting-icon">${icon("trash", 16)}</span>
           <span>Reset all progress</span>
           <span class="chev">${icon("chevron", 17)}</span>
@@ -5336,7 +5341,32 @@ function renderProfile() {
       </div>
     </section>
 
-    <p class="app-footer">漢 · Kanji trainer · ${KANJI.length} characters · JLPT N5–N1</p>
+    <p class="app-footer">友 · Kanji trainer · ${KANJI.length} characters · JLPT N5–N1</p>
+
+    <dialog class="confirm" id="about-dialog" aria-label="About KanjiTomo">
+      <div class="dialog-content">
+        <h3>KanjiTomo — 漢字友</h3>
+        <p>বাংলায় কানজি শেখা — Your kanji friend</p>
+        <p>বাংলাভাষী ছাত্রদের জন্য JLPT N5–N1 কানজি শেখার অ্যাপ。</p>
+        <p>২,৩৭৭ কানজি · ৮,৩২৫ শব্দ · ৩,৬৬৮ উদাহরণ বাক্য · ২১৪ র‍্যাডিকেল</p>
+        <p>ফ্ল্যাশকার্ড, কুইজ, রিভিউ আর টেক্সট রিডার — অফলাইনেও চলে。</p>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn ghost" data-action="close-dialog">Close</button>
+      </div>
+    </dialog>
+
+    <dialog class="confirm" id="reset-confirm-dialog" aria-label="Reset progress">
+      <div class="dialog-content">
+        <h3>Reset all progress?</h3>
+        <p>This will erase all your progress, learned kanji, and settings. This cannot be undone.</p>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn ghost" data-action="close-dialog">Cancel</button>
+        <button class="btn danger" data-action="confirm-reset">Reset</button>
+      </div>
+    </dialog>
+
   `;
 }
 
