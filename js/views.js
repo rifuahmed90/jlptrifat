@@ -5338,25 +5338,6 @@ function renderProfile() {
 
     <p class="app-footer">友 · Kanji trainer · ${KANJI.length} characters · JLPT N5–N1</p>
 
-    <dialog class="confirm" id="about-dialog" aria-label="About KanjiTomo">
-      <div class="dialog-content">
-        <h3>KanjiTomo — 漢字友</h3>
-        <p>বাংলায় কানজি শেখা — Your kanji friend</p>
-        <p>বাংলাভাষী ছাত্রদের জন্য JLPT N5–N1 কানজি শেখার অ্যাপ。</p>
-        <p>২,৩৭৭ কানজি · ৮,৩২৫ শব্দ · ৩,৬৬৮ উদাহরণ বাক্য · ২১৪ র‍্যাডিকেল</p>
-        <p>ফ্ল্যাশকার্ড, কুইজ, রিভিউ আর টেক্সট রিডার — অফলাইনেও চলে。</p>
-        <p>Website: <a href="https://rifuahmed90.github.io/jlptrifat" target="_blank" class="link-copy">rifuahmed90.github.io/jlptrifat</a></p>
-<p class="link-actions">
-  <button class="btn tiny" data-action="copy-link">Copy link</button>
-  <button class="btn tiny" data-action="share-link">Share</button>
-</p>
-<p class="meta-small"> সংস্করণ v58 · ডেটা CC BY-SA 4.0</p>
-      </div>
-      <div class="dialog-actions">
-        <button class="btn ghost" data-action="close-dialog">Close</button>
-      </div>
-    </dialog>
-
     <dialog class="confirm" id="reset-confirm-dialog" aria-label="Reset progress">
       <div class="dialog-content">
         <h3>Reset all progress?</h3>

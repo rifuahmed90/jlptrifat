@@ -4360,6 +4360,20 @@ function handleAction(event) {
       }
       break;
     }
+    case "close-about-dialog": {
+      const aboutDialog = document.getElementById('about-dialog');
+      if (aboutDialog && aboutDialog.open) aboutDialog.close();
+      break;
+    }
+    case "copy-about-link": {
+      const text = 'https://rifuahmed90.github.io/jlptrifat/';
+      navigator.clipboard.writeText(text).then(() => {
+        snackbar("লিংক কপি হয়েছে", "check");
+      }).catch(() => {
+        snackbar("লিংক কপি করতে সমস্যা হয়েছে", "error");
+      });
+      break;
+    }
     case "google-signin": {
       if (!window.firebaseSync) {
         snackbar("ক্লাউড সিঙ্ক লোড হচ্ছে, অনুগ্রহ করে আবার চেষ্টা করুন", "x");
