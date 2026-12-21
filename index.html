@@ -22,8 +22,8 @@
   <meta name="twitter:card" content="summary" />
   <link rel="canonical" href="https://rifuahmed90.github.io/jlptrifat/" />
   <link rel="apple-touch-icon" href="icons/icon-180.png" />
-  <link rel="stylesheet" href="css/styles.css?v=57" />
-  <link rel="stylesheet" href="css/responsive.css?v=57" />
+  <link rel="stylesheet" href="css/styles.css?v=58" />
+  <link rel="stylesheet" href="css/responsive.css?v=58" />
 </head>
 <body>
   <div class="app-shell">
@@ -86,6 +86,22 @@
 
   <div class="snackbar" id="snackbar" role="status" aria-live="polite"></div>
 
+  <!-- About dialog -->
+  <dialog class="confirm" id="about-dialog">
+    <div class="about-header">
+      <span class="about-logo" lang="ja">友</span>
+      <div class="about-text">
+        <h2>KanjiTomo</h2>
+        <span class="about-sub">বাংলায় কানজি শেখা</span>
+        <p class="about-desc">বাংলায় কানজি শেখা — Your kanji friend / Bengali students JLPT N5-N1 কানজি শেখার অ্যাপ। ২,৩৭৭ কানজি · ৮,৩২৫ শব্দ · ৩,৬৬৮ উদাহরণ বাক্য · ২১৪ র‍্যাডিকেল / ফ্ল্যাশকার্ড, কুইজ, রিভিউ আর টেক্সট রিডার — অফলাইনেও চলে。</p>
+      </div>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn ghost" data-action="close-about-dialog">Close</button>
+      <button class="btn" data-action="copy-about-link">Copy</button>
+    </div>
+  </dialog>
+
   <dialog class="confirm" id="confirm-dialog">
     <h3>Reset all progress?</h3>
     <p>This clears learned kanji, saved words, quiz stats and your streak. It cannot be undone.</p>
@@ -146,10 +162,10 @@
     </div>
   </dialog>
 
-  <script src="js/firebase-config.js?v=57"></script>
-  <script src="js/firebase-sync.js?v=57"></script>
-  <script src="js/data.js?v=57"></script>
-  <script src="js/views.js?v=57"></script>
-  <script src="js/app.js?v=57"></script>
+  <script src="js/firebase-config.js?v=58"></script>
+  <script src="js/firebase-sync.js?v=58"></script>
+  <script src="js/data.js?v=58"></script>
+  <script src="js/views.js?v=58"></script>
+  <script src="js/app.js?v=58"></script>
 </body>
 </html>
