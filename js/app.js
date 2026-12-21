@@ -4351,9 +4351,6 @@ function handleAction(event) {
       resetProgress();
       document.getElementById('reset-confirm-dialog').close();
       break;
-    case "about":
-      snackbar(`A calm, dark kanji trainer for JLPT N5–N3 with ${KANJI.length} kanji and ${RADICALS.length} radicals. Built with plain HTML, CSS and JS.`, "info");
-      break;
     case "show-about": {
       const aboutDialog = document.getElementById('about-dialog');
       if (aboutDialog) {

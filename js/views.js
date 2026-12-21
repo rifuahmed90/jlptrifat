@@ -5181,12 +5181,12 @@ function renderProfile() {
   }
 
   const badges = [
-    { name: "First step", desc: "Learn 1 kanji", iconName: "sparkles", ok: learnedCount >= 1 },
-    { name: "Ten down", desc: "Learn 10 kanji", iconName: "book", ok: learnedCount >= 10 },
-    { name: "Halfway", desc: `Learn ${Math.ceil(KANJI.length / 2)} kanji`, iconName: "target", ok: learnedCount >= Math.ceil(KANJI.length / 2) },
-    { name: "Kanji master", desc: `Learn all ${KANJI.length}`, iconName: "trophy", ok: learnedCount >= KANJI.length },
-    { name: "Quiz whiz", desc: "80% accuracy", iconName: "quiz", ok: state.quiz.total >= 10 && acc >= 80 },
-    { name: "On a roll", desc: "3-day streak", iconName: "flame", ok: streakCount >= 3 },
+    { name: "First step", desc: "১ কানজি শেখা · Learn 1 kanji", iconName: "sparkles", ok: learnedCount >= 1 },
+    { name: "Ten down", desc: "১০ কানজি শেখা · Learn 10 kanji", iconName: "book", ok: learnedCount >= 10 },
+    { name: "Halfway", desc: `৫০% কানজি শেখা · Learn ${Math.ceil(KANJI.length / 2)} kanji`, iconName: "target", ok: learnedCount >= Math.ceil(KANJI.length / 2) },
+    { name: "Kanji master", desc: `সব কানজি শেখা · Learn all ${KANJI.length}`, iconName: "trophy", ok: learnedCount >= KANJI.length },
+    { name: "Quiz whiz", desc: "80% সঠিক · 80% accuracy", iconName: "quiz", ok: state.quiz.total >= 10 && acc >= 80 },
+    { name: "On a roll", desc: "৩ দিনের স্টক · 3-day streak", iconName: "flame", ok: streakCount >= 3 },
   ];
   const unlocked = badges.filter((b) => b.ok).length;
 
@@ -5323,11 +5323,6 @@ function renderProfile() {
             <span class="chev">${icon("chevron", 17)}</span>
           </button>
         `}
-        <button class="setting-row" data-action="about">
-          <span class="setting-icon">${icon("info", 16)}</span>
-          <span>About this app</span>
-          <span class="chev">${icon("chevron", 17)}</span>
-        </button>
         <button class="setting-row" data-action="show-about">
           <span class="setting-icon">${icon("info", 16)}</span>
           <span>About</span>
@@ -5350,6 +5345,8 @@ function renderProfile() {
         <p>বাংলাভাষী ছাত্রদের জন্য JLPT N5–N1 কানজি শেখার অ্যাপ。</p>
         <p>২,৩৭৭ কানজি · ৮,৩২৫ শব্দ · ৩,৬৬৮ উদাহরণ বাক্য · ২১৪ র‍্যাডিকেল</p>
         <p>ফ্ল্যাশকার্ড, কুইজ, রিভিউ আর টেক্সট রিডার — অফলাইনেও চলে。</p>
+        <p>Website: <a href="https://rifuahmed90.github.io/jlptrifat" target="_blank" class="link-copy">rifuahmed90.github.io/jlptrifat</a> <span class="link-actions">Copy Share</span></p>
+        <p class="meta-small"> সংস্করণ (cache version) · ডেটা CC BY-SA 4.0</p>
       </div>
       <div class="dialog-actions">
         <button class="btn ghost" data-action="close-dialog">Close</button>
