@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kanji-dark-v64';
+const CACHE_NAME = 'kanji-dark-v65';
 const DATA_CACHE = 'openjlpt-data-v2';
 
 // Core app shell assets (relative paths for GitHub Pages subpath compatibility)
