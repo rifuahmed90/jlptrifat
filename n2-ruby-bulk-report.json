@@ -1,0 +1,2114 @@
+{
+ "report": [
+  {
+   "id": "k_n2_0051_s2",
+   "char": "門",
+   "fix": "rt <ruby>前<rt>#1392580</rt></ruby> → <ruby>前<rt>まえ</rt></ruby>"
+  },
+  {
+   "id": "k_n2_0159_s2",
+   "char": "角",
+   "fix": "rt <ruby>度<rt>#1445160</rt></ruby> → <ruby>度<rt>ど</rt></ruby>"
+  },
+  {
+   "id": "k_n2_0008_s1",
+   "char": "改",
+   "src": "RSRRROO",
+   "ruby": "最近(さいきん) | 駅(えき) | 改札(かいさつ) | 平気(へいき) | 若い(わか) | 奴等(やつら) | 多く(おお)"
+  },
+  {
+   "id": "k_n2_0020_s2",
+   "char": "再",
+   "src": "CCRR",
+   "ruby": "再三(さいさん) | 彼ら(かれ) | 招待(しょうたい) | 決して(けっ)"
+  },
+  {
+   "id": "k_n2_0101_s1",
+   "char": "装",
+   "src": "CCRR",
+   "ruby": "食品(しょくひん) | 包装(ほうそう) | 腐敗(ふはい) | 減らす(へ)"
+  },
+  {
+   "id": "k_n2_0111_s2",
+   "char": "換",
+   "src": "R",
+   "ruby": "換気(かんき)"
+  },
+  {
+   "id": "k_n2_0133_s2",
+   "char": "帯",
+   "src": "RRR",
+   "ruby": "地帯(ちたい) | 気候(きこう) | 厳しい(きび)"
+  },
+  {
+   "id": "k_n2_0138_s2",
+   "char": "乱",
+   "src": "RRR",
+   "ruby": "道具(どうぐ) | 乱暴(らんぼう) | 扱う(あつか)"
+  },
+  {
+   "id": "k_n2_0199_s1",
+   "char": "札",
+   "src": "RSRRROO",
+   "ruby": "最近(さいきん) | 駅(えき) | 改札(かいさつ) | 平気(へいき) | 若い(わか) | 奴等(やつら) | 多く(おお)"
+  },
+  {
+   "id": "k_n2_0204_s1",
+   "char": "巻",
+   "src": "RRI",
+   "ruby": "寝巻(ねまき) | 朝ごはん(あさ) | 食べた(た)"
+  },
+  {
+   "id": "k_n2_0207_s1",
+   "char": "包",
+   "src": "CCRR",
+   "ruby": "食品(しょくひん) | 包装(ほうそう) | 腐敗(ふはい) | 減らす(へ)"
+  },
+  {
+   "id": "k_n2_0017_s1",
+   "char": "村",
+   "src": "RRRR",
+   "ruby": "住(じゅう) | 中(なか) | 祖父(そふ) | 山(やま)"
+  },
+  {
+   "id": "k_n2_0034_s1",
+   "char": "州",
+   "src": "RR",
+   "ruby": "住(じゅう) | 友人(ゆうじん)"
+  },
+  {
+   "id": "k_n2_0007_s1",
+   "char": "設",
+   "src": "RRR",
+   "ruby": "新(しん) | 駅(えき) | 中(なか)"
+  },
+  {
+   "id": "k_n2_0009_s1",
+   "char": "府",
+   "src": "RRR",
+   "ruby": "新(しん) | 法律(ほうりつ) | 作(さく)"
+  },
+  {
+   "id": "k_n2_0058_s1",
+   "char": "型",
+   "src": "R",
+   "ruby": "新(しん)"
+  },
+  {
+   "id": "k_n2_0298_s1",
+   "char": "喫",
+   "src": "RRRR",
+   "ruby": "新(しん) | 駅(えき) | 店(みせ) | 前(まえ)"
+  },
+  {
+   "id": "k_n2_0074_s1",
+   "char": "旧",
+   "src": "RR",
+   "ruby": "駅(えき) | 会(かい)"
+  },
+  {
+   "id": "k_n2_0059_s1",
+   "char": "況",
+   "src": "RRRR",
+   "ruby": "中(なか) | 電車(でんしゃ) | 交通(こうつう) | 確認(かくにん)"
+  },
+  {
+   "id": "k_n2_0353_s1",
+   "char": "沸",
+   "src": "RR",
+   "ruby": "作(さく) | 湯(ゆ)"
+  },
+  {
+   "id": "k_n2_0011_s1",
+   "char": "委",
+   "src": "RRR",
+   "ruby": "彼(かれ) | 会(かい) | 委員(いいん)"
+  },
+  {
+   "id": "k_n2_0012_s1",
+   "char": "軍",
+   "src": "RRR",
+   "ruby": "彼(かれ) | 祖父(そふ) | 昔(むかし)"
+  },
+  {
+   "id": "k_n2_0031_s1",
+   "char": "述",
+   "src": "RRR",
+   "ruby": "彼(かれ) | 会議(かいぎ) | 意見(いけん)"
+  },
+  {
+   "id": "k_n2_0129_s1",
+   "char": "陸",
+   "src": "RRR",
+   "ruby": "彼(かれ) | 競技(きょうぎ) | 選手(せんしゅ)"
+  },
+  {
+   "id": "k_n2_0278_s1",
+   "char": "雲",
+   "src": "RRR",
+   "ruby": "山(やま) | 頂上(ちょうじょう) | 白(しろ)"
+  },
+  {
+   "id": "k_n2_0312_s1",
+   "char": "毒",
+   "src": "RR",
+   "ruby": "山(やま) | 注意(ちゅうい)"
+  },
+  {
+   "id": "k_n2_0022_s1",
+   "char": "営",
+   "src": "RR",
+   "ruby": "店(みせ) | 日曜日(にちようび)"
+  },
+  {
+   "id": "k_n2_0141_s1",
+   "char": "豊",
+   "src": "RRR",
+   "ruby": "店(みせ) | 野菜(やさい) | 種類(しゅるい)"
+  },
+  {
+   "id": "k_n2_0211_s1",
+   "char": "雇",
+   "src": "RRR",
+   "ruby": "店(みせ) | 学生(がくせい) | 夏(なつ)"
+  },
+  {
+   "id": "k_n2_0337_s1",
+   "char": "隅",
+   "src": "RR",
+   "ruby": "店(みせ) | 小(しょう)"
+  },
+  {
+   "id": "k_n2_0351_s1",
+   "char": "濯",
+   "src": "R",
+   "ruby": "日曜日(にちようび)"
+  },
+  {
+   "id": "k_n2_0027_s1",
+   "char": "導",
+   "src": "RR",
+   "ruby": "先生(せんせい) | 丁寧(ていねい)"
+  },
+  {
+   "id": "k_n2_0102_s1",
+   "char": "諸",
+   "src": "RRR",
+   "ruby": "先生(せんせい) | 外国(がいこく) | 旅(たび)"
+  },
+  {
+   "id": "k_n2_0158_s1",
+   "char": "令",
+   "src": "RRRR",
+   "ruby": "先生(せんせい) | 生徒(せいと) | 宿題(しゅくだい) | 注意(ちゅうい)"
+  },
+  {
+   "id": "k_n2_0328_s1",
+   "char": "召",
+   "src": "R",
+   "ruby": "先生(せんせい)"
+  },
+  {
+   "id": "k_n2_0038_s1",
+   "char": "額",
+   "src": "RR",
+   "ruby": "壁(かべ) | 写真(しゃしん)"
+  },
+  {
+   "id": "k_n2_0310_s1",
+   "char": "塗",
+   "src": "RRRRR",
+   "ruby": "壁(かべ) | 白(しろ) | 父(ちち) | 一緒(いっしょ) | 色(いろ)"
+  },
+  {
+   "id": "k_n2_0056_s1",
+   "char": "蔵",
+   "src": "RRR",
+   "ruby": "祖母(そぼ) | 家(いえ) | 古(いにしえ)"
+  },
+  {
+   "id": "k_n2_0224_s1",
+   "char": "奥",
+   "src": "RRR",
+   "ruby": "家(いえ) | 小(しょう) | 部屋(へや)"
+  },
+  {
+   "id": "k_n2_0226_s1",
+   "char": "双",
+   "src": "RRR",
+   "ruby": "家(いえ) | 隣(となり) | 姉妹(しまい)"
+  },
+  {
+   "id": "k_n2_0311_s1",
+   "char": "軒",
+   "src": "RRR",
+   "ruby": "家(いえ) | 古(いにしえ) | 巣(す)"
+  },
+  {
+   "id": "k_n2_0378_s1",
+   "char": "伺",
+   "src": "RRR",
+   "ruby": "家(いえ) | 明日(あした) | 社長(しゃちょう)"
+  },
+  {
+   "id": "k_n2_0061_s1",
+   "char": "専",
+   "src": "RRR",
+   "ruby": "姉(あね) | 大学(だいがく) | 経済(けいざい)"
+  },
+  {
+   "id": "k_n2_0145_s1",
+   "char": "卒",
+   "src": "RRR",
+   "ruby": "姉(あね) | 大学(だいがく) | 来月(らいげつ)"
+  },
+  {
+   "id": "k_n2_0076_s1",
+   "char": "岸",
+   "src": "RR",
+   "ruby": "川(かわ) | 釣(つり)"
+  },
+  {
+   "id": "k_n2_0305_s1",
+   "char": "涙",
+   "src": "RRR",
+   "ruby": "流(りゅう) | 別(べつ) | 彼女(かのじょ)"
+  },
+  {
+   "id": "k_n2_0063_s1",
+   "char": "史",
+   "src": "CCRR",
+   "ruby": "学生(がくせい) | 時代(じだい) | 日本(にほん) | 勉強(べんきょう)"
+  },
+  {
+   "id": "k_n2_0094_s1",
+   "char": "歴",
+   "src": "RRR",
+   "ruby": "日本(にほん) | 博物館(はくぶつかん) | 学(がく)"
+  },
+  {
+   "id": "k_n2_0070_s1",
+   "char": "丸",
+   "src": "RR",
+   "ruby": "机(つくえ) | 形(かたち)"
+  },
+  {
+   "id": "k_n2_0091_s1",
+   "char": "介",
+   "src": "RR",
+   "ruby": "友達(ともだち) | 両親(りょうしん)"
+  },
+  {
+   "id": "k_n2_0254_s1",
+   "char": "賢",
+   "src": "RRR",
+   "ruby": "学(がく) | 人(ひと) | 失敗(しっぱい)"
+  },
+  {
+   "id": "k_n2_0166_s1",
+   "char": "築",
+   "src": "RRR",
+   "ruby": "兄(あに) | 会社(かいしゃ) | 設計(せっけい)"
+  },
+  {
+   "id": "k_n2_0121_s1",
+   "char": "均",
+   "src": "RRRR",
+   "ruby": "学校(がっこう) | 学生(がくせい) | 年齢(ねんれい) | 二十歳(はたち)"
+  },
+  {
+   "id": "k_n2_0126_s1",
+   "char": "伸",
+   "src": "RR",
+   "ruby": "毎朝(まいあさ) | 体(からだ)"
+  },
+  {
+   "id": "k_n2_0323_s1",
+   "char": "汗",
+   "src": "RRR",
+   "ruby": "選手(せんしゅ) | 夏(なつ) | 練習(れんしゅう)"
+  },
+  {
+   "id": "k_n2_0150_s1",
+   "char": "練",
+   "src": "R",
+   "ruby": "毎日(まいにち)"
+  },
+  {
+   "id": "k_n2_0151_s1",
+   "char": "軽",
+   "src": "RR",
+   "ruby": "旅行(りょこう) | 便利(べんり)"
+  },
+  {
+   "id": "k_n2_0217_s1",
+   "char": "臓",
+   "src": "RR",
+   "ruby": "医者(いしゃ) | 検査(けんさ)"
+  },
+  {
+   "id": "k_n2_0160_s1",
+   "char": "絡",
+   "src": "R",
+   "ruby": "到着(とうちゃく)"
+  },
+  {
+   "id": "k_n2_0188_s1",
+   "char": "震",
+   "src": "RR",
+   "ruby": "昨夜(ゆうべ) | 小(しょう)"
+  },
+  {
+   "id": "k_n2_0182_s1",
+   "char": "坂",
+   "src": "RRR",
+   "ruby": "自転車(じてんしゃ) | 急(きゅう) | 上(うえ)"
+  },
+  {
+   "id": "k_n2_0349_s1",
+   "char": "机",
+   "src": "RR",
+   "ruby": "上(うえ) | 辞書(じしょ)"
+  },
+  {
+   "id": "k_n2_0187_s1",
+   "char": "巨",
+   "src": "R",
+   "ruby": "都市(とし)"
+  },
+  {
+   "id": "k_n2_0214_s1",
+   "char": "焼",
+   "src": "RR",
+   "ruby": "魚(さかな) | 母(はは)"
+  },
+  {
+   "id": "k_n2_0203_s1",
+   "char": "届",
+   "src": "RR",
+   "ruby": "郵便(ゆうびん) | 今朝(けさ)"
+  },
+  {
+   "id": "k_n2_0208_s1",
+   "char": "駐",
+   "src": "RR",
+   "ruby": "場(ば) | 無料(むりょう)"
+  },
+  {
+   "id": "k_n2_0219_s1",
+   "char": "贈",
+   "src": "RRR",
+   "ruby": "母(はは) | 誕生日(たんじょうび) | 花(はな)"
+  },
+  {
+   "id": "k_n2_0327_s1",
+   "char": "咲",
+   "src": "RRRR",
+   "ruby": "花(はな) | 庭(にわ) | 春(はる) | 桜(さくら)"
+  },
+  {
+   "id": "k_n2_0230_s1",
+   "char": "翌",
+   "src": "RRR",
+   "ruby": "雨(あめ) | 試合(しあい) | 中止(ちゅうし)"
+  },
+  {
+   "id": "k_n2_0234_s1",
+   "char": "悩",
+   "src": "R",
+   "ruby": "将来(しょうらい)"
+  },
+  {
+   "id": "k_n2_0251_s1",
+   "char": "胸",
+   "src": "R",
+   "ruby": "緊張(きんちょう)"
+  },
+  {
+   "id": "k_n2_0260_s1",
+   "char": "尊",
+   "src": "R",
+   "ruby": "先輩(せんぱい)"
+  },
+  {
+   "id": "k_n2_0290_s1",
+   "char": "踊",
+   "src": "RRR",
+   "ruby": "着(ちゃく) | 祭(まつり) | 浴衣(ゆかた)"
+  },
+  {
+   "id": "k_n2_0318_s1",
+   "char": "祈",
+   "src": "RRRR",
+   "ruby": "彼女(かのじょ) | 試験(しけん) | 合格(ごうかく) | 神社(じんじゃ)"
+  },
+  {
+   "id": "k_n2_0016_s1",
+   "char": "革",
+   "src": "reading-field",
+   "ruby": "この<ruby>鞄<rt>かばん</rt></ruby>は<ruby>本<rt>ほん</rt></ruby><ruby>革<rt>かわ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られています。"
+  },
+  {
+   "id": "k_n2_0180_s1",
+   "char": "像",
+   "src": "reading-field",
+   "ruby": "<ruby>公園<rt>こうえん</rt></ruby>に<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>銅<rt>どう</rt></ruby><ruby>像<rt>ぞう</rt></ruby>があります。"
+  },
+  {
+   "id": "k_n2_0259_s1",
+   "char": "緑",
+   "src": "reading-field",
+   "ruby": "<ruby>秋<rt>あき</rt></ruby>になると<ruby>公園<rt>こうえん</rt></ruby>の<ruby>木々<rt>きぎ</rt></ruby>が<ruby>緑<rt>みどり</rt></ruby>から<ruby>黄色<rt>きいろ</rt></ruby>に<ruby>変<rt>か</rt></ruby>わります。"
+  },
+  {
+   "id": "batch2",
+   "note": "9 no-tag plan-filter-bug sentences + k_n2_0122_s1 一/円 tagged — all readings from registry (R/C/I/S) + reading-field verified",
+   "count": 10
+  }
+ ],
+ "skipped": [
+  {
+   "id": "k_n2_0004_s2",
+   "char": "区",
+   "kind": "no-tag",
+   "ambiguous": [
+    "県"
+   ],
+   "taggable_words": "府 日本 行政 区域 ある"
+  },
+  {
+   "id": "k_n2_0010_s2",
+   "char": "査",
+   "kind": "no-tag",
+   "ambiguous": [
+    "巡",
+    "回",
+    "中"
+   ],
+   "taggable_words": "巡査 はい 夜間"
+  },
+  {
+   "id": "k_n2_0013_s1",
+   "char": "団",
+   "kind": "no-tag",
+   "ambiguous": [
+    "昔"
+   ],
+   "taggable_words": "団地 変わって"
+  },
+  {
+   "id": "k_n2_0015_s2",
+   "char": "島",
+   "kind": "no-tag",
+   "ambiguous": [
+    "僕",
+    "数",
+    "人",
+    "伊",
+    "豆",
+    "歩",
+    "一",
+    "周"
+   ],
+   "taggable_words": "この 夏休み 友達 半島 する 楽しみ"
+  },
+  {
+   "id": "k_n2_0018_s2",
+   "char": "勢",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "横"
+   ],
+   "taggable_words": "楽な 姿勢"
+  },
+  {
+   "id": "k_n2_0019_s1",
+   "char": "減",
+   "kind": "no-tag",
+   "ambiguous": [
+    "数",
+    "年"
+   ],
+   "taggable_words": "この 体重 増減"
+  },
+  {
+   "id": "k_n2_0021_s1",
+   "char": "税",
+   "kind": "no-tag",
+   "ambiguous": [
+    "品"
+   ],
+   "taggable_words": "課税 持ち"
+  },
+  {
+   "id": "k_n2_0021_s2",
+   "char": "税",
+   "kind": "no-tag",
+   "ambiguous": [
+    "品"
+   ],
+   "taggable_words": "輸入 高い 課税 対象"
+  },
+  {
+   "id": "k_n2_0024_s2",
+   "char": "防",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "虐",
+    "待",
+    "会",
+    "入"
+   ],
+   "taggable_words": "動物 防止"
+  },
+  {
+   "id": "k_n2_0030_s2",
+   "char": "輸",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "手",
+    "中"
+   ],
+   "taggable_words": "荷物 輸送 紛失"
+  },
+  {
+   "id": "k_n2_0035_s2",
+   "char": "武",
+   "kind": "no-tag",
+   "ambiguous": [
+    "江",
+    "戸",
+    "刀",
+    "本",
+    "刺"
+   ],
+   "taggable_words": "時代 武士"
+  },
+  {
+   "id": "k_n2_0037_s1",
+   "char": "域",
+   "kind": "no-tag",
+   "ambiguous": [
+    "車"
+   ],
+   "taggable_words": "駐車 禁止 区域 止めて はい"
+  },
+  {
+   "id": "k_n2_0037_s2",
+   "char": "域",
+   "kind": "no-tag",
+   "ambiguous": [
+    "県"
+   ],
+   "taggable_words": "府 日本 行政 区域 ある"
+  },
+  {
+   "id": "k_n2_0039_s1",
+   "char": "欧",
+   "kind": "no-tag",
+   "ambiguous": [
+    "追"
+   ],
+   "taggable_words": "医学 では 日本 欧米 いつ"
+  },
+  {
+   "id": "k_n2_0043_s1",
+   "char": "辺",
+   "kind": "no-tag",
+   "ambiguous": [
+    "圏",
+    "事"
+   ],
+   "taggable_words": "北極 北極 周辺 地域 ある"
+  },
+  {
+   "id": "k_n2_0050_s1",
+   "char": "個",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "中"
+   ],
+   "taggable_words": "スキー 箇所 骨折"
+  },
+  {
+   "id": "k_n2_0050_s2",
+   "char": "個",
+   "kind": "no-tag",
+   "ambiguous": [
+    "湖"
+   ],
+   "taggable_words": "この この 箇所 一番 深い"
+  },
+  {
+   "id": "k_n2_0052_s1",
+   "char": "課",
+   "kind": "no-tag",
+   "ambiguous": [
+    "品"
+   ],
+   "taggable_words": "課税 持ち"
+  },
+  {
+   "id": "k_n2_0052_s2",
+   "char": "課",
+   "kind": "no-tag",
+   "ambiguous": [
+    "品"
+   ],
+   "taggable_words": "輸入 高い 課税 対象"
+  },
+  {
+   "id": "k_n2_0060_s1",
+   "char": "針",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "達",
+    "二",
+    "本",
+    "柱",
+    "間",
+    "張"
+   ],
+   "taggable_words": "針金"
+  },
+  {
+   "id": "k_n2_0064_s1",
+   "char": "階",
+   "kind": "no-tag",
+   "ambiguous": [
+    "初",
+    "期"
+   ],
+   "taggable_words": "病気 まだ 段階"
+  },
+  {
+   "id": "k_n2_0077_s1",
+   "char": "周",
+   "kind": "no-tag",
+   "ambiguous": [
+    "求",
+    "方"
+   ],
+   "taggable_words": "円周 長さ どう 忘れました"
+  },
+  {
+   "id": "k_n2_0081_s2",
+   "char": "券",
+   "kind": "no-tag",
+   "ambiguous": [
+    "氏",
+    "持"
+   ],
+   "taggable_words": "ミス 定期券 忘れた"
+  },
+  {
+   "id": "k_n2_0083_s1",
+   "char": "捜",
+   "kind": "no-tag",
+   "ambiguous": [
+    "行",
+    "方",
+    "捜"
+   ],
+   "taggable_words": "警察 不明 少年"
+  },
+  {
+   "id": "k_n2_0083_s2",
+   "char": "捜",
+   "kind": "no-tag",
+   "ambiguous": [
+    "鍵",
+    "机",
+    "中",
+    "捜"
+   ],
+   "taggable_words": "求めて"
+  },
+  {
+   "id": "k_n2_0085_s1",
+   "char": "超",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "年",
+    "収",
+    "万",
+    "円",
+    "超"
+   ],
+   "taggable_words": "いる"
+  },
+  {
+   "id": "k_n2_0085_s2",
+   "char": "超",
+   "kind": "no-tag",
+   "ambiguous": [
+    "超"
+   ],
+   "taggable_words": "それに こと"
+  },
+  {
+   "id": "k_n2_0086_s2",
+   "char": "並",
+   "kind": "no-tag",
+   "ambiguous": [
+    "川"
+   ],
+   "taggable_words": "その 道路 並行 いる"
+  },
+  {
+   "id": "k_n2_0088_s1",
+   "char": "採",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "達"
+   ],
+   "taggable_words": "先生 試験 採点 いる"
+  },
+  {
+   "id": "k_n2_0090_s1",
+   "char": "競",
+   "kind": "no-tag",
+   "ambiguous": [
+    "日",
+    "後"
+   ],
+   "taggable_words": "競馬 週間 水曜日"
+  },
+  {
+   "id": "k_n2_0095_s1",
+   "char": "将",
+   "kind": "no-tag",
+   "ambiguous": [
+    "来"
+   ],
+   "taggable_words": "いつ 将棋 相手"
+  },
+  {
+   "id": "k_n2_0097_s1",
+   "char": "般",
+   "kind": "no-tag",
+   "ambiguous": [
+    "言"
+   ],
+   "taggable_words": "その こと 人間 全般"
+  },
+  {
+   "id": "k_n2_0104_s1",
+   "char": "河",
+   "kind": "no-tag",
+   "ambiguous": [
+    "船",
+    "通"
+   ],
+   "taggable_words": "この 大きすぎて 運河"
+  },
+  {
+   "id": "k_n2_0107_s1",
+   "char": "児",
+   "kind": "no-tag",
+   "ambiguous": [
+    "一",
+    "握",
+    "取"
+   ],
+   "taggable_words": "ほんの 男性 育児 休暇"
+  },
+  {
+   "id": "k_n2_0113_s2",
+   "char": "短",
+   "kind": "no-tag",
+   "ambiguous": [
+    "社",
+    "達",
+    "予",
+    "告",
+    "解",
+    "雇"
+   ],
+   "taggable_words": "短期 契約 員"
+  },
+  {
+   "id": "k_n2_0114_s2",
+   "char": "油",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "気"
+   ],
+   "taggable_words": "油断 こと"
+  },
+  {
+   "id": "k_n2_0119_s1",
+   "char": "清",
+   "kind": "no-tag",
+   "ambiguous": [
+    "心",
+    "人"
+   ],
+   "taggable_words": "清い 幸い ある"
+  },
+  {
+   "id": "k_n2_0119_s2",
+   "char": "清",
+   "kind": "no-tag",
+   "ambiguous": [
+    "水",
+    "清",
+    "魚",
+    "住"
+   ],
+   "taggable_words": "まず"
+  },
+  {
+   "id": "k_n2_0131_s1",
+   "char": "波",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "他",
+    "出"
+   ],
+   "taggable_words": "携帯 電話 電話 妨害 する 電波"
+  },
+  {
+   "id": "k_n2_0131_s2",
+   "char": "波",
+   "kind": "no-tag",
+   "ambiguous": [
+    "小",
+    "笠",
+    "原",
+    "諸",
+    "島",
+    "入"
+   ],
+   "taggable_words": "では 電波"
+  },
+  {
+   "id": "k_n2_0133_s1",
+   "char": "帯",
+   "kind": "no-tag",
+   "ambiguous": [
+    "性"
+   ],
+   "taggable_words": "我々 気候 温帯"
+  },
+  {
+   "id": "k_n2_0136_s1",
+   "char": "固",
+   "kind": "no-tag",
+   "ambiguous": [
+    "固"
+   ],
+   "taggable_words": "この 取れない"
+  },
+  {
+   "id": "k_n2_0140_s1",
+   "char": "測",
+   "kind": "no-tag",
+   "ambiguous": [
+    "皆",
+    "既",
+    "日",
+    "食"
+   ],
+   "taggable_words": "来年 ６月２２日 観測"
+  },
+  {
+   "id": "k_n2_0140_s2",
+   "char": "測",
+   "kind": "no-tag",
+   "ambiguous": [
+    "河",
+    "波",
+    "長"
+   ],
+   "taggable_words": "スキー 観測 銀 系 中心 核 電波 あっ"
+  },
+  {
+   "id": "k_n2_0142_s2",
+   "char": "厚",
+   "kind": "no-tag",
+   "ambiguous": [
+    "厚",
+    "私",
+    "出",
+    "行",
+    "言"
+   ],
+   "taggable_words": ""
+  },
+  {
+   "id": "k_n2_0148_s2",
+   "char": "順",
+   "kind": "no-tag",
+   "ambiguous": [
+    "皆",
+    "話"
+   ],
+   "taggable_words": "少年 順々"
+  },
+  {
+   "id": "k_n2_0153_s1",
+   "char": "庁",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "職"
+   ],
+   "taggable_words": "官庁 相当 いる"
+  },
+  {
+   "id": "k_n2_0162_s2",
+   "char": "募",
+   "kind": "no-tag",
+   "ambiguous": [
+    "入",
+    "札"
+   ],
+   "taggable_words": "公団 建設 計画 募集"
+  },
+  {
+   "id": "k_n2_0173_s1",
+   "char": "季",
+   "kind": "no-tag",
+   "ambiguous": [
+    "春"
+   ],
+   "taggable_words": "四季 うち 一番 好き"
+  },
+  {
+   "id": "k_n2_0176_s1",
+   "char": "著",
+   "kind": "no-tag",
+   "ambiguous": [
+    "書"
+   ],
+   "taggable_words": "有名 作家 また ベストセラー 著した"
+  },
+  {
+   "id": "k_n2_0178_s1",
+   "char": "庫",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "家"
+   ],
+   "taggable_words": "車庫 付き 借りた"
+  },
+  {
+   "id": "k_n2_0184_s1",
+   "char": "布",
+   "kind": "no-tag",
+   "ambiguous": [
+    "種",
+    "広"
+   ],
+   "taggable_words": "この 昆虫 日本 分布 いる"
+  },
+  {
+   "id": "k_n2_0195_s2",
+   "char": "複",
+   "kind": "no-tag",
+   "ambiguous": [
+    "得",
+    "彼"
+   ],
+   "taggable_words": "アジア 宗教 閃き 複数 素晴らしい 彫刻 生み出した"
+  },
+  {
+   "id": "k_n2_0204_s2",
+   "char": "巻",
+   "kind": "no-tag",
+   "ambiguous": [
+    "行"
+   ],
+   "taggable_words": "寝巻 学校 しまった"
+  },
+  {
+   "id": "k_n2_0221_s1",
+   "char": "薄",
+   "kind": "no-tag",
+   "ambiguous": [
+    "光",
+    "中",
+    "彼",
+    "顔",
+    "見"
+   ],
+   "taggable_words": "薄暗い"
+  },
+  {
+   "id": "k_n2_0229_s1",
+   "char": "純",
+   "kind": "no-tag",
+   "ambiguous": [
+    "君"
+   ],
+   "taggable_words": "意外 純情"
+  },
+  {
+   "id": "k_n2_0229_s2",
+   "char": "純",
+   "kind": "no-tag",
+   "ambiguous": [
+    "子",
+    "心",
+    "持"
+   ],
+   "taggable_words": "その 純粋"
+  },
+  {
+   "id": "k_n2_0237_s1",
+   "char": "漁",
+   "kind": "no-tag",
+   "ambiguous": [
+    "島",
+    "人",
+    "住"
+   ],
+   "taggable_words": "その 漁業 営む"
+  },
+  {
+   "id": "k_n2_0244_s1",
+   "char": "袋",
+   "kind": "no-tag",
+   "ambiguous": [
+    "欠"
+   ],
+   "taggable_words": "着物 足袋"
+  },
+  {
+   "id": "k_n2_0245_s2",
+   "char": "筆",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "編",
+    "中"
+   ],
+   "taggable_words": "小説 姉妹 執筆"
+  },
+  {
+   "id": "k_n2_0247_s1",
+   "char": "浴",
+   "kind": "no-tag",
+   "ambiguous": [
+    "春",
+    "田",
+    "見",
+    "露",
+    "目"
+   ],
+   "taggable_words": "それ じゃ もう いい みんな 浴衣 披"
+  },
+  {
+   "id": "k_n2_0247_s2",
+   "char": "浴",
+   "kind": "no-tag",
+   "ambiguous": [
+    "楽"
+   ],
+   "taggable_words": "では 年中 海水浴"
+  },
+  {
+   "id": "k_n2_0264_s1",
+   "char": "濃",
+   "kind": "no-tag",
+   "ambiguous": [
+    "水",
+    "方"
+   ],
+   "taggable_words": "濃度 食塩 作り 教えて ください"
+  },
+  {
+   "id": "k_n2_0266_s1",
+   "char": "衣",
+   "kind": "no-tag",
+   "ambiguous": [
+    "春",
+    "田",
+    "見",
+    "露",
+    "目"
+   ],
+   "taggable_words": "それ じゃ もう いい みんな 浴衣 披"
+  },
+  {
+   "id": "k_n2_0266_s2",
+   "char": "衣",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "達"
+   ],
+   "taggable_words": "生きて 衣食住 必要"
+  },
+  {
+   "id": "k_n2_0271_s1",
+   "char": "泊",
+   "kind": "no-tag",
+   "ambiguous": [
+    "一"
+   ],
+   "taggable_words": "晩 泊めて"
+  },
+  {
+   "id": "k_n2_0289_s1",
+   "char": "炭",
+   "kind": "no-tag",
+   "ambiguous": [
+    "支",
+    "部",
+    "属"
+   ],
+   "taggable_words": "あの 炭鉱 労働 組合 いる"
+  },
+  {
+   "id": "k_n2_0301_s1",
+   "char": "刷",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "達",
+    "通"
+   ],
+   "taggable_words": "招待 状 刷り"
+  },
+  {
+   "id": "k_n2_0314_s1",
+   "char": "拝",
+   "kind": "no-tag",
+   "ambiguous": [
+    "不",
+    "届",
+    "野",
+    "郎",
+    "顔",
+    "拝"
+   ],
+   "taggable_words": "その もらう"
+  },
+  {
+   "id": "k_n2_0341_s2",
+   "char": "麦",
+   "kind": "no-tag",
+   "ambiguous": [
+    "粉",
+    "粉"
+   ],
+   "taggable_words": "そば そば うどん 普通 小麦"
+  },
+  {
+   "id": "k_n2_0345_s1",
+   "char": "粒",
+   "kind": "no-tag",
+   "ambiguous": [
+    "粒",
+    "涙"
+   ],
+   "taggable_words": "彼女 流れ 落ちた"
+  },
+  {
+   "id": "k_n2_0354_s1",
+   "char": "灰",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "父",
+    "青",
+    "持"
+   ],
+   "taggable_words": "灰色 ネクタイ いる"
+  },
+  {
+   "id": "k_n2_0358_s2",
+   "char": "釜",
+   "kind": "no-tag",
+   "ambiguous": [
+    "店",
+    "釜",
+    "絶",
+    "品"
+   ],
+   "taggable_words": "あの"
+  },
+  {
+   "id": "k_n2_0359_s1",
+   "char": "涼",
+   "kind": "no-tag",
+   "ambiguous": [
+    "風",
+    "通",
+    "良"
+   ],
+   "taggable_words": "ここ 涼む 場所"
+  },
+  {
+   "id": "k_n2_0361_s1",
+   "char": "貝",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "手",
+    "貝"
+   ],
+   "taggable_words": "化石"
+  },
+  {
+   "id": "k_n2_0368_s1",
+   "char": "瓦",
+   "kind": "no-tag",
+   "ambiguous": [
+    "家"
+   ],
+   "taggable_words": "あの 造り"
+  },
+  {
+   "id": "k_n2_0371_s1",
+   "char": "滴",
+   "kind": "no-tag",
+   "ambiguous": [
+    "気",
+    "密",
+    "性",
+    "窓"
+   ],
+   "taggable_words": "水滴 できる"
+  },
+  {
+   "id": "k_n2_0374_s1",
+   "char": "丼",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "丼"
+   ],
+   "taggable_words": "ご飯 食べた"
+  },
+  {
+   "id": "k_n2_0376_s2",
+   "char": "餅",
+   "kind": "no-tag",
+   "ambiguous": [
+    "餅",
+    "餅",
+    "屋"
+   ],
+   "taggable_words": ""
+  },
+  {
+   "id": "k_n2_0377_s2",
+   "char": "芯",
+   "kind": "no-tag",
+   "ambiguous": [
+    "本"
+   ],
+   "taggable_words": "ペン 芯"
+  },
+  {
+   "id": "k_n2_0380_s1",
+   "char": "麓",
+   "kind": "no-tag",
+   "ambiguous": [
+    "山",
+    "麓",
+    "日",
+    "山",
+    "登"
+   ],
+   "taggable_words": "昇る 早い ただ 一人 始めた"
+  },
+  {
+   "id": "k_n2_0381_s1",
+   "char": "稽",
+   "kind": "no-tag",
+   "ambiguous": [
+    "六",
+    "歳"
+   ],
+   "taggable_words": "彼女 ピアノ 始めた"
+  },
+  {
+   "id": "k_n2_0392_s1",
+   "char": "潰",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "平",
+    "然",
+    "取",
+    "引"
+   ],
+   "taggable_words": ""
+  },
+  {
+   "id": "k_n2_0392_s2",
+   "char": "潰",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "私"
+   ],
+   "taggable_words": "帽子 ちゃん"
+  },
+  {
+   "id": "k_n2_0393_s1",
+   "char": "箋",
+   "kind": "no-tag",
+   "ambiguous": [
+    "便",
+    "打",
+    "出"
+   ],
+   "taggable_words": "その 校 章 いる"
+  },
+  {
+   "id": "k_n2_0395_s1",
+   "char": "肘",
+   "kind": "no-tag",
+   "ambiguous": [
+    "私",
+    "肘",
+    "押"
+   ],
+   "taggable_words": "彼女 ちょっと"
+  },
+  {
+   "id": "k_n2_0396_s1",
+   "char": "遜",
+   "kind": "no-tag",
+   "ambiguous": [
+    "彼",
+    "賞",
+    "賛"
+   ],
+   "taggable_words": "謙遜 値する"
+  },
+  {
+   "id": "k_n2_0396_s2",
+   "char": "遜",
+   "kind": "no-tag",
+   "ambiguous": [
+    "論",
+    "者",
+    "思"
+   ],
+   "taggable_words": "日本 こう 謙遜 態度 少ない 残念"
+  },
+  {
+   "id": "k_n2_0398_s1",
+   "char": "隙",
+   "kind": "no-tag",
+   "ambiguous": [
+    "歯",
+    "空"
+   ],
+   "taggable_words": "抜けて 隙間"
+  },
+  {
+   "id": "k_n2_0006_s1",
+   "char": "県",
+   "kind": "partial",
+   "unresolved": [
+    "千葉"
+   ]
+  },
+  {
+   "id": "k_n2_0157_s1",
+   "char": "版",
+   "kind": "partial",
+   "unresolved": [
+    "出"
+   ]
+  },
+  {
+   "id": "k_n2_0189_s1",
+   "char": "希",
+   "kind": "partial",
+   "unresolved": [
+    "就"
+   ]
+  },
+  {
+   "id": "k_n2_0287_s1",
+   "char": "郊",
+   "kind": "partial",
+   "unresolved": [
+    "住宅街"
+   ]
+  },
+  {
+   "id": "k_n2_0080_s1",
+   "char": "央",
+   "kind": "partial",
+   "unresolved": [
+    "乗",
+    "換"
+   ]
+  },
+  {
+   "id": "k_n2_0313_s1",
+   "char": "叫",
+   "kind": "partial",
+   "unresolved": [
+    "大声"
+   ]
+  },
+  {
+   "id": "k_n2_0315_s1",
+   "char": "氷",
+   "kind": "partial",
+   "unresolved": [
+    "溶"
+   ]
+  },
+  {
+   "id": "k_n2_0320_s1",
+   "char": "粉",
+   "kind": "partial",
+   "unresolved": [
+    "買"
+   ]
+  },
+  {
+   "id": "k_n2_0046_s1",
+   "char": "技",
+   "kind": "partial",
+   "unresolved": [
+    "見",
+    "素晴"
+   ]
+  },
+  {
+   "id": "k_n2_0105_s1",
+   "char": "航",
+   "kind": "partial",
+   "unresolved": [
+    "働"
+   ]
+  },
+  {
+   "id": "k_n2_0112_s1",
+   "char": "久",
+   "kind": "partial",
+   "unresolved": [
+    "田中"
+   ]
+  },
+  {
+   "id": "k_n2_0367_s1",
+   "char": "畜",
+   "kind": "partial",
+   "unresolved": [
+    "営"
+   ]
+  },
+  {
+   "id": "k_n2_0216_s1",
+   "char": "章",
+   "kind": "partial",
+   "unresolved": [
+    "面白",
+    "第三",
+    "特"
+   ]
+  },
+  {
+   "id": "k_n2_0370_s1",
+   "char": "曇",
+   "kind": "partial",
+   "unresolved": [
+    "見"
+   ]
+  },
+  {
+   "id": "k_n2_0093_s1",
+   "char": "販",
+   "kind": "partial",
+   "unresolved": [
+    "新製品"
+   ]
+  },
+  {
+   "id": "k_n2_0120_s1",
+   "char": "倍",
+   "kind": "partial",
+   "unresolved": [
+    "値段"
+   ]
+  },
+  {
+   "id": "k_n2_0355_s1",
+   "char": "菓",
+   "kind": "partial",
+   "unresolved": [
+    "手作"
+   ]
+  },
+  {
+   "id": "k_n2_0036_s1",
+   "char": "象",
+   "kind": "partial",
+   "unresolved": [
+    "見"
+   ]
+  },
+  {
+   "id": "k_n2_0295_s1",
+   "char": "珍",
+   "kind": "partial",
+   "unresolved": [
+    "見"
+   ]
+  },
+  {
+   "id": "k_n2_0174_s1",
+   "char": "星",
+   "kind": "partial",
+   "unresolved": [
+    "見"
+   ]
+  },
+  {
+   "id": "k_n2_0183_s1",
+   "char": "底",
+   "kind": "partial",
+   "unresolved": [
+    "見"
+   ]
+  },
+  {
+   "id": "k_n2_0256_s1",
+   "char": "兆",
+   "kind": "partial",
+   "unresolved": [
+    "見",
+    "始"
+   ]
+  },
+  {
+   "id": "k_n2_0352_s1",
+   "char": "塔",
+   "kind": "partial",
+   "unresolved": [
+    "見",
+    "街全体"
+   ]
+  },
+  {
+   "id": "k_n2_0263_s1",
+   "char": "殿",
+   "kind": "partial",
+   "unresolved": [
+    "撮"
+   ]
+  },
+  {
+   "id": "k_n2_0164_s1",
+   "char": "仏",
+   "kind": "partial",
+   "unresolved": [
+    "毎朝壇",
+    "参"
+   ]
+  },
+  {
+   "id": "k_n2_0306_s1",
+   "char": "匹",
+   "kind": "partial",
+   "unresolved": [
+    "三飼"
+   ]
+  },
+  {
+   "id": "k_n2_0250_s1",
+   "char": "封",
+   "kind": "partial",
+   "unresolved": [
+    "入"
+   ]
+  },
+  {
+   "id": "k_n2_0062_s1",
+   "char": "谷",
+   "kind": "partial",
+   "unresolved": [
+    "深"
+   ]
+  },
+  {
+   "id": "k_n2_0096_s1",
+   "char": "幅",
+   "kind": "partial",
+   "unresolved": [
+    "広"
+   ]
+  },
+  {
+   "id": "k_n2_0276_s1",
+   "char": "浅",
+   "kind": "partial",
+   "unresolved": [
+    "泳"
+   ]
+  },
+  {
+   "id": "k_n2_0360_s1",
+   "char": "舟",
+   "kind": "partial",
+   "unresolved": [
+    "渡"
+   ]
+  },
+  {
+   "id": "k_n2_0065_s1",
+   "char": "管",
+   "kind": "partial",
+   "unresolved": [
+    "壊"
+   ]
+  },
+  {
+   "id": "k_n2_0326_s1",
+   "char": "瓶",
+   "kind": "partial",
+   "unresolved": [
+    "入"
+   ]
+  },
+  {
+   "id": "k_n2_0068_s1",
+   "char": "細",
+   "kind": "partial",
+   "unresolved": [
+    "裏道"
+   ]
+  },
+  {
+   "id": "k_n2_0071_s1",
+   "char": "湾",
+   "kind": "partial",
+   "unresolved": [
+    "広"
+   ]
+  },
+  {
+   "id": "k_n2_0087_s1",
+   "char": "療",
+   "kind": "partial",
+   "unresolved": [
+    "進"
+   ]
+  },
+  {
+   "id": "k_n2_0249_s1",
+   "char": "宝",
+   "kind": "partial",
+   "unresolved": [
+    "出",
+    "思"
+   ]
+  },
+  {
+   "id": "k_n2_0267_s1",
+   "char": "肩",
+   "kind": "partial",
+   "unresolved": [
+    "笑"
+   ]
+  },
+  {
+   "id": "k_n2_0098_s1",
+   "char": "貿",
+   "kind": "partial",
+   "unresolved": [
+    "働"
+   ]
+  },
+  {
+   "id": "k_n2_0108_s1",
+   "char": "禁",
+   "kind": "partial",
+   "unresolved": [
+    "喫煙"
+   ]
+  },
+  {
+   "id": "k_n2_0130_s1",
+   "char": "玉",
+   "kind": "partial",
+   "unresolved": [
+    "遊"
+   ]
+  },
+  {
+   "id": "k_n2_0252_s1",
+   "char": "砂",
+   "kind": "partial",
+   "unresolved": [
+    "遊"
+   ]
+  },
+  {
+   "id": "k_n2_0272_s1",
+   "char": "黄",
+   "kind": "partial",
+   "unresolved": [
+    "銀杏"
+   ]
+  },
+  {
+   "id": "k_n2_0300_s1",
+   "char": "虫",
+   "kind": "partial",
+   "unresolved": [
+    "聞"
+   ]
+  },
+  {
+   "id": "k_n2_0284_s1",
+   "char": "乳",
+   "kind": "partial",
+   "unresolved": [
+    "一杯飲"
+   ]
+  },
+  {
+   "id": "k_n2_0223_s1",
+   "char": "秒",
+   "kind": "partial",
+   "unresolved": [
+    "動",
+    "三間"
+   ]
+  },
+  {
+   "id": "k_n2_0128_s1",
+   "char": "爆",
+   "kind": "partial",
+   "unresolved": [
+    "報"
+   ]
+  },
+  {
+   "id": "k_n2_0144_s1",
+   "char": "囲",
+   "kind": "partial",
+   "unresolved": [
+    "座"
+   ]
+  },
+  {
+   "id": "k_n2_0186_s1",
+   "char": "宇",
+   "kind": "partial",
+   "unresolved": [
+    "憧"
+   ]
+  },
+  {
+   "id": "k_n2_0317_s1",
+   "char": "棒",
+   "kind": "partial",
+   "unresolved": [
+    "地面",
+    "描"
+   ]
+  },
+  {
+   "id": "k_n2_0135_s1",
+   "char": "羽",
+   "kind": "partial",
+   "unresolved": [
+    "落"
+   ]
+  },
+  {
+   "id": "k_n2_0198_s1",
+   "char": "栄",
+   "kind": "partial",
+   "unresolved": [
+    "含"
+   ]
+  },
+  {
+   "id": "k_n2_0143_s1",
+   "char": "齢",
+   "kind": "partial",
+   "unresolved": [
+    "聞"
+   ]
+  },
+  {
+   "id": "k_n2_0270_s1",
+   "char": "荷",
+   "kind": "partial",
+   "unresolved": [
+    "詰"
+   ]
+  },
+  {
+   "id": "k_n2_0154_s1",
+   "char": "城",
+   "kind": "partial",
+   "unresolved": [
+    "観光客",
+    "大阪"
+   ]
+  },
+  {
+   "id": "k_n2_0155_s1",
+   "char": "患",
+   "kind": "partial",
+   "unresolved": [
+    "出"
+   ]
+  },
+  {
+   "id": "k_n2_0291_s1",
+   "char": "冊",
+   "kind": "partial",
+   "unresolved": [
+    "三買"
+   ]
+  },
+  {
+   "id": "k_n2_0169_s1",
+   "char": "昇",
+   "kind": "partial",
+   "unresolved": [
+    "山頂",
+    "目指"
+   ]
+  },
+  {
+   "id": "k_n2_0296_s1",
+   "char": "卵",
+   "kind": "partial",
+   "unresolved": [
+    "二個食"
+   ]
+  },
+  {
+   "id": "k_n2_0177_s1",
+   "char": "誌",
+   "kind": "partial",
+   "unresolved": [
+    "買"
+   ]
+  },
+  {
+   "id": "k_n2_0255_s1",
+   "char": "腕",
+   "kind": "partial",
+   "unresolved": [
+    "持",
+    "痛"
+   ]
+  },
+  {
+   "id": "k_n2_0190_s1",
+   "char": "触",
+   "kind": "partial",
+   "unresolved": [
+    "喜"
+   ]
+  },
+  {
+   "id": "k_n2_0191_s1",
+   "char": "依",
+   "kind": "partial",
+   "unresolved": [
+    "報告書"
+   ]
+  },
+  {
+   "id": "k_n2_0201_s1",
+   "char": "骨",
+   "kind": "partial",
+   "unresolved": [
+    "柔"
+   ]
+  },
+  {
+   "id": "k_n2_0210_s1",
+   "char": "紹",
+   "kind": "partial",
+   "unresolved": [
+    "願"
+   ]
+  },
+  {
+   "id": "k_n2_0215_s1",
+   "char": "簡",
+   "kind": "partial",
+   "unresolved": [
+    "面白"
+   ]
+  },
+  {
+   "id": "k_n2_0336_s1",
+   "char": "泥",
+   "kind": "partial",
+   "unresolved": [
+    "汚"
+   ]
+  },
+  {
+   "id": "k_n2_0239_s1",
+   "char": "貯",
+   "kind": "partial",
+   "unresolved": [
+    "毎月少"
+   ]
+  },
+  {
+   "id": "k_n2_0240_s1",
+   "char": "硬",
+   "kind": "partial",
+   "unresolved": [
+    "一週間置"
+   ]
+  },
+  {
+   "id": "k_n2_0246_s1",
+   "char": "訓",
+   "kind": "partial",
+   "unresolved": [
+    "読"
+   ]
+  },
+  {
+   "id": "k_n2_0347_s1",
+   "char": "胃",
+   "kind": "partial",
+   "unresolved": [
+    "痛",
+    "食",
+    "辛"
+   ]
+  },
+  {
+   "id": "k_n2_0262_s1",
+   "char": "柔",
+   "kind": "partial",
+   "unresolved": [
+    "習"
+   ]
+  },
+  {
+   "id": "k_n2_0322_s1",
+   "char": "綿",
+   "kind": "partial",
+   "unresolved": [
+    "着心地"
+   ]
+  },
+  {
+   "id": "k_n2_0309_s1",
+   "char": "枝",
+   "kind": "partial",
+   "unresolved": [
+    "折"
+   ]
+  },
+  {
+   "id": "k_n2_0282_s1",
+   "char": "沈",
+   "kind": "partial",
+   "unresolved": [
+    "向"
+   ]
+  },
+  {
+   "id": "k_n2_0294_s1",
+   "char": "菜",
+   "kind": "partial",
+   "unresolved": [
+    "食"
+   ]
+  },
+  {
+   "id": "k_n2_0308_s1",
+   "char": "鋭",
+   "kind": "partial",
+   "unresolved": [
+    "切"
+   ]
+  },
+  {
+   "id": "k_n2_0319_s1",
+   "char": "拾",
+   "kind": "partial",
+   "unresolved": [
+    "届"
+   ]
+  },
+  {
+   "id": "k_n2_0330_s1",
+   "char": "隻",
+   "kind": "partial",
+   "unresolved": [
+    "停"
+   ]
+  },
+  {
+   "id": "k_n2_0344_s1",
+   "char": "鼻",
+   "kind": "partial",
+   "unresolved": [
+    "寒",
+    "続"
+   ]
+  },
+  {
+   "id": "k_n2_0356_s1",
+   "char": "帽",
+   "kind": "partial",
+   "unresolved": [
+    "暖"
+   ]
+  },
+  {
+   "id": "k_n2_0362_s1",
+   "char": "符",
+   "kind": "partial",
+   "unresolved": [
+    "二枚買"
+   ]
+  },
+  {
+   "id": "k_n2_0364_s1",
+   "char": "皿",
+   "kind": "partial",
+   "unresolved": [
+    "二枚持"
+   ]
+  },
+  {
+   "id": "k_n2_0375_s1",
+   "char": "斬",
+   "kind": "partial",
+   "unresolved": [
+    "振"
+   ]
+  }
+ ],
+ "summary": {
+  "tagged_before": 512,
+  "tagged_after": 530,
+  "hex_fixed": 2,
+  "no_tag_new": 18,
+  "partial_completed": 64,
+  "patch3": 3,
+  "skipped": 173
+ }
+}
