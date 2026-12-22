@@ -10036,13 +10036,13 @@
         },
         {
           "id": "k_n1_0097_s3",
-          "japanese": "彼は使い走りを頼まれた。",
-          "reading": "かれは つかいばしりを たのまれた。",
-          "romaji": "Kare wa tsukaibashiri o tanomareta.",
-          "meaning_bn": "তাকে রানার বা বার্তা বাহক হিসেবে পাঠানো হয়েছিল।",
-          "meaning_en": "He was asked to run an errand.",
-          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>使<rt>つか</rt></ruby>い<ruby>走<rt>ばし</rt></ruby>りを<ruby>頼<rt>たの</rt></ruby>まれた。",
-          "tts": "彼は使い走りを頼まれた。"
+          "japanese": "彼は東京への遣いに出された。",
+          "reading": "かれは とうきょうへの つかいに だされた。",
+          "romaji": "Kare wa Tōkyō e no tsukai ni dasareta.",
+          "meaning_bn": "তাকে টোকিওতে কাজে পাঠানো হয়েছিল।",
+          "meaning_en": "He was sent on an errand to Tokyo.",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>への<ruby>遣<rt>つか</rt></ruby>いに<ruby>出<rt>だ</rt></ruby>された。",
+          "tts": "彼は東京への遣いに出された。"
         }
       ],
       "stroke_order": {
@@ -55367,7 +55367,7 @@
           "japanese": "膝を擦りむいた。",
           "reading": "ひざを すりむいた。",
           "romaji": "Hiza o surimuita.",
-          "meaning_bn": "আমি আমার হাঁটু ছঁচে ফেলেছি।",
+          "meaning_bn": "আমি আমার হাঁটু ঘষে ফেলেছি।",
           "meaning_en": "I scraped my knee.",
           "japanese_ruby": "<ruby>膝<rt>ひざ</rt></ruby>を<ruby>擦<rt>す</rt></ruby>りむいた。",
           "tts": "膝を擦りむいた。"
@@ -58489,7 +58489,7 @@
           "japanese": "逸材を見逃すな。",
           "reading": "いつざいを みのがすな。",
           "romaji": "Itsuzai o minogasuna.",
-          "meaning_bn": "প্রতিভাবান ব্যক্তিদের অহংকার করা উচিত নয়।",
+          "meaning_bn": "প্রতিভাবান মানুষকে হাতছাড়া করো না।",
           "meaning_en": "Don't let a talented person slip away.",
           "japanese_ruby": "<ruby>逸材<rt>いつざい</rt></ruby>を<ruby>見逃<rt>みのが</rt></ruby>すな。",
           "tts": "逸材を見逃すな。"
@@ -61730,7 +61730,7 @@
           "japanese": "彼は友人と疎遠になった。",
           "reading": "かれは ゆうじんと そえんになった。",
           "romaji": "Kare wa yūjin to soen ni natta.",
-          "meaning_bn": "সে আমার থেকে অনেক দূরে চলে গেছে।",
+          "meaning_bn": "সে তার বন্ধুর থেকে দূরে সরে গেছে।",
           "meaning_en": "He grew distant from his friend.",
           "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>疎遠<rt>そえん</rt></ruby>になった。",
           "tts": "彼は友人と疎遠になった。"
@@ -75077,7 +75077,7 @@
           "japanese": "餓死者が出ないよう支援を。",
           "reading": "がししゃが でないよう しえんを。",
           "romaji": "Gashisha ga denai yō shien o.",
-          "meaning_bn": "ক্ষুধার্তদের সাহায্যের হাত বাড়িয়ে দিন।",
+          "meaning_bn": "যাতে কেউ ক্ষুধায় মরে না, সেজন্য সহায়তা দিন।",
           "meaning_en": "Provide aid so no one starves to death.",
           "japanese_ruby": "<ruby>餓死<rt>がし</rt></ruby>者が<ruby>出<rt>で</rt></ruby>ないよう<ruby>支援<rt>しえん</rt></ruby>を。",
           "tts": "餓死者が出ないよう支援を。"
@@ -92323,11 +92323,11 @@
         {
           "id": "k_n1_0939_s3",
           "japanese": "閑静な住宅街に住む。",
-          "reading": "かんせいな じゅうたくしがいに すむ。",
-          "romaji": "Kansei na jūtaku-gai ni sumu.",
-          "meaning_bn": "আমি একটি শান্ত আবাসিক এলাকায় থাকি।",
-          "meaning_en": "Live in a quiet residential area.",
-          "japanese_ruby": "<ruby>閑静<rt>かんせい</rt></ruby>な<ruby>住宅街<rt>じゅうたくしがい</rt></ruby>に<ruby>住<rt>す</rt></ruby>む。",
+          "reading": "かんせいな じゅうたくがいに すむ。",
+          "romaji": "Kansei na jūtakugai ni sumu.",
+          "meaning_bn": "আমি একটি শান্ত আবাসিক পাড়ায় থাকি।",
+          "meaning_en": "I live in a quiet residential area.",
+          "japanese_ruby": "<ruby>閑静<rt>かんせい</rt></ruby>な<ruby>住宅街<rt>じゅうたくがい</rt></ruby>に<ruby>住<rt>す</rt></ruby>む。",
           "tts": "閑静な住宅街に住む。"
         }
       ],
@@ -92696,11 +92696,11 @@
           "japanese_ruby": "<ruby>孫<rt>まご</rt></ruby>と<ruby>祖父母<rt>そふぼ</rt></ruby>は<ruby>仲睦<rt>なかむつ</rt></ruby>まじい<ruby>姿<rt>すがた</rt></ruby>で<ruby>写真<rt>しゃしん</rt></ruby>に<ruby>写<rt>うつ</rt></ruby>っていた。"
         },
         {
-          "id": "k_n1_0939_s3",
+          "id": "k_n1_0943_s3",
           "japanese": "曹長が命令を下した。",
           "reading": "そうちょうが めいれいを くだした。",
           "romaji": "Sōchō ga meirei o kudashita.",
-          "meaning_bn": "আমি একটি শান্ত আবাসিক এলাকায় থাকি।",
+          "meaning_bn": "সার্জেন্ট মেজর আদেশ দিলেন।",
           "meaning_en": "The sergeant major gave an order.",
           "japanese_ruby": "<ruby>曹長<rt>そうちょう</rt></ruby>が<ruby>命令<rt>めいれい</rt></ruby>を<ruby>下<rt>くだ</rt></ruby>した。",
           "tts": "曹長が命令を下した。"
@@ -101828,7 +101828,7 @@
           "japanese": "今朝は冷え込みが厳しく、庭の草に白い霜が降りていた。",
           "reading": "けさは ひえこみが きびしく、 にわの くさに しろい しもが おりていた。",
           "romaji": "Kesa wa hiekoni ga kibishiku, niwa no kusa ni shiroi shimo ga orite ita.",
-          "meaning_bn": "আজ সকালে খুব ঠান্ডা ছিল, উঠোনের ঘাসে সাদা তুষার জমে ছিল।",
+          "meaning_bn": "আজ সকালে খুব ঠান্ডা ছিল, উঠোনের ঘাসে সাদা কুয়াশা জমে ছিল।",
           "meaning_en": "It was very cold this morning, and white frost had settled on the grass in the garden.",
           "target": "霜",
           "target_reading": "しも",
@@ -103429,7 +103429,7 @@
           "japanese": "眉毛を整えた。",
           "reading": "まゆげを ととのえた。",
           "romaji": "Mayuge o totonoeta.",
-          "meaning_bn": "ভ্রু কুঁচকে সে তাকাল।",
+          "meaning_bn": "আমি আমার ভ্রু পরিষ্কার করে ছিলাম।",
           "meaning_en": "I trimmed my eyebrows.",
           "japanese_ruby": "<ruby>眉毛<rt>まゆげ</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えた。",
           "tts": "眉毛を整えた。"
@@ -104088,13 +104088,13 @@
         },
         {
           "id": "k_n1_1067_s3",
-          "japanese": "総合的な判断が必要だ。",
+          "japanese": "綜合的な判断が必要だ。",
           "reading": "そうごうてきな はんだんが ひつようだ。",
           "romaji": "Sōgō-teki na handan ga hitsuyō da.",
-          "meaning_bn": "সমগ্র পরিস্থিতি বিবেচনা করা প্রয়োজন।",
+          "meaning_bn": "সমগ্র পরিস্থিতি বিবেচনা করে সিদ্ধান্ত প্রয়োজন।",
           "meaning_en": "Comprehensive judgment is needed.",
-          "japanese_ruby": "<ruby>総合<rt>そうごう</rt></ruby>的な<ruby>判断<rt>はんだん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
-          "tts": "総合的な判断が必要だ。"
+          "japanese_ruby": "<ruby>綜合<rt>そうごう</rt></ruby>的な<ruby>判断<rt>はんだん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
+          "tts": "綜合的な判断が必要だ。"
         }
       ],
       "stroke_order": {
@@ -105458,7 +105458,7 @@
           "japanese": "蜂の巣を駆除した。",
           "reading": "はちのすを くじょした。",
           "romaji": "Hachi no su o kujo shita.",
-          "meaning_bn": "মৌমাছি ফুল থেকে মধু সংগ্রহ করছে।",
+          "meaning_bn": "আমরা মৌচাকটি সরিয়ে ফেলেছি।",
           "meaning_en": "We removed the beehive.",
           "japanese_ruby": "<ruby>蜂<rt>はち</rt></ruby>の<ruby>巣<rt>す</rt></ruby>を<ruby>駆除<rt>くじょ</rt></ruby>した。",
           "tts": "蜂の巣を駆除した。"
@@ -106344,7 +106344,7 @@
           "japanese": "雛祭りに飾りを出した。",
           "reading": "ひなまつりに かざりを だした。",
           "romaji": "Hina-matsuri ni kazari o dashita.",
-          "meaning_bn": "হিনা উৎসবের জন্য পুতুল সাজানো হলো।",
+          "meaning_bn": "পুতুল উৎসবের জন্য সাজসজ্জা বের করেছি।",
           "meaning_en": "We put out decorations for the Doll Festival.",
           "japanese_ruby": "<ruby>雛祭<rt>ひなまつ</rt></ruby>りに<ruby>飾<rt>かざ</rt></ruby>りを<ruby>出<rt>だ</rt></ruby>した。",
           "tts": "雛祭りに飾りを出した。"
@@ -118007,13 +118007,13 @@
         },
         {
           "id": "k_n1_1221_s3",
-          "japanese": "嵩高い山に登頂した。",
-          "reading": "かさだかい やまに とうちょうした。",
-          "romaji": "Kasataka yama ni tōchō shita.",
-          "meaning_bn": "উঁচু পাহাড়ের চূড়ায় উঠলাম।",
-          "meaning_en": "We reached the summit of a high mountain.",
-          "japanese_ruby": "<ruby>嵩高<rt>かさだか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>に<ruby>登頂<rt>とうちょう</rt></ruby>した。",
-          "tts": "嵩高い山に登頂した。"
+          "japanese": "大きな荷物は嵩張るので送った。",
+          "reading": "おおきな にもつは かさばるので おくった。",
+          "romaji": "Ōkina nimotsu wa kasabaru node okutta.",
+          "meaning_bn": "বড় মালপত্র জায়গা জায়গা করে, তাই পাঠিয়ে দিলাম।",
+          "meaning_en": "I sent the big luggage because it is bulky.",
+          "japanese_ruby": "<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>嵩張<rt>かさば</rt></ruby>るので<ruby>送<rt>おく</rt></ruby>った。",
+          "tts": "大きな荷物は嵩張るので送った。"
         }
       ],
       "stroke_order": {
@@ -118130,8 +118130,8 @@
           "id": "k_n1_1222_s3",
           "japanese": "髪を弄んでいる。",
           "reading": "かみを いじんでいる。",
-          "romaji": "Kami o ijin de iru.",
-          "meaning_bn": "হাওয়া চুলে এসে লাগছে।",
+          "romaji": "Kami o ijinde iru.",
+          "meaning_bn": "সে চুল নিয়ে খেলা করছে।",
           "meaning_en": "Playing with one's hair.",
           "japanese_ruby": "<ruby>髪<rt>かみ</rt></ruby>を<ruby>弄<rt>いじ</rt></ruby>んでいる。",
           "tts": "髪を弄んでいる。"
