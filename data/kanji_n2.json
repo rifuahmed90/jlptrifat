@@ -4422,12 +4422,12 @@
     },
     {
      "id": "k_n2_0045_s2",
-     "japanese": "新しいクラウンをかぶせる必要があります。",
+     "japanese": "新しいクラウンを被せる必要があります。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "আপনার একটি নতুন ক্রাউন লাগাতে হবে।",
      "meaning_en": "You have to have a new crown.",
-     "japanese_ruby": "<ruby>新<rt>あたら</rt></ruby>しいクラウンをかぶせる<ruby>必要<rt>ひつよう</rt></ruby>があります。",
+     "japanese_ruby": "<ruby>新<rt>あたら</rt></ruby>しいクラウンを<ruby>被せる<rt>かぶせ</rt></ruby><ruby>必要<rt>ひつよう</rt></ruby>があります。",
      "tts": "新しいクラウンをかぶせる必要があります。"
     }
    ],
@@ -12894,12 +12894,12 @@
    "examples": [
     {
      "id": "k_n2_0132_s1",
-     "japanese": "彼女のねらいは教師になることである。",
+     "japanese": "彼女の狙いは教師になることである。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে শিক্ষক হওয়ার লক্ষ্য রাখে।",
      "meaning_en": "She aims to become a teacher.",
-     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>のねらいは<ruby>教師<rt>きょうし</rt></ruby>になることである。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>狙い<rt>ねらい</rt></ruby>は<ruby>教師<rt>きょうし</rt></ruby>になることである。",
      "tts": "彼女のねらいは教師になることである。"
     },
     {
@@ -22646,12 +22646,12 @@
     },
     {
      "id": "k_n2_0233_s2",
-     "japanese": "私たちは祖先をうやまうべきだ。",
+     "japanese": "私たちは祖先を敬うべきだ。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "আমাদের পূর্বপুরুষদের পূজা করা উচিত।",
      "meaning_en": "We should worship our ancestors.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>祖先<rt>そせん</rt></ruby>をうやまうべきだ。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>祖先<rt>そせん</rt></ruby>を<ruby>敬う<rt>うやま</rt></ruby>べきだ。",
      "tts": "私たちは祖先をうやまうべきだ。"
     }
    ],
@@ -27356,7 +27356,7 @@
      "reading": "",
      "romaji": "",
      "meaning_bn": "যাই হোক, হিমায়িত চিংড়ি দিয়ে দাও।",
-     "meaning_en": "Have some frozen lobster at any rate.",
+     "meaning_en": "Have some frozen shrimp at any rate.",
      "japanese_ruby": "とにかく<ruby>冷凍<rt>れいとう</rt></ruby>エビを<ruby>与<rt>あた</rt></ruby>えよう。",
      "tts": "とにかく冷凍エビを与えよう。"
     }
@@ -32629,7 +32629,7 @@
      "romaji": "",
      "meaning_bn": "সোভা বাকউইট আটা থেকে তৈরি, এবং উদন ও কিশিমেন সাধারণ গমের আটা থেকে তৈরি।",
      "meaning_en": "Soba is made of buckwheat flour, and udon and kishimen are made of plain wheat flour.",
-     "japanese_ruby": "そばはそば<ruby>粉<rt>こ</rt></ruby>から、うどんやきしめんは<ruby>普通<rt>ふつう</rt></ruby>の小麦粉からできてるの。",
+     "japanese_ruby": "そばはそば<ruby>粉<rt>こ</rt></ruby>から、うどんやきしめんは<ruby>普通<rt>ふつう</rt></ruby>の<ruby>小麦粉<rt>こむぎこ</rt></ruby>からできてるの。",
      "tts": "そばはそば粉から、うどんやきしめんは普通の小麦粉からできてるの。"
     }
    ],
@@ -36365,12 +36365,12 @@
    "examples": [
     {
      "id": "k_n2_0381_s1",
-     "japanese": "彼女は六歳でピアノのけいこを始めた。",
+     "japanese": "彼女は六歳でピアノの稽古を始めた。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে ৬ বছর বয়স থেকে পিয়ানো শিক্ষা শুরু করেছিল।",
      "meaning_en": "She began lessons in piano at age 6.",
-     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>六歳<rt>ろくさい</rt></ruby>でピアノのけいこを<ruby>始<rt>はじ</rt></ruby>めた。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>六歳<rt>ろくさい</rt></ruby>でピアノの<ruby>稽古<rt>けいこ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
      "tts": "彼女は六歳でピアノのけいこを始めた。"
     },
     {
@@ -36475,22 +36475,22 @@
    "examples": [
     {
      "id": "k_n2_0382_s1",
-     "japanese": "彼は私たちの要求をきっぱりとけった。",
+     "japanese": "彼は私たちの要求をきっぱりと蹴った。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে আমাদের দাবি সরাসরি প্রত্যাখ্যান করেছিল।",
      "meaning_en": "He rejected our demand flatly.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>たちの<ruby>要求<rt>ようきゅう</rt></ruby>をきっぱりとけった。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>たちの<ruby>要求<rt>ようきゅう</rt></ruby>をきっぱりと<ruby>蹴った<rt>け</rt></ruby>。",
      "tts": "彼は私たちの要求をきっぱりとけった。"
     },
     {
      "id": "k_n2_0382_s2",
-     "japanese": "けってドアを開けるな。",
+     "japanese": "蹴ってドアを開けるな。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "লাথি মেরে দরজা খুলবেন না।",
      "meaning_en": "Don't kick the door open.",
-     "japanese_ruby": "けってドアを<ruby>開<rt>あ</rt></ruby>けるな。",
+     "japanese_ruby": "<ruby>蹴って<rt>け</rt></ruby>ドアを<ruby>開<rt>あ</rt></ruby>けるな。",
      "tts": "けってドアを開けるな。"
     }
    ],
@@ -36598,12 +36598,12 @@
    "examples": [
     {
      "id": "k_n2_0383_s1",
-     "japanese": "このふたはあのジャーのふただ。",
+     "japanese": "この蓋はあのジャーの蓋だ。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "এই ঢাকনাটি ওই জারের সাথে যায়।",
      "meaning_en": "This lid belongs with that jar.",
-     "japanese_ruby": "このふたはあのジャーのふただ。",
+     "japanese_ruby": "この<ruby>蓋<rt>ふた</rt></ruby>はあのジャーの<ruby>蓋<rt>ふた</rt></ruby>だ。",
      "tts": "このふたはあのジャーのふただ。"
     },
     {
@@ -36708,12 +36708,12 @@
    "examples": [
     {
      "id": "k_n2_0384_s1",
-     "japanese": "額の汗をふきなさい。",
+     "japanese": "額の汗を拭きなさい。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "আপনার কপাল থেকে ঘাম মুছে ফেলুন।",
      "meaning_en": "Wipe the sweat from your brow.",
-     "japanese_ruby": "<ruby>額<rt>ひたい</rt></ruby>の<ruby>汗<rt>あせ</rt></ruby>をふきなさい。",
+     "japanese_ruby": "<ruby>額<rt>ひたい</rt></ruby>の<ruby>汗<rt>あせ</rt></ruby>を<ruby>拭きなさい<rt>ふき</rt></ruby>。",
      "tts": "額の汗をふきなさい。"
     },
     {
@@ -36807,12 +36807,12 @@
    "examples": [
     {
      "id": "k_n2_0385_s1",
-     "japanese": "彼はコーヒー豆をいっている。",
+     "japanese": "彼はコーヒー豆を煎っている。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে কফি বিন রোস্ট করছে।",
      "meaning_en": "He is roasting coffee beans.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>はコーヒー<ruby>豆<rt>まめ</rt></ruby>をいっている。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>はコーヒー<ruby>豆<rt>まめ</rt></ruby>を<ruby>煎って<rt>い</rt></ruby>いる。",
      "tts": "彼はコーヒー豆をいっている。"
     }
    ],
@@ -36912,12 +36912,12 @@
     },
     {
      "id": "k_n2_0386_s2",
-     "japanese": "犬は見知らぬ人の匂いをかいだ。",
+     "japanese": "犬は見知らぬ人の匂いを嗅いだ。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "কুকুরটি আগন্তুককে শুঁকেছিল।",
      "meaning_en": "The dog sniffed at the stranger.",
-     "japanese_ruby": "<ruby>犬<rt>いぬ</rt></ruby>は<ruby>見知<rt>みし</rt></ruby>らぬ<ruby>人<rt>ひと</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>いをかいだ。",
+     "japanese_ruby": "<ruby>犬<rt>いぬ</rt></ruby>は<ruby>見知<rt>みし</rt></ruby>らぬ<ruby>人<rt>ひと</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>いを<ruby>嗅いだ<rt>か</rt></ruby>。",
      "tts": "犬は見知らぬ人の匂いをかいだ。"
     }
    ],
@@ -37013,12 +37013,12 @@
    "examples": [
     {
      "id": "k_n2_0387_s1",
-     "japanese": "彼女はなぜかふさいでいる。",
+     "japanese": "彼女はなぜか塞いでいる。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে কোনো কারণ ছাড়াই মনমরা দেখাচ্ছে।",
      "meaning_en": "She looks blue for some reason.",
-     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>はなぜかふさいでいる。",
+     "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>はなぜか<ruby>塞いでいる<rt>ふさ</rt></ruby>。",
      "tts": "彼女はなぜかふさいでいる。"
     },
     {
@@ -37293,12 +37293,12 @@
    "examples": [
     {
      "id": "k_n2_0390_s1",
-     "japanese": "私は石につまずいて、足首をひねってしまった。",
+     "japanese": "私は石につまずいて、足首を捻ってしまった。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "আমি পাথরে হোঁচট খেয়ে আমার গোড়ালি মচকে ফেলেছিলাম।",
      "meaning_en": "I tripped on a stone, twisting my ankle.",
-     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>石<rt>いし</rt></ruby>につまずいて、<ruby>足首<rt>あしくび</rt></ruby>をひねってしまった。",
+     "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>石<rt>いし</rt></ruby>につまずいて、<ruby>足首<rt>あしくび</rt></ruby>を<ruby>捻って<rt>ひね</rt></ruby>しまった。",
      "tts": "私は石につまずいて、足首をひねってしまった。"
     }
    ],
@@ -37489,22 +37489,22 @@
    "examples": [
     {
      "id": "k_n2_0392_s1",
-     "japanese": "彼は平然と取引をつぶしました。",
+     "japanese": "彼は平然と取引を潰しました。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে ভ্রুক্ষেপ না করেই চুক্তিটি ডুবিয়ে দিয়েছিল।",
      "meaning_en": "He sank the deal without batting an eyelash.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>平然<rt>へいぜん</rt></ruby>と<ruby>取引<rt>とりひき</rt></ruby>をつぶしました。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>平然<rt>へいぜん</rt></ruby>と<ruby>取引<rt>とりひき</rt></ruby>を<ruby>潰しました<rt>つぶ</rt></ruby>。",
      "tts": "彼は平然と取引をつぶしました。"
     },
     {
      "id": "k_n2_0392_s2",
-     "japanese": "彼は私の帽子をぺちゃんこにつぶした。",
+     "japanese": "彼は私の帽子をぺちゃんこに潰した。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "সে আমার টুপিটি চ্যাপ্টা করে থেঁতলে ফেলেছিল।",
      "meaning_en": "He squashed my hat flat.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>帽子<rt>ぼうし</rt></ruby>をぺちゃんこにつぶした。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>帽子<rt>ぼうし</rt></ruby>をぺちゃんこに<ruby>潰した<rt>つぶ</rt></ruby>。",
      "tts": "彼は私の帽子をぺちゃんこにつぶした。"
     }
    ],
@@ -37710,22 +37710,22 @@
    "examples": [
     {
      "id": "k_n2_0394_s1",
-     "japanese": "彼らは私たちの成功をうらやんでいる。",
+     "japanese": "彼らは私たちの成功を羨んでいる。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "তারা আমাদের সাফল্যের জন্য ঈর্ষা করে।",
      "meaning_en": "They are jealous of our success.",
-     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>私<rt>わたし</rt></ruby>たちの<ruby>成功<rt>せいこう</rt></ruby>をうらやんでいる。",
+     "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>私<rt>わたし</rt></ruby>たちの<ruby>成功<rt>せいこう</rt></ruby>を<ruby>羨んでいる<rt>うらや</rt></ruby>。",
      "tts": "彼らは私たちの成功をうらやんでいる。"
     },
     {
      "id": "k_n2_0394_s2",
-     "japanese": "他人の幸運をうらやんではいけない。",
+     "japanese": "他人の幸運を羨んではいけない。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "অন্যদের তাদের সৌভাগ্যের জন্য ঈর্ষা করবেন না।",
      "meaning_en": "Don't envy others for their good luck.",
-     "japanese_ruby": "<ruby>他人<rt>たにん</rt></ruby>の<ruby>幸運<rt>こううん</rt></ruby>をうらやんではいけない。",
+     "japanese_ruby": "<ruby>他人<rt>たにん</rt></ruby>の<ruby>幸運<rt>こううん</rt></ruby>を<ruby>羨んでは<rt>うらや</rt></ruby>いけない。",
      "tts": "他人の幸運をうらやんではいけない。"
     }
    ],
@@ -38018,22 +38018,22 @@
    "examples": [
     {
      "id": "k_n2_0397_s1",
-     "japanese": "その教会は１１７３年までさかのぼる。",
+     "japanese": "その教会は１１７３年まで遡る。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "গির্জাটি ১১৭৩ সাল পর্যন্ত পুরনো।",
      "meaning_en": "The church dates back to 1173.",
-     "japanese_ruby": "その<ruby>教会<rt>きょうかい</rt></ruby>は１１７３<ruby>年<rt>ねん</rt></ruby>までさかのぼる。",
+     "japanese_ruby": "その<ruby>教会<rt>きょうかい</rt></ruby>は１１７３<ruby>年<rt>ねん</rt></ruby>まで<ruby>遡る<rt>さかのぼ</rt></ruby>。",
      "tts": "その教会は１１７３年までさかのぼる。"
     },
     {
      "id": "k_n2_0397_s2",
-     "japanese": "鮭は川をさかのぼって砂に産卵する。",
+     "japanese": "鮭は川を遡って砂に産卵する。",
      "reading": "",
      "romaji": "",
      "meaning_bn": "স্যামন মাছ নদীর ওপরে গিয়ে বালিতে ডিম পাড়ে।",
      "meaning_en": "Salmon go up the river and lay their eggs in the sand.",
-     "japanese_ruby": "<ruby>鮭<rt>さけ</rt></ruby>は<ruby>川<rt>かわ</rt></ruby>をさかのぼって<ruby>砂<rt>すな</rt></ruby>に<ruby>産卵<rt>さんらん</rt></ruby>する。",
+     "japanese_ruby": "<ruby>鮭<rt>さけ</rt></ruby>は<ruby>川<rt>かわ</rt></ruby>を<ruby>遡って<rt>さかのぼ</rt></ruby><ruby>砂<rt>すな</rt></ruby>に<ruby>産卵<rt>さんらん</rt></ruby>する。",
      "tts": "鮭は川をさかのぼって砂に産卵する。"
     }
    ],
