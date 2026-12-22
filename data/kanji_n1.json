@@ -597,7 +597,7 @@
           "romaji": "",
           "meaning_bn": "তিনি একসময় ফুকুদা ঘরানার অন্তর্ভুক্ত ছিলেন।",
           "meaning_en": "He once belonged to the Fukuda faction.",
-          "japanese_ruby": "彼は<ruby>福田<rt>ふくだ</rt></ruby><ruby>派<rt>は</rt></ruby>に<ruby>属<rt>ぞく</rt></ruby>していました。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>福田<rt>ふくだ</rt></ruby><ruby>派<rt>は</rt></ruby>に<ruby>属<rt>ぞく</rt></ruby>していました。",
           "tts": "彼は福田派に属していました。"
         }
       ],
@@ -1204,7 +1204,7 @@
           "romaji": "",
           "meaning_bn": "সেই প্রদেশের গভর্নর জুলাইয়ের নির্বাচনে বিজয় অর্জন করেছিলেন।",
           "meaning_en": "The prefectural governor got the upper hand in the July elections.",
-          "japanese_ruby": "その<ruby>県知事<rt>けんちじ</rt></ruby>は７月の<ruby>選挙<rt>せんきょ</rt></ruby>で<ruby>勝利<rt>しょうり</rt></ruby>をおさめました。",
+          "japanese_ruby": "その<ruby>県知事<rt>けんちじ</rt></ruby>は７<ruby>月<rt>がつ</rt></ruby>の<ruby>選挙<rt>せんきょ</rt></ruby>で<ruby>勝利<rt>しょうり</rt></ruby>をおさめました。",
           "tts": "その県知事は７月の選挙で勝利をおさめました。"
         },
         {
@@ -1332,7 +1332,7 @@
           "romaji": "",
           "meaning_bn": "বড় ভূমিকম্প হওয়া থেকে জরুরি ব্যবস্থা শেষ হওয়া পর্যন্ত উদ্ধারকাজের ধারাবাহিকতা এটি।",
           "meaning_en": "We are interested in the flow of evacuation events from the occurrence of a large earthquake to the conclusion of emergency countermeasures.",
-          "japanese_ruby": "<ruby>大地震<rt>だいじしん</rt></ruby>の<ruby>発生<rt>はっせい</rt></ruby>から、<ruby>応急対策<rt>おうきゅうたいさく</rt></ruby>の<ruby>収束<rt>しゅうそく</rt></ruby>までの<ruby>避難<rt>ひなん</rt></ruby>の流れです。",
+          "japanese_ruby": "<ruby>大地震<rt>だいじしん</rt></ruby>の<ruby>発生<rt>はっせい</rt></ruby>から、<ruby>応急<rt>おうきゅう</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>の<ruby>収束<rt>しゅうそく</rt></ruby>までの<ruby>避難<rt>ひなん</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れです。",
           "tts": "大地震の発生から、応急対策の収束までの避難の流れです。"
         }
       ],
@@ -1523,7 +1523,7 @@
           "romaji": "",
           "meaning_bn": "দুই বছরের কারাদণ্ডের রায়ে জেলা সরকারি আইনজীবী সন্তুষ্ট ছিলেন না।",
           "meaning_en": "The district attorney wasn't content with a two-year sentence.",
-          "japanese_ruby": "<ruby>懲役<rt>ちょうえき</rt></ruby>２年の<ruby>判決<rt>はんけつ</rt></ruby>に<ruby>地方検事<rt>ちほうけんじ</rt></ruby>は<ruby>不満<rt>ふまん</rt></ruby>だった。",
+          "japanese_ruby": "<ruby>懲役<rt>ちょうえき</rt></ruby>２<ruby>年<rt>ねん</rt></ruby>の<ruby>判決<rt>はんけつ</rt></ruby>に<ruby>地方<rt>ちほう</rt></ruby><ruby>検事<rt>けんじ</rt></ruby>は<ruby>不満<rt>ふまん</rt></ruby>だった。",
           "tts": "懲役２年の判決に地方検事は不満だった。"
         }
       ],
@@ -1928,7 +1928,7 @@
           "romaji": "",
           "meaning_bn": "কিন্তু আপনারা আমাদের সাক্ষ্য মেনে নিচ্ছেন না।",
           "meaning_en": "But still you people do not accept our testimony.",
-          "japanese_ruby": "しかし、あなた方は私たちの<ruby>証<rt>あかし</rt></ruby>を受け入れません。",
+          "japanese_ruby": "しかし、あなた<ruby>方<rt>がた</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>たちの<ruby>証<rt>あかし</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>入<rt>い</rt></ruby>れません。",
           "tts": "しかし、あなた方は私たちの証を受け入れません。"
         },
         {
@@ -2139,7 +2139,7 @@
           "romaji": "",
           "meaning_bn": "শিক্ষা প্রতিষ্ঠান সম্প্রসারণের জন্য আরও বেশি অর্থ চাই মানুষের।",
           "meaning_en": "People want more money to expand educational institutions.",
-          "japanese_ruby": "<ruby>教育施設<rt>きょういくしせつ</rt></ruby>を<ruby>拡充<rt>かくじゅう</rt></ruby>する金をもっと多くと望んでいる。",
+          "japanese_ruby": "<ruby>教育<rt>きょういく</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>を<ruby>拡充<rt>かくじゅう</rt></ruby>する<ruby>金<rt>かね</rt></ruby>をもっと<ruby>多<rt>おお</rt></ruby>くと<ruby>望<rt>のぞ</rt></ruby>んでいる。",
           "tts": "教育施設を拡充する金をもっと多くと望んでいる。"
         },
         {
@@ -2334,7 +2334,7 @@
           "romaji": "",
           "meaning_bn": "আগামী বছর থেকে জাপানে বার্ধক্য পরিচর্যা বিমা ব্যবস্থা শুরু হচ্ছে তাই না?",
           "meaning_en": "The new national elder-care insurance system starts next year, right?",
-          "japanese_ruby": "<ruby>来年<rt>らいねん</rt></ruby>から<ruby>日本<rt>にほん</rt></ruby>では<ruby>介護保険制度<rt>かいごほけんせいど</rt></ruby>が始まるね。",
+          "japanese_ruby": "<ruby>来年<rt>らいねん</rt></ruby>から<ruby>日本<rt>にほん</rt></ruby>では<ruby>介護<rt>かいご</rt></ruby><ruby>保険<rt>ほけん</rt></ruby><ruby>制度<rt>せいど</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるね。",
           "tts": "来年から日本では介護保険制度が始まるね。"
         },
         {
@@ -2344,7 +2344,7 @@
           "romaji": "",
           "meaning_bn": "তারা অবসরের কিছু সময় অসুস্থ মানুষের পরিচর্যায় ব্যয় করে।",
           "meaning_en": "They give part of their spare time to take care of the sick.",
-          "japanese_ruby": "彼らは手の空いた<ruby>時間<rt>じかん</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>病人<rt>びょうじん</rt></ruby>の<ruby>介護<rt>かいご</rt></ruby>にあてている。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>手<rt>て</rt></ruby>の<ruby>空<rt>あ</rt></ruby>いた<ruby>時間<rt>じかん</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>病人<rt>びょうにん</rt></ruby>の<ruby>介護<rt>かいご</rt></ruby>にあてている。",
           "tts": "彼らは手の空いた時間の一部を病人の介護にあてている。"
         }
       ],
@@ -2457,7 +2457,7 @@
           "romaji": "",
           "meaning_bn": "মামলার অগ্রগতির প্রতিটা খবর অনুগ্রহ করে আমাকে জানান।",
           "meaning_en": "Please keep me informed of the development of the case.",
-          "japanese_ruby": "その<ruby>事件<rt>じけん</rt></ruby>の<ruby>進展<rt>しんてん</rt></ruby>について<ruby>逐一<rt>ちくいち</rt></ruby>知らせてください。",
+          "japanese_ruby": "その<ruby>事件<rt>じけん</rt></ruby>の<ruby>進展<rt>しんてん</rt></ruby>について<ruby>逐一<rt>ちくいち</rt></ruby><ruby>知<rt>し</rt></ruby>らせてください。",
           "tts": "その事件の進展について逐一知らせてください。"
         },
         {
@@ -2669,7 +2669,7 @@
           "romaji": "",
           "meaning_bn": "চাঁদ উজ্জ্বলভাবে ঝলমল করছিল।",
           "meaning_en": "The moon was shining brightly.",
-          "japanese_ruby": "月は<ruby>鮮<rt>あざ</rt></ruby>やかに<ruby>輝<rt>かがや</rt></ruby>いていた。",
+          "japanese_ruby": "<ruby>月<rt>つき</rt></ruby>は<ruby>鮮<rt>あざ</rt></ruby>やかに<ruby>輝<rt>かがや</rt></ruby>いていた。",
           "tts": "月は鮮やかに輝いていた。"
         },
         {
@@ -2797,7 +2797,7 @@
           "romaji": "",
           "meaning_bn": "তিনি একজন স্বাস্থ্য পরিদর্শক।",
           "meaning_en": "He is a sanitary inspector.",
-          "japanese_ruby": "彼は<ruby>衛生監視員<rt>えいせいかんしいん</rt></ruby>である。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>衛生<rt>えいせい</rt></ruby><ruby>監視<rt>かんし</rt></ruby><ruby>員<rt>いん</rt></ruby>である。",
           "tts": "彼は衛生監視員である。"
         },
         {
@@ -3003,7 +3003,7 @@
           "romaji": "",
           "meaning_bn": "কাঠঠোকরা তার লম্বা চোখা ঠোঁট দিয়ে গাছের কাণ্ডে ঠোঁট মেরে ভেতরের পোকা খায়।",
           "meaning_en": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.",
-          "japanese_ruby": "きつつきは、長く<ruby>尖<rt>とが</rt></ruby>ったくちばしで、木の<ruby>幹<rt>みき</rt></ruby>をつついて、<ruby>中<rt>なか</rt></ruby>にいる<ruby>虫<rt>むし</rt></ruby>を食べます。",
+          "japanese_ruby": "きつつきは、<ruby>長<rt>なが</rt></ruby>く<ruby>尖<rt>とが</rt></ruby>ったくちばしで、<ruby>木<rt>き</rt></ruby>の<ruby>幹<rt>みき</rt></ruby>をつついて、<ruby>中<rt>なか</rt></ruby>にいる<ruby>虫<rt>むし</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。",
           "tts": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。"
         },
         {
@@ -3437,7 +3437,7 @@
           "romaji": "",
           "meaning_bn": "তিনি একজন স্বাস্থ্য পরিদর্শক।",
           "meaning_en": "He is a sanitary inspector.",
-          "japanese_ruby": "彼は<ruby>衛生監視員<rt>えいせいかんしいん</rt></ruby>である。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>衛生<rt>えいせい</rt></ruby><ruby>監視<rt>かんし</rt></ruby><ruby>員<rt>いん</rt></ruby>である。",
           "tts": "彼は衛生監視員である。"
         },
         {
@@ -3658,7 +3658,7 @@
           "romaji": "",
           "meaning_bn": "তিনি একজন স্বাস্থ্য পরিদর্শক।",
           "meaning_en": "He is a sanitary inspector.",
-          "japanese_ruby": "彼は<ruby>衛生監視員<rt>えいせいかんしいん</rt></ruby>である。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>衛生<rt>えいせい</rt></ruby><ruby>監視<rt>かんし</rt></ruby><ruby>員<rt>いん</rt></ruby>である。",
           "tts": "彼は衛生監視員である。"
         },
         {
@@ -3875,7 +3875,7 @@
           "romaji": "",
           "meaning_bn": "সেই বিষয়টি এখন আলোচনাধীন।",
           "meaning_en": "That question is under discussion.",
-          "japanese_ruby": "その問題は<ruby>審議中<rt>しんぎちゅう</rt></ruby>です。",
+          "japanese_ruby": "その<ruby>問題<rt>もんだい</rt></ruby>は<ruby>審議<rt>しんぎ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>です。",
           "tts": "その問題は審議中です。"
         },
         {
@@ -4209,7 +4209,7 @@
           "romaji": "",
           "meaning_bn": "আমার বাবা এখন শেয়ার লেনদেনে দারুণ মশগুল।",
           "meaning_en": "My father is very much involved in the stock market now.",
-          "japanese_ruby": "私の父は今、<ruby>株式取引<rt>かぶしきとりひき</rt></ruby>にとても<ruby>夢中<rt>むちゅう</rt></ruby>になっている。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>株式<rt>かぶしき</rt></ruby><ruby>取引<rt>とりひき</rt></ruby>にとても<ruby>夢中<rt>むちゅう</rt></ruby>になっている。",
           "tts": "私の父は今、株式取引にとても夢中になっている。"
         }
       ],
@@ -5390,7 +5390,7 @@
           "romaji": "",
           "meaning_bn": "তারা চেয়ারগুলো জড়ো করে সুন্দরভাবে সারি বেঁধে সাজাল।",
           "meaning_en": "They assembled the chairs in neat rows.",
-          "japanese_ruby": "彼らはいすを<ruby>集<rt>あつ</rt></ruby>めて<ruby>整然<rt>せいぜん</rt></ruby>と<ruby>列<rt>れつ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>べた。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らはいすを<ruby>集<rt>あつ</rt></ruby>めて<ruby>整然<rt>せいぜん</rt></ruby>と<ruby>列<rt>れつ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>べた。",
           "tts": "彼らはいすを集めて整然と列に並べた。"
         }
       ],
@@ -5620,7 +5620,7 @@
           "romaji": "",
           "meaning_bn": "কোন কোম্পানির তৈরি কম্পিউটার ব্যবহার করছেন?",
           "meaning_en": "What make of computer do you use?",
-          "japanese_ruby": "<ruby>何社製<rt>なんしゃせい</rt></ruby>のコンピューターをお使いですか。",
+          "japanese_ruby": "<ruby>何社<rt>なんしゃ</rt></ruby><ruby>製<rt>せい</rt></ruby>のコンピューターをお<ruby>使<rt>つか</rt></ruby>いですか。",
           "tts": "何社製のコンピューターをお使いですか。"
         }
       ],
@@ -5725,7 +5725,7 @@
           "romaji": "",
           "meaning_bn": "সে দুই দিকের প্রার্থীর কাছ থেকেই ভোট কেড়ে নিয়েছে।",
           "meaning_en": "He attracted votes away from both candidates.",
-          "japanese_ruby": "彼は<ruby>双方<rt>そうほう</rt></ruby>の<ruby>候補者<rt>こうほしゃ</rt></ruby>から<ruby>票<rt>ひょう</rt></ruby>を<ruby>奪<rt>うば</rt></ruby>った。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>双方<rt>そうほう</rt></ruby>の<ruby>候補者<rt>こうほしゃ</rt></ruby>から<ruby>票<rt>ひょう</rt></ruby>を<ruby>奪<rt>うば</rt></ruby>った。",
           "tts": "彼は双方の候補者から票を奪った。"
         }
       ],
@@ -6129,7 +6129,7 @@
           "romaji": "",
           "meaning_bn": "আইনটি পাস করাতে সরব লবিস্টরা নির্বাচনী তহবিলে ঘুষের টাকা ঢুকিয়েছে।",
           "meaning_en": "Lobbyists for the bill funneled bribes into a campaign fund.",
-          "japanese_ruby": "<ruby>法案通過<rt>ほうあんつうか</rt></ruby>を<ruby>推進<rt>すいしん</rt></ruby>しているロビイストは、<ruby>運動資金<rt>うんどうしきん</rt></ruby>に<ruby>賄賂<rt>わいろ</rt></ruby>の金をまぎれこませました。",
+          "japanese_ruby": "<ruby>法案<rt>ほうあん</rt></ruby><ruby>通過<rt>つうか</rt></ruby>を<ruby>推進<rt>すいしん</rt></ruby>しているロビイストは、<ruby>運動<rt>うんどう</rt></ruby><ruby>資金<rt>しきん</rt></ruby>に<ruby>賄賂<rt>わいろ</rt></ruby>の<ruby>金<rt>かね</rt></ruby>をまぎれこませました。",
           "tts": "法案通過を推進しているロビイストは、運動資金に賄賂の金をまぎれこませました。"
         },
         {
@@ -6236,7 +6236,7 @@
           "romaji": "",
           "meaning_bn": "আমার অনুরোধ সম্পর্কে তিনি কিছুই বলেননি।",
           "meaning_en": "He said nothing as to my request.",
-          "japanese_ruby": "彼は私の<ruby>要請<rt>ようせい</rt></ruby>については何も<ruby>言<rt>い</rt></ruby>わなかった。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>要請<rt>ようせい</rt></ruby>については<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わなかった。",
           "tts": "彼は私の要請については何も言わなかった。"
         },
         {
@@ -6360,7 +6360,7 @@
           "romaji": "",
           "meaning_bn": "ভবিষ্যতে জাতির নেতৃত্ব দেওয়ার যোগ্যতা তার আছে।",
           "meaning_en": "He has the capacity to be a future leader of the nation.",
-          "japanese_ruby": "彼は<ruby>将来国家<rt>しょうらいこっか</rt></ruby>の<ruby>棟梁<rt>とうりょう</rt></ruby>たるべき<ruby>器<rt>うつわ</rt></ruby>だ。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>将来<rt>しょうらい</rt></ruby><ruby>国家<rt>こっか</rt></ruby>の<ruby>棟梁<rt>とうりょう</rt></ruby>たるべき<ruby>器<rt>うつわ</rt></ruby>だ。",
           "tts": "彼は将来国家の棟梁たるべき器だ。"
         },
         {
@@ -6476,7 +6476,7 @@
           "romaji": "",
           "meaning_bn": "তিনি আইনে স্নাতকোত্তর ডিগ্রি অর্জন করেছেন।",
           "meaning_en": "He got a master's degree in law.",
-          "japanese_ruby": "彼は<ruby>法学修士<rt>ほうがくしゅうし</rt></ruby>の<ruby>学位<rt>がくい</rt></ruby>を<ruby>得<rt>え</rt></ruby>た。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>法学<rt>ほうがく</rt></ruby><ruby>修士<rt>しゅうし</rt></ruby>の<ruby>学位<rt>がくい</rt></ruby>を<ruby>得<rt>え</rt></ruby>た。",
           "tts": "彼は法学修士の学位を得た。"
         },
         {
@@ -6663,7 +6663,7 @@
           "romaji": "",
           "meaning_bn": "অতিথির ভিড়ে ঘেরাও হয়ে পড়েছিলেন তিনি।",
           "meaning_en": "He was besieged by callers.",
-          "japanese_ruby": "彼は<ruby>来客攻<rt>らいきゃくぜ</rt></ruby>めにあった。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来客<rt>らいきゃく</rt></ruby><ruby>攻<rt>ぜ</rt></ruby>めにあった。",
           "tts": "彼は来客攻めにあった。"
         }
       ],
@@ -7037,7 +7037,7 @@
           "romaji": "",
           "meaning_bn": "তারা একটির পর একটি সঙ্গীতানুষ্ঠানের আয়োজন করেছিল।",
           "meaning_en": "They gave a series of concerts.",
-          "japanese_ruby": "彼らは<ruby>一連<rt>いちれん</rt></ruby>の<ruby>音楽会<rt>おんがくかい</rt></ruby>を<ruby>開催<rt>かいさい</rt></ruby>した。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>一連<rt>いちれん</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby><ruby>会<rt>かい</rt></ruby>を<ruby>開催<rt>かいさい</rt></ruby>した。",
           "tts": "彼らは一連の音楽会を開催した。"
         },
         {
@@ -7673,7 +7673,7 @@
           "romaji": "",
           "meaning_bn": "তিনি বংশে আমেরিকান।",
           "meaning_en": "She is of American parentage.",
-          "japanese_ruby": "彼女はアメリカ<ruby>系<rt>けい</rt></ruby>である。",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>はアメリカ<ruby>系<rt>けい</rt></ruby>である。",
           "tts": "彼女はアメリカ系である。"
         }
       ],
@@ -7937,7 +7937,7 @@
           "romaji": "",
           "meaning_bn": "তার চার বোনের একজন মারা গেছেন, বাকিরা সুস্থ-সবল আছেন।",
           "meaning_en": "One of her four sisters has passed away, but the others are still with us.",
-          "japanese_ruby": "彼女の４人の<ruby>姉妹<rt>しまい</rt></ruby>のうち１人は<ruby>他界<rt>かかい</rt></ruby>したが、ほかは<ruby>健在<rt>けんざい</rt></ruby>だ。",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>の４<ruby>人<rt>にん</rt></ruby>の<ruby>姉妹<rt>しまい</rt></ruby>のうち１<ruby>人<rt>にん</rt></ruby>は<ruby>他界<rt>たかい</rt></ruby>したが、ほかは<ruby>健在<rt>けんざい</rt></ruby>だ。",
           "tts": "彼女の４人の姉妹のうち１人は他界したが、ほかは健在だ。"
         }
       ],
@@ -8254,7 +8254,7 @@
           "romaji": "",
           "meaning_bn": "বাগ সংশোধনের কাজ শেষ।",
           "meaning_en": "The bug has been fixed.",
-          "japanese_ruby": "バグ<ruby>改修<rt>かいしゅう</rt></ruby>、終わりました。",
+          "japanese_ruby": "バグ<ruby>改修<rt>かいしゅう</rt></ruby>、<ruby>終<rt>お</rt></ruby>わりました。",
           "tts": "バグ改修、終わりました。"
         },
         {
@@ -8453,7 +8453,7 @@
           "romaji": "",
           "meaning_bn": "মোটা বুননের কার্পেটের মূল্য সাধারণত বেশি হয়।",
           "meaning_en": "Tightly-knit carpets are generally more valuable.",
-          "japanese_ruby": "目の細かい<ruby>織<rt>お</rt></ruby>りのカーペットが<ruby>一般<rt>いっぱん</rt></ruby>的には<ruby>価値<rt>かち</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
+          "japanese_ruby": "<ruby>目<rt>め</rt></ruby>の<ruby>細<rt>こま</rt></ruby>かい<ruby>織<rt>お</rt></ruby>りのカーペットが<ruby>一般<rt>いっぱん</rt></ruby><ruby>的<rt>てき</rt></ruby>には<ruby>価値<rt>かち</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
           "tts": "目の細かい織りのカーペットが一般的には価値が高い。"
         },
         {
@@ -8576,7 +8576,7 @@
           "romaji": "",
           "meaning_bn": "এইডস ভাইরাসের বিস্তার ঠেকাতে বিজ্ঞানীরা যুদ্ধ করছেন।",
           "meaning_en": "Scientists are fighting to stem the spread of the AIDS virus.",
-          "japanese_ruby": "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちはエイズ・ウイルスの<ruby>拡散<rt>かくさん</rt></ruby>をくい止めようと<ruby>戦<rt>たたか</rt></ruby>っています。",
+          "japanese_ruby": "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちはエイズ・ウイルスの<ruby>拡散<rt>かくさん</rt></ruby>をくい<ruby>止<rt>と</rt></ruby>めようと<ruby>戦<rt>たたか</rt></ruby>っています。",
           "tts": "科学者たちはエイズ・ウイルスの拡散をくい止めようと戦っています。"
         }
       ],
@@ -8780,7 +8780,7 @@
           "romaji": "",
           "meaning_bn": "সরকার শিল্প উন্নয়নের পরিকল্পনা শুরু করেছে।",
           "meaning_en": "The government started a program to promote industry.",
-          "japanese_ruby": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>工業<rt>こうぎょう</rt></ruby>の<ruby>振興計画<rt>しんこうけいかく</rt></ruby>を開始した。",
+          "japanese_ruby": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>工業<rt>こうぎょう</rt></ruby>の<ruby>振興<rt>しんこう</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>した。",
           "tts": "政府は工業の振興計画を開始した。"
         },
         {
@@ -8980,7 +8980,7 @@
           "romaji": "",
           "meaning_bn": "ছাত্র থাকতে আমিও প্রায়ই ক্লাস পালিয়ে হাওয়া খেতাম।",
           "meaning_en": "When I was a student, I also often cut classes.",
-          "japanese_ruby": "僕も<ruby>学生<rt>がくせい</rt></ruby>の時はよく<ruby>就業<rt>しゅうぎょう</rt></ruby>をサボったよ。",
+          "japanese_ruby": "<ruby>僕<rt>ぼく</rt></ruby>も<ruby>学生<rt>がくせい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>はよく<ruby>就業<rt>しゅうぎょう</rt></ruby>をサボったよ。",
           "tts": "僕も学生の時はよく就業をサボったよ。"
         }
       ],
@@ -9292,7 +9292,7 @@
           "romaji": "",
           "meaning_bn": "জনতার উদ্দেশে তিনি গম্ভীরভাবে কথা বললেন।",
           "meaning_en": "He addressed the crowd gravely.",
-          "japanese_ruby": "彼は<ruby>群衆<rt>ぐんしゅう</rt></ruby>に向かって<ruby>厳<rt>おごそ</rt></ruby>かに<ruby>語<rt>かた</rt></ruby>りかけた。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>群衆<rt>ぐんしゅう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>厳<rt>おごそ</rt></ruby>かに<ruby>語<rt>かた</rt></ruby>りかけた。",
           "tts": "彼は群衆に向かって厳かに語りかけた。"
         },
         {
@@ -9302,7 +9302,7 @@
           "romaji": "",
           "meaning_bn": "নৌ-অধিনায়কের আদেশ তারা অক্ষরে অক্ষরে পালন করেছিল।",
           "meaning_en": "They carried out the captain's order to the letter.",
-          "japanese_ruby": "彼らは<ruby>船長<rt>せんちょう</rt></ruby>の<ruby>命令<rt>めいれい</rt></ruby>を<ruby>厳密<rt>げんみつ</rt></ruby>に<ruby>実行<rt>じっこう</rt></ruby>した。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>船長<rt>せんちょう</rt></ruby>の<ruby>命令<rt>めいれい</rt></ruby>を<ruby>厳密<rt>げんみつ</rt></ruby>に<ruby>実行<rt>じっこう</rt></ruby>した。",
           "tts": "彼らは船長の命令を厳密に実行した。"
         }
       ],
@@ -9413,7 +9413,7 @@
           "romaji": "",
           "meaning_bn": "বস্ত্রশিল্পের সঙ্গে সংশ্লিষ্টদের মধ্যে বস্ত্র সংবাদপত্রের পাঠক অনেক।",
           "meaning_en": "Textile News has a large following among those working in the textile industry.",
-          "japanese_ruby": "<ruby>繊維<rt>せんい</rt></ruby>ニュースは<ruby>繊維産業関係者<rt>せんいさんぎょうかんけいしゃ</rt></ruby>に<ruby>愛読者<rt>あいどくしゃ</rt></ruby>が多い。",
+          "japanese_ruby": "<ruby>繊維<rt>せんい</rt></ruby>ニュースは<ruby>繊維<rt>せんい</rt></ruby><ruby>産業<rt>さんぎょう</rt></ruby><ruby>関係者<rt>かんけいしゃ</rt></ruby>に<ruby>愛読者<rt>あいどくしゃ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。",
           "tts": "繊維ニュースは繊維産業関係者に愛読者が多い。"
         }
       ],
@@ -9508,7 +9508,7 @@
           "romaji": "",
           "meaning_bn": "আমরা সৈকতে সাঁতার কাটতে গিয়েছিলাম।",
           "meaning_en": "We went swimming at the beach.",
-          "japanese_ruby": "私たちは<ruby>浜<rt>はま</rt></ruby>へ<ruby>泳<rt>およ</rt></ruby>ぎに行った。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>浜<rt>はま</rt></ruby>へ<ruby>泳<rt>およ</rt></ruby>ぎに<ruby>行<rt>い</rt></ruby>った。",
           "tts": "私たちは浜へ泳ぎに行った。"
         },
         {
@@ -9608,7 +9608,7 @@
           "romaji": "",
           "meaning_bn": "নতুন খননকৃত প্রত্নস্থলে কেমন কেমন অনাবিষ্কৃত জিনিস পাওয়া গেছে?",
           "meaning_en": "How many new sites were uncovered?",
-          "japanese_ruby": "新しい<ruby>遺跡<rt>いせき</rt></ruby>で<ruby>未発掘<rt>みはっくつ</rt></ruby>はいくつだったのですか。",
+          "japanese_ruby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>遺跡<rt>いせき</rt></ruby>で<ruby>未<rt>み</rt></ruby><ruby>発掘<rt>はっくつ</rt></ruby>はいくつだったのですか。",
           "tts": "新しい遺跡で未発掘はいくつだったのですか。"
         },
         {
@@ -9909,7 +9909,7 @@
           "romaji": "",
           "meaning_bn": "ঘাস কাটার যন্ত্রটি রাখা আছে এক খাপছাড়া গাড়ির ওপর।",
           "meaning_en": "Some lawn equipment is loaded into the jerry-built cart.",
-          "japanese_ruby": "<ruby>芝刈り機<rt>しばかりき</rt></ruby>が<ruby>簡素<rt>かんそ</rt></ruby>な作りの<ruby>荷車<rt>にぐるま</rt></ruby>に積んである。",
+          "japanese_ruby": "<ruby>芝<rt>しば</rt></ruby><ruby>刈<rt>か</rt></ruby>り<ruby>機<rt>き</rt></ruby>が<ruby>簡素<rt>かんそ</rt></ruby>な<ruby>作<rt>つく</rt></ruby>りの<ruby>荷車<rt>にぐるま</rt></ruby>に<ruby>積<rt>つ</rt></ruby>んである。",
           "tts": "芝刈り機が簡素な作りの荷車に積んである。"
         },
         {
@@ -10358,7 +10358,7 @@
           "romaji": "",
           "meaning_bn": "তানি দম্পতি সেই অনুষ্ঠানে উপস্থিত ছিলেন।",
           "meaning_en": "Mr Tani and his wife were present at that party.",
-          "japanese_ruby": "谷雄がそのパーティーに<ruby>出席<rt>しゅっきょく</rt></ruby>していた。",
+          "japanese_ruby": "<ruby>谷雄<rt>たにお</rt></ruby>がそのパーティーに<ruby>出席<rt>しゅっきょく</rt></ruby>していた。",
           "tts": "谷雄がそのパーティーに出席していた。"
         }
       ],
@@ -72552,14 +72552,14 @@
         {
           "id": "k_n1_0726_s1",
           "japanese": "森から蛇が現れた。",
-          "reading": "もりから まむしが げんれした。",
+          "reading": "もりから へびが あらわれた。",
           "romaji": "Mori kara mamushi ga genre shita.",
           "meaning_bn": "জঙ্গল থেকে সাপ বেরিয়ে এলো।",
           "meaning_en": "A snake appeared from the forest.",
           "target": "蛇",
           "target_reading": "へび",
           "situation_bn": "প্রকৃতি",
-          "japanese_ruby": "森から蛇が現れた。"
+          "japanese_ruby": "<ruby>森<rt>もり</rt></ruby>から<ruby>蛇<rt>へび</rt></ruby>が<ruby>現<rt>あらわ</rt></ruby>れた。"
         }
       ],
       "stroke_order": {
@@ -73203,14 +73203,14 @@
         {
           "id": "k_n1_0733_s1",
           "japanese": "呉は彼の国に兵を送った。",
-          "reading": "ごは かれの くにに へいをつかわ った。",
+          "reading": "ごは かれの くにに へいを おくった。",
           "romaji": "Go wa kare no kuni ni hei wo okutta.",
           "meaning_bn": "Wu রাজ্য তার দেশে সৈন্য পাঠিয়েছিল।",
           "meaning_en": "Wu sent troops to his country.",
           "target": "呉",
           "target_reading": "ご",
           "situation_bn": "সংবাদ",
-          "japanese_ruby": "呉は彼の国に兵を送った。"
+          "japanese_ruby": "<ruby>呉<rt>ご</rt></ruby>は<ruby>彼<rt>かれ</rt></ruby>の<ruby>国<rt>くに</rt></ruby>に<ruby>兵<rt>へい</rt></ruby>を<ruby>送<rt>おく</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -77923,7 +77923,7 @@
           "romaji": "",
           "meaning_bn": "সাদাকোর বন্ধুরা তার আর পরমাণু বোমায় নিহত সব শিশুর স্মৃতিস্তম্ভ গড়তে চেয়েছিল।",
           "meaning_en": "Sadako's friends wanted to build a monument to her and all children who were killed by the atomic bomb.",
-          "japanese_ruby": "禎子の<ruby>友人達<rt>ゆうじんたち</rt></ruby>は、<ruby>彼女<rt>かのじょ</rt></ruby>と<ruby>原爆<rt>げんばく</rt></ruby>でなくなったすべての<ruby>子供達<rt>こどもたち</rt></ruby>の<ruby>慰霊碑<rt>いれいひ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てたいと<ruby>思<rt>おも</rt></ruby>った。",
+          "japanese_ruby": "<ruby>禎子<rt>さだこ</rt></ruby>の<ruby>友人<rt>ゆうじん</rt></ruby><ruby>達<rt>たち</rt></ruby>は、<ruby>彼女<rt>かのじょ</rt></ruby>と<ruby>原爆<rt>げんばく</rt></ruby>でなくなったすべての<ruby>子供<rt>こども</rt></ruby><ruby>達<rt>たち</rt></ruby>の<ruby>慰霊碑<rt>いれいひ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てたいと<ruby>思<rt>おも</rt></ruby>った。",
           "tts": "禎子の友人達は、彼女と原爆でなくなったすべての子供達の慰霊碑を建てたいと思った。"
         }
       ],
@@ -86206,13 +86206,14 @@
         {
           "id": "k_n1_0875_s1",
           "japanese": "季節が迭り替わる。",
-          "reading": "きせつが つぎかがわる。",
-          "romaji": "Kisetsu ga tsugikawaru.",
+          "reading": "きせつが てつりかわる。",
+          "romaji": "Kisetsu ga tetsuri kawaru.",
           "meaning_bn": "ঋতু পরপর পাল্টায়।",
           "meaning_en": "The seasons alternate.",
           "target": "迭",
           "target_reading": "つぎ",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>季節<rt>きせつ</rt></ruby>が<ruby>迭<rt>てつ</rt></ruby>り<ruby>替<rt>か</rt></ruby>わる。"
         }
       ],
       "stroke_order": {
@@ -88530,13 +88531,14 @@
         {
           "id": "k_n1_0901_s1",
           "japanese": "篤と誠実に働く上司のおかげで、会社の雰囲気が良くなった。",
-          "reading": "あつく せいじつに はたらく じょうしの おかげで、 かいしゃの ふんいきが よく なった。",
-          "romaji": "Atsuku seijitsu ni hataraku jōshi no okage de, kaisha no fun'iki ga yoku natta.",
+          "reading": "あつと せいじつに はたらく じょうしの おかげで、 かいしゃの ふんいきが よく なった。",
+          "romaji": "Atsuto seijitsu ni hataraku jōshi no okage de, kaisha no fun'iki ga yoku natta.",
           "meaning_bn": "নিষ্ঠার সাথে কাজ করা ঊর্ধ্বতন কর্মকর্তার কারণে অফিসের পরিবেশ ভালো হয়েছে।",
           "meaning_en": "Thanks to a boss who works with sincerity and dedication, the atmosphere at the company improved.",
           "target": "篤",
           "target_reading": "あつ",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>篤<rt>あつ</rt></ruby>と<ruby>誠実<rt>せいじつ</rt></ruby>に<ruby>働<rt>はたら</rt></ruby>く<ruby>上司<rt>じょうし</rt></ruby>のおかげで、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>雰囲気<rt>ふんいき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>くなった。"
         }
       ],
       "stroke_order": {
@@ -89112,13 +89114,14 @@
         {
           "id": "k_n1_0907_s1",
           "japanese": "古い商店街を亨と歩いて、懐かしい店をいくつも見つけた。",
-          "reading": "ふるい しょうてんがいを とおてあるいて、 なつかしい みせを いくつも みつけた。",
-          "romaji": "Furui shōtengai o tōte aruite, natsukashii mise o ikutsumo mitsuketa.",
+          "reading": "ふるい しょうてんがいを とおと あるいて、 なつかしい みせを いくつも みつけた。",
+          "romaji": "Furui shōtengai o tōto aruite, natsukashii mise o ikutsumo mitsuketa.",
           "meaning_bn": "পুরনো বাজারের ভেতর দিয়ে হেঁটে স্মৃতিধন্য অনেক দোকান খুঁজে পেলাম।",
           "meaning_en": "Walking through the old shopping street, we found many nostalgic shops.",
           "target": "亨",
           "target_reading": "とお",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>古<rt>ふる</rt></ruby>い<ruby>商店街<rt>しょうてんがい</rt></ruby>を<ruby>亨<rt>とお</rt></ruby>と<ruby>歩<rt>ある</rt></ruby>いて、<ruby>懐<rt>なつ</rt></ruby>かしい<ruby>店<rt>みせ</rt></ruby>をいくつも<ruby>見<rt>み</rt></ruby>つけた。"
         }
       ],
       "stroke_order": {
