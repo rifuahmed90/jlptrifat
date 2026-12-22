@@ -73201,7 +73201,8 @@
           "meaning_en": "It is a difficult problem for ordinary people.",
           "target": "凡人",
           "target_reading": "ぼんじん",
-          "situation_bn": "পড়ালেখা"
+          "situation_bn": "পড়ালেখা",
+          "japanese_ruby": "<ruby>凡人<rt>ぼんじん</rt></ruby>には<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -73274,7 +73275,8 @@
           "meaning_en": "The lunch break is fifteen minutes.",
           "target": "休憩",
           "target_reading": "きゅうけい",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>昼<rt>ひる</rt></ruby>の<ruby>休憩<rt>きゅうけい</rt></ruby>は<ruby>十五分<rt>じゅうごふん</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -73466,7 +73468,8 @@
           "meaning_en": "Water spilled out of the drain in the rain.",
           "target": "溝",
           "target_reading": "みぞ",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>雨<rt>あめ</rt></ruby>で<ruby>溝<rt>みぞ</rt></ruby>から<ruby>水<rt>みず</rt></ruby>が<ruby>溢<rt>あふ</rt></ruby>れた。"
         }
       ],
       "stroke_order": {
@@ -73558,7 +73561,8 @@
           "meaning_en": "I greeted him with a respectful attitude.",
           "target": "恭敬",
           "target_reading": "きょうけい",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>恭敬<rt>きょうけい</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -73645,7 +73649,8 @@
           "meaning_en": "I mowed the grass in the garden.",
           "target": "刈",
           "target_reading": "か",
-          "situation_bn": "ঘর"
+          "situation_bn": "ঘর",
+          "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>の<ruby>草<rt>くさ</rt></ruby>を<ruby>刈<rt>か</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -73720,7 +73725,8 @@
           "meaning_en": "I slept soundly today.",
           "target": "熟睡",
           "target_reading": "じゅくすい",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>今日<rt>きょう</rt></ruby>はゆっくり<ruby>熟睡<rt>じゅくすい</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -73923,7 +73929,8 @@
           "meaning_en": "My uncle is a kind person.",
           "target": "伯父",
           "target_reading": "おじ",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>伯父<rt>おじ</rt></ruby>は<ruby>優<rt>やさ</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -73996,7 +74003,8 @@
           "meaning_en": "The bamboo-grass leaves sway in the wind.",
           "target": "笹",
           "target_reading": "ささ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>笹<rt>ささ</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>風<rt>かぜ</rt></ruby>に<ruby>揺<rt>ゆ</rt></ruby>れている。"
         }
       ],
       "stroke_order": {
@@ -74082,7 +74090,8 @@
           "meaning_en": "Grain prices are rising.",
           "target": "穀物",
           "target_reading": "こくぶつ",
-          "situation_bn": "টাকা-পয়সায়"
+          "situation_bn": "টাকা-পয়সায়",
+          "japanese_ruby": "<ruby>穀物<rt>こくぶつ</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>は<ruby>高<rt>たか</rt></ruby>くなっている。"
         }
       ],
       "stroke_order": {
@@ -74176,7 +74185,8 @@
           "meaning_en": "Persimmons ripened in autumn.",
           "target": "柿",
           "target_reading": "かき",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>秋<rt>あき</rt></ruby>に<ruby>柿<rt>かき</rt></ruby>が<ruby>実<rt>みの</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -74353,7 +74363,8 @@
           "meaning_en": "The morning mist is thick.",
           "target": "霧",
           "target_reading": "きり",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>朝<rt>あさ</rt></ruby>の<ruby>霧<rt>きり</rt></ruby>が<ruby>濃<rt>こ</rt></ruby>い。"
         }
       ],
       "stroke_order": {
@@ -74462,7 +74473,8 @@
           "meaning_en": "It was a match that set the soul ablaze.",
           "target": "魂",
           "target_reading": "たましい",
-          "situation_bn": "খেলাধুলা"
+          "situation_bn": "খেলাধুলা",
+          "japanese_ruby": "<ruby>魂<rt>たましい</rt></ruby>が<ruby>燃<rt>も</rt></ruby>える<ruby>試合<rt>しあい</rt></ruby>だった。"
         }
       ],
       "stroke_order": {
@@ -74554,7 +74566,8 @@
           "meaning_en": "We want to remove the drawbacks of this system.",
           "target": "弊害",
           "target_reading": "へいがい",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "この<ruby>制度<rt>せいど</rt></ruby>の<ruby>弊害<rt>へいがい</rt></ruby>をなくしたい。"
         }
       ],
       "stroke_order": {
@@ -74650,7 +74663,8 @@
           "meaning_en": "The queen's wedding was grand.",
           "target": "王妃",
           "target_reading": "おうひ",
-          "situation_bn": "সংবাদ"
+          "situation_bn": "সংবাদ",
+          "japanese_ruby": "<ruby>王妃<rt>おうひ</rt></ruby>の<ruby>婚礼<rt>こんれい</rt></ruby>は<ruby>盛大<rt>せいだい</rt></ruby>だった。"
         }
       ],
       "stroke_order": {
@@ -74911,7 +74925,8 @@
           "meaning_en": "The kidney function had weakened.",
           "target": "腎臓",
           "target_reading": "じんぞう",
-          "situation_bn": "স্বাস্থ্য"
+          "situation_bn": "স্বাস্থ্য",
+          "japanese_ruby": "<ruby>腎臓<rt>じんぞう</rt></ruby>の<ruby>機能<rt>きのう</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>くなっていた。"
         }
       ],
       "stroke_order": {
@@ -75219,7 +75234,8 @@
           "meaning_en": "This town's scenery is magnificent.",
           "target": "壮麗",
           "target_reading": "そうれい",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "この<ruby>町<rt>まち</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>は<ruby>壮麗<rt>そうれい</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -75323,7 +75339,8 @@
           "meaning_en": "The kimono's obi is twill weave.",
           "target": "綾",
           "target_reading": "あや",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>和服<rt>わふく</rt></ruby>の<ruby>帯<rt>おび</rt></ruby>は<ruby>綾織<rt>あやお</rt></ruby>りだ。"
         }
       ],
       "stroke_order": {
@@ -75508,7 +75525,8 @@
           "meaning_en": "She shed tears of joy.",
           "target": "悦",
           "target_reading": "えつ",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>悦<rt>よろこ</rt></ruby>びの<ruby>涙<rt>なみだ</rt></ruby>を<ruby>流<rt>なが</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -76007,7 +76025,8 @@
           "meaning_en": "Many people believe blindly.",
           "target": "盲信",
           "target_reading": "もうしん",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>盲信<rt>もうしん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は<ruby>多<rt>おお</rt></ruby>い。"
         }
       ],
       "stroke_order": {
@@ -76278,7 +76297,8 @@
           "meaning_en": "He has a resolute character.",
           "target": "剛毅",
           "target_reading": "ごうぎ",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>剛毅<rt>ごうぎ</rt></ruby>な<ruby>性格<rt>せいかく</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -76369,7 +76389,8 @@
           "meaning_en": "This district is under police jurisdiction.",
           "target": "管轄",
           "target_reading": "かんかつ",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "この<ruby>地区<rt>ちく</rt></ruby>は<ruby>警察<rt>けいさつ</rt></ruby>の<ruby>管轄<rt>かんかつ</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -76469,7 +76490,8 @@
           "meaning_en": "I saw a monkey in the mountains.",
           "target": "猿",
           "target_reading": "さる",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>で<ruby>猿<rt>さる</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。"
         }
       ],
       "stroke_order": {
@@ -76561,7 +76583,8 @@
           "meaning_en": "I replaced a violin string.",
           "target": "弦",
           "target_reading": "げん",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "バイオリンの<ruby>弦<rt>げん</rt></ruby>を<ruby>替<rt>か</rt></ruby>えた。"
         }
       ],
       "stroke_order": {
@@ -76646,7 +76669,8 @@
           "meaning_en": "It was an autumn when the fruit ripened well.",
           "target": "稔",
           "target_reading": "みの",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>果物<rt>くだもの</rt></ruby>がよく<ruby>稔<rt>みの</rt></ruby>った<ruby>秋<rt>あき</rt></ruby>だった。"
         }
       ],
       "stroke_order": {
@@ -77013,7 +77037,8 @@
           "meaning_en": "Twenty degrees Celsius is just right.",
           "target": "摂氏",
           "target_reading": "せっし",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>摂氏二十度<rt>せっしにじゅうど</rt></ruby>ならちょうどいい。"
         }
       ],
       "stroke_order": {
@@ -77111,7 +77136,8 @@
           "meaning_en": "I got tired of this song.",
           "target": "飽",
           "target_reading": "あ",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "この<ruby>歌<rt>うた</rt></ruby>には<ruby>飽<rt>あ</rt></ruby>きた。"
         }
       ],
       "stroke_order": {
@@ -77363,7 +77389,8 @@
           "meaning_en": "The hunting season has come.",
           "target": "狩猟",
           "target_reading": "しゅりょう",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>狩猟<rt>しゅりょう</rt></ruby>の<ruby>季節<rt>きせつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>た。"
         }
       ],
       "stroke_order": {
@@ -77447,7 +77474,8 @@
           "meaning_en": "I stamped it with a vermilion seal.",
           "target": "朱",
           "target_reading": "しゅ",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>朱色<rt>しゅいろ</rt></ruby>の<ruby>印<rt>いん</rt></ruby>で<ruby>押印<rt>おういん</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -78006,7 +78034,8 @@
           "meaning_en": "The sword's blade cuts well.",
           "target": "刀",
           "target_reading": "かたな",
-          "situation_bn": "খেলাধুলা"
+          "situation_bn": "খেলাধুলা",
+          "japanese_ruby": "<ruby>刀<rt>かたな</rt></ruby>の<ruby>刃<rt>やいば</rt></ruby>はよく<ruby>切<rt>き</rt></ruby>れる。"
         }
       ],
       "stroke_order": {
@@ -78076,7 +78105,8 @@
           "meaning_en": "The sound of the drum is echoing.",
           "target": "太鼓",
           "target_reading": "たいこ",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "<ruby>太鼓<rt>たいこ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>が<ruby>響<rt>ひび</rt></ruby>いている。"
         }
       ],
       "stroke_order": {
@@ -78274,7 +78304,8 @@
           "meaning_en": "He is still continuing his research.",
           "target": "猶",
           "target_reading": "なお",
-          "situation_bn": "পড়ালেখা"
+          "situation_bn": "পড়ালেখা",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>猶<rt>なお</rt></ruby>も<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。"
         }
       ],
       "stroke_order": {
@@ -78366,7 +78397,8 @@
           "meaning_en": "A mass of rock blocked the road.",
           "target": "塊",
           "target_reading": "かたまり",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>岩<rt>いわ</rt></ruby>の<ruby>塊<rt>かたまり</rt></ruby>が<ruby>道<rt>みち</rt></ruby>を<ruby>塞<rt>ふさ</rt></ruby>いでいた。"
         }
       ],
       "stroke_order": {
@@ -78459,7 +78491,8 @@
           "meaning_en": "The melody lingers in my ears.",
           "target": "旋律",
           "target_reading": "せんりつ",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "<ruby>旋律<rt>せんりつ</rt></ruby>が<ruby>耳<rt>みみ</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>る。"
         }
       ],
       "stroke_order": {
@@ -79016,7 +79049,8 @@
           "meaning_en": "I put the rice in a wooden vat.",
           "target": "槽",
           "target_reading": "そう",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>木製<rt>もくせい</rt></ruby>の<ruby>槽<rt>そう</rt></ruby>に<ruby>米<rt>こめ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れた。"
         }
       ],
       "stroke_order": {
@@ -79112,7 +79146,8 @@
           "meaning_en": "She has deep compassion.",
           "target": "慈悲",
           "target_reading": "じひ",
-          "situation_bn": "বন্ধুত্ব"
+          "situation_bn": "বন্ধুত্ব",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>には<ruby>深<rt>ふか</rt></ruby>い<ruby>慈悲<rt>じひ</rt></ruby>がある。"
         }
       ],
       "stroke_order": {
@@ -79301,7 +79336,8 @@
           "meaning_en": "You must not fell forest trees recklessly.",
           "target": "伐採",
           "target_reading": "ばっさい",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>森<rt>もり</rt></ruby>の<ruby>木<rt>き</rt></ruby>をむやみに<ruby>伐採<rt>ばっさい</rt></ruby>してはいけない。"
         }
       ],
       "stroke_order": {
@@ -79380,7 +79416,8 @@
           "meaning_en": "A fine horse runs fast.",
           "target": "駿馬",
           "target_reading": "しゅんば",
-          "situation_bn": "খেলাধুলা"
+          "situation_bn": "খেলাধুলা",
+          "japanese_ruby": "<ruby>駿馬<rt>しゅんば</rt></ruby>の<ruby>走<rt>はし</rt></ruby>りは<ruby>速<rt>はや</rt></ruby>い。"
         }
       ],
       "stroke_order": {
@@ -79483,7 +79520,8 @@
           "meaning_en": "I ate pickles for lunch.",
           "target": "漬物",
           "target_reading": "つけもの",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>昼<rt>ひる</rt></ruby>ごはんに<ruby>漬物<rt>つけもの</rt></ruby>を<ruby>食<rt>た</rt></ruby>べた。"
         }
       ],
       "stroke_order": {
@@ -79577,7 +79615,8 @@
           "meaning_en": "We will investigate the truth of the incident.",
           "target": "糾明",
           "target_reading": "きゅうめい",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>事件<rt>じけん</rt></ruby>の<ruby>真相<rt>しんそう</rt></ruby>を<ruby>糾明<rt>きゅうめい</rt></ruby>する。"
         }
       ],
       "stroke_order": {
@@ -79661,7 +79700,8 @@
           "meaning_en": "Ryota is cheerful and energetic.",
           "target": "亮",
           "target_reading": "りょう",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>亮太<rt>りょうた</rt></ruby>くんは<ruby>明<rt>あか</rt></ruby>るくて<ruby>元気<rt>げんき</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -79738,7 +79778,8 @@
           "meaning_en": "The ancient burial mounds in Nara are famous.",
           "target": "古墳",
           "target_reading": "こふん",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>奈良<rt>なら</rt></ruby>の<ruby>古墳群<rt>こふんぐん</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -79834,7 +79875,8 @@
           "meaning_en": "This shop is thirty tsubo in size.",
           "target": "坪",
           "target_reading": "つぼ",
-          "situation_bn": "কেনাকাটা"
+          "situation_bn": "কেনাকাটা",
+          "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>三十坪<rt>さんじゅうつぼ</rt></ruby>ある。"
         }
       ],
       "stroke_order": {
@@ -79914,7 +79956,8 @@
           "meaning_en": "The navy-blue uniform became new.",
           "target": "紺",
           "target_reading": "こん",
-          "situation_bn": "স্কুল"
+          "situation_bn": "স্কুল",
+          "japanese_ruby": "<ruby>紺色<rt>こんいろ</rt></ruby>の<ruby>制服<rt>せいふく</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しくなった。"
         }
       ],
       "stroke_order": {
@@ -80003,7 +80046,8 @@
           "meaning_en": "Let's prepare in a hurry but without panic.",
           "target": "慌",
           "target_reading": "あわ",
-          "situation_bn": "যাতায়াত"
+          "situation_bn": "যাতায়াত",
+          "japanese_ruby": "<ruby>急<rt>いそ</rt></ruby>いで<ruby>慌<rt>あわ</rt></ruby>てずに<ruby>準備<rt>じゅんび</rt></ruby>しよう。"
         }
       ],
       "stroke_order": {
@@ -80091,7 +80135,8 @@
           "meaning_en": "I enjoy entertainment on weekends.",
           "target": "娯",
           "target_reading": "ご",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>娯楽<rt>ごらく</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむ。"
         }
       ],
       "stroke_order": {
@@ -80178,7 +80223,8 @@
           "meaning_en": "A camellia bloomed in the garden.",
           "target": "椿",
           "target_reading": "つばき",
-          "situation_bn": "ঘর"
+          "situation_bn": "ঘর",
+          "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>に<ruby>椿<rt>つばき</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>いた。"
         }
       ],
       "stroke_order": {
@@ -80265,7 +80311,8 @@
           "meaning_en": "I burned my tongue on hot soup.",
           "target": "舌",
           "target_reading": "した",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>熱<rt>あつ</rt></ruby>いスープで<ruby>舌<rt>した</rt></ruby>をやけどした。"
         }
       ],
       "stroke_order": {
@@ -80343,7 +80390,8 @@
           "meaning_en": "His explanation is all-embracing.",
           "target": "羅",
           "target_reading": "ら",
-          "situation_bn": "পড়ালেখা"
+          "situation_bn": "পড়ালেখা",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>説法<rt>せっぽう</rt></ruby>は<ruby>網羅的<rt>もうらてき</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -80543,7 +80591,8 @@
           "meaning_en": "The executives' salary increased.",
           "target": "俸",
           "target_reading": "ほう",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>役員<rt>やくいん</rt></ruby>の<ruby>俸給<rt>ほうきゅう</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった。"
         }
       ],
       "stroke_order": {
@@ -80627,7 +80676,8 @@
           "meaning_en": "This paper's thickness is measured in tiny units.",
           "target": "厘",
           "target_reading": "りん",
-          "situation_bn": "কেনাকাটা"
+          "situation_bn": "কেনাকাটা",
+          "japanese_ruby": "この<ruby>紙<rt>かみ</rt></ruby>の<ruby>厚<rt>あつ</rt></ruby>さは<ruby>厘単位<rt>りんたんい</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -80795,7 +80845,8 @@
           "meaning_en": "Keisuke is a serious student.",
           "target": "圭",
           "target_reading": "けい",
-          "situation_bn": "স্কুল"
+          "situation_bn": "স্কুল",
+          "japanese_ruby": "<ruby>圭介<rt>けいすけ</rt></ruby>は<ruby>真面目<rt>まじめ</rt></ruby>な<ruby>学生<rt>がくせい</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -80868,7 +80919,8 @@
           "meaning_en": "I visited a factory brewing local sake.",
           "target": "醸",
           "target_reading": "じょう",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>地酒<rt>じざけ</rt></ruby>を<ruby>醸造<rt>じょうぞう</rt></ruby>する<ruby>工場<rt>こうじょう</rt></ruby>を<ruby>見学<rt>けんがく</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -81076,7 +81128,8 @@
           "meaning_en": "I sent him a telegram of condolence.",
           "target": "弔",
           "target_reading": "ちょう",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>に<ruby>弔電<rt>ちょうでん</rt></ruby>を<ruby>打<rt>う</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -81230,7 +81283,8 @@
           "meaning_en": "Chicken soup is good for a cold.",
           "target": "汁",
           "target_reading": "しる",
-          "situation_bn": "স্বাস্থ্য"
+          "situation_bn": "স্বাস্থ্য",
+          "japanese_ruby": "<ruby>風邪<rt>かぜ</rt></ruby>には<ruby>鶏<rt>とり</rt></ruby>の<ruby>汁<rt>しる</rt></ruby>がいい。"
         }
       ],
       "stroke_order": {
@@ -81306,7 +81360,8 @@
           "meaning_en": "I met a nun at the mountain temple.",
           "target": "尼",
           "target_reading": "あま",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>山寺<rt>やまでら</rt></ruby>の<ruby>尼僧<rt>あまそう</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -81386,7 +81441,8 @@
           "meaning_en": "Cherry blossoms bloomed far and wide.",
           "target": "遍",
           "target_reading": "あまね",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>桜<rt>さくら</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>一面<rt>いちめん</rt></ruby>に<ruby>遍<rt>あまね</rt></ruby>く<ruby>咲<rt>さ</rt></ruby>いた。"
         }
       ],
       "stroke_order": {
@@ -81684,7 +81740,8 @@
           "meaning_en": "I met a hunter in the mountains.",
           "target": "猟",
           "target_reading": "りょう",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>山<rt>やま</rt></ruby>で<ruby>猟師<rt>りょうし</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -81767,7 +81824,8 @@
           "meaning_en": "They sheared the sheep's wool at the farm.",
           "target": "羊",
           "target_reading": "ひつじ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>牧場<rt>ぼくじょう</rt></ruby>で<ruby>羊<rt>ひつじ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>を<ruby>刈<rt>か</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -81843,7 +81901,8 @@
           "meaning_en": "I checked the clauses of the contract.",
           "target": "款",
           "target_reading": "かん",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>契約<rt>けいやく</rt></ruby>の<ruby>款項<rt>かんこう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -82040,7 +82099,8 @@
           "meaning_en": "The police scouted the suspect.",
           "target": "偵",
           "target_reading": "てい",
-          "situation_bn": "সংবাদ"
+          "situation_bn": "সংবাদ",
+          "japanese_ruby": "<ruby>警察<rt>けいさつ</rt></ruby>が<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>偵察<rt>ていさつ</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -82126,7 +82186,8 @@
           "meaning_en": "I got a scolding (and a boost) from the teacher.",
           "target": "喝",
           "target_reading": "かつ",
-          "situation_bn": "স্কুল"
+          "situation_bn": "স্কুল",
+          "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>喝<rt>かつ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れられた。"
         }
       ],
       "stroke_order": {
@@ -82315,7 +82376,8 @@
           "meaning_en": "A baby grows inside its mother's womb.",
           "target": "胎",
           "target_reading": "たい",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>母親<rt>ははおや</rt></ruby>の<ruby>胎内<rt>たいない</rt></ruby>で<ruby>育<rt>そだ</rt></ruby>つ。"
         }
       ],
       "stroke_order": {
@@ -82397,7 +82459,8 @@
           "meaning_en": "Bread is fermented with yeast.",
           "target": "酵",
           "target_reading": "こう",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "パンは<ruby>酵母<rt>こうぼ</rt></ruby>で<ruby>発酵<rt>はっこう</rt></ruby>させる。"
         }
       ],
       "stroke_order": {
@@ -82891,7 +82954,8 @@
           "meaning_en": "There was a smell of sulfur.",
           "target": "硫",
           "target_reading": "い",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>硫黄<rt>いおう</rt></ruby>のにおいがした。"
         }
       ],
       "stroke_order": {
@@ -82981,7 +83045,8 @@
           "meaning_en": "The prisoner was pardoned and released.",
           "target": "赦",
           "target_reading": "しゃ",
-          "situation_bn": "সংবাদ"
+          "situation_bn": "সংবাদ",
+          "japanese_ruby": "<ruby>囚人<rt>しゅうじん</rt></ruby>は<ruby>赦<rt>ゆる</rt></ruby>され<ruby>釈放<rt>しゃくほう</rt></ruby>された。"
         }
       ],
       "stroke_order": {
@@ -83071,7 +83136,8 @@
           "meaning_en": "Don't be crushed even if you lose the match.",
           "target": "挫",
           "target_reading": "くじ",
-          "situation_bn": "খেলাধুলা"
+          "situation_bn": "খেলাধুলা",
+          "japanese_ruby": "<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けても<ruby>挫<rt>くじ</rt></ruby>けるな。"
         }
       ],
       "stroke_order": {
@@ -83158,7 +83224,8 @@
           "meaning_en": "A theft occurred in town.",
           "target": "窃",
           "target_reading": "せつ",
-          "situation_bn": "সংবাদ"
+          "situation_bn": "সংবাদ",
+          "japanese_ruby": "<ruby>窃盗事件<rt>ぜっとうじけん</rt></ruby>が<ruby>街<rt>まち</rt></ruby>で<ruby>起<rt>お</rt></ruby>きた。"
         }
       ],
       "stroke_order": {
@@ -83242,7 +83309,8 @@
           "meaning_en": "The bath is full of bubbles.",
           "target": "泡",
           "target_reading": "あわ",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "お<ruby>風呂<rt>おふろ</rt></ruby>に<ruby>泡<rt>あわ</rt></ruby>がいっぱいだ。"
         }
       ],
       "stroke_order": {
@@ -83415,7 +83483,8 @@
           "meaning_en": "Please come again tomorrow.",
           "target": "又",
           "target_reading": "また",
-          "situation_bn": "বন্ধুত্ব"
+          "situation_bn": "বন্ধুত্ব",
+          "japanese_ruby": "<ruby>又<rt>また</rt></ruby>、あした<ruby>来<rt>き</rt></ruby>てください。"
         }
       ],
       "stroke_order": {
@@ -83597,7 +83666,8 @@
           "meaning_en": "Grandmother was spinning thread.",
           "target": "紡",
           "target_reading": "つむ",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>糸<rt>いと</rt></ruby>を<ruby>紡<rt>つむ</rt></ruby>いでいた。"
         }
       ],
       "stroke_order": {
@@ -83684,7 +83754,8 @@
           "meaning_en": "He does nothing but resent the past.",
           "target": "恨",
           "target_reading": "うら",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby>を<ruby>恨<rt>うら</rt></ruby>んでばかりいる。"
         }
       ],
       "stroke_order": {
@@ -84066,7 +84137,8 @@
           "meaning_en": "He was an army corporal.",
           "target": "伍",
           "target_reading": "ご",
-          "situation_bn": "সংবাদ"
+          "situation_bn": "সংবাদ",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>陸軍<rt>りくぐん</rt></ruby>の<ruby>伍長<rt>ごちょう</rt></ruby>だった。"
         }
       ],
       "stroke_order": {
@@ -84329,7 +84401,8 @@
           "meaning_en": "He is dashing about for the new job.",
           "target": "奔",
           "target_reading": "ほん",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>に<ruby>奔走<rt>ほんそう</rt></ruby>している。"
         }
       ],
       "stroke_order": {
@@ -84478,7 +84551,8 @@
           "meaning_en": "Orchids are blooming in the garden.",
           "target": "蘭",
           "target_reading": "らん",
-          "situation_bn": "ঘর"
+          "situation_bn": "ঘর",
+          "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>に<ruby>蘭<rt>らん</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>いている。"
         }
       ],
       "stroke_order": {
@@ -84671,7 +84745,8 @@
           "meaning_en": "He was luckily blessed with talent.",
           "target": "肖",
           "target_reading": "あた",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>肖<rt>あたか</rt></ruby>って<ruby>才能<rt>さいのう</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれた。"
         }
       ],
       "stroke_order": {
@@ -84750,7 +84825,8 @@
           "meaning_en": "I planted flowers in a pot.",
           "target": "鉢",
           "target_reading": "はち",
-          "situation_bn": "ঘর"
+          "situation_bn": "ঘর",
+          "japanese_ruby": "<ruby>植木鉢<rt>うえきばち</rt></ruby>に<ruby>花<rt>はな</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた。"
         }
       ],
       "stroke_order": {
@@ -85128,7 +85204,8 @@
           "meaning_en": "I visited historic sites from the Qin dynasty.",
           "target": "秦",
           "target_reading": "しん",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>秦<rt>しん</rt></ruby>の<ruby>史跡<rt>しせき</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねた。"
         }
       ],
       "stroke_order": {
@@ -85216,7 +85293,8 @@
           "meaning_en": "The thatched roof is beautiful.",
           "target": "茅",
           "target_reading": "かや",
-          "situation_bn": "ভ্রমণ"
+          "situation_bn": "ভ্রমণ",
+          "japanese_ruby": "<ruby>屋根<rt>やね</rt></ruby>の<ruby>茅葺<rt>かやぶ</rt></ruby>きが<ruby>美<rt>うつく</rt></ruby>しい。"
         }
       ],
       "stroke_order": {
@@ -85296,7 +85374,8 @@
           "meaning_en": "In the Edo period, rule was divided into domains.",
           "target": "藩",
           "target_reading": "はん",
-          "situation_bn": "পড়ালেখা"
+          "situation_bn": "পড়ালেখা",
+          "japanese_ruby": "<ruby>江戸時代<rt>えどじだい</rt></ruby>は<ruby>藩<rt>はん</rt></ruby>ごとに<ruby>統治<rt>とうじ</rt></ruby>された。"
         }
       ],
       "stroke_order": {
@@ -85400,7 +85479,8 @@
           "meaning_en": "A sandstorm blew in the desert.",
           "target": "沙",
           "target_reading": "すな",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>砂漠<rt>さばく</rt></ruby>に<ruby>沙嵐<rt>さらん</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いた。"
         }
       ],
       "stroke_order": {
@@ -85476,7 +85556,8 @@
           "meaning_en": "The teacher assists the students' learning.",
           "target": "輔",
           "target_reading": "ほ",
-          "situation_bn": "স্কুল"
+          "situation_bn": "স্কুল",
+          "japanese_ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>学生<rt>がくせい</rt></ruby>の<ruby>学習<rt>がくしゅう</rt></ruby>を<ruby>輔助<rt>ほじょ</rt></ruby>する。"
         }
       ],
       "stroke_order": {
@@ -85570,7 +85651,8 @@
           "meaning_en": "He acted as a go-between for both parties.",
           "target": "媒",
           "target_reading": "ばい",
-          "situation_bn": "বন্ধুত্ব"
+          "situation_bn": "বন্ধুত্ব",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>両者間<rt>りょうしゃかん</rt></ruby>の<ruby>媒<rt>ばい</rt></ruby>をした。"
         }
       ],
       "stroke_order": {
@@ -85656,7 +85738,8 @@
           "meaning_en": "The hen laid an egg.",
           "target": "鶏",
           "target_reading": "にわとり",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>鶏<rt>にわとり</rt></ruby>が<ruby>卵<rt>たまご</rt></ruby>を<ruby>産<rt>う</rt></ruby>んだ。"
         }
       ],
       "stroke_order": {
@@ -85853,7 +85936,8 @@
           "meaning_en": "The committee work was entrusted to him.",
           "target": "嘱",
           "target_reading": "しょく",
-          "situation_bn": "কাজ"
+          "situation_bn": "কাজ",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>に<ruby>委員<rt>いいん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>を<ruby>嘱託<rt>しょくたく</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -86107,7 +86191,8 @@
           "meaning_en": "I insert a stamp into the envelope.",
           "target": "挿",
           "target_reading": "さ",
-          "situation_bn": "যাতায়াত"
+          "situation_bn": "যাতায়াত",
+          "japanese_ruby": "<ruby>封筒<rt>ふうとう</rt></ruby>に<ruby>切手<rt>きって</rt></ruby>を<ruby>挿<rt>さし</rt></ruby>む。"
         }
       ],
       "stroke_order": {
@@ -86188,7 +86273,8 @@
           "meaning_en": "A stormy rain fell with the typhoon.",
           "target": "嵐",
           "target_reading": "あらし",
-          "situation_bn": "আবহাওয়া"
+          "situation_bn": "আবহাওয়া",
+          "japanese_ruby": "<ruby>台風<rt>たいふう</rt></ruby>で<ruby>嵐<rt>あらし</rt></ruby>のような<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。"
         }
       ],
       "stroke_order": {
@@ -86280,7 +86366,8 @@
           "meaning_en": "When autumn comes, more people go to the mountains to pick shiitake mushrooms.",
           "target": "椎茸",
           "target_reading": "しいたけ",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>秋<rt>あき</rt></ruby>になると、<ruby>山<rt>やま</rt></ruby>へ<ruby>椎茸<rt>しいたけ</rt></ruby>を<ruby>採<rt>と</rt></ruby>りに<ruby>行<rt>い</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなります。"
         }
       ],
       "stroke_order": {
@@ -86365,7 +86452,8 @@
           "meaning_en": "This scarf is made of silk, so it feels very nice on the skin.",
           "target": "絹",
           "target_reading": "きぬ",
-          "situation_bn": "কেনাকাটা"
+          "situation_bn": "কেনাকাটা",
+          "japanese_ruby": "このスカーフは<ruby>絹<rt>きぬ</rt></ruby>でできているので、<ruby>肌<rt>は</rt></ruby>ざわりがとても<ruby>良<rt>よ</rt></ruby>い。"
         }
       ],
       "stroke_order": {
@@ -86455,7 +86543,8 @@
           "meaning_en": "I have seen a scene in an American movie where the jury delivers a verdict.",
           "target": "陪審員",
           "target_reading": "ばいしんいん",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "アメリカの<ruby>映画<rt>えいが</rt></ruby>で、<ruby>陪審員<rt>ばいしんいん</rt></ruby>が<ruby>評決<rt>ひょうけつ</rt></ruby>を<ruby>下<rt>くだ</rt></ruby>す<ruby>場面<rt>ばめん</rt></ruby>を<ruby>見<rt>み</rt></ruby>たことがある。"
         }
       ],
       "stroke_order": {
@@ -86753,7 +86842,8 @@
           "meaning_en": "My older sister's name is Iku, given with the wish that she becomes kind and intelligent.",
           "target": "郁",
           "target_reading": "いく",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>姉<rt>あね</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>郁<rt>いく</rt></ruby>で、<ruby>優<rt>やさ</rt></ruby>しくて<ruby>知的<rt>ちてき</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>になってほしいという<ruby>願<rt>ねが</rt></ruby>いが<ruby>込<rt>こ</rt></ruby>められている。"
         }
       ],
       "stroke_order": {
@@ -86835,7 +86925,8 @@
           "meaning_en": "On Sunday afternoons, my grandfather always drinks tea leisurely on the veranda.",
           "target": "悠長",
           "target_reading": "ゆうちょう",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、<ruby>祖父<rt>そふ</rt></ruby>はいつも<ruby>縁側<rt>えんがわ</rt></ruby>で<ruby>悠長<rt>ゆうちょう</rt></ruby>にお<ruby>茶<rt>おちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでいる。"
         }
       ],
       "stroke_order": {
@@ -86923,7 +87014,8 @@
           "meaning_en": "The bride smiled gracefully and greeted each guest one by one.",
           "target": "淑やか",
           "target_reading": "しとやか",
-          "situation_bn": "পরিবার"
+          "situation_bn": "পরিবার",
+          "japanese_ruby": "<ruby>花嫁<rt>はなよめ</rt></ruby>は<ruby>淑<rt>しと</rt></ruby>やかに<ruby>微笑<rt>ほほえ</rt></ruby>んで、ゲストの<ruby>一人一人<rt>ひとりひとり</rt></ruby>に<ruby>挨拶<rt>あいさつ</rt></ruby>をした。"
         }
       ],
       "stroke_order": {
@@ -87011,7 +87103,8 @@
           "meaning_en": "On clear days, you can see yachts with white sails across the lake.",
           "target": "帆",
           "target_reading": "ほ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>晴<rt>は</rt></ruby>れた<ruby>日<rt>ひ</rt></ruby>には、<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>向<rt>む</rt></ruby>こうに<ruby>白<rt>しろ</rt></ruby>い<ruby>帆<rt>ほ</rt></ruby>を<ruby>立<rt>た</rt></ruby>てたヨットが<ruby>見<rt>み</rt></ruby>える。"
         }
       ],
       "stroke_order": {
@@ -87091,7 +87184,8 @@
           "meaning_en": "As the dawn sky began to lighten, the fishermen launched their small boats.",
           "target": "暁",
           "target_reading": "あかつき",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>暁<rt>あかつき</rt></ruby>の<ruby>空<rt>そら</rt></ruby>が<ruby>白<rt>しら</rt></ruby>み<ruby>始<rt>はじ</rt></ruby>めると、<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>小<rt>ちい</rt></ruby>さな<ruby>船<rt>ふね</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -87185,7 +87279,8 @@
           "meaning_en": "My grandmother's home cooking is all excellent, and the whole family asks for seconds.",
           "target": "傑作",
           "target_reading": "けっさく",
-          "situation_bn": "খাবার"
+          "situation_bn": "খাবার",
+          "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>手料理<rt>てりょうり</rt></ruby>はどれも<ruby>傑作<rt>けっさく</rt></ruby>で、<ruby>家族<rt>かぞく</rt></ruby>みんながおかわりをお<ruby>願<rt>おねが</rt></ruby>いする。"
         }
       ],
       "stroke_order": {
@@ -87281,7 +87376,8 @@
           "meaning_en": "Under the big camphor tree in the park it is cool even in summer, and people always gather there.",
           "target": "楠",
           "target_reading": "くすのき",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>楠<rt>くすのき</rt></ruby>の<ruby>木<rt>き</rt></ruby>の<ruby>下<rt>した</rt></ruby>は、<ruby>夏<rt>なつ</rt></ruby>でも<ruby>涼<rt>すず</rt></ruby>しくていつも<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっている。"
         }
       ],
       "stroke_order": {
@@ -87373,7 +87469,8 @@
           "meaning_en": "In music class I practiced playing the flute, but I cannot do it well yet.",
           "target": "笛",
           "target_reading": "ふえ",
-          "situation_bn": "স্কুল"
+          "situation_bn": "স্কুল",
+          "japanese_ruby": "<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>で、<ruby>笛<rt>ふえ</rt></ruby>を<ruby>吹<rt>ふ</rt></ruby>く<ruby>練習<rt>れんしゅう</rt></ruby>をしたが、なかなか<ruby>上手<rt>じょうず</rt></ruby>にできない。"
         }
       ],
       "stroke_order": {
@@ -87454,7 +87551,8 @@
           "meaning_en": "My friend Rei sings beautifully with a voice as clear as glass.",
           "target": "玲",
           "target_reading": "れい",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>玲<rt>れい</rt></ruby>さんは、ガラスのような<ruby>澄<rt>す</rt></ruby>んだ<ruby>声<rt>こえ</rt></ruby>で<ruby>歌<rt>うた</rt></ruby>うのがとても<ruby>上手<rt>じょうず</rt></ruby>だ。"
         }
       ],
       "stroke_order": {
@@ -87543,7 +87641,8 @@
           "meaning_en": "He is a caring sort of guy who cannot leave someone alone when they are in trouble.",
           "target": "奴",
           "target_reading": "やつ",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "あいつは<ruby>世話好<rt>せわす</rt></ruby>きな<ruby>奴<rt>やつ</rt></ruby>で、<ruby>誰<rt>だれ</rt></ruby>かが<ruby>困<rt>こま</rt></ruby>っていると<ruby>放<rt>ほ</rt></ruby>っておけない。"
         }
       ],
       "stroke_order": {
@@ -87724,7 +87823,8 @@
           "meaning_en": "The defeated player clenched his fist tightly, holding back his frustration.",
           "target": "拳",
           "target_reading": "こぶし",
-          "situation_bn": "দৈনন্দিন জীবন"
+          "situation_bn": "দৈনন্দিন জীবন",
+          "japanese_ruby": "<ruby>負<rt>ま</rt></ruby>けた<ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>拳<rt>こぶし</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>握<rt>にぎ</rt></ruby>りしめて、<ruby>悔<rt>くや</rt></ruby>しさをこらえていた。"
         }
       ],
       "stroke_order": {
