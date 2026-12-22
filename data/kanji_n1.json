@@ -42415,15 +42415,15 @@
       "examples": [
         {
           "id": "k_n1_0414_s1",
-          "japanese": "親戚の家で慶事があり、お祝いに出かけた。",
-          "reading": "おんがく を きく",
-          "romaji": "Shinseki no ie de keiji ga ari, oiwai ni dekaketa.",
-          "meaning_bn": "আত্মীয়ের বাড়িতে একটি শুভ অনুষ্ঠান ছিল, তাই আমি সেখানে গিয়েছিলাম।",
-          "meaning_en": "There was a joyous occasion at a relative's house, so I went to celebrate.",
-          "target": "慶事",
-          "target_reading": "けいじ",
+          "japanese": "祖母の誕生日を祝って、家族全員で集まった。",
+          "reading": "そぼの たんじょうびを いわって、かぞく ぜんいんで あつまった。",
+          "romaji": "Sobo no tanjoubi o iwatte, kazoku zen'in de atsumatta.",
+          "meaning_bn": "দাদির জন্মদিন উদযাপন করে, পরিবার সকলে জমা হল।",
+          "meaning_en": "We celebrated grandmother's birthday and the whole family gathered.",
+          "target": "祝って",
+          "target_reading": "いわって",
           "situation_bn": "পরিবার",
-          "japanese_ruby": "<ruby>親戚<rt>しんせき</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>で<ruby>慶事<rt>けいじ</rt></ruby>があり、お<ruby>祝<rt>いわ</rt></ruby>いに<ruby>出<rt>で</rt></ruby>かけた。"
+          "japanese_ruby": "<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>って、<ruby>家族<rt>かぞく</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>で<ruby>集<rt>あつ</rt></ruby>まった。"
         }
       ],
       "stroke_order": {
