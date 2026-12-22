@@ -1000,7 +1000,8 @@
           "meaning_en": "The prices of goods at this shop are high.",
           "target": "価格",
           "target_reading": "かかく",
-          "situation_bn": "কেনাকাটা"
+          "situation_bn": "কেনাকাটা",
+          "japanese_ruby": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>品物<rt>しなもの</rt></ruby>は<ruby>価格<rt>かかく</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。"
         }
       ],
       "stroke_order": {
@@ -1614,7 +1615,8 @@
           "meaning_en": "The wisteria flowers in the garden bloomed beautifully.",
           "target": "藤",
           "target_reading": "ふじ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>の<ruby>藤<rt>ふじ</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>美<rt>うつく</rt></ruby>しく<ruby>咲<rt>さ</rt></ruby>いた。"
         }
       ],
       "stroke_order": {
@@ -3763,7 +3765,8 @@
           "meaning_en": "I took part in an activity to protect the global environment.",
           "target": "環境",
           "target_reading": "かんきょう",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>地球<rt>ちきゅう</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る<ruby>活動<rt>かつどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した。"
         }
       ],
       "stroke_order": {
@@ -4293,7 +4296,8 @@
           "meaning_en": "The figure of the mountain dyed by the sunset is beautiful.",
           "target": "姿",
           "target_reading": "すがた",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>夕焼<rt>ゆうや</rt></ruby>けに<ruby>染<rt>そ</rt></ruby>まる<ruby>山<rt>やま</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>が<ruby>美<rt>うつく</rt></ruby>しい。"
         }
       ],
       "stroke_order": {
@@ -4483,7 +4487,8 @@
           "meaning_en": "I enjoy watching Korean dramas every night.",
           "target": "韓国",
           "target_reading": "かんこく",
-          "situation_bn": "বিনোদন"
+          "situation_bn": "বিনোদন",
+          "japanese_ruby": "<ruby>韓国<rt>かんこく</rt></ruby>ドラマを<ruby>毎晩<rt>まいばん</rt></ruby><ruby>楽<rt>たの</rt></ruby>しんで<ruby>見<rt>み</rt></ruby>ている。"
         }
       ],
       "stroke_order": {
@@ -4805,7 +4810,8 @@
           "meaning_en": "I got acquainted with Mr. Okada who came from Shizuoka.",
           "target": "岡",
           "target_reading": "おか",
-          "situation_bn": "বন্ধুত্ব"
+          "situation_bn": "বন্ধুত্ব",
+          "japanese_ruby": "<ruby>静岡<rt>しずおか</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>岡田<rt>おかだ</rt></ruby>さんと<ruby>知<rt>し</rt></ruby>り合った。"
         }
       ],
       "stroke_order": {
@@ -4887,7 +4893,8 @@
           "meaning_en": "In the setting sun, the tower's shadow stretched long.",
           "target": "影",
           "target_reading": "かげ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>夕日<rt>ゆうひ</rt></ruby>で<ruby>塔<rt>とう</rt></ruby>の<ruby>影<rt>かげ</rt></ruby>が<ruby>長<rt>なが</rt></ruby>く<ruby>伸<rt>の</rt></ruby>びた。"
         }
       ],
       "stroke_order": {
@@ -4983,7 +4990,8 @@
           "meaning_en": "The pine tree planted in the garden is growing steadily.",
           "target": "松",
           "target_reading": "まつ",
-          "situation_bn": "প্রকৃতি"
+          "situation_bn": "প্রকৃতি",
+          "japanese_ruby": "<ruby>庭<rt>にわ</rt></ruby>に<ruby>植<rt>う</rt></ruby>えた<ruby>松<rt>まつ</rt></ruby>がすくすく<ruby>育<rt>そだ</rt></ruby>っている。"
         }
       ],
       "stroke_order": {
@@ -5181,7 +5189,8 @@
           "meaning_en": "Mr. Satō corrected my essay for me.",
           "target": "佐藤",
           "target_reading": "さとう",
-          "situation_bn": "পড়ালেখা"
+          "situation_bn": "পড়ালেখা",
+          "japanese_ruby": "<ruby>佐藤<rt>さとう</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>が<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>直<rt>なお</rt></ruby>してくれた。"
         }
       ],
       "stroke_order": {
@@ -6028,7 +6037,8 @@
           "meaning_en": "I went to Osaka on the Hanshin line.",
           "target": "阪神",
           "target_reading": "はんしん",
-          "situation_bn": "যাতায়াত"
+          "situation_bn": "যাতায়াত",
+          "japanese_ruby": "<ruby>阪神<rt>はんしん</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>大阪<rt>おおさか</rt></ruby>まで<ruby>行<rt>い</rt></ruby>った。"
         }
       ],
       "stroke_order": {
