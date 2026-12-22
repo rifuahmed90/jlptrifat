@@ -4895,21 +4895,21 @@
           "id": "k_n2_0050_s1",
           "japanese": "私はスキー中に２個所も骨折した。",
           "reading": "わたしは スキーちゅうに にかしょも こっせつした。",
-          "romaji": "",
+          "romaji": "Watashi wa sukii-chuu ni nikasho mo kossetsu shita.",
           "meaning_bn": "স্কি করার সময় আমার পা দুটি জায়গায় ভেঙে গেছে।",
           "meaning_en": "I broke my leg in two places during a skiing mishap.",
           "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>はスキー<ruby>中<rt>ちゅう</rt></ruby>に２<ruby>個所<rt>かしょ</rt></ruby>も<ruby>骨折<rt>こっせつ</rt></ruby>した。",
-          "tts": "私はスキー中に２箇所も骨折した。"
+          "tts": "私はスキー中に２個所も骨折した。"
         },
         {
           "id": "k_n2_0050_s2",
           "japanese": "この湖はこの個所が一番深い。",
           "reading": "この みずうみは この かしょが いちばん ふかい。",
-          "romaji": "",
+          "romaji": "Kono mizuumi wa kono kasho ga ichiban fukai.",
           "meaning_bn": "এই হ্রদের এই অংশটি সবচেয়ে গভীর।",
           "meaning_en": "The lake is deepest at this point.",
           "japanese_ruby": "この<ruby>湖<rt>みずうみ</rt></ruby>はこの<ruby>個所<rt>かしょ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>深<rt>ふか</rt></ruby>い。",
-          "tts": "この湖はこの箇所が一番深い。"
+          "tts": "この湖はこの個所が一番深い。"
         }
       ],
       "stroke_order": {
@@ -16484,11 +16484,11 @@
           "id": "k_n2_0169_s1",
           "japanese": "売上は年々上昇している。",
           "reading": "うりあげは ねんねん じょうしょうしている。",
-          "romaji": "Natsu no asa, sanchō o mezashite noborimashita.",
-          "meaning_bn": "গ্রীষ্মের সকালে পাহাড়ের চূড়ার লক্ষ্যে উঠেছিলাম।",
-          "meaning_en": "On a summer morning, I climbed toward the summit.",
+          "romaji": "Uriage wa nennen jooshoo shite iru.",
+          "meaning_bn": "বিক্রয় বছরে বছরে বাড়ছে।",
+          "meaning_en": "Sales are rising year by year.",
           "japanese_ruby": "<ruby>売上<rt>うりあげ</rt></ruby>は<ruby>年々<rt>ねんねん</rt></ruby><ruby>上昇<rt>じょうしょう</rt></ruby>している。",
-          "tts": "夏の朝、山頂を目指して登りました。",
+          "tts": "売上は年々上昇している。",
           "situation_bn": "খেলাধুলা"
         }
       ],
@@ -17043,21 +17043,21 @@
           "id": "k_n2_0175_s1",
           "japanese": "彼は永久に帰らなかった。",
           "reading": "かれは えいきゅうに かえらなかった。",
-          "romaji": "",
-          "meaning_bn": "দিনগুলো ক্রমশ বড় হচ্ছে।",
-          "meaning_en": "The days are getting longer and longer.",
+          "romaji": "Kare wa eikyuu ni kaeranakatta.",
+          "meaning_bn": "সে চিরকালের জন্য ফিরে আসেনি।",
+          "meaning_en": "He never came back.",
           "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>永久<rt>えいきゅう</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>らなかった。",
-          "tts": "だんだん日が長くなっています。"
+          "tts": "彼は永久に帰らなかった。"
         },
         {
           "id": "k_n2_0175_s2",
           "japanese": "平和を永遠に保ちたい。",
           "reading": "へいわを えいえんに たもちたい。",
-          "romaji": "",
-          "meaning_bn": "আমি তাকে একটি দীর্ঘ চিঠি লিখেছি।",
-          "meaning_en": "I wrote a long letter to him.",
+          "romaji": "Heiwa o eien ni tamochitai.",
+          "meaning_bn": "শান্তি চিরকাল ধরে রাখতে চাই।",
+          "meaning_en": "I want to keep peace forever.",
           "japanese_ruby": "<ruby>平和<rt>へいわ</rt></ruby>を<ruby>永遠<rt>えいえん</rt></ruby>に<ruby>保<rt>たも</rt></ruby>ちたい。",
-          "tts": "彼に長い手紙を書いた。"
+          "tts": "平和を永遠に保ちたい。"
         }
       ],
       "stroke_order": {
@@ -20563,11 +20563,11 @@
           "id": "k_n2_0212_s2",
           "japanese": "電球を新しいのと替えた。",
           "reading": "でんきゅうを あたらしいのと かえた。",
-          "romaji": "",
-          "meaning_bn": "আসুন দৌড়ে পালাক্রমে অংশ নেই।",
-          "meaning_en": "Let's take turns at running.",
+          "romaji": "Denkyuu o atarashii no to kaeta.",
+          "meaning_bn": "বাল্বটা নতুন দিয়ে বদলে দিয়েছি।",
+          "meaning_en": "I replaced the bulb with a new one.",
           "japanese_ruby": "<ruby>電球<rt>でんきゅう</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しいのと<ruby>替えた<rt>かえ</rt></ruby>。",
-          "tts": "交代に走りましょう。"
+          "tts": "電球を新しいのと替えた。"
         }
       ],
       "stroke_order": {
@@ -21692,11 +21692,11 @@
           "id": "k_n2_0223_s1",
           "japanese": "あと１０秒待ってください。",
           "reading": "あと じゅうびょう まってください。",
-          "romaji": "Karada o ugokasu no wa sanpunkan dake desu.",
-          "meaning_bn": "শরীর নাড়ানো মাত্র তিন মিনিট।",
-          "meaning_en": "Moving your body takes only three minutes.",
+          "romaji": "Ato juubyou matte kudasai.",
+          "meaning_bn": "আরও ১০ সেকেন্ড অপেক্ষা করুন।",
+          "meaning_en": "Please wait 10 more seconds.",
           "japanese_ruby": "あと１０<ruby>秒<rt>びょう</rt></ruby><ruby>待<rt>ま</rt></ruby>ってください。",
-          "tts": "体を動かすのは三分間だけです。",
+          "tts": "あと１０秒待ってください。",
           "situation_bn": "দৈনন্দিন জীবন"
         }
       ],
@@ -27154,21 +27154,21 @@
           "id": "k_n2_0281_s1",
           "japanese": "彼は軟膏を傷口に塗った。",
           "reading": "かれは なんこうを きずぐちに ぬった。",
-          "romaji": "",
-          "meaning_bn": "বাতাস গাছগুলোকে আলতো করে স্পর্শ করল।",
-          "meaning_en": "The wind gently kissed the trees.",
+          "romaji": "Kare wa nankou o kizuguchi ni nutta.",
+          "meaning_bn": "সে ক্ষতস্থানে মলম লাগালো।",
+          "meaning_en": "He applied ointment to the wound.",
           "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>軟膏<rt>なんこう</rt></ruby>を<ruby>傷口<rt>きずぐち</rt></ruby>に<ruby>塗<rt>ぬ</rt></ruby>った。",
-          "tts": "風が柔らかく木立に触れた。"
+          "tts": "彼は軟膏を傷口に塗った。"
         },
         {
           "id": "k_n2_0281_s2",
           "japanese": "軟式テニスを始めた。",
           "reading": "なんしき テニスを はじめた。",
-          "romaji": "",
-          "meaning_bn": "আমি নরম বিছানায় ঘুমাতে পছন্দ করি।",
-          "meaning_en": "I like to sleep on a soft bed.",
+          "romaji": "Nanshiki tenisu o hajimeta.",
+          "meaning_bn": "সফট টেনিস শুরু করেছি।",
+          "meaning_en": "I started soft tennis.",
           "japanese_ruby": "<ruby>軟式<rt>なんしき</rt></ruby>テニスを<ruby>始<rt>はじ</rt></ruby>めた。",
-          "tts": "私は柔らかいベッドで眠るのが好きです。"
+          "tts": "軟式テニスを始めた。"
         }
       ],
       "stroke_order": {
@@ -32616,11 +32616,11 @@
           "id": "k_n2_0341_s1",
           "japanese": "麦茶が冷蔵庫に入っている。",
           "reading": "むぎちゃが れいぞうこに はいっている。",
-          "romaji": "",
-          "meaning_bn": "আমি কাছাকাছি রাস্তায় এক বাটি নুডলস খেয়েছি।",
-          "meaning_en": "I had a bowl of noodles at a street nearby.",
+          "romaji": "Mugicha ga reizouko ni haitte iru.",
+          "meaning_bn": "ফ্রিজে বার্লি চা আছে।",
+          "meaning_en": "There is barley tea in the fridge.",
           "japanese_ruby": "<ruby>麦茶<rt>むぎちゃ</rt></ruby>が<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っている。",
-          "tts": "すぐそこでそばを立ち食いしてきた。"
+          "tts": "麦茶が冷蔵庫に入っている。"
         },
         {
           "id": "k_n2_0341_s2",
@@ -35145,21 +35145,21 @@
           "id": "k_n2_0368_s1",
           "japanese": "台風で屋根の瓦が落ちた。",
           "reading": "たいふうで やねの かわらが おちた。",
-          "romaji": "",
-          "meaning_bn": "ওই বাড়িটি ইটের তৈরি।",
-          "meaning_en": "That house is built of bricks.",
+          "romaji": "Taifuu de yane no kawara ga ochita.",
+          "meaning_bn": "ঘূর্ণিঝড়ে ছাদের টাইল পড়ে গেছে।",
+          "meaning_en": "Roof tiles fell in the typhoon.",
           "japanese_ruby": "<ruby>台風<rt>たいふう</rt></ruby>で<ruby>屋根<rt>やね</rt></ruby>の<ruby>瓦<rt>かわら</rt></ruby>が<ruby>落<rt>お</rt></ruby>ちた。",
-          "tts": "あの家はレンガ造りだ。"
+          "tts": "台風で屋根の瓦が落ちた。"
         },
         {
           "id": "k_n2_0368_s2",
           "japanese": "瓦屋根の古い家に住んでいる。",
           "reading": "かわらやねの ふるい いえに すんでいる。",
-          "romaji": "",
-          "meaning_bn": "এই চিমনির ইট দিয়ে তৈরি।",
-          "meaning_en": "This chimney is made of brick.",
+          "romaji": "Kawarayane no furui ie ni sunde iru.",
+          "meaning_bn": "টাইল-ছাদের পুরনো বাড়িতে থাকি।",
+          "meaning_en": "I live in an old house with a tiled roof.",
           "japanese_ruby": "<ruby>瓦屋根<rt>かわらやね</rt></ruby>の<ruby>古<rt>ふる</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいる。",
-          "tts": "この煙突はレンガで出来ている。"
+          "tts": "瓦屋根の古い家に住んでいる。"
         }
       ],
       "stroke_order": {
@@ -36172,11 +36172,11 @@
           "id": "k_n2_0379_s1",
           "japanese": "花の匂いがする。",
           "reading": "はなの においが する。",
-          "romaji": "",
-          "meaning_bn": "এখানে কিছু একটা দুর্গন্ধ বের হচ্ছে।",
-          "meaning_en": "Something stinks here.",
+          "romaji": "Hana no nioi ga suru.",
+          "meaning_bn": "ফুলের গন্ধ পাচ্ছি।",
+          "meaning_en": "I smell flowers.",
           "japanese_ruby": "<ruby>花<rt>はな</rt></ruby>の<ruby>匂い<rt>におい</rt></ruby>がする。",
-          "tts": "この辺臭うんだけど。"
+          "tts": "花の匂いがする。"
         }
       ],
       "stroke_order": {
@@ -37216,11 +37216,11 @@
           "id": "k_n2_0389_s1",
           "japanese": "雑巾で机を拭いた。",
           "reading": "ぞうきんで つくえを ふいた。",
-          "romaji": "",
-          "meaning_bn": "স্যাঁতসেঁতে কাপড় দিয়ে জানালা পরিষ্কার করুন।",
-          "meaning_en": "Clean the window with a damp cloth.",
+          "romaji": "Zoukin de tsukue o fuita.",
+          "meaning_bn": "মুছার কাপড় দিয়ে টেবিল মুছলাম।",
+          "meaning_en": "I wiped the desk with a rag.",
           "japanese_ruby": "<ruby>雑巾<rt>ぞうきん</rt></ruby>で<ruby>机<rt>つくえ</rt></ruby>を<ruby>拭<rt>ふ</rt></ruby>いた。",
-          "tts": "ぬれたぞうきんで窓をふきなさい。"
+          "tts": "雑巾で机を拭いた。"
         }
       ],
       "stroke_order": {
@@ -37600,11 +37600,11 @@
           "id": "k_n2_0393_s1",
           "japanese": "便箋と封筒を買った。",
           "reading": "びんせんと ふうとうを かった。",
-          "romaji": "",
-          "meaning_bn": "চিঠিটি স্কুলের প্রতীক দিয়ে এমবস করা (খোদাই করা) হয়েছে।",
-          "meaning_en": "The note is embossed with the school emblem.",
+          "romaji": "Binsen to fuutou o katta.",
+          "meaning_bn": "চিঠি লেখার কাগজ আর খাম কিনেছি।",
+          "meaning_en": "I bought letter paper and envelopes.",
           "japanese_ruby": "<ruby>便箋<rt>びんせん</rt></ruby>と<ruby>封筒<rt>ふうとう</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
-          "tts": "その便せんには校章が打ち出しにされている。"
+          "tts": "便箋と封筒を買った。"
         },
         {
           "id": "k_n2_0393_s2",
