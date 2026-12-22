@@ -4486,22 +4486,71 @@ function analyzeReaderText() {
     readerAnalyzedTokens = null;
     return;
   }
-  const chars = Array.from(readerInputText);
+  const vocabByWord = getVocabReadingMap();
+  const isKanjiChar = (ch) => ch && ch.charCodeAt(0) >= 0x4e00 && ch.charCodeAt(0) <= 0x9faf;
+  const isHiraganaChar = (ch) => ch && ch.charCodeAt(0) >= 0x3040 && ch.charCodeAt(0) <= 0x309f;
+  const isKatakanaChar = (ch) => ch && ch.charCodeAt(0) >= 0x30a0 && ch.charCodeAt(0) <= 0x30ff;
+
   let html = "";
-  for (let i = 0; i < chars.length; i++) {
-    const ch = chars[i];
-    if (/[\u4e00-\u9faf]/.test(ch)) {
-      const k = byChar[ch];
-      if (k) {
-        const reading = kataToHira(cleanReading((k.kun && k.kun[0]) || (k.on && k.on[0]) || ""));
-        const meaning = escapeHtml(primaryMeaning(k));
-        html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${ch}" title="${ch}: ${meaning}" style="cursor:pointer;padding:0 2px">${ch}<rt style="font-size:12px;color:var(--primary);font-weight:600">${reading}</rt></ruby>`;
-      } else {
-        html += ch;
-      }
-    } else {
+  let i = 0;
+  const text = readerInputText;
+
+  while (i < text.length) {
+    const ch = text[i];
+    if (!isKanjiChar(ch)) {
       if (ch === "\n") html += "<br/>";
       else html += escapeHtml(ch);
+      i++;
+      continue;
+    }
+
+    // Find the contiguous word run starting at i (kanji + hiragana/katakana = okurigana)
+    let runEnd = i;
+    while (runEnd < text.length) {
+      const c = text[runEnd];
+      if (isKanjiChar(c) || isHiraganaChar(c) || isKatakanaChar(c)) {
+        runEnd++;
+      } else {
+        break;
+      }
+    }
+    const run = text.slice(i, runEnd);
+
+    // Longest-match against vocab map (try full run down to 2 chars)
+    let matchedWord = "";
+    let matchedReading = "";
+    for (let len = run.length; len >= 2; len--) {
+      const candidate = run.slice(0, len);
+      if (vocabByWord.has(candidate)) {
+        matchedWord = candidate;
+        matchedReading = vocabByWord.get(candidate);
+        break;
+      }
+    }
+
+    if (matchedWord) {
+      const meaning = escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
+      html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${matchedWord}: ${meaning}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
+      i += matchedWord.length;
+    } else {
+      // Fallback: per-kanji dictionary reading (only process kanji in the run)
+      for (let j = i; j < runEnd; j++) {
+        const singleCh = text[j];
+        if (isKanjiChar(singleCh)) {
+          const k = byChar[singleCh];
+          if (k) {
+            const reading = kataToHira(cleanReading((k.kun && k.kun[0]) || (k.on && k.on[0]) || ""));
+            const meaning = escapeHtml(primaryMeaning(k));
+            html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${singleCh}" title="${singleCh}: ${meaning}" style="cursor:pointer;padding:0 2px">${singleCh}<rt style="font-size:12px;color:var(--primary);font-weight:600">${reading}</rt></ruby>`;
+          } else {
+            html += singleCh;
+          }
+        } else {
+          // Hiragana/katakana not part of a matched word - just output as-is
+          html += singleCh;
+        }
+      }
+      i = runEnd;
     }
   }
   readerAnalyzedTokens = html;
