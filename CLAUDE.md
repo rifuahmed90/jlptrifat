@@ -71,3 +71,25 @@ End every session with:
     and mention it briefly — do not stop the whole task.
 17. The owner pays API usage billing. Be economical: do not re-read huge
     files (js/data.js ~10 MB) whole; search/grep for what you need.
+
+## Project environment rules
+
+18. **GitHub Pages serves main** — always push with `git push origin master:main`.
+19. **This PC has no Python** — Node only. If a command fails because Python is
+    missing, switch to a Node/JS approach (or bash) immediately.
+
+## Karpathy Guidelines
+
+From Andrej Karpathy's coding principles (github.com/forrestchang/andrej-karpathy-skills):
+
+1. **Think Before Coding** — Understand the problem fully before writing. Read
+   existing code, search for patterns, verify assumptions. No "just start
+   typing."
+2. **Simplicity First** — Prefer the simplest solution that works. Avoid
+   premature abstractions, clever tricks, or future-proofing. Simple code is
+   easier to verify, debug, and hand off.
+3. **Surgical Changes** — Change only what's necessary. One fix, one feature,
+   one file at a time. No drive-by refactors while fixing a bug.
+4. **Goal-Driven Execution** — Every action must serve the stated goal. If a
+   step doesn't move the needle, don't do it. Report progress in numbers, not
+   activity.
