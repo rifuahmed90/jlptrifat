@@ -20490,8 +20490,9 @@
     },
     "w_n4_0535": {
       "id": "w_n4_0535",
-      "word": "うれしい",
+      "word": "嬉しい",
       "reading": "うれしい",
+      "word_ruby": "<ruby>嬉<rt>うれ</rt></ruby>しい",
       "romaji": "ureshii",
       "meaning": "glad",
       "meaning_bn": "খুশি, আনন্দিত",
@@ -22580,8 +22581,9 @@
     },
     "w_n4_0711": {
       "id": "w_n4_0711",
-      "word": "すばらしい",
+      "word": "素晴らしい",
       "reading": "すばらしい",
+      "word_ruby": "<ruby>素晴<rt>すば</rt></ruby>らしい",
       "romaji": "subarashii",
       "meaning": "wonderful",
       "meaning_bn": "চমৎকার",

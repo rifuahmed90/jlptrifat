@@ -36225,7 +36225,7 @@
     },
     {
       "id": "w_n4_0535",
-      "word": "うれしい",
+      "word": "嬉しい",
       "reading": "うれしい",
       "romaji": "ureshii",
       "meaning_bn": "খুশি, আনন্দিত",
@@ -36233,7 +36233,7 @@
       "type": null,
       "topics": [],
       "part_of_speech": "i_adjective",
-      "word_ruby": "うれしい",
+      "word_ruby": "<ruby>嬉<rt>うれ</rt></ruby>しい",
       "tts": "うれしい",
       "jlpt": "N4"
     },
@@ -38885,7 +38885,7 @@
     },
     {
       "id": "w_n4_0711",
-      "word": "すばらしい",
+      "word": "素晴らしい",
       "reading": "すばらしい",
       "romaji": "subarashii",
       "meaning_bn": "চমৎকার",
@@ -38894,7 +38894,7 @@
       "topics": [],
       "part_of_speech": "i_adjective",
       "reading_alt": "すばらしい",
-      "word_ruby": "すばらしい",
+      "word_ruby": "<ruby>素晴<rt>すば</rt></ruby>らしい",
       "tts": "すばらしい",
       "jlpt": "N4"
     },
