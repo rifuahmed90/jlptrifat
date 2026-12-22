@@ -4926,7 +4926,7 @@ function renderQuizActive() {
             <button class="btn danger" data-action="flashcard-rate" data-rating="again">
               ${icon("x", 16)}
               <span>ভুলে গেছি (1)</span>
-              <small style="font-size:9px;opacity:0.8">Again · দ্রুত ফিরবে</small>
+              <small style="font-size:9px;opacity:0.8">Again · আগামীকাল</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="hard">
               ${icon("alert", 16)}

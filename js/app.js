@@ -53,6 +53,13 @@ function stageFromStability(s) {
   return 6;
 }
 
+function startOfTomorrowLocal(nowMs = Date.now()) {
+  const d = new Date(nowMs);
+  d.setHours(0, 0, 0, 0);
+  d.setDate(d.getDate() + 1);
+  return d.getTime();
+}
+
 function srsInfoForChar(char) {
   if (!state.learned.includes(char) || !state.srs || !state.srs[char]) {
     return { ...SRS_STAGES[0], isLearned: false, stage: 0, nextReview: 0, streak: 0, isDue: false, dueText: "পড়া শুরু হয়নি" };
@@ -68,15 +75,21 @@ function srsInfoForChar(char) {
   if (isDue) {
     dueText = "এখনই রিভিশনের সময়!";
   } else {
-    const hours = Math.floor(diff / (3600 * 1000));
-    const days = Math.floor(hours / 24);
-    if (days >= 1) {
-      dueText = `${days} দিন পর`;
-    } else if (hours >= 1) {
-      dueText = `${hours} ঘণ্টা পর`;
+    const tomorrowStart = startOfTomorrowLocal(now);
+    const dayAfterStart = startOfTomorrowLocal(tomorrowStart);
+    if (entry.nextReview >= tomorrowStart && entry.nextReview < dayAfterStart) {
+      dueText = "আগামীকাল";
     } else {
-      const mins = Math.max(1, Math.floor(diff / (60 * 1000)));
-      dueText = `${mins} মিনিট পর`;
+      const hours = Math.floor(diff / (3600 * 1000));
+      const days = Math.floor(hours / 24);
+      if (days >= 1) {
+        dueText = `${days} দিন পর`;
+      } else if (hours >= 1) {
+        dueText = `${hours} ঘণ্টা পর`;
+      } else {
+        const mins = Math.max(1, Math.floor(diff / (60 * 1000)));
+        dueText = `${mins} মিনিট পর`;
+      }
     }
   }
 
@@ -361,11 +374,16 @@ function recordSrsAnswer(char, isCorrect, grade) {
     }
   }
 
+  const now = Date.now();
+  const nextReview = (g === 1)
+    ? startOfTomorrowLocal(now)
+    : now + (next.interval * 24 * 3600 * 1000);
+
   state.srs[char] = {
     d: next.d,
     s: next.s,
-    nextReview: Date.now() + (next.interval * 24 * 3600 * 1000),
-    lastReview: Date.now(),
+    nextReview,
+    lastReview: now,
     streak: isCorrect ? (current.streak || 0) + 1 : 0,
   };
 
