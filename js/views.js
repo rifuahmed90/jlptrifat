@@ -1331,7 +1331,7 @@ function renderBrowse() {
     <div class="view-head browse-view-head ${isSearching ? "search-collapsed" : ""}">
       <span class="eyebrow">Library</span>
       <h2>Kanji</h2>
-      <p>Browse all ${KANJI.length} entries, filter by level or topic, or search by Bengali / English meaning, reading or vocabulary.</p>
+      <p>লক্ষ্য অনুযায়ী কাঞ্জি — মোট ${KANJI.length}টি কাঞ্জি থেকে লেভেল, বিষয় বা অর্থ দিয়ে খুঁজুন।</p>
     </div>
 
     <div class="browse-controls-card" id="browse-controls-card">
