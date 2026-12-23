@@ -4585,12 +4585,21 @@ function analyzeReaderText() {
   let html = "";
   let i = 0;
   const text = readerInputText;
+  // Held-back non-particle hiragana (max 2) that may prefix the next kanji
+  // run as a vocab word (ご飯, お茶). Emitted plain if nothing consumes it.
+  let pending = "";
 
   while (i < text.length) {
     const ch = text[i];
     if (!isKanjiChar(ch)) {
-      if (ch === "\n") html += "<br/>";
-      else html += escapeHtml(ch);
+      if (isHiraganaChar(ch) && !/[はがをのでにへとやも]/.test(ch) && pending.length < 2) {
+        pending += ch;
+      } else {
+        html += escapeHtml(pending);
+        pending = "";
+        if (ch === "\n") html += "<br/>";
+        else html += escapeHtml(ch);
+      }
       i++;
       continue;
     }
@@ -4605,46 +4614,45 @@ function analyzeReaderText() {
         break;
       }
     }
-    const run = text.slice(i, runEnd);
 
-    // Longest-match against vocab map (try full run down to 2 chars),
-    // then against ta/te-form conjugated readings (行った, 食べた, 行って…)
-    let matchedWord = "";
-    let matchedReading = "";
-    for (let len = run.length; len >= 2; len--) {
-      const candidate = run.slice(0, len);
-      if (vocabByWord.has(candidate)) {
-        matchedWord = candidate;
-        matchedReading = vocabByWord.get(candidate);
-        break;
-      }
-    }
-    if (!matchedWord) {
-      for (let len = run.length; len >= 2; len--) {
-        const candidate = run.slice(0, len);
-        if (conjByWord.has(candidate)) {
-          matchedWord = candidate;
-          matchedReading = conjByWord.get(candidate);
-          break;
+    // Greedy left-to-right scan over the run, prefixed by any pending
+    // leading hiragana: at each offset take the longest vocab/conjugated
+    // match, else emit one char (kanji get their per-kanji ruby).
+    // 学校に行った -> 学校 + 行った; ご飯は食べた -> ご飯 + 食べた.
+    const vocabMeaningMap = getVocabMeaningMap();
+    const seg = pending + text.slice(i, runEnd);
+    pending = "";
+    let s = 0;
+    while (s < seg.length) {
+      let matchedWord = "";
+      let matchedReading = "";
+      let matchStart = s;
+      // Lookback: up to 2 hiragana before the current kanji can prefix a
+      // vocab word (ご飯, お茶) without swallowing sentence particles
+      const lookback = isKanjiChar(seg[s]) ? Math.min(2, s) : 0;
+      for (let back = lookback; back >= 0; back--) {
+        const start = s - back;
+        for (let len = Math.min(seg.length - start, 12); len >= 2; len--) {
+          const candidate = seg.slice(start, start + len);
+          if (vocabByWord.has(candidate) || conjByWord.has(candidate)) {
+            matchedWord = candidate;
+            matchedReading = vocabByWord.get(candidate) || conjByWord.get(candidate);
+            matchStart = start;
+            break;
+          }
         }
+        if (matchedWord) break;
       }
-    }
-
-    if (matchedWord) {
-      // Use the matched vocab's own meaning_bn, not first kanji's meaning
-      const vocabMeaningMap = getVocabMeaningMap();
-      const wordMeaningBn = vocabMeaningMap.get(matchedWord);
-      const meaning = wordMeaningBn
-        ? escapeHtml(wordMeaningBn)
-        : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
-      const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
-      let finalReading = matchedReading;
-      html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${titleLabel}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${finalReading}</rt></ruby>`;
-      i += matchedWord.length;
-    } else {
-      // Fallback: per-kanji dictionary reading (only process kanji in the run)
-      for (let j = i; j < runEnd; j++) {
-        const singleCh = text[j];
+      if (matchedWord) {
+        const wordMeaningBn = vocabMeaningMap.get(matchedWord);
+        const meaning = wordMeaningBn
+          ? escapeHtml(wordMeaningBn)
+          : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
+        const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
+        html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${titleLabel}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
+        s = matchStart + matchedWord.length;
+      } else {
+        const singleCh = seg[s];
         if (isKanjiChar(singleCh)) {
           const k = byChar[singleCh];
           if (k) {
@@ -4655,13 +4663,15 @@ function analyzeReaderText() {
             html += singleCh;
           }
         } else {
-          // Hiragana/katakana not part of a matched word - just output as-is
-          html += singleCh;
+          html += escapeHtml(singleCh);
         }
+        s++;
       }
-      i = runEnd;
     }
+    i = runEnd;
+    continue;
   }
+  html += escapeHtml(pending);
   readerAnalyzedTokens = html;
 }
 
