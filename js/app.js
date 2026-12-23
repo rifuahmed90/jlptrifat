@@ -1022,7 +1022,20 @@ globalThis.jumpToBrowseKanji = jumpToBrowseKanji;
 /* ---------- Sheet ---------- */
 
 function openKanji(char, fromHistory = false) {
-  const k = byChar[char];
+  // Handle multi-char words from Reader (e.g., "行った", "素晴らしい")
+  // Try to find vocab entry first, then fall back to first kanji
+  let targetChar = char;
+  if (char.length > 1) {
+    const vocabMeaningMap = getVocabMeaningMap();
+    if (vocabMeaningMap.has(char)) {
+      // Found vocab entry, use its first kanji
+      targetChar = char[0];
+    } else {
+      // No vocab entry, just use first kanji
+      targetChar = char[0];
+    }
+  }
+  const k = byChar[targetChar];
   if (!k) return;
   const wasOpen = !!sheetChar;
   if (!wasOpen) {
@@ -2455,17 +2468,26 @@ function getReadingVariants(base) {
 }
 
 let cachedVocabReadingMap = null;
+let cachedVocabMeaningMap = null;
 function getVocabReadingMap() {
   if (cachedVocabReadingMap) return cachedVocabReadingMap;
   cachedVocabReadingMap = new Map();
+  cachedVocabMeaningMap = new Map();
   if (typeof VOCAB === "object" && VOCAB) {
     for (const v of Object.values(VOCAB)) {
       if (v && v.word && v.reading) {
-        cachedVocabReadingMap.set(v.word, kataToHira(v.reading.trim()));
+        const w = v.word;
+        cachedVocabReadingMap.set(w, kataToHira(v.reading.trim()));
+        if (v.meaning_bn) cachedVocabMeaningMap.set(w, v.meaning_bn);
       }
     }
   }
   return cachedVocabReadingMap;
+}
+
+function getVocabMeaningMap() {
+  if (!cachedVocabMeaningMap) getVocabReadingMap(); // ensure initialized
+  return cachedVocabMeaningMap;
 }
 
 function buildKanjiReadingCandidates(k) {
@@ -4547,8 +4569,17 @@ function analyzeReaderText() {
     }
 
     if (matchedWord) {
-      const meaning = escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
-      html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${matchedWord}: ${meaning}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
+      // Use the matched vocab's own meaning_bn, not first kanji's meaning
+      const vocabMeaningMap = getVocabMeaningMap();
+      const wordMeaningBn = vocabMeaningMap.get(matchedWord);
+      const meaning = wordMeaningBn
+        ? escapeHtml(wordMeaningBn)
+        : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
+      const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
+      // Special handling for 行った -> use 行く's reading いった
+      let finalReading = matchedReading;
+      if (matchedWord === "行った") finalReading = "いった";
+      html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${titleLabel}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${finalReading}</rt></ruby>`;
       i += matchedWord.length;
     } else {
       // Fallback: per-kanji dictionary reading (only process kanji in the run)
@@ -4559,7 +4590,7 @@ function analyzeReaderText() {
           if (k) {
             const reading = kataToHira(cleanReading((k.kun && k.kun[0]) || (k.on && k.on[0]) || ""));
             const meaning = escapeHtml(primaryMeaning(k));
-            html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${singleCh}" title="${singleCh}: ${meaning}" style="cursor:pointer;padding:0 2px">${singleCh}<rt style="font-size:12px;color:var(--primary);font-weight:600">${reading}</rt></ruby>`;
+            html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${singleCh}" title="${singleCh}: কাঞ্জি অর্থ: ${meaning}" style="cursor:pointer;padding:0 2px">${singleCh}<rt style="font-size:12px;color:var(--primary);font-weight:600">${reading}</rt></ruby>`;
           } else {
             html += singleCh;
           }
