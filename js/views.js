@@ -544,7 +544,10 @@ function getSoundFamilyForKanji(k) {
   const matches = KANJI.filter((other) => {
     if (other.char === k.char) return false;
     const oList = Array.isArray(other.on) ? other.on : [];
-    return oList.some((r) => r.replace(/[.\-\s]/g, "") === cleanOn);
+    // Match on the primary on-reading only so the whole family shares
+    // the same main pronunciation (e.g. 水 family: 吹/推/遂/衰/酔, not
+    // 塁(ルイ)/剤(ザイ)).
+    return oList.length > 0 && oList[0].replace(/[.\-\s]/g, "") === cleanOn;
   }).sort((a, b) => {
     // Prioritize same radical first, then same JLPT level, then easier JLPT levels
     const aSameRad = a.radical === k.radical ? 1 : 0;
@@ -774,7 +777,7 @@ function scoreKanji(k, query, qHira) {
   if (meanings.includes(q) || bnMeanings.includes(q)) {
     score += 40000;
   } else if (meanings.some((m) => m.startsWith(q)) || bnMeanings.some((m) => m.startsWith(q))) {
-    score += 20000;
+    score += 35000;  // starts-with meaning: priority above exact reading
   } else if (mLower.includes(q) || bnLower.includes(q)) {
     score += 8000;
   }
@@ -784,7 +787,7 @@ function scoreKanji(k, query, qHira) {
   const kunList = (k.kun || []).map((r) => r.replace(/[.-]/g, ""));
   const allReadings = [...onList, ...kunList];
   if (allReadings.includes(q) || (qHira && allReadings.includes(qHira))) {
-    score += 35000;
+    score += 30000;  // exact reading: priority below starts-with meaning
   } else if (allReadings.some((r) => r.startsWith(q) || (qHira && r.startsWith(qHira)))) {
     score += 18000;
   }
@@ -1751,7 +1754,7 @@ function renderRadicals() {
                 ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
               </div>
               <div class="radical-copy-sub-row">
-                <span>#${String(r.number).padStart(3, "0")} · ${strokesText(r.strokes)} · ${r.kanji.length} kanji</span>
+                <span>#${String(r.number).padStart(3, "0")}${r.strokes ? ` · ${strokesText(r.strokes)}` : ""} · ${r.kanji.length} kanji</span>
               </div>
             </div>
             <span class="radical-chevron" aria-hidden="true">${icon("chevron", 16)}</span>
@@ -5902,7 +5905,7 @@ function sheetMarkup(k) {
       <section class="detail-panel radical-panel">
         <div class="panel-head">
           <span class="eyebrow">Radical family · 部首</span>
-          <span class="small muted">#${String(radical.number).padStart(3, "0")} · ${strokesText(radical.strokes)}</span>
+          <span class="small muted">#${String(radical.number).padStart(3, "0")}${radical.strokes ? ` · ${strokesText(radical.strokes)}` : ""}</span>
         </div>
         <div class="radical-head">
           <div class="radical-head-glyph-box">
