@@ -13,24 +13,105 @@ const LEVEL_NAMES = {
 };
 const byChar = Object.fromEntries(KANJI.map((k) => [k.char, k]));
 
-/* Spaced Repetition (SRS) - FSRS Lite */
-const FSRS_PARAMS = {
-  initial_d: 1.0, 
-  initial_s: 0.5, 
-  grade_weights: {
-    1: { d_inc: 0.2, s_mul: 0.1 }, // Again
-    2: { d_inc: 0.1, s_mul: 1.2 }, // Hard
-    3: { d_inc: 0.0, s_mul: 2.0 }, // Good
-    4: { d_inc: -0.1, s_mul: 3.5 },// Easy
-  }
-};
+/* Spaced Repetition (SRS) - real FSRS-6 algorithm.
+   D = difficulty (1-10), S = stability (days), R = retrievability (current recall
+   probability from elapsed time & stability). Interval = days until R drops to
+   the desired retention (0.9). Same-day reviews use short-term stability (w17-w19). */
 
-function calculateNextState(currentD, currentS, grade) {
-  const params = FSRS_PARAMS.grade_weights[grade] || FSRS_PARAMS.grade_weights[3];
-  let newD = Math.min(10, Math.max(1, (currentD || FSRS_PARAMS.initial_d) + params.d_inc));
-  let newS = (currentS || FSRS_PARAMS.initial_s) * params.s_mul;
-  const nextInterval = Math.max(1, Math.round(newS));
-  return { d: newD, s: newS, interval: nextInterval };
+// FSRS-6 default 21 weights (open-spaced-repetition/fsrs4anki v6.1.1)
+const FSRS_W = [
+  0.212, 1.2931, 2.3065, 8.2956, 6.4133, 0.8334, 3.0194, 0.001,
+  1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014,
+  1.8729, 0.5425, 0.0912, 0.0658, 0.1542,
+];
+const FSRS_REQUEST_RETENTION = 0.9;  // desired recall probability at review time
+const FSRS_DECAY = -FSRS_W[20];      // forgetting curve exponent (w20)
+const FSRS_FACTOR = Math.pow(FSRS_REQUEST_RETENTION, 1 / FSRS_DECAY) - 1;
+const FSRS_MAX_INTERVAL = 365 * 2;   // cap intervals at 2 years (days)
+
+function fsrsRetrievability(elapsedDays, stability) {
+  if (!stability || stability <= 0) return 0;
+  const t = Math.max(0, elapsedDays);
+  return Math.min(1, Math.pow(1 + (FSRS_FACTOR * t) / stability, FSRS_DECAY));
+}
+
+// Interval (days) that brings recall to the desired retention for this stability
+function fsrsIntervalFor(stability) {
+  if (!stability || stability <= 0) return 1;
+  const interval = (stability / FSRS_FACTOR) * (Math.pow(FSRS_REQUEST_RETENTION, 1 / FSRS_DECAY) - 1);
+  return Math.min(FSRS_MAX_INTERVAL, Math.max(1, Math.round(interval)));
+}
+
+// FSRS-6 difficulty: D' = D - w6*(g-3), linear damping, mean reversion toward D_init(good)
+function fsrsNextDifficulty(d, grade) {
+  const g = Math.min(4, Math.max(1, grade));
+  const base = Math.min(10, Math.max(1, Number(d) || fsrsInitDifficulty(3)));
+  const deltaD = -FSRS_W[6] * (g - 3);
+  const damped = deltaD * (10 - base) / 9;
+  let nextD = base + damped;
+  // mean reversion toward initial difficulty of a "good" rating
+  nextD = FSRS_W[7] * fsrsInitDifficulty(4) + (1 - FSRS_W[7]) * nextD;
+  return Math.min(10, Math.max(1, +nextD.toFixed(2)));
+}
+
+function fsrsInitDifficulty(grade) {
+  const g = Math.min(4, Math.max(1, grade));
+  return Math.min(10, Math.max(1, +(FSRS_W[4] - Math.exp(FSRS_W[5] * (g - 1)) + 1).toFixed(2)));
+}
+
+function fsrsInitStability(grade) {
+  const g = Math.min(4, Math.max(1, grade));
+  return Math.max(0.1, +FSRS_W[g - 1].toFixed(2));
+}
+
+// Success-path stability growth (grades 2-4), with hard penalty w15 / easy bonus w16
+function fsrsRecallStability(d, s, r, grade) {
+  const g = Math.min(4, Math.max(1, grade));
+  const hardPenalty = g === 2 ? FSRS_W[15] : 1;
+  const easyBonus = g === 4 ? FSRS_W[16] : 1;
+  const inc = s * (1 + Math.exp(FSRS_W[8]) * (11 - d) * Math.pow(s, -FSRS_W[9]) *
+    (Math.exp((1 - r) * FSRS_W[10]) - 1) * hardPenalty * easyBonus);
+  return +inc.toFixed(2);
+}
+
+// Post-lapse stability (grade 1), capped below old stability via w17*w18
+function fsrsForgetStability(d, s, r) {
+  const sMin = s / Math.exp(FSRS_W[17] * FSRS_W[18]);
+  const sFail = FSRS_W[11] * Math.pow(d, -FSRS_W[12]) *
+    (Math.pow(s + 1, FSRS_W[13]) - 1) * Math.exp((1 - r) * FSRS_W[14]);
+  return +Math.min(sFail, sMin).toFixed(2);
+}
+
+// Same-day (short-term) stability, FSRS-6 w17-w19
+function fsrsShortTermStability(s, grade) {
+  const g = Math.min(4, Math.max(1, grade));
+  let sinc = Math.exp(FSRS_W[17] * (g - 3 + FSRS_W[18])) * Math.pow(s, -FSRS_W[19]);
+  if (g >= 3) sinc = Math.max(sinc, 1);
+  return +Math.max(0.1, (s * sinc)).toFixed(2);
+}
+
+function calculateNextState(currentD, currentS, grade, elapsedDays, lastStability) {
+  const d = Math.min(10, Math.max(1, Number(currentD) || fsrsInitDifficulty(3)));
+  const s = Math.max(0, Number(currentS) || 0);
+  const g = Math.min(4, Math.max(1, grade));
+  // First-ever rating on a fresh (no stability) card: initial D/S from w0-w5
+  if (!s || s <= 0) {
+    const initD = fsrsInitDifficulty(g);
+    const initS = fsrsInitStability(g);
+    return { d: initD, s: initS, interval: fsrsIntervalFor(initS), r: 1 };
+  }
+  // Same-day review (elapsed < 1 day): short-term stability update, no long-term interval jump
+  if (elapsedDays !== undefined && elapsedDays < 1) {
+    const shortS = fsrsShortTermStability(s, g);
+    const shortD = fsrsNextDifficulty(d, g);
+    return { d: shortD, s: shortS, interval: fsrsIntervalFor(shortS), r: 1 };
+  }
+  const lastS = Math.max(0.1, Number(lastStability) || s);
+  const r = fsrsRetrievability(elapsedDays, lastS);
+  const newD = fsrsNextDifficulty(d, g);
+  const newS = (g === 1) ? fsrsForgetStability(d, lastS, r) : fsrsRecallStability(d, lastS, r, g);
+  const interval = fsrsIntervalFor(newS);
+  return { d: newD, s: newS, interval, r };
 }
 
 /* FSRS থেকে UI-র জন্য স্টেজ ডেরাইভ (Stability অনুযায়ী) */
@@ -214,7 +295,7 @@ function loadState() {
     const srs = (raw.srs && typeof raw.srs === "object") ? raw.srs : {};
     for (const c of learned) {
       if (!srs[c]) {
-        srs[c] = { d: FSRS_PARAMS.initial_d, s: FSRS_PARAMS.initial_s, nextReview: Date.now() + 24 * 3600 * 1000, lastReview: Date.now(), streak: 1 };
+        srs[c] = { d: fsrsInitDifficulty(3), s: fsrsInitStability(3), nextReview: Date.now() + 24 * 3600 * 1000, lastReview: Date.now(), streak: 1 };
       }
     }
     // পুরনো stage-ভিত্তিক ডাটা FSRS ফরম্যাটে মাইগ্রেট
@@ -357,24 +438,16 @@ function srsDueKanji() {
 
 function recordSrsAnswer(char, isCorrect, grade) {
   if (!state.srs) state.srs = {};
-  const current = state.srs[char] || { d: FSRS_PARAMS.initial_d, s: FSRS_PARAMS.initial_s, nextReview: 0, streak: 0 };
-  const g = (typeof grade === "number" && FSRS_PARAMS.grade_weights[grade]) ? grade : (isCorrect ? 3 : 1);
-  const next = calculateNextState(current.d, current.s, g);
-
-  // Lateness boost: সময়মতো মনে রাখা মানে স্মৃতি শক্তিশালী — দেরিতে রিভিউ
-  // করেও মনে থাকলে অতিরিক্ত সময়টুকু Stability-তে ক্রেডিট পায় (সর্বোচ্চ +২০%)।
-  const schedDue = Number(current.nextReview) || 0;
-  const schedDur = schedDue - (Number(current.lastReview) || 0);
-  if (isCorrect && schedDue > 0 && schedDur > 0) {
-    const overdueMs = Date.now() - schedDue;
-    if (overdueMs > 0) {
-      const lateRatio = Math.min(overdueMs / schedDur, 1);
-      next.s *= 1 + lateRatio * 0.2;
-      next.interval = Math.max(1, Math.round(next.s));
-    }
-  }
-
   const now = Date.now();
+  const current = state.srs[char] || { d: 0, s: 0, nextReview: 0, lastReview: 0, streak: 0 };
+  const g = (typeof grade === "number" && grade >= 1 && grade <= 4) ? grade : (isCorrect ? 3 : 1);
+
+  // রিয়েল FSRS: শেষ রিভিউ থেকে কতদিন পেরিয়েছে সেটাই forgetting curve-এ যায় —
+  // রিভিউয়ের সময় R (retrievability) কত ছিল তা S বাড়ানো/কমানো নির্ধারণ করে।
+  const lastReview = Number(current.lastReview) || 0;
+  const elapsedDays = lastReview ? Math.max(0, (now - lastReview) / (24 * 3600 * 1000)) : undefined;
+  const next = calculateNextState(current.d, current.s, g, elapsedDays, current.s);
+
   const nextReview = (g === 1)
     ? startOfTomorrowLocal(now)
     : now + (next.interval * 24 * 3600 * 1000);
@@ -387,16 +460,15 @@ function recordSrsAnswer(char, isCorrect, grade) {
     streak: isCorrect ? (current.streak || 0) + 1 : 0,
   };
 
-  // রিভিউ লগ — অ্যাডাপটিভ FSRS প্যারামিটার টিউনিংয়ের জন্য (সর্বশেষ ৪০০টি)
+  // রিভিউ লগ — ভবিষ্যতে FSRS ওয়েট অপটিমাইজেশনের জন্য (সর্বশেষ ৪০০টি)
   if (!Array.isArray(state.reviewLog)) state.reviewLog = [];
-  state.reviewLog.push({ t: Date.now(), g, d: Math.round(next.d * 100) / 100, s: Math.round(next.s * 100) / 100 });
+  state.reviewLog.push({ t: now, g, d: Math.round(next.d * 100) / 100, s: Math.round(next.s * 100) / 100 });
   if (state.reviewLog.length > 400) state.reviewLog = state.reviewLog.slice(-400);
 }
 
 /* আসল FSRS-এর মতো ইউজারের রিভিউ হিস্ট্রি থেকে প্যারামিটার টিউনিং।
    Desired retention (৯০%) এর চেয়ে কম মনে থাকলে ইন্টারভাল বৃদ্ধি ধীর হয়,
    বেশি মনে থাকলে দ্রুত হয় — প্রতি রানে সর্বোচ্চ ±১০% নিরাপদ পরিবর্তন। */
-const FSRS_DESIRED_RETENTION = 0.9;
 
 function optimizeFsrsFromHistory() {
   const log = Array.isArray(state.reviewLog) ? state.reviewLog : [];
@@ -404,12 +476,11 @@ function optimizeFsrsFromHistory() {
   if (recent.length < 40) return false;
   const recalls = recent.filter((e) => Number(e.g) >= 2).length;
   const observed = recalls / recent.length;
-  const factor = observed / FSRS_DESIRED_RETENTION;
+  const factor = observed / FSRS_REQUEST_RETENTION;
   const step = Math.min(0.1, Math.max(-0.1, (factor - 1) / 2));
-  for (const grade of [2, 3, 4]) {
-    const w = FSRS_PARAMS.grade_weights[grade];
-    w.s_mul = Math.min(6, Math.max(0.8, w.s_mul * (1 + step)));
-  }
+  // success-path growth weight w8 scales the stability increment; +-10% per run,
+  // bounded to keep tuning safe (FSRS-6 w8 default 1.8722).
+  FSRS_W[8] = Math.min(Math.log(6), Math.max(Math.log(0.5), FSRS_W[8] * (1 + step)));
   state.fsrsTuned = {
     at: Date.now(),
     reviews: log.length,
@@ -468,7 +539,7 @@ function mergeStates(local, remote) {
 
   for (const c of learned) {
     if (!srs[c]) {
-      srs[c] = { d: FSRS_PARAMS.initial_d, s: FSRS_PARAMS.initial_s, nextReview: Date.now() + 24 * 3600 * 1000, lastReview: Date.now(), streak: 1 };
+      srs[c] = { d: fsrsInitDifficulty(3), s: fsrsInitStability(3), nextReview: Date.now() + 24 * 3600 * 1000, lastReview: Date.now(), streak: 1 };
     }
   }
 
@@ -1174,8 +1245,8 @@ function toggleLearned(char) {
     // Initialize SRS fresh at stage 1 (Apprentice I)
     if (!state.srs) state.srs = {};
     state.srs[char] = {
-      d: FSRS_PARAMS.initial_d,
-      s: FSRS_PARAMS.initial_s,
+      d: fsrsInitDifficulty(3),
+      s: fsrsInitStability(3),
       nextReview: Date.now() + 24 * 3600 * 1000,
       lastReview: Date.now(),
       streak: 1,
@@ -2066,12 +2137,12 @@ function shuffle(arr) {
 }
 
 function startSrsReview() {
-  const pool = srsDueKanji();
+  const pool = srsDueKanji().sort((a, b) => (state.srs[a.char]?.nextReview || 0) - (state.srs[b.char]?.nextReview || 0));
   if (!pool.length) {
     snackbar("কোনো রিভিশন বাকি নেই! সব আপ-টু-ডেট।", "check");
     return;
   }
-  startQuiz("all", "reading", "all", pool);
+  startQuiz("all", "reading", "all", pool, { gradeSrs: true });
 }
 
 function kataToHira(str) {
@@ -3099,6 +3170,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   quizMode = mode;
   quizCategory = category;
   currentView = "quiz";
+  quiz.gradeSrs = !!opts.gradeSrs;
 
   let pool = customPool;
   if (!pool || !pool.length) {
@@ -3124,7 +3196,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   }
 
   const questionCount = mode === "mock" ? 25 : (quizDeckSize || 10);
-  pool = shuffle(pool).slice(0, questionCount);
+  pool = quiz.gradeSrs ? pool.slice(0, questionCount) : shuffle(pool).slice(0, questionCount);
   if (!pool.length) return;
 
   const questions = pool.map((k, idx) => {
@@ -3366,7 +3438,9 @@ function answerQuestion(selected) {
   state.quiz.total += 1;
   if (isRight) state.quiz.correct += 1;
   recordStudy();
-  recordSrsAnswer(q.char, isRight, isRight ? 3 : 1);
+  if (quiz.gradeSrs) {
+    recordSrsAnswer(q.char, isRight, isRight ? 3 : 1);
+  }
 
   quiz.answers.push({
     char: q.char,
@@ -3433,6 +3507,9 @@ function submitFlashcardRating(rating) {
   }
 
   quiz.index += 1;
+  if (rating === "again") {
+    quiz.questions.push(q);
+  }
   quiz.revealed = false;
 
   if (quiz.index >= quiz.questions.length) {
@@ -3827,8 +3904,8 @@ function handleAction(event) {
         recordStudy();
         if (!state.srs) state.srs = {};
         state.srs[char] = {
-          d: FSRS_PARAMS.initial_d,
-          s: FSRS_PARAMS.initial_s,
+          d: fsrsInitDifficulty(3),
+          s: fsrsInitStability(3),
           nextReview: Date.now() + 24 * 3600 * 1000,
           lastReview: Date.now(),
           streak: 1,
@@ -4274,8 +4351,8 @@ function handleAction(event) {
       }
       if (!state.srs) state.srs = {};
       state.srs[char] = {
-        d: FSRS_PARAMS.initial_d,
-        s: FSRS_PARAMS.initial_s,
+        d: fsrsInitDifficulty(3),
+        s: fsrsInitStability(3),
         nextReview: Date.now() + 24 * 3600 * 1000,
         lastReview: Date.now(),
         streak: 1,
@@ -4284,7 +4361,7 @@ function handleAction(event) {
       saveState();
       refreshSheet();
       render(false);
-      snackbar(`「${char}」বৈজ্ঞানিক FSRS চক্রে যুক্ত হয়েছে! প্রথম রিভিশন ৪ ঘণ্টা পর।`, "check");
+      snackbar(`「${char}」বৈজ্ঞানিক FSRS চক্রে যুক্ত হয়েছে! প্রথম রিভিশন আগামীকাল।`, "check");
       break;
     }
     case "srs-reset": {

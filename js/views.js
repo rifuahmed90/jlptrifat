@@ -4929,7 +4929,7 @@ function renderQuizActive() {
             <button class="btn danger" data-action="flashcard-rate" data-rating="again">
               ${icon("x", 16)}
               <span>ভুলে গেছি (1)</span>
-              <small style="font-size:9px;opacity:0.8">Again · আগামীকাল</small>
+              <small style="font-size:9px;opacity:0.8">Again · আজ আবার · আগামীকাল</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="hard">
               ${icon("alert", 16)}
@@ -4949,7 +4949,7 @@ function renderQuizActive() {
             <button type="button" class="srs-info-btn" data-action="toggle-srs-info" aria-label="রিভিশন অ্যালগরিদম সম্পর্কে জানুন" title="রিভিশন অ্যালগরিদম">ℹ️</button>
           </div>
           <div class="srs-info-box" id="srs-info-box" hidden>
-            <p><strong>আমাদের অফলাইন FSRS অ্যালগরিদম</strong> — তোমার প্রতিটি উত্তরের (আবার / কঠিন / ভালো / সহজ) ভিত্তিতে প্রতিটি কাঞ্জির <em>স্মৃতি শক্তি (Stability)</em> ও <em>কাঠিন্য (Difficulty)</em> গাণিতিকভাবে আপডেট হয়, তারপর হিসাব করে বলে দেয় পরবর্তী রিভিশন ঠিক কত দিন পর লাগবে — যাতে তুমি ভুলে যাওয়ার ঠিক আগের সময়টুকুতেই মনে করতে পারো। দেরিতে রিভিশন দিলেও ঠিক মনে রাখলে Stability-তে +২০% পর্যন্ত বোনাস। আর যথেষ্ট রিভিশন জমলে অ্যালগরিদমটি নিজেই তোমার retention rate-এর ভিত্তিতে প্যারামিটার অটো-টিউন করে (লক্ষ্য: ৯০% স্মৃতিশক্তি)। পুরো হিসাব ডিভাইসেই চলে, কোনো ইন্টারনেট লাগে না।</p>
+            <p><strong>FSRS-6 অ্যালগরিদম</strong> — প্রতিটি কাঞ্জির স্মৃতি-শক্তি (stability) আর কাঠিন্য (difficulty) হিসাব হয় ২১টি প্যারামিটার দিয়ে। স্মৃতি মজবুত না থাকলে ভুলে যাওয়ার সম্ভাবনা (retrievability) সময়ের সাথে কমতে থাকে। প্রতিটি রিভিশনের পরপর পরের ব্যবধান এমন নির্ধারিত হয় যাতে রিভিশনের সময় মনে থাকার সম্ভাবনা ৯০%; সর্বোচ্চ ব্যবধান ৭৩০ দিন। একই দিনে দ্বিতীয়বার রিভিশন দিলে short-term stability ব্যবহৃত হয়। "ভুলে গেছি" দিলে কাঞ্জিটি আজকের সেশনে আবার আসবে, আর পরের রিভিশন হবে আগামীকাল। সব হিসাব আপনার ডিভাইসেই হয়, ইন্টারনেট লাগে না।</p>
             <button type="button" class="srs-info-close" data-action="toggle-srs-info">বন্ধ করুন ✕</button>
           </div>
         ` : `
