@@ -2469,6 +2469,7 @@ function getReadingVariants(base) {
 
 let cachedVocabReadingMap = null;
 let cachedVocabMeaningMap = null;
+let cachedConjugatedReadingMap = null;
 function getVocabReadingMap() {
   if (cachedVocabReadingMap) return cachedVocabReadingMap;
   cachedVocabReadingMap = new Map();
@@ -2488,6 +2489,55 @@ function getVocabReadingMap() {
 function getVocabMeaningMap() {
   if (!cachedVocabMeaningMap) getVocabReadingMap(); // ensure initialized
   return cachedVocabMeaningMap;
+}
+
+/* Ta/te-form reading map: derived from each vocab entry's own dictionary-form
+   reading (行く→いく → 行った→いった), so no reading is invented here.
+   Verb detection: explicit v* type, pos:"verb", or a する-ending word. */
+const TA_GODAN_ERU = new Set(["帰る", "入る", "要る", "参る"]); // godan verbs that look ichidan by reading
+const TA_ROWS = {
+  く: { ta: "いた", te: "いて" }, ぐ: { ta: "いだ", te: "いで" },
+  す: { ta: "した", te: "して" }, つ: { ta: "った", te: "って" },
+  る: { ta: "った", te: "って" }, う: { ta: "った", te: "って" },
+  む: { ta: "んだ", te: "んで" }, ぶ: { ta: "んだ", te: "んで" },
+  ぬ: { ta: "んだ", te: "んで" },
+};
+
+function buildConjugatedReadingMap() {
+  if (cachedConjugatedReadingMap) return cachedConjugatedReadingMap;
+  cachedConjugatedReadingMap = new Map();
+  if (typeof VOCAB !== "object" || !VOCAB) return cachedConjugatedReadingMap;
+  // い-row/え-row kana directly before る → ichidan (たべる/みる/きめる…)
+  const ichidanRu = /[いきしちにひみりぎじびぴえけせてねへめれげぜでべぺ]る$/;
+  const m = cachedConjugatedReadingMap;
+  let iku = null, kuru = null;
+  for (const v of Object.values(VOCAB)) {
+    if (!v || !v.word || !v.reading) continue;
+    const word = v.word;
+    const hira = kataToHira(v.reading.trim());
+    if (!hira) continue;
+    // 行った must mean 行く, not 行なう (both map to 行った) — remember 行く, apply after the loop
+    if (word === "行く" && hira === "いく") { iku = TA_ROWS["く"]; continue; }
+    if (word === "来る") { if (hira === "くる") kuru = { ta: "きた", te: "きて" }; continue; }
+    const type = v.type || "";
+    if (!(/^v/.test(type) || v.pos === "verb" || (/する$/.test(word) && /する$/.test(hira)))) continue;
+    let cut = 1, suf = null;
+    if (/する$/.test(word) && /する$/.test(hira)) {
+      cut = 2; suf = { ta: "した", te: "して" };
+    } else if (TA_GODAN_ERU.has(word)) {
+      suf = TA_ROWS[hira.slice(-1)];
+    } else if (type === "v1" || ichidanRu.test(hira)) {
+      suf = { ta: "た", te: "て" };
+    } else {
+      suf = TA_ROWS[hira.slice(-1)];
+    }
+    if (!suf) continue;
+    m.set(word.slice(0, -cut) + suf.ta, hira.slice(0, -cut) + suf.ta);
+    m.set(word.slice(0, -cut) + suf.te, hira.slice(0, -cut) + suf.te);
+  }
+  if (iku) { m.set("行った", "いった"); m.set("行って", "いって"); }
+  if (kuru) { m.set("来た", "きた"); m.set("来て", "きて"); }
+  return cachedConjugatedReadingMap;
 }
 
 function buildKanjiReadingCandidates(k) {
@@ -4527,6 +4577,7 @@ function analyzeReaderText() {
     return;
   }
   const vocabByWord = getVocabReadingMap();
+  const conjByWord = buildConjugatedReadingMap();
   const isKanjiChar = (ch) => ch && ch.charCodeAt(0) >= 0x4e00 && ch.charCodeAt(0) <= 0x9faf;
   const isHiraganaChar = (ch) => ch && ch.charCodeAt(0) >= 0x3040 && ch.charCodeAt(0) <= 0x309f;
   const isKatakanaChar = (ch) => ch && ch.charCodeAt(0) >= 0x30a0 && ch.charCodeAt(0) <= 0x30ff;
@@ -4556,7 +4607,8 @@ function analyzeReaderText() {
     }
     const run = text.slice(i, runEnd);
 
-    // Longest-match against vocab map (try full run down to 2 chars)
+    // Longest-match against vocab map (try full run down to 2 chars),
+    // then against ta/te-form conjugated readings (行った, 食べた, 行って…)
     let matchedWord = "";
     let matchedReading = "";
     for (let len = run.length; len >= 2; len--) {
@@ -4565,6 +4617,16 @@ function analyzeReaderText() {
         matchedWord = candidate;
         matchedReading = vocabByWord.get(candidate);
         break;
+      }
+    }
+    if (!matchedWord) {
+      for (let len = run.length; len >= 2; len--) {
+        const candidate = run.slice(0, len);
+        if (conjByWord.has(candidate)) {
+          matchedWord = candidate;
+          matchedReading = conjByWord.get(candidate);
+          break;
+        }
       }
     }
 
@@ -4576,9 +4638,7 @@ function analyzeReaderText() {
         ? escapeHtml(wordMeaningBn)
         : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
       const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
-      // Special handling for 行った -> use 行く's reading いった
       let finalReading = matchedReading;
-      if (matchedWord === "行った") finalReading = "いった";
       html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${titleLabel}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${finalReading}</rt></ruby>`;
       i += matchedWord.length;
     } else {
