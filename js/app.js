@@ -24,6 +24,7 @@ const FSRS_W = [
   1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014,
   1.8729, 0.5425, 0.0912, 0.0658, 0.1542,
 ];
+const FSRS_DEFAULT_W8 = FSRS_W[8]; // শুধু reference — ডিফল্ট ২১ ওজন অপরিবর্তিত
 const FSRS_REQUEST_RETENTION = 0.9;  // desired recall probability at review time
 const FSRS_DECAY = -FSRS_W[20];      // forgetting curve exponent (w20)
 const FSRS_FACTOR = Math.pow(FSRS_REQUEST_RETENTION, 1 / FSRS_DECAY) - 1;
@@ -139,6 +140,28 @@ function startOfTomorrowLocal(nowMs = Date.now()) {
   d.setHours(0, 0, 0, 0);
   d.setDate(d.getDate() + 1);
   return d.getTime();
+}
+
+/* শেখা FSRS ওজন (w8) ব্যবহারকারীর state.fsrsTuned থেকে বসানো/ডিফল্টে ফেরানো */
+function applyTunedFsrsWeights(fsrsTuned) {
+  const minW8 = Math.log(0.5);
+  const maxW8 = Math.log(6);
+  const w8 = Number(fsrsTuned && fsrsTuned.w8);
+  FSRS_W[8] = (fsrsTuned && Number.isFinite(w8) && w8 >= minW8 && w8 <= maxW8) ? w8 : FSRS_DEFAULT_W8;
+}
+
+/* রিভিউ বোতামের জন্য read-only interval preview (state বদলায় না) */
+function srsPreviewForChar(char) {
+  const current = (state.srs && state.srs[char]) || { d: 0, s: 0, nextReview: 0, lastReview: 0, streak: 0 };
+  const now = Date.now();
+  const lastReview = Number(current.lastReview) || 0;
+  const elapsedDays = lastReview ? Math.max(0, (now - lastReview) / (24 * 3600 * 1000)) : undefined;
+  const out = {};
+  for (const [key, g] of [["again", 1], ["hard", 2], ["good", 3], ["easy", 4]]) {
+    const next = calculateNextState(current.d, current.s, g, elapsedDays, current.s);
+    out[key] = `${next.interval} দিন`;
+  }
+  return out;
 }
 
 function srsInfoForChar(char) {
@@ -288,7 +311,7 @@ function loadState() {
   const base = freshState();
   try {
     const raw = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    if (!raw || typeof raw !== "object") return base;
+    if (!raw || typeof raw !== "object") { applyTunedFsrsWeights(null); return base; }
     const unique = (arr) => [...new Set(Array.isArray(arr) ? arr : [])].filter((c) => byChar[c]);
     const pref = (value, fallback) => (typeof value === "boolean" ? value : fallback);
     const learned = unique(raw.learned);
@@ -324,6 +347,8 @@ function loadState() {
     }
     const reviewLog = Array.isArray(raw.reviewLog) ? raw.reviewLog.slice(-400) : [];
     const fsrsTuned = (raw.fsrsTuned && typeof raw.fsrsTuned === "object") ? raw.fsrsTuned : null;
+    // ব্যবহারকারীর শেখা ওজন (w8) localStorage-এর অগ্রগতির সাথেই ফিরিয়ে আনা হয়
+    applyTunedFsrsWeights(fsrsTuned);
     return {
       learned,
       favorites: unique(raw.favorites),
@@ -354,6 +379,7 @@ function loadState() {
       userName: typeof raw.userName === "string" ? raw.userName.trim().slice(0, 60) : "",
     };
   } catch {
+    applyTunedFsrsWeights(null);
     return base;
   }
 }
@@ -486,6 +512,7 @@ function optimizeFsrsFromHistory() {
     reviews: log.length,
     observed: Math.round(observed * 100) / 100,
     step: Math.round(step * 1000) / 1000,
+    w8: Math.round(FSRS_W[8] * 1e6) / 1e6,
   };
   return true;
 }
@@ -560,6 +587,7 @@ function mergeStates(local, remote) {
   const lTuned = local.fsrsTuned;
   const rTuned = remote.fsrsTuned;
   const fsrsTuned = ((Number(rTuned && rTuned.at) || 0) >= (Number(lTuned && lTuned.at) || 0)) ? (rTuned || lTuned || null) : (lTuned || rTuned || null);
+  applyTunedFsrsWeights(fsrsTuned);
 
   return {
     ...local,
@@ -2142,7 +2170,7 @@ function startSrsReview() {
     snackbar("কোনো রিভিশন বাকি নেই! সব আপ-টু-ডেট।", "check");
     return;
   }
-  startQuiz("all", "reading", "all", pool, { gradeSrs: true });
+  startQuiz("all", "flashcard", "all", pool, { gradeSrs: true });
 }
 
 function kataToHira(str) {
@@ -3162,7 +3190,7 @@ function restoreQuizSnapshot() {
   return true;
 }
 
-function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, customPool = null) {
+function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, customPool = null, opts = {}) {
   clearTimeout(quizTimer);
   clearInterval(mockInterval);
   quizSnapshot = null;
@@ -3170,7 +3198,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   quizMode = mode;
   quizCategory = category;
   currentView = "quiz";
-  quiz.gradeSrs = !!opts.gradeSrs;
+  const gradeSrs = !!(opts && opts.gradeSrs);
 
   let pool = customPool;
   if (!pool || !pool.length) {
@@ -3196,7 +3224,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   }
 
   const questionCount = mode === "mock" ? 25 : (quizDeckSize || 10);
-  pool = quiz.gradeSrs ? pool.slice(0, questionCount) : shuffle(pool).slice(0, questionCount);
+  pool = gradeSrs ? pool.slice(0, questionCount) : shuffle(pool).slice(0, questionCount);
   if (!pool.length) return;
 
   const questions = pool.map((k, idx) => {
@@ -3414,6 +3442,8 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
     answers: [],
     timeLeft: mode === "mock" ? 25 * 60 : null,
     poolChars: pool.map((k) => k.char),
+    gradeSrs,
+    lapsedChars: {},
   };
 
   if (mode === "mock") persistQuizInterval();
@@ -3489,8 +3519,13 @@ function submitFlashcardRating(rating) {
   if (!q) return;
 
   recordStudy();
+  if (!quiz.lapsedChars || typeof quiz.lapsedChars !== "object") quiz.lapsedChars = {};
   if (rating === "again") {
-    recordSrsAnswer(q.char, false, 1);
+    // সেশনে একই কার্ডে প্রথম Again-ই lapse; পরের Again শুধু কার্ড আবার দেখাবে
+    if (!quiz.lapsedChars[q.char]) {
+      recordSrsAnswer(q.char, false, 1);
+      quiz.lapsedChars[q.char] = true;
+    }
     quiz.answers.push({ char: q.char, meaning: primaryMeaning(q), correct: false, selected: "ভুলে গেছি" });
   } else if (rating === "hard") {
     recordSrsAnswer(q.char, true, 2);
@@ -3640,6 +3675,7 @@ function resetProgress() {
   quiz = null;
   closeSheet();
   state = freshState();
+  applyTunedFsrsWeights(null);
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch {

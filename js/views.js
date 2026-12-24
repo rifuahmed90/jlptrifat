@@ -4864,6 +4864,9 @@ function renderQuizActive() {
   if (quiz.mode === "flashcard") {
     const revealed = !!quiz.revealed;
     const k = byChar[q.char] || q;
+    const previews = (typeof srsPreviewForChar === "function")
+      ? srsPreviewForChar(q.char)
+      : { again: "—", hard: "—", good: "—", easy: "—" };
     const frontIsMeaning = (typeof flashcardFrontMode !== "undefined" && flashcardFrontMode === "meaning");
     const onArr = k.on || [];
     const kunArr = (typeof getEffectiveKunList === "function") ? getEffectiveKunList(k) : (k.kun || []);
@@ -4896,8 +4899,11 @@ function renderQuizActive() {
 
           ${!revealed ? `
             <div class="flashcard-hint">
-              ${icon("sparkles", 15)} ট্যাপ করে বা <kbd>Space</kbd> চেপে কার্ড উল্টান (Flip)
+              ${icon("sparkles", 15)} স্মৃতি থেকে মনে করুন, তারপর <kbd>Space</kbd> চেপে উত্তর দেখুন
             </div>
+            <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:10px">
+              ${icon("eye", 16)} উত্তর দেখাও
+            </button>
           ` : `
             <div class="flashcard-back-content">
               <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
@@ -4928,23 +4934,23 @@ function renderQuizActive() {
           <div class="flashcard-rate-row">
             <button class="btn danger" data-action="flashcard-rate" data-rating="again">
               ${icon("x", 16)}
-              <span>ভুলে গেছি (1)</span>
-              <small style="font-size:9px;opacity:0.8">Again · আজ আবার · আগামীকাল</small>
+              <span>Again · ভুলে গেছি (1)</span>
+              <small style="font-size:9px;opacity:0.8">${previews.again} · সেশনে আবার আসবে</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="hard">
               ${icon("alert", 16)}
-              <span>কষ্টে মনে পড়েছে</span>
-              <small style="font-size:9px;opacity:0.8">Hard · অল্প এগোবে</small>
+              <span>Hard · কষ্টে মনে পড়েছে (2)</span>
+              <small style="font-size:9px;opacity:0.8">${previews.hard}</small>
             </button>
             <button class="btn primary" data-action="flashcard-rate" data-rating="good">
               ${icon("check", 16)}
-              <span>মনে আছে</span>
-              <small style="font-size:9px;opacity:0.8">Good · স্বাভাবিক</small>
+              <span>Good · মনে আছে (3)</span>
+              <small style="font-size:9px;opacity:0.8">${previews.good}</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="easy">
               ${icon("sparkles", 16)}
-              <span>খুব সহজ</span>
-              <small style="font-size:9px;opacity:0.8">Easy · দূরে যাবে</small>
+              <span>Easy · খুব সহজ (4)</span>
+              <small style="font-size:9px;opacity:0.8">${previews.easy}</small>
             </button>
             <button type="button" class="srs-info-btn" data-action="toggle-srs-info" aria-label="রিভিশন অ্যালগরিদম সম্পর্কে জানুন" title="রিভিশন অ্যালগরিদম">ℹ️</button>
           </div>
