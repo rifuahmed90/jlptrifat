@@ -2139,18 +2139,28 @@ function startConfusableQuiz(charsStr) {
   } else if (typeof CONFUSABLE_GROUPS !== "undefined") {
     const curLvl = typeof confusableLevel !== "undefined" ? confusableLevel : "all";
     for (const g of CONFUSABLE_GROUPS) {
-      if (curLvl === "all" || g.level === curLvl) {
+      const inLvl = Array.isArray(g.levels) ? g.levels.includes(curLvl) : g.level === curLvl;
+      if (curLvl === "all" || inLvl) {
         poolChars.push(...g.chars);
       }
     }
   }
   const uniqueChars = [...new Set(poolChars)];
-  let pool = uniqueChars.map((c) => byChar[c]).filter(Boolean);
-  if (pool.length < 4) {
-    const extra = KANJI.filter((k) => !uniqueChars.includes(k.char) && k.level === "N5").slice(0, 6);
-    pool = [...pool, ...extra];
+  const pool = uniqueChars.map((c) => byChar[c]).filter(Boolean);
+  if (!pool.length) {
+    snackbar("কোনো যমজ কাঞ্জি পাওয়া যায়নি!", "info");
+    return;
   }
-  startQuiz("all", "reverse", "all", pool);
+  const groupsList = typeof CONFUSABLE_GROUPS !== "undefined" ? CONFUSABLE_GROUPS : [];
+  const exactGroup = charsStr ? groupsList.find((g) => g.chars.filter((c) => byChar[c]).join(",") === charsStr) : null;
+  const twinPartnerMap = {};
+  const twinTipMap = {};
+  for (const k of pool) {
+    const grp = exactGroup || groupsList.find((g) => g.chars.includes(k.char));
+    twinPartnerMap[k.char] = grp ? grp.chars.filter((x) => x !== k.char && byChar[x]) : [];
+    twinTipMap[k.char] = grp ? grp.tipBn : "";
+  }
+  startQuiz("all", "reverse", "all", pool, { confusableQuiz: true, twinPartnerMap, twinTipMap });
 }
 
 /* ---------- Quiz & SRS Engine ---------- */
@@ -3199,6 +3209,9 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   quizCategory = category;
   currentView = "quiz";
   const gradeSrs = !!(opts && opts.gradeSrs);
+  const confusableQuiz = !!(opts && opts.confusableQuiz);
+  const twinPartnerMap = (opts && opts.twinPartnerMap) || null;
+  const twinTipMap = (opts && opts.twinTipMap) || null;
 
   let pool = customPool;
   if (!pool || !pool.length) {
@@ -3298,7 +3311,22 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
           tts = cleanReadingForTts(repReading);
         }
       }
-      distractors = getConfusableKanji(k.char, k, KANJI);
+      const twinGroup = (confusableQuiz && typeof getConfusableGroupForChar === "function") ? getConfusableGroupForChar(k.char) : null;
+      const partnerPool = confusableQuiz
+        ? ((twinPartnerMap && Array.isArray(twinPartnerMap[k.char])) ? twinPartnerMap[k.char] : (twinGroup ? twinGroup.chars.filter((c) => c !== k.char && byChar[c]) : []))
+        : [];
+      if (partnerPool.length) {
+        // Twin quiz: আসল জোড়ার কাঞ্জি অবশ্যই distractor-এ থাকবে, বাকি স্লট fallback থেকে
+        const partners = shuffle(partnerPool);
+        const picked = partners.slice(0, 3);
+        for (const c of getConfusableKanji(k.char, k, KANJI)) {
+          if (picked.length >= 3) break;
+          if (c !== answer && !picked.includes(c)) picked.push(c);
+        }
+        distractors = picked;
+      } else {
+        distractors = getConfusableKanji(k.char, k, KANJI);
+      }
     } else if (effectiveMode === "reading") {
       readingTarget = effectiveReadingSub;
       if (effectiveReadingSub === "on") {
@@ -3425,6 +3453,8 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
       listeningTarget: effectiveMode === "listening" ? listeningSubMode : "meaning",
       level: k.level,
       strokes: k.strokes,
+      twinTipBn: confusableQuiz ? ((twinTipMap && twinTipMap[k.char]) || "") : "",
+      twinChars: (confusableQuiz && twinPartnerMap && twinPartnerMap[k.char]) ? [...twinPartnerMap[k.char], k.char] : null,
       options: shuffle([answer, ...finalDistractors]),
     };
   });
@@ -3443,6 +3473,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
     timeLeft: mode === "mock" ? 25 * 60 : null,
     poolChars: pool.map((k) => k.char),
     gradeSrs,
+    confusableQuiz,
     lapsedChars: {},
   };
 
