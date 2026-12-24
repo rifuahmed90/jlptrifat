@@ -19376,9 +19376,9 @@
           "role_bn": "বামের অংশ — মানুষ"
         },
         {
-          "component": "云",
-          "meaning_bn": "ধ্বনি অংশ",
-          "role_bn": "ডানপাশ — মুখ থেকে কথা ছড়ানো, 'den' ধ্বনি দেয়"
+          "component": "雲",
+          "meaning_bn": "মেঘ (চাপা রূপ)",
+          "role_bn": "ডানপাশ — 雲-এর চাপা রূপ, মুখ থেকে কথা ছড়ানো, 'den' ধ্বনি দেয়"
         }
       ],
       "vocabulary": [
@@ -19597,7 +19597,7 @@
       },
       "components": [
         {
-          "component": "开",
+          "component": "井",
           "meaning_bn": "গঠন",
           "role_bn": "বামের অংশ"
         },
@@ -23582,7 +23582,7 @@
       },
       "components": [
         {
-          "component": "贝",
+          "component": "貝",
           "meaning_bn": "সম্পদ",
           "role_bn": "বামের অংশ"
         },
