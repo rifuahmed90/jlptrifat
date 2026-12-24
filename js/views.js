@@ -365,7 +365,7 @@ const BUSHU_POSITIONS = {
     labelBn: "ডানপাশে (旁 · Tsukuri)",
     shortBn: "ডানপাশে (旁)",
     descBn: "কাঞ্জির ডানপাশে বসে ধ্বনি বা সম্পর্কিত ভাব প্রকাশ করে",
-    radicals: [18, 26, 29, 66, 76, 79, 81, 92, 133, 163, 173, 181]
+    radicals: [18, 26, 29, 66, 76, 79, 81, 92, 133, 163, 181]
   },
   kanmuri: {
     id: "kanmuri",
@@ -385,7 +385,7 @@ const BUSHU_POSITIONS = {
     labelBn: "নিচে বা পায়ে (脚 · Ashi)",
     shortBn: "নিচে পায়ে (脚)",
     descBn: "কাঞ্জির নিচে বা পায়ের দিকে অবস্থান নেয়",
-    radicals: [10, 12, 17, 55, 86, 108, 126]
+    radicals: [10, 12, 17, 55, 108, 126]
   },
   kamae: {
     id: "kamae",
@@ -441,6 +441,11 @@ const RADICAL_VARIANT_NAMES = {
 
 function getRadicalPosition(r) {
   if (!r) return null;
+  if (typeof r === "object" && typeof r.position === "string") {
+    const key = r.position.trim();
+    if (!key || key === "single") return null;
+    if (BUSHU_POSITIONS[key]) return BUSHU_POSITIONS[key];
+  }
   const num = typeof r === "number" ? r : r.number;
   for (const key of Object.keys(BUSHU_POSITIONS)) {
     if (BUSHU_POSITIONS[key].radicals.includes(num)) {
@@ -461,6 +466,8 @@ function radicalSearchBlob(r) {
     r.reading,
     r.romaji,
     r.meaning_bn,
+    r.meaning_en,
+    r.position,
     pos ? [pos.id, pos.kanji, pos.kana, pos.romaji, pos.shortBn, pos.labelBn, pos.descBn].join(" ") : "single একক",
     vInfo ? [vInfo.nameJp, vInfo.romaji, vInfo.meaning_bn].join(" ") : "",
     ...r.kanji.map((item) => item.char),
@@ -1415,7 +1422,7 @@ function renderBrowse() {
               <strong>Radicals</strong>
               <span class="ref-entry-pill" lang="ja">部首 · ${RADICALS.length}</span>
             </span>
-            <span class="ref-entry-sub">${RADICALS.length} radicals with Bengali meanings</span>
+            <span class="ref-entry-sub">${RADICALS.length} radicals with Bengali &amp; English meanings</span>
           </span>
           <span class="ref-entry-arrow" aria-hidden="true">${icon("arrowRight", 16)}</span>
         </button>
@@ -1651,7 +1658,7 @@ function renderRadicals() {
     <div class="view-head">
       <span class="eyebrow">Reference · 部首</span>
       <h2>Radicals & Positions</h2>
-      <p>২১৪টি আসল কাংসি র‍্যাডিক্যাল, কাঞ্জির পরিবর্তিত রূপ (Variants) ও ঐতিহ্যবাহী ৭টি অবস্থানের সম্পূর্ণ সারণী।</p>
+      <p>২১৪টি আসল কাংসি র‍্যাডিক্যাল — বাংলা ও ইংরেজি অর্থ, কাঞ্জিতে ব্যবহৃত রূপ (Variants), দাগসংখ্যা ও ঐতিহ্যবাহী ৭টি অবস্থানের সারণী।</p>
     </div>
 
     <!-- 7 Positions Interactive Explainer Banner -->
@@ -1750,6 +1757,7 @@ function renderRadicals() {
             <div class="radical-copy">
               <div class="radical-copy-title-row">
                 <strong>${escapeHtml(r.meaning_bn)}</strong>
+                ${r.meaning_en ? `<span class="radical-en-meaning" style="font-size:11.5px;color:var(--muted);font-weight:500">${escapeHtml(r.meaning_en)}</span>` : ""}
                 ${r.variant ? `<span class="variant-tag-chip">রূপ: ${escapeHtml(r.variant)}</span>` : ""}
                 ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
               </div>
@@ -1764,7 +1772,7 @@ function renderRadicals() {
             <div class="radical-pedagogy-card">
               <div class="pedagogy-row">
                 <span class="pedagogy-label">আসল কাংসি রূপ:</span>
-                <span class="pedagogy-val" lang="ja"><strong>${r.char}</strong> (${escapeHtml(r.meaning_bn)})</span>
+                <span class="pedagogy-val" lang="ja"><strong>${r.char}</strong> (${escapeHtml(r.meaning_bn)}${r.meaning_en ? ` · ${escapeHtml(r.meaning_en)}` : ""})</span>
               </div>
               ${r.variant ? `
                 <div class="pedagogy-row">
@@ -5921,6 +5929,7 @@ function sheetMarkup(k) {
           <div class="radical-head-copy">
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
               <strong>${escapeHtml(radical.meaning_bn)}</strong>
+              ${radical.meaning_en ? `<span class="muted" style="font-size:11.5px">${escapeHtml(radical.meaning_en)}</span>` : ""}
               ${radical.variant ? `<span class="variant-tag-chip">রূপ: ${radical.variant}</span>` : ""}
               ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
             </div>

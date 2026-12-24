@@ -200,6 +200,8 @@ const radicals = radicalsArr.map((row, index) => {
       reading: row[3] || "",
       romaji: row[4] || "",
       meaning_bn: row[5] || "",
+      meaning_en: row[7] || "",
+      position: row[8] || "",
       kanji: (row[6] || []).map((item) => ({ char: item[0], level: item[1] || "" })),
     };
   }
@@ -211,6 +213,8 @@ const radicals = radicalsArr.map((row, index) => {
     reading: row.reading || "",
     romaji: row.romaji || "",
     meaning_bn: row.meaning_bn || row.meaning_bn || "",
+    meaning_en: row.meaning_en || "",
+    position: row.position || "",
     kanji: Array.isArray(row.kanji) && row.kanji.length
       ? row.kanji.map((item) => ({
           char: typeof item === "string" ? item : item.char || item[0],
