@@ -3244,6 +3244,11 @@ function restoreQuizSnapshot() {
 }
 
 function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, customPool = null, opts = {}) {
+  // প্রশ্নের বাক্য-প্রম্পট ও JLPT কনটেক্সটের জন্য ডিটেইল chunk প্রস্তুত না হলে আগে লোড করি
+  if (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error") {
+    KanjiDataLoader.ensureExtra().then(() => startQuiz(level, mode, category, customPool, opts));
+    return;
+  }
   clearTimeout(quizTimer);
   clearInterval(mockInterval);
   quizSnapshot = null;
@@ -4590,6 +4595,13 @@ function handleAction(event) {
     case "quit-quiz":
       quitQuiz();
       break;
+    case "retry-data-load":
+      if (typeof KanjiDataLoader !== "undefined") {
+        KanjiDataLoader.retry().then(() => {
+          if (sheetChar) refreshSheet();
+        });
+      }
+      break;
     case "quiz-again":
       startQuiz(
         quiz ? quiz.level : quizLevel,
@@ -4922,11 +4934,21 @@ function handleInput(event) {
     return;
   }
   if (event.target.id !== "kanji-search") return;
-  searchQuery = event.target.value;
+  const q = event.target.value;
+  searchQuery = q;
   kanjiLimit = 72;
   const clear = viewEl.querySelector(".search-clear");
   if (clear) clear.classList.toggle("hidden", !searchQuery);
   syncBrowseSearchCollapse();
+  // ধাপ-৭-এর search-এর জন্য ডিটেইল chunk প্রস্তুত কিনা নিশ্চিত করি; না হলে লোড হয়ে এলে আবার রেন্ডার
+  if (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error") {
+    const grid = viewEl.querySelector("#kanji-grid");
+    if (grid) grid.innerHTML = `<div class="empty-state"><strong>লোড হচ্ছে…</strong><p>অর্থ ও উদাহরণের তথ্য আসছে</p></div>`;
+    KanjiDataLoader.ensureExtra().then(() => {
+      if (searchQuery === q) renderKanjiGrid({ showSkeleton: false });
+    });
+    return;
+  }
   renderKanjiGrid({ showSkeleton: false });
 }
 
@@ -5774,6 +5796,14 @@ function init() {
     currentView = "quiz";
   }
   render(true);
+
+  // প্রথম পেইন্ট শেষে ভারী কাঞ্জি-ডিটেইল chunk পেছনে লোড করি; শিট খোলা থাকলে এসে গেলে রিফ্রেশ করি
+  if (typeof KanjiDataLoader !== "undefined") {
+    KanjiDataLoader.onReady(() => {
+      if (sheetChar) refreshSheet();
+    });
+    KanjiDataLoader.startBackgroundLoad();
+  }
 
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", () => {

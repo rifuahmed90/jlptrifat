@@ -1275,6 +1275,29 @@ button:focus-visible {
   background: var(--surface-3);
 }
 
+.sheet-data-loading {
+  margin: 0 0 12px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+}
+
+.sheet-data-retry {
+  border: 0;
+  padding: 0 2px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--primary);
+  background: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 .sheet-top {
   display: flex;
   align-items: center;

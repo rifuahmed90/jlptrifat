@@ -1,9 +1,11 @@
 const vm = require("vm");
 const fs = require("fs");
 
-const dataJs = fs.readFileSync("js/data.js", "utf8");
+const coreJs = fs.readFileSync("js/data-core.js", "utf8");
+const loaderJs = fs.readFileSync("js/kanji-extra-loader.js", "utf8");
 const viewsJs = fs.readFileSync("js/views.js", "utf8");
 const appJs = fs.readFileSync("js/app.js", "utf8");
+const extraJs = fs.readFileSync("js/data-kanji-extra.js", "utf8");
 
 const ctx = {
   console,
@@ -49,11 +51,36 @@ const ctx = {
 };
 
 vm.createContext(ctx);
-vm.runInContext(dataJs, ctx);
+ctx.globalThis = ctx;
+vm.runInContext(coreJs, ctx);
+vm.runInContext(loaderJs, ctx);
 vm.runInContext(viewsJs, ctx);
 vm.runInContext(appJs, ctx);
 
+// Before extra chunk merges: core-only app must still render home without crashing.
+const coreHomeHtml = vm.runInContext("renderHome()", ctx);
+const loadingSheetHtml = vm.runInContext("sheetMarkup(KANJI[0])", ctx);
 console.log("=== VERIFYING KANJITOMO BUILD INTEGRITY ===");
+console.log("0. Core-only (no extra chunk):", {
+  homeOk: coreHomeHtml.includes("hero-card"),
+  sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
+  noCrash: true,
+});
+
+// Merge the real extra chunk through the exact same loader function used in the browser.
+vm.runInContext(extraJs, ctx);
+vm.runInContext("KanjiDataLoader.mergeExtra(KANJI_EXTRA)", ctx);
+const mergedStats = vm.runInContext(`({
+  kanji: KANJI.length,
+  examples: KANJI.reduce((s, k) => s + (k.examples || []).length, 0),
+  strokeOrder: KANJI.filter((k) => k.strokeOrder).length,
+  storyBn: KANJI.filter((k) => k.storyBn).length,
+  words: Object.keys(VOCAB).length,
+  radicals: RADICALS.length,
+  ready: KanjiDataLoader.isReady()
+})`, ctx);
+console.log("   Merged data:", JSON.stringify(mergedStats),
+  "| Sheet after load:", !vm.runInContext("sheetMarkup(KANJI[0])", ctx).includes("sheet-data-loading"));
 
 // 1. Dataset Sentences
 const n3 = vm.runInContext("KANJI.filter(k => k.level === 'N3')", ctx);

@@ -5770,8 +5770,18 @@ function sheetMarkup(k) {
     : (typeof globalThis !== "undefined" && globalThis.sheetOriginView ? globalThis.sheetOriginView : "home");
   const originNameBn = (typeof viewDisplayName === "function") ? viewDisplayName(originView) : "তালিকায়";
 
+  const dataLoading = (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady());
+  const dataLoadFailed = dataLoading && KanjiDataLoader.getStatus() === "error";
+
   return `
     <div class="sheet-handle" aria-hidden="true"></div>
+    ${dataLoading ? `
+      <div class="sheet-data-loading" role="status">
+        ${dataLoadFailed
+          ? `⚠️ বিস্তারিত তথ্য লোড করা যায়নি — <button type="button" class="sheet-data-retry" data-action="retry-data-load">আবার চেষ্টা করুন</button>`
+          : `⏳ বিস্তারিত তথ্য লোড হচ্ছে… একটু অপেক্ষা করুন`}
+      </div>
+    ` : ""}
     <div class="sheet-top">
       ${prevHistoryChar ? `
         <div class="sheet-top-nav-group">
