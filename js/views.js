@@ -734,8 +734,30 @@ const ROMAJI_TABLE = {
   nn: "ん", n: "ん"
 };
 
+function normalizeSearchText(str) {
+  return String(str || "").toLowerCase()
+    .replace(/ō/g, "o").replace(/ū/g, "u")
+    .replace(/ā/g, "a").replace(/ē/g, "e").replace(/ī/g, "i");
+}
+
+function isShortLatinQuery(q) {
+  return q.length >= 1 && q.length <= 2 && /^[a-z]+$/.test(q);
+}
+
+function exactTextOrGloss(text, qNorm) {
+  if (!text || !qNorm) return false;
+  const norm = normalizeSearchText(text).trim();
+  if (!norm) return false;
+  if (norm === qNorm) return true;
+  return norm.split(/[,/;|]+/).some((part) => part.trim() === qNorm);
+}
+
 function romajiToHiragana(str) {
-  let s = (str || "").toLowerCase().replace(/[^a-z]/g, "");
+  // Macron থাকলে কানা-রূপান্তরের আগে দীর্ঘ স্বর বসাই, যাতে tōkyō → toukyou → とうきょう হয়
+  let s = String(str || "").toLowerCase()
+    .replace(/ō/g, "ou").replace(/ū/g, "uu")
+    .replace(/ā/g, "aa").replace(/ī/g, "ii").replace(/ē/g, "ei")
+    .replace(/[^a-z]/g, "");
   if (!s) return "";
   let res = "";
   let i = 0;
@@ -768,73 +790,66 @@ function kataToHira(str) {
 }
 
 function scoreKanji(k, query, qHira) {
-  const q = query.trim().toLowerCase();
+  const rawQ = String(query || "").trim();
+  const q = normalizeSearchText(rawQ);
   if (!q) return 0;
-  if (k.char === q) return 100000;
+  if (k.char === rawQ) return 100000;
 
-  let score = 0;
-  const mLower = (k.meaning || "").toLowerCase();
-  const bnLower = (k.meaning_bn || "").toLowerCase();
-
-  // Full exact match on English meaning or Bengali meaning
-  if (mLower === q || bnLower === q) {
-    score += 60000;
-  }
-
-  // Token-level match (e.g. query "book" matches "Book, Origin" or "গাছ" matches "গাছ / কাঠ")
-  const meanings = mLower.split(/[,/\s;]+/).map((s) => s.trim()).filter(Boolean);
-  const bnMeanings = bnLower.split(/[,/\s;]+/).map((s) => s.trim()).filter(Boolean);
-  if (meanings.includes(q) || bnMeanings.includes(q)) {
-    score += 40000;
-  } else if (meanings.some((m) => m.startsWith(q)) || bnMeanings.some((m) => m.startsWith(q))) {
-    score += 35000;  // starts-with meaning: priority above exact reading
-  } else if (mLower.includes(q) || bnLower.includes(q)) {
-    score += 8000;
-  }
-
-  // Readings match (On & Kun) in Hiragana, Katakana, or Romaji
+  const qH = qHira || "";
   const onList = (k.on || []).map((r) => kataToHira(r));
   const kunList = (k.kun || []).map((r) => r.replace(/[.-]/g, ""));
   const allReadings = [...onList, ...kunList];
-  if (allReadings.includes(q) || (qHira && allReadings.includes(qHira))) {
-    score += 30000;  // exact reading: priority below starts-with meaning
-  } else if (allReadings.some((r) => r.startsWith(q) || (qHira && r.startsWith(qHira)))) {
-    score += 18000;
-  }
-
-  // Vocab words
+  const romajiList = [...(k.onRomaji || "").split(/,\s*/), ...(k.kunRomaji || "").split(/,\s*/)].map(normalizeSearchText).filter(Boolean);
   const vocabs = (k.vocab || (typeof vocabEntries === "function" ? vocabEntries(k) : []));
-  for (const v of vocabs) {
-    if (v.word === q) { score += 25000; break; }
-    if (v.reading === q || (qHira && v.reading === qHira) || (v.romaji && v.romaji.toLowerCase() === q)) { score += 12000; break; }
-    const vm = (v.meaning || "").toLowerCase();
-    const vmbn = (v.meaning_bn || "").toLowerCase();
-    if (vm === q || vmbn === q) { score += 10000; break; }
-    if (vm.includes(q) || vmbn.includes(q)) { score += 4000; break; }
-    if (v.word && v.word.includes(q)) { score += 3000; break; }
+
+  // ছোট English query (১-২ অক্ষর): শুধু হুবহু অর্থ-মিল, কোনো substring নয়
+  if (isShortLatinQuery(q)) {
+    const exactEn = exactTextOrGloss(k.meaning, q) || exactTextOrGloss(k.meaningEn, q)
+      || vocabs.some((v) => exactTextOrGloss(v.meaning, q) || exactTextOrGloss(v.meaningEn, q));
+    return exactEn ? 60000 : 0;
   }
 
-  // Example word
-  if (k.example) {
-    if (k.example.word === q) score += 20000;
-    else if (k.example.reading === q || (qHira && k.example.reading === qHira)) score += 10000;
-    else if ((k.example.meaning || "").toLowerCase() === q || (k.example.meaning_bn || "") === q) score += 9000;
-    else if (k.example.word && k.example.word.includes(q)) score += 2500;
+  let exact = exactTextOrGloss(k.meaning, q) || exactTextOrGloss(k.meaning_bn, q) || exactTextOrGloss(k.meaningEn, q)
+    || allReadings.includes(q) || (qH && allReadings.includes(qH)) || romajiList.includes(q);
+  if (!exact) {
+    exact = vocabs.some((v) => normalizeSearchText(v.word) === q || normalizeSearchText(v.reading) === q
+      || normalizeSearchText(v.romaji) === q || (qH && kataToHira(v.reading) === qH)
+      || exactTextOrGloss(v.meaning, q) || exactTextOrGloss(v.meaningEn, q) || exactTextOrGloss(v.meaning_bn, q));
   }
+  if (!exact && k.example) {
+    exact = exactTextOrGloss(k.example.word, q) || exactTextOrGloss(k.example.reading, q)
+      || (qH && kataToHira(k.example.reading) === qH)
+      || exactTextOrGloss(k.example.meaning, q) || exactTextOrGloss(k.example.meaning_bn, q);
+  }
+  if (exact) return 60000;
 
-  return score;
+  // শুরুতে মিল
+  let prefix = allReadings.some((r) => r.startsWith(q) || (qH && r.startsWith(qH)))
+    || romajiList.some((r) => r.startsWith(q))
+    || normalizeSearchText(k.meaning).startsWith(q) || normalizeSearchText(k.meaning_bn).startsWith(q) || normalizeSearchText(k.meaningEn).startsWith(q);
+  if (!prefix) {
+    prefix = vocabs.some((v) => normalizeSearchText(v.word).startsWith(q) || normalizeSearchText(v.reading).startsWith(q)
+      || normalizeSearchText(v.romaji).startsWith(q) || (qH && kataToHira(v.reading).startsWith(qH)));
+  }
+  if (prefix) return 30000;
+
+  // মাঝখানে মিল
+  const haystack = searchBlob(k);
+  if (haystack.includes(q) || (qH && haystack.includes(qH))) return 10000;
+  return 0;
 }
 
 function searchBlob(k) {
-  if (k._searchBlob !== undefined) return k._searchBlob;
+  if (k._searchNorm !== undefined) return k._searchNorm;
   const vocabText = vocabEntries(k).flatMap((v) => [v.word, v.reading, v.romaji, v.meaning, v.meaning_bn, v.meaningEn]);
-  k._searchBlob = [
+  k._searchNorm = normalizeSearchText([
     k.char, k.meaning, k.meaning_bn, k.meaningEn, k.level, k.radical,
     ...(k.on || []), ...(k.kun || []),
+    k.onRomaji, k.kunRomaji,
     k.example?.word, k.example?.reading, k.example?.meaning, k.example?.meaning_bn,
     ...vocabText,
-  ].filter(Boolean).join(" ").toLowerCase();
-  return k._searchBlob;
+  ].filter(Boolean).join(" "));
+  return k._searchNorm;
 }
 
 function strokesText(n) {
@@ -1134,23 +1149,25 @@ function renderHome() {
 }
 
 function filteredKanji() {
-  const q = searchQuery.trim().toLowerCase();
+  const rawQ = searchQuery.trim();
+  const q = normalizeSearchText(rawQ);
   const goalSet = new Set((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"]);
-  const qHira = q ? kataToHira(romajiToHiragana(q) || q) : "";
+  const qHira = q ? kataToHira(romajiToHiragana(rawQ) || q) : "";
 
   // 1. Filter candidates
   const candidates = KANJI.filter((k) => {
     if (browseFilter === "saved" && !state.favorites.includes(k.char)) return false;
     if (browseFilter === "notes" && !(state.notes && state.notes[k.char] && state.notes[k.char].trim())) return false;
-    if (browseFilter === "goal" && !goalSet.has(k.level)) return false;
+    // সার্চ query থাকলে goal-level সীমা তুলে দেওয়া হয়
+    if (!q && browseFilter === "goal" && !goalSet.has(k.level)) return false;
     if (browseFilter !== "all" && browseFilter !== "saved" && browseFilter !== "notes" && browseFilter !== "goal" && k.level !== browseFilter) return false;
     if (browseCategory !== "all" && !(k.categories || []).includes(browseCategory)) return false;
     if (!q) return true;
-    if (scoreKanji(k, q, qHira) > 0) return true;
+    if (scoreKanji(k, rawQ, qHira) > 0) return true;
+    if (isShortLatinQuery(q)) return false;
     const haystack = searchBlob(k);
-    if (haystack.includes(q)) return true;
-    if (qHira && haystack.includes(qHira)) return true;
-    const userNote = (state.notes && state.notes[k.char]) ? state.notes[k.char].toLowerCase() : "";
+    if (haystack.includes(q) || (qHira && haystack.includes(qHira))) return true;
+    const userNote = (state.notes && state.notes[k.char]) ? normalizeSearchText(state.notes[k.char]) : "";
     if (userNote && userNote.includes(q)) return true;
     return false;
   });
@@ -1161,7 +1178,7 @@ function filteredKanji() {
   // 3. Multi-Tier Cognitive Relevance Ranking
   const LEVEL_PRIORITY = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
   return candidates.map((k, origIdx) => {
-    const score = scoreKanji(k, q, qHira) || 1;
+    const score = scoreKanji(k, rawQ, qHira) || 1;
     return { k, score, origIdx };
   }).sort((a, b) => {
     // 1st: Relevance score (highest first)
@@ -1514,31 +1531,54 @@ function renderBrowse() {
 /* ---------- Words ---------- */
 
 function wordSearchBlob(w) {
-  if (w._searchBlob !== undefined) return w._searchBlob;
-  w._searchBlob = [
-    w.word, w.reading, w.romaji, w.meaning, w.meaning_bn, w.meaningEn, w.type, w.jlpt,
-    w.pos, posLabel(w.pos), w.situationBn,
-    ...(w.topics || []), ...(w.topics || []).map(topicLabel),
-    ...(w.situations || []), ...(w.situations || []).map(situationLabel),
-  ].filter(Boolean).join(" ").toLowerCase();
-  return w._searchBlob;
+  if (w._searchNorm !== undefined) return w._searchNorm;
+  w._searchNorm = normalizeSearchText([w.word, w.reading, w.romaji, w.meaning, w.meaning_bn, w.meaningEn].filter(Boolean).join(" "));
+  return w._searchNorm;
+}
+
+function wordMatchTier(w, q, qHira) {
+  const exactMeaning = exactTextOrGloss(w.meaning, q) || exactTextOrGloss(w.meaningEn, q);
+  // ছোট English query (১-২ অক্ষর): শুধু হুবহু অর্থ-মিল, substring নয়
+  if (isShortLatinQuery(q)) return exactMeaning ? 0 : -1;
+
+  const wordN = normalizeSearchText(w.word);
+  const readN = normalizeSearchText(w.reading);
+  const romN = normalizeSearchText(w.romaji);
+  const readH = kataToHira(w.reading || "");
+
+  if (wordN === q || readN === q || romN === q || (qHira && readH === qHira) || exactMeaning || exactTextOrGloss(w.meaning_bn, q)) return 0;
+
+  const enN = normalizeSearchText(w.meaning);
+  const enAltN = normalizeSearchText(w.meaningEn);
+  const bnN = normalizeSearchText(w.meaning_bn);
+  if (wordN.startsWith(q) || readN.startsWith(q) || romN.startsWith(q) || (qHira && readH.startsWith(qHira))
+    || enN.startsWith(q) || enAltN.startsWith(q) || bnN.startsWith(q)) return 1;
+
+  if (wordSearchBlob(w).includes(q) || (qHira && readH.includes(qHira))) return 2;
+  return -1;
 }
 
 function filteredWords() {
-  const q = wordsQuery.trim().toLowerCase();
-  return WORD_LIST.filter((w) => {
+  const q = normalizeSearchText(wordsQuery.trim());
+  const qHira = q ? kataToHira(romajiToHiragana(wordsQuery.trim()) || q) : "";
+  const scored = [];
+  for (const w of WORD_LIST) {
     if (wordsLevel !== "all") {
       if (wordsLevel === "N2+") {
-        if (w.jlpt !== "N2" && w.jlpt !== "N1") return false;
+        if (w.jlpt !== "N2" && w.jlpt !== "N1") continue;
       } else if (w.jlpt !== wordsLevel) {
-        return false;
+        continue;
       }
     }
-    if (wordsTopic !== "all" && !(w.topics || []).includes(wordsTopic)) return false;
-    if (wordsPos !== "all" && w.pos !== wordsPos) return false;
-    if (!q) return true;
-    return wordSearchBlob(w).includes(q);
-  });
+    if (wordsTopic !== "all" && !(w.topics || []).includes(wordsTopic)) continue;
+    if (wordsPos !== "all" && w.pos !== wordsPos) continue;
+    if (!q) { scored.push({ w, tier: 0 }); continue; }
+    const tier = wordMatchTier(w, q, qHira);
+    if (tier >= 0) scored.push({ w, tier });
+  }
+  // হুবহু মিল (0) → শুরুতে মিল (1) → মাঝখানে মিল (2); ভেতরে WORD_LIST-এর মূল ক্রম (stable sort)
+  scored.sort((a, b) => a.tier - b.tier);
+  return scored.map((x) => x.w);
 }
 
 function wordListMarkup(list) {
