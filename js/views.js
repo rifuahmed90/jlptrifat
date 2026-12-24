@@ -476,49 +476,48 @@ function radicalSearchBlob(r) {
 
 /* ---------- Phonetic Component / Sound Clues (音符 Onpu) Engine ---------- */
 const PHONETIC_SERIES = [
-  { component: "青", reading: "セイ", romaji: "Sei", meaning_bn: "নীল/পরিষ্কার", chars: ["青", "晴", "清", "精", "請", "静"], tipBn: "ডানপাশে বা নিচে 「青」 থাকলে On'yomi প্রায় সবসময়ই セイ (Sei) হয়!" },
-  { component: "包", reading: "ホウ", romaji: "Hou", meaning_bn: "মোড়ানো", chars: ["包", "抱", "胞", "泡", "砲", "飽"], tipBn: "কাঞ্জিতে 「包」 অংশটি থাকলে On'yomi সাধারণত ホウ (Hou) হয়।" },
-  { component: "交", reading: "コウ", romaji: "Kou", meaning_bn: "মেলামেশা", chars: ["交", "校", "効", "郊", "絞", "較"], tipBn: "「交」 অংশটি ধ্বনি-সংকেত হিসেবে থাকলে উচ্চারণ コウ (Kou) হয়।" },
-  { component: "工", reading: "コウ", romaji: "Kou", meaning_bn: "কাজ/নির্মাণ", chars: ["工", "功", "攻", "紅", "空", "項", "江"], tipBn: "「工」 অংশটি থাকলে অধিকাংশ ক্ষেত্রে On'yomi উচ্চারণ コウ (Kou) হয়।" },
-  { component: "可", reading: "カ", romaji: "Ka", meaning_bn: "সম্ভব", chars: ["可", "河", "何", "荷", "歌", "苛"], tipBn: "「可」 অংশটি যে কাঞ্জিতেই থাকুক, তার On'yomi উচ্চারণ カ (Ka) হয়!" },
-  { component: "寺", reading: "ジ・シ", romaji: "Ji / Shi", meaning_bn: "মন্দির", chars: ["寺", "時", "持", "侍", "待", "詩", "特"], tipBn: "「寺」 অংশটি থাকলে উচ্চারণ সাধারণত ジ (Ji) অথবা シ (Shi) হয়।" },
-  { component: "白", reading: "ハク", romaji: "Haku", meaning_bn: "সাদা", chars: ["白", "拍", "泊", "迫", "舶", "伯"], tipBn: "「白」 অংশটি ধ্বনি-সংকেত হিসেবে থাকলে উচ্চারণ ハク (Haku) হয়।" },
-  { component: "反", reading: "ハン", romaji: "Han", meaning_bn: "বিপরীত", chars: ["反", "坂", "板", "飯", "販", "版", "叛"], tipBn: "ডানপাশে 「反」 থাকলে চোখ বন্ধ করে On'yomi উচ্চারণ ハン (Han) মনে রাখুন!" },
-  { component: "分", reading: "ブン・フン", romaji: "Bun / Fun", meaning_bn: "ভাগ", chars: ["分", "粉", "紛", "雰", "盆"], tipBn: "「分」 অংশটি থাকলে উচ্চারণ ブン (Bun) বা フン (Fun) হয়।" },
-  { component: "方", reading: "ホウ", romaji: "Hou", meaning_bn: "দিক", chars: ["方", "放", "訪", "防", "妨", "肪", "芳"], tipBn: "「方」 অংশটি থাকা কাঞ্জিগুলোর On'yomi উচ্চারণ সবসময় ホウ (Hou)!" },
-  { component: "生", reading: "セイ・ショウ", romaji: "Sei / Shou", meaning_bn: "জীবন", chars: ["生", "性", "姓", "星", "牲"], tipBn: "「生」 অংশটি থাকলে On'yomi উচ্চারণ セイ (Sei) বা ショウ (Shou) হয়।" },
-  { component: "正", reading: "セイ・ショウ", romaji: "Sei / Shou", meaning_bn: "সঠিক", chars: ["正", "政", "整", "証", "症", "征"], tipBn: "「正」 অংশটি থাকলে On'yomi সবসময় セイ (Sei) বা ショウ (Shou) হয়!" },
-  { component: "成", reading: "セイ", romaji: "Sei", meaning_bn: "হওয়া/গঠন", chars: ["成", "城", "誠", "盛"], tipBn: "「成」 অংশটি থাকলে On'yomi উচ্চারণ セイ (Sei) হয়।" },
-  { component: "長", reading: "チョウ", romaji: "Chou", meaning_bn: "দীর্ঘ", chars: ["長", "張", "帳", "脹"], tipBn: "「長」 অংশটি থাকা সব কাঞ্জির On'yomi উচ্চারণ チョウ (Chou)!" },
-  { component: "官", reading: "カン", romaji: "Kan", meaning_bn: "সরকারি", chars: ["官", "館", "管", "棺"], tipBn: "ডানপাশে বা নিচে 「官」 থাকলে On'yomi উচ্চারণ カン (Kan) হয়।" },
-  { component: "主", reading: "シュ・チュウ", romaji: "Shu / Chuu", meaning_bn: "প্রধান", chars: ["主", "住", "注", "柱", "駐", "往"], tipBn: "「主」 অংশটি থাকলে উচ্চারণ シュ (Shu) অথবা チュウ (Chuu) হয়।" },
-  { component: "亡", reading: "ボウ・モウ", romaji: "Bou / Mou", meaning_bn: "হারানো", chars: ["亡", "忘", "忙", "盲", "望", "網"], tipBn: "「亡」 অংশটি থাকলে On'yomi সবসময় ボウ (Bou) বা モウ (Mou) হয়!" },
-  { component: "同", reading: "ドウ", romaji: "Dou", meaning_bn: "একই", chars: ["同", "洞", "胴", "銅", "筒"], tipBn: "ডানপাশে 「同」 থাকলে On'yomi উচ্চারণ নিশ্চিতভাবে ドウ (Dou) হয়!" },
-  { component: "羊", reading: "ヨウ", romaji: "You", meaning_bn: "ভেড়া", chars: ["羊", "洋", "様", "養", "陽"], tipBn: "「羊」 অংশটি থাকলে On'yomi উচ্চারণ ヨウ (You) হয়।" },
-  { component: "皮", reading: "ヒ・ハ", romaji: "Hi / Ha", meaning_bn: "চামড়া", chars: ["皮", "彼", "疲", "被", "波", "破"], tipBn: "ডানপাশে 「皮」 থাকলে উচ্চারণ ヒ (Hi) অথবা ハ (Ha) হয়।" },
-  { component: "化", reading: "カ", romaji: "Ka", meaning_bn: "পরিবর্তন", chars: ["化", "花", "貨", "靴"], tipBn: "「化」 অংশটি থাকলে On'yomi উচ্চারণ カ (Ka) হয়!" },
-  { component: "央", reading: "オウ・エイ", romaji: "Ou / Ei", meaning_bn: "কেন্দ্র", chars: ["央", "映", "英"], tipBn: "「央」 অংশটি থাকলে উচ্চারণ エイ (Ei) বা オウ (Ou) হয়।" },
-  { component: "永", reading: "エイ", romaji: "Ei", meaning_bn: "চিরকাল", chars: ["永", "泳", "詠"], tipBn: "「永」 অংশটি থাকলে On'yomi উচ্চারণ সবসময় エイ (Ei) হয়!" },
-  { component: "中", reading: "チュウ", romaji: "Chuu", meaning_bn: "ভেতরে/মাঝে", chars: ["中", "仲", "忠", "沖", "虫"], tipBn: "「中」 অংশটি থাকলে On'yomi উচ্চারণ チュウ (Chuu) হয়!" },
-  { component: "丁", reading: "チョウ・テイ", romaji: "Chou / Tei", meaning_bn: "ব্লক/দাগ", chars: ["丁", "町", "庁", "頂", "貯", "停"], tipBn: "「丁」 অংশটি থাকলে উচ্চারণ チョウ (Chou) বা テイ (Tei) হয়।" },
-  { component: "由", reading: "ユ・ユウ", romaji: "Yu / Yuu", meaning_bn: "কারণ", chars: ["由", "油", "宙", "抽"], tipBn: "「由」 অংশটি থাকলে On'yomi উচ্চারণ ユ (Yu) বা ユウ (Yuu) হয়।" },
-  { component: "申", reading: "シン", romaji: "Shin", meaning_bn: "বলা/প্রসারিত", chars: ["申", "神", "伸", "紳"], tipBn: "ডানপাশে 「申」 থাকলে On'yomi উচ্চারণ সবসময় シン (Shin) হয়!" },
-  { component: "各", reading: "カク・ラク", romaji: "Kaku / Raku", meaning_bn: "প্রত্যেক", chars: ["各", "格", "客", "略", "落", "絡", "閣"], tipBn: "「各」 অংশটি থাকলে উচ্চারণ カク (Kaku) বা ラク (Raku) হয়।" },
-  { component: "合", reading: "ゴウ・トウ", romaji: "Gou / Tou", meaning_bn: "মিলিত", chars: ["合", "答", "給", "拾", "塔"], tipBn: "「合」 অংশটি সংযুক্ত কাঞ্জির উচ্চারণ মনে রাখতে দারুণ সাহায্য করে।" },
-  { component: "古", reading: "コ", romaji: "Ko", meaning_bn: "পুরাতন", chars: ["古", "固", "個", "枯", "故", "湖", "苦"], tipBn: "কাঞ্জিতে 「古」 অংশটি থাকলে তার On'yomi উচ্চারণ コ (Ko) হয়!" },
-  { component: "占", reading: "セン・テン", romaji: "Sen / Ten", meaning_bn: "দখল/বিন্দু", chars: ["占", "店", "点", "粘"], tipBn: "「占」 অংশটি থাকলে উচ্চারণ テン (Ten) বা セン (Sen) হয়।" },
-  { component: "召", reading: "ショウ", romaji: "Shou", meaning_bn: "ডাকা", chars: ["召", "招", "昭", "照", "紹", "沼", "超"], tipBn: "「召」 অংশটি থাকলে On'yomi উচ্চারণ প্রায় সবসময় ショウ (Shou) হয়!" },
-  { component: "肖", reading: "ショウ", romaji: "Shou", meaning_bn: "সাদৃশ্য", chars: ["肖", "消", "硝", "削"], tipBn: "ডানপাশে 「肖」 থাকলে On'yomi উচ্চারণ ショウ (Shou) হয়।" },
-  { component: "良", reading: "リョウ・ロウ", romaji: "Ryou / Rou", meaning_bn: "ভালো", chars: ["良", "朗", "浪", "娘"], tipBn: "「良」 অংশটি থাকলে উচ্চারণ リョウ (Ryou) বা ロウ (Rou) হয়।" },
-  { component: "里", reading: "リ", romaji: "Ri", meaning_bn: "গ্রাম", chars: ["里", "理", "裏", "量"], tipBn: "কাঞ্জিতে 「里」 অংশটি থাকলে On'yomi উচ্চারণ リ (Ri) হয়!" },
-  { component: "非", reading: "ヒ・ハイ", romaji: "Hi / Hai", meaning_bn: "নয়/ভুল", chars: ["非", "悲", "扉", "排", "輩", "俳"], tipBn: "「非」 অংশটি থাকলে উচ্চারণ ヒ (Hi) অথবা ハイ (Hai) হয়!" },
-  { component: "門", reading: "モン・ブン", romaji: "Mon / Bun", meaning_bn: "গেট/দরজা", chars: ["門", "問", "聞", "間", "関"], tipBn: "「門」 ঘেরা কাঞ্জিগুলোর গঠন ও উচ্চারণ একসাথে শেখা খুব সহজ।" },
-  { component: "音", reading: "オン・アン", romaji: "On / An", meaning_bn: "শব্দ/ধ্বনি", chars: ["音", "暗", "意", "億", "憶"], tipBn: "「音」 অংশটি থাকা কাঞ্জিগুলো অনুভূতি ও ধ্বনির সাথে যুক্ত।" },
-  { component: "義", reading: "ギ", romaji: "Gi", meaning_bn: "ন্যায়/অর্থ", chars: ["義", "議", "儀", "犠"], tipBn: "「義」 অংশটি থাকলে On'yomi উচ্চারণ সবসময় ギ (Gi) হয়!" },
-  { component: "直", reading: "チョク・ショク", romaji: "Choku / Shoku", meaning_bn: "সোজা", chars: ["直", "植", "殖", "値", "置"], tipBn: "「直」 অংশটি থাকলে উচ্চারণ チョク (Choku) বা ショク (Shoku) হয়।" },
-  { component: "相", reading: "ソウ", romaji: "Sou", meaning_bn: "পরস্পর", chars: ["相", "想", "箱", "霜"], tipBn: "কাঞ্জিতে 「相」 থাকলে On'yomi উচ্চারণ সবসময় ソウ (Sou) হয়!" },
-  { component: "甫", reading: "ホ", romaji: "Ho", meaning_bn: "শুরু/ক্ষেত", chars: ["甫", "補", "舗", "捕", "浦"], tipBn: "ডানপাশে 「甫」 থাকলে On'yomi উচ্চারণ সবসময় ホ (Ho) হয়!" },
-  { component: "専", reading: "セン・ハク", romaji: "Sen / Haku", meaning_bn: "বিশেষ", chars: ["専", "博", "縛", "薄"], tipBn: "একই আকৃতির এই কাঞ্জিগুলো একসাথে তুলনা করে পড়লে কখনোই ভুল হবে না।" },
+  { component: "青", reading: "セイ", romaji: "Sei", meaning_bn: "নীল/পরিষ্কার", chars: ["青", "晴", "清", "精", "請", "静"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi セイ (Sei) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "包", reading: "ホウ", romaji: "Hou", meaning_bn: "মোড়ানো", chars: ["包", "抱", "胞", "泡", "砲", "飽"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ホウ (Hou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "交", reading: "コウ", romaji: "Kou", meaning_bn: "মেলামেশা", chars: ["交", "校", "効", "郊", "絞", "較"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi コウ (Kou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "工", reading: "コウ", romaji: "Kou", meaning_bn: "কাজ/নির্মাণ", chars: ["工", "功", "攻", "紅", "空", "項", "江"], tipBn: "বেশিরভাগ ক্ষেত্রে (6/7) On'yomi コウ (Kou) মেলে; ব্যতিক্রম: 空 (クウ)।" },
+  { component: "可", reading: "カ", romaji: "Ka", meaning_bn: "সম্ভব", chars: ["可", "河", "何", "荷", "歌", "苛"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi カ (Ka) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "寺", reading: "ジ・シ", romaji: "Ji / Shi", meaning_bn: "মন্দির", chars: ["寺", "時", "持", "侍", "待", "詩", "特"], tipBn: "বেশিরভাগ ক্ষেত্রে (5/7) On'yomi ジ・シ (Ji / Shi) মেলে; ব্যতিক্রম: 待 (タイ), 特 (トク)।" },
+  { component: "白", reading: "ハク", romaji: "Haku", meaning_bn: "সাদা", chars: ["白", "拍", "泊", "迫", "舶", "伯"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ハク (Haku) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "反", reading: "ハン", romaji: "Han", meaning_bn: "বিপরীত", chars: ["反", "坂", "板", "飯", "販", "版"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ハン (Han) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "分", reading: "ブン・フン", romaji: "Bun / Fun", meaning_bn: "ভাগ", chars: ["分", "粉", "紛", "雰", "盆"], tipBn: "বেশিরভাগ ক্ষেত্রে (4/5) On'yomi ブン・フン (Bun / Fun) মেলে; ব্যতিক্রম: 盆 (ボン)।" },
+  { component: "方", reading: "ホウ", romaji: "Hou", meaning_bn: "দিক", chars: ["方", "放", "訪", "防", "妨", "肪", "芳"], tipBn: "বেশিরভাগ ক্ষেত্রে (4/7) On'yomi ホウ (Hou) মেলে; ব্যতিক্রম: 防 (ボウ), 妨 (ボウ), 肪 (ボウ)।" },
+  { component: "生", reading: "セイ・ショウ", romaji: "Sei / Shou", meaning_bn: "জীবন", chars: ["生", "性", "姓", "星", "牲"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (5/5) On'yomi セイ・ショウ (Sei / Shou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "正", reading: "セイ・ショウ", romaji: "Sei / Shou", meaning_bn: "সঠিক", chars: ["正", "政", "整", "証", "症", "征"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi セイ・ショウ (Sei / Shou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "成", reading: "セイ", romaji: "Sei", meaning_bn: "হওয়া/গঠন", chars: ["成", "城", "誠", "盛"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi セイ (Sei) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "長", reading: "チョウ", romaji: "Chou", meaning_bn: "দীর্ঘ", chars: ["長", "張", "帳", "脹"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi チョウ (Chou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "官", reading: "カン", romaji: "Kan", meaning_bn: "সরকারি", chars: ["官", "館", "管", "棺"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi カン (Kan) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "主", reading: "シュ・チュウ", romaji: "Shu / Chuu", meaning_bn: "প্রধান", chars: ["主", "住", "注", "柱", "駐", "往"], tipBn: "বেশিরভাগ ক্ষেত্রে (4/6) On'yomi シュ・チュウ (Shu / Chuu) মেলে; ব্যতিক্রম: 住 (ジュウ), 往 (オウ)।" },
+  { component: "亡", reading: "ボウ・モウ", romaji: "Bou / Mou", meaning_bn: "হারানো", chars: ["亡", "忘", "忙", "盲", "望", "網"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ボウ・モウ (Bou / Mou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "同", reading: "ドウ", romaji: "Dou", meaning_bn: "একই", chars: ["同", "洞", "胴", "銅", "筒"], tipBn: "বেশিরভাগ ক্ষেত্রে (4/5) On'yomi ドウ (Dou) মেলে; ব্যতিক্রম: 筒 (トウ)।" },
+  { component: "羊", reading: "ヨウ", romaji: "You", meaning_bn: "ভেড়া", chars: ["羊", "洋", "様", "養", "陽"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (5/5) On'yomi ヨウ (You) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "皮", reading: "ヒ・ハ", romaji: "Hi / Ha", meaning_bn: "চামড়া", chars: ["皮", "彼", "疲", "被", "波", "破"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ヒ・ハ (Hi / Ha) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "化", reading: "カ", romaji: "Ka", meaning_bn: "পরিবর্তন", chars: ["化", "花", "貨", "靴"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi カ (Ka) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "央", reading: "オウ・エイ", romaji: "Ou / Ei", meaning_bn: "কেন্দ্র", chars: ["央", "映", "英"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (3/3) On'yomi オウ・エイ (Ou / Ei) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "永", reading: "エイ", romaji: "Ei", meaning_bn: "চিরকাল", chars: ["永", "泳", "詠"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (3/3) On'yomi エイ (Ei) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "中", reading: "チュウ", romaji: "Chuu", meaning_bn: "ভেতরে/মাঝে", chars: ["中", "仲", "忠", "沖", "虫"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (5/5) On'yomi チュウ (Chuu) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "丁", reading: "チョウ・テイ", romaji: "Chou / Tei", meaning_bn: "ব্লক/দাগ", chars: ["丁", "町", "庁", "頂", "貯", "停"], tipBn: "বেশিরভাগ ক্ষেত্রে (5/6) On'yomi チョウ・テイ (Chou / Tei) মেলে; ব্যতিক্রম: 貯 (チョ)।" },
+  { component: "由", reading: "ユ・ユウ", romaji: "Yu / Yuu", meaning_bn: "কারণ", chars: ["由", "油", "宙", "抽"], tipBn: "বেশিরভাগ ক্ষেত্রে (2/4) On'yomi ユ・ユウ (Yu / Yuu) মেলে; ব্যতিক্রম: 宙 (チュウ), 抽 (チュウ)।" },
+  { component: "申", reading: "シン", romaji: "Shin", meaning_bn: "বলা/প্রসারিত", chars: ["申", "神", "伸", "紳"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi シン (Shin) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "各", reading: "カク・ラク", romaji: "Kaku / Raku", meaning_bn: "প্রত্যেক", chars: ["各", "格", "客", "略", "落", "絡", "閣"], tipBn: "বেশিরভাগ ক্ষেত্রে (6/7) On'yomi カク・ラク (Kaku / Raku) মেলে; ব্যতিক্রম: 略 (リャク)।" },
+  { component: "合", reading: "ゴウ・トウ", romaji: "Gou / Tou", meaning_bn: "মিলিত", chars: ["合", "答", "給", "拾", "塔"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/5) On'yomi ゴウ・トウ (Gou / Tou) মেলে; ব্যতিক্রম: 給 (キュウ), 拾 (シュウ・ジュウ)।" },
+  { component: "古", reading: "コ", romaji: "Ko", meaning_bn: "পুরাতন", chars: ["古", "固", "個", "枯", "故", "湖", "苦"], tipBn: "বেশিরভাগ ক্ষেত্রে (6/7) On'yomi コ (Ko) মেলে; ব্যতিক্রম: 苦 (ク)।" },
+  { component: "占", reading: "セン・テン", romaji: "Sen / Ten", meaning_bn: "দখল/বিন্দু", chars: ["占", "店", "点", "粘"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/4) On'yomi セン・テン (Sen / Ten) মেলে; ব্যতিক্রম: 粘 (ネン)।" },
+  { component: "召", reading: "ショウ", romaji: "Shou", meaning_bn: "ডাকা", chars: ["召", "招", "昭", "照", "紹", "沼", "超"], tipBn: "বেশিরভাগ ক্ষেত্রে (6/7) On'yomi ショウ (Shou) মেলে; ব্যতিক্রম: 超 (チョウ)।" },
+  { component: "肖", reading: "ショウ", romaji: "Shou", meaning_bn: "সাদৃশ্য", chars: ["肖", "消", "硝", "削"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/4) On'yomi ショウ (Shou) মেলে; ব্যতিক্রম: 削 (サク)।" },
+  { component: "良", reading: "リョウ・ロウ", romaji: "Ryou / Rou", meaning_bn: "ভালো", chars: ["良", "朗", "浪", "娘"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/4) On'yomi リョウ・ロウ (Ryou / Rou) মেলে; ব্যতিক্রম: 娘 (ジョウ)।" },
+  { component: "里", reading: "リ", romaji: "Ri", meaning_bn: "গ্রাম", chars: ["里", "理", "裏", "量"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/4) On'yomi リ (Ri) মেলে; ব্যতিক্রম: 量 (リョウ)।" },
+  { component: "非", reading: "ヒ・ハイ", romaji: "Hi / Hai", meaning_bn: "নয়/ভুল", chars: ["非", "悲", "扉", "排", "輩", "俳"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (6/6) On'yomi ヒ・ハイ (Hi / Hai) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "門", reading: "モン・ブン", romaji: "Mon / Bun", meaning_bn: "গেট/দরজা", chars: ["門", "問", "聞", "間", "関"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/5) On'yomi モン・ブン (Mon / Bun) মেলে; ব্যতিক্রম: 間 (カン・ケン), 関 (カン)।" },
+  { component: "義", reading: "ギ", romaji: "Gi", meaning_bn: "ন্যায়/অর্থ", chars: ["義", "議", "儀", "犠"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi ギ (Gi) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "直", reading: "チョク・ショク", romaji: "Choku / Shoku", meaning_bn: "সোজা", chars: ["直", "植", "殖", "値", "置"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/5) On'yomi チョク・ショク (Choku / Shoku) মেলে; ব্যতিক্রম: 値 (チ), 置 (チ)।" },
+  { component: "相", reading: "ソウ", romaji: "Sou", meaning_bn: "পরস্পর", chars: ["相", "想", "箱", "霜"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (4/4) On'yomi ソウ (Sou) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "甫", reading: "ホ", romaji: "Ho", meaning_bn: "শুরু/ক্ষেত", chars: ["甫", "補", "舗", "捕", "浦"], tipBn: "এই পরিবারের সব কাঞ্জিতেই (5/5) On'yomi ホ (Ho) মেলে — এই তালিকায় কোনো ব্যতিক্রম নেই।" },
+  { component: "専", reading: "セン・ハク", romaji: "Sen / Haku", meaning_bn: "বিশেষ", chars: ["専", "博", "縛", "薄"], tipBn: "বেশিরভাগ ক্ষেত্রে (3/4) On'yomi セン・ハク (Sen / Haku) মেলে; ব্যতিক্রম: 縛 (バク)।" },
 ];
 
 function getSoundFamilyForKanji(k) {
@@ -528,6 +527,9 @@ function getSoundFamilyForKanji(k) {
   if (series) {
     const items = series.chars.map((ch) => byChar[ch]).filter(Boolean);
     if (items.length >= 2) {
+      const claimed = String(series.reading || "").split("・").map((s) => s.trim()).filter(Boolean);
+      const isClaimed = (item) => (Array.isArray(item.on) ? item.on : []).some((o) => claimed.includes(String(o).trim()));
+      const exceptions = items.filter((item) => !isClaimed(item));
       return {
         isPhoneticSeries: true,
         component: series.component,
@@ -537,6 +539,7 @@ function getSoundFamilyForKanji(k) {
         tipBn: series.tipBn,
         tts: cleanReadingForTts(series.reading.split("・")[0]),
         items,
+        exceptions,
       };
     }
   }
@@ -5970,7 +5973,7 @@ function sheetMarkup(k) {
             <div class="sound-family-grid">
               ${soundFam.items.map((item) => {
                 const isCur = item.char === k.char;
-                const itemOn = (Array.isArray(item.on) && item.on.length) ? item.on[0] : soundFam.reading;
+                const itemOn = (Array.isArray(item.on) && item.on.length) ? item.on.join("・") : soundFam.reading;
                 return `
                   <button type="button" class="sf-card ${isCur ? "current" : ""}" data-action="open-kanji" data-char="${item.char}">
                     <span class="sf-lvl ${item.level}">${item.level}</span>
@@ -5981,6 +5984,25 @@ function sheetMarkup(k) {
                 `;
               }).join("")}
             </div>
+            ${soundFam.exceptions && soundFam.exceptions.length ? `
+              <div class="sound-family-exceptions" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--line, rgba(255,255,255,0.16))">
+                <p class="small" style="margin:0 0 8px;color:var(--amber, #ffb74d)"><strong>⚠️ ব্যতিক্রম (দাবি করা ধ্বনি মেলে না):</strong></p>
+                <div class="sound-family-grid">
+                  ${soundFam.exceptions.map((item) => {
+                    const isCur = item.char === k.char;
+                    const itemOn = (Array.isArray(item.on) && item.on.length) ? item.on.join("・") : "—";
+                    return `
+                      <button type="button" class="sf-card exception ${isCur ? "current" : ""}" data-action="open-kanji" data-char="${item.char}">
+                        <span class="sf-lvl ${item.level}">${item.level}</span>
+                        <span class="sf-char" lang="ja">${item.char}</span>
+                        <span class="sf-on" lang="ja">${escapeHtml(itemOn)}</span>
+                        <strong class="sf-meaning">${escapeHtml(primaryMeaning(item))}</strong>
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+            ` : ""}
           </div>
         </details>
       `;
