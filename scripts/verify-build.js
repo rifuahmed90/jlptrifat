@@ -81,13 +81,18 @@ console.log("5. Mock Exam question count:", quiz.questions.length, "| Time left 
 const mockHtml = vm.runInContext("renderQuizActive()", ctx);
 console.log("   Mock active HTML length:", mockHtml.length, "| Has timer display:", mockHtml.includes("mock-timer-display"));
 
-// 6. Finish exam & check scorecard
+// 6. Finish exam & check scorecard (real score + breakdown, no fake JLPT /60 cutoff)
+vm.runInContext("startQuiz('N5', 'mock', 'all')", ctx);
+const mockQ = vm.runInContext("quiz.questions.map((q) => q.answer)", ctx);
 for (let i = 0; i < 25; i++) {
-  vm.runInContext(`quiz.index = ${i}; quiz.score = ${i >= 10 ? 15 : 0};`, ctx);
+  vm.runInContext(`answerQuestion(${JSON.stringify(mockQ[i])}); quiz.index += 1; quiz.selected = null;`, ctx);
 }
 vm.runInContext("finishMockExam()", ctx);
 const resultHtml = vm.runInContext("renderQuizResults()", ctx);
-console.log("   Mock result HTML length:", resultHtml.length, "| Has JLPT scaled score /60:", resultHtml.includes("/60"));
+console.log("   Mock result HTML length:", resultHtml.length,
+  "| Has fake /60 cutoff:", resultHtml.includes("/60") || resultHtml.includes("কাট-অফ") || resultHtml.includes("পাস মার্ক"),
+  "| Has section breakdown:", resultHtml.includes("mock-section-row"),
+  "| Has JLPT disclaimer:", resultHtml.includes("পাস/ফেলের মানদণ্ড নয়"));
 
 // 7. Confusable Look-Alike Kanji Studio & Sheet Panel
 const confHtml = vm.runInContext("renderConfusable()", ctx);

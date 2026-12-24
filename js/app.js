@@ -2432,13 +2432,19 @@ const CONFUSABLE_KANJI = {
 
 function getConfusableKanji(targetChar, targetKanji, allKanji) {
   const distractors = new Set();
+  const targetMeaning = targetKanji ? primaryMeaning(targetKanji) : "";
+  const sameMeaning = (ch) => {
+    if (!ch || !targetMeaning) return false;
+    const k = byChar[ch];
+    return k ? primaryMeaning(k) === targetMeaning : false;
+  };
 
   // ULTRA-HARD REVERSE MODE: Make ALL 4 kanji look equally plausible
 
   // 1. Curated confusable list (best quality)
   if (CONFUSABLE_KANJI[targetChar]) {
     for (const c of CONFUSABLE_KANJI[targetChar]) {
-      if (c !== targetChar && !distractors.has(c)) {
+      if (c !== targetChar && !distractors.has(c) && !sameMeaning(c)) {
         distractors.add(c);
         if (distractors.size >= 3) break;
       }
@@ -2458,7 +2464,7 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
       for (const other of shuffle(radicalKanji)) {
         if (distractors.size >= 3) break;
-        if (!distractors.has(other.char)) distractors.add(other.char);
+        if (!distractors.has(other.char) && !sameMeaning(other.char)) distractors.add(other.char);
       }
     }
   }
@@ -2473,7 +2479,7 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
     for (const other of shuffle(strokeSimilar)) {
       if (distractors.size >= 3) break;
-      distractors.add(other.char);
+      if (!sameMeaning(other.char)) distractors.add(other.char);
     }
   }
 
@@ -2490,7 +2496,7 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
     for (const other of shuffle(sameLevelSimilar)) {
       if (distractors.size >= 3) break;
-      distractors.add(other.char);
+      if (!sameMeaning(other.char)) distractors.add(other.char);
     }
   }
 
@@ -2508,7 +2514,8 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
     for (const other of shuffle(phoneticSimilar)) {
       if (distractors.size >= 3) break;
-      distractors.add(other.char);
+      // একই উচ্চারণের অপর কাঞ্জি বেছে নিলে পরীক্ষার্থীর কাছে দুই বিকল্পই সঠিক মনে হতে পারে
+      if (primaryMeaning(other) !== targetMeaning && !sameMeaning(other.char)) distractors.add(other.char);
     }
   }
 
@@ -2525,7 +2532,7 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
       for (const other of shuffle(componentSimilar)) {
         if (distractors.size >= 3) break;
-        distractors.add(other.char);
+        if (!sameMeaning(other.char)) distractors.add(other.char);
       }
     }
   }
@@ -2540,7 +2547,7 @@ function getConfusableKanji(targetChar, targetKanji, allKanji) {
 
     for (const other of shuffle(fallbacks)) {
       if (distractors.size >= 3) break;
-      distractors.add(other.char);
+      if (!sameMeaning(other.char)) distractors.add(other.char);
     }
   }
 
@@ -2558,6 +2565,15 @@ const HANDAKU_INITIAL_MAP = {
   "は": "ぱ", "ひ": "ぴ", "ふ": "ぷ", "へ": "ぺ", "ほ": "ぽ",
 };
 
+function isPlausibleReadingVariant(s) {
+  if (!s) return false;
+  // Invalid kana sequences: っ cannot precede a vowel or ん, nor end a word; ー cannot end.
+  if (/(^|[^っ])っ[あいうえおん]|っ$|ー$/.test(s)) return false;
+  // Reading answers must be kana only — stray kanji (e.g. fallback picking a kanji char) are invalid.
+  if (/[\u4e00-\u9faf]/.test(s)) return false;
+  return true;
+}
+
 function getReadingVariants(base) {
   const vars = new Set([base]);
   if (!base) return [];
@@ -2573,7 +2589,7 @@ function getReadingVariants(base) {
     vars.add("き");
     vars.add("こ");
   }
-  return Array.from(vars);
+  return Array.from(vars).filter(isPlausibleReadingVariant);
 }
 
 let cachedVocabReadingMap = null;
@@ -2881,7 +2897,8 @@ function generateReadingDistractors(answer, kanji, pool) {
       if (DAKUON_MAP[chars[i]]) {
         const copy = [...chars];
         copy[i] = DAKUON_MAP[chars[i]];
-        dakuonOptions.push(copy.join(""));
+        const cand = copy.join("");
+        if (isPlausibleReadingVariant(cand)) dakuonOptions.push(cand);
       }
     }
     for (const opt of shuffle(dakuonOptions)) {
@@ -2906,7 +2923,7 @@ function generateReadingDistractors(answer, kanji, pool) {
         choonVariants.push(ans.slice(0, -1) + longVowelMap[lastChar]);
       }
     }
-    for (const variant of shuffle(choonVariants)) {
+    for (const variant of shuffle(choonVariants.filter(isPlausibleReadingVariant))) {
       if (distractors.size >= 3) break;
       if (canUse(variant)) distractors.add(variant);
     }
@@ -2919,11 +2936,12 @@ function generateReadingDistractors(answer, kanji, pool) {
       sokuonVariants.push(ans.replace(/っ/g, ""));
     } else if (ans.length >= 2) {
       for (let i = 1; i < ans.length; i++) {
-        sokuonVariants.push(ans.slice(0, i) + "っ" + ans.slice(i));
+        const cand = ans.slice(0, i) + "っ" + ans.slice(i);
+        if (isPlausibleReadingVariant(cand)) sokuonVariants.push(cand);
         if (sokuonVariants.length >= 3) break;
       }
     }
-    for (const variant of shuffle(sokuonVariants)) {
+    for (const variant of shuffle(sokuonVariants.filter(isPlausibleReadingVariant))) {
       if (distractors.size >= 3) break;
       if (canUse(variant)) distractors.add(variant);
     }
@@ -2939,7 +2957,8 @@ function generateReadingDistractors(answer, kanji, pool) {
         for (const replacement of sim) {
           const copy = [...chars];
           copy[i] = replacement;
-          visualVariants.push(copy.join(""));
+          const cand = copy.join("");
+          if (isPlausibleReadingVariant(cand)) visualVariants.push(cand);
           if (visualVariants.length >= 10) break;
         }
       }
@@ -2961,6 +2980,7 @@ function generateReadingDistractors(answer, kanji, pool) {
       const otherReading = kataToHira(cleanReading(
         (other.kun && other.kun[0]) || (other.on && other.on[0]) || ""
       ));
+      if (!isPlausibleReadingVariant(otherReading)) continue;
       if (canUse(otherReading)) {
         readingVariants.push(otherReading);
       }
@@ -2975,14 +2995,48 @@ function generateReadingDistractors(answer, kanji, pool) {
   return Array.from(distractors).slice(0, 3);
 }
 
+function meaningSlashCount(m) {
+  return (String(m || "").match(/\//g) || []).length;
+}
+
+// অর্থের গঠন: "/" ও "," দিয়ে কতগুলো অংশ আছে — distractor-এর গঠন সঠিক উত্তরের মতোই রাখতে ব্যবহৃত হয়
+function meaningStructureKey(m) {
+  const s = String(m || "");
+  return `${(s.match(/\//g) || []).length}|${(s.match(/,/g) || []).length}`;
+}
+
+// অর্থের দৈর্ঘ্য (বাংলা হরফে) — দৈর্ঘ্য দেখে উত্তর বোঝা না যায় এজন্য কাছাকাছি দৈর্ঘ্য অগ্রাধিকার
+function meaningLengthBucket(m) {
+  return Math.min(8, Math.floor(String(m || "").length / 5));
+}
+
 function generateMeaningDistractors(targetKanji, pool) {
   const distractors = new Set();
   const correct = primaryMeaning(targetKanji);
   if (!correct) return [];
 
   const allKanjiPool = pool || KANJI;
+  const targetSlash = meaningSlashCount(correct);
+  // গঠন মেলানো: সঠিক উত্তরের মতোই "/" সংখ্যার distractor নিই, যাতে গঠন দেখে উত্তর বোঝা না যায়
+  const structurallyOk = (m) => meaningSlashCount(m) === targetSlash;
+  const targetStruct = meaningStructureKey(correct);
+  const targetLen = meaningLengthBucket(correct);
 
   // ULTRA-HARD MEANING DISTRACTORS: Make all 4 options look equally plausible
+  // সব tier একই যাচাই ব্যবহার করে: গঠন (/ ও , সংখ্যা) মেলে + অর্থ সঠিকটির কাছাকাছি দৈর্ঘ্যের
+  const tryAdd = (m) => {
+    if (!m || m === correct || distractors.has(m) || distractors.size >= 3) return false;
+    if (!structurallyOk(m) || meaningStructureKey(m) !== targetStruct) return false;
+    distractors.add(m);
+    return true;
+  };
+  // 같은 tier-এ আগে দৈর্ঘ্য-কাছাকাছি প্রার্থী নিই, যাতে সঠিক উত্তর দৈর্ঘ্যে আলাদা না হয়
+  const ordered = (list) => {
+    const arr = Array.from(list);
+    const near = arr.filter((m) => Math.abs(meaningLengthBucket(m) - targetLen) <= 0);
+    const rest = arr.filter((m) => !near.includes(m));
+    return [...shuffle(near), ...shuffle(rest)];
+  };
 
   // 1. Same semantic category + similar meaning (most confusing)
   const cats = targetKanji.categories || [];
@@ -3000,10 +3054,7 @@ function generateMeaningDistractors(targetKanji, pool) {
 
     for (const {kanji: other} of shuffle(scored.slice(0, 20))) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
@@ -3021,12 +3072,9 @@ function generateMeaningDistractors(targetKanji, pool) {
         Math.abs(kHira.length - targetHira.length) <= 1);
     });
 
-    for (const other of shuffle(phoneticSimilar.slice(0, 20))) {
+    for (const other of ordered(phoneticSimilar)) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
@@ -3039,12 +3087,9 @@ function generateMeaningDistractors(targetKanji, pool) {
         const kRad = k.radical || (k.radicalInfo && k.radicalInfo.character);
         return kRad === radical;
       });
-      for (const other of shuffle(radicalSimilar)) {
+      for (const other of ordered(radicalSimilar)) {
         if (distractors.size >= 3) break;
-        const m = primaryMeaning(other);
-        if (m && m !== correct && !distractors.has(m)) {
-          distractors.add(m);
-        }
+        tryAdd(primaryMeaning(other));
       }
     }
   }
@@ -3056,12 +3101,9 @@ function generateMeaningDistractors(targetKanji, pool) {
       const diff = Math.abs((k.strokes || 0) - (targetKanji.strokes || 0));
       return diff <= 1;
     });
-    for (const other of shuffle(strokeSimilar)) {
+    for (const other of ordered(strokeSimilar)) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
@@ -3070,12 +3112,9 @@ function generateMeaningDistractors(targetKanji, pool) {
     const sameLevel = allKanjiPool.filter(k =>
       k.char !== targetKanji.char && k.level === targetKanji.level
     );
-    for (const other of shuffle(sameLevel)) {
+    for (const other of ordered(sameLevel)) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
@@ -3089,12 +3128,9 @@ function generateMeaningDistractors(targetKanji, pool) {
       );
       return levelDiff <= 1; // Adjacent levels
     });
-    for (const other of shuffle(crossLevel)) {
+    for (const other of ordered(crossLevel)) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
@@ -3107,18 +3143,25 @@ function generateMeaningDistractors(targetKanji, pool) {
       if (k.char === targetKanji.char) return false;
       return exampleWords.includes(k.char);
     });
-    for (const other of shuffle(coOccurringKanji)) {
+    for (const other of ordered(coOccurringKanji)) {
       if (distractors.size >= 3) break;
-      const m = primaryMeaning(other);
-      if (m && m !== correct && !distractors.has(m)) {
-        distractors.add(m);
-      }
+      tryAdd(primaryMeaning(other));
     }
   }
 
   // 8. Final fallback - ensure we always have 3 distractors
   if (distractors.size < 3 && allKanjiPool) {
-    for (const other of shuffle(allKanjiPool)) {
+    for (const other of ordered(allKanjiPool)) {
+      if (distractors.size >= 3) break;
+      if (other.char === targetKanji.char) continue;
+      tryAdd(primaryMeaning(other));
+    }
+  }
+
+
+  // 9. Last resort if the pool lacks enough same-structure meanings: relax structure to reach 3
+  if (distractors.size < 3 && allKanjiPool) {
+    for (const other of ordered(allKanjiPool)) {
       if (distractors.size >= 3) break;
       if (other.char === targetKanji.char) continue;
       const m = primaryMeaning(other);
@@ -3403,24 +3446,44 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
       }
     }
     if (finalDistractors.length < 3) {
+      const targetSlashM = effectiveMode === "reading" ? -1 : meaningSlashCount(answer);
+      const targetPrimaryM = primaryMeaning(k);
       for (const other of shuffle(KANJI)) {
         if (finalDistractors.length === 3) break;
         let cand = "";
         if (isKanjiChoice) {
           cand = other.char;
+          // সমার্থক কাঞ্জি distractors-এ দিলে একই অর্থের দুই উত্তর হয়ে যায় — বাদ
+          if (primaryMeaning(other) === targetPrimaryM) continue;
         } else if (effectiveMode === "reading") {
           if (effectiveReadingSub === "on") {
             cand = cleanReading((other.on && other.on[0]) || "");
+            if (!isPlausibleReadingVariant(kataToHira(cand))) continue;
+            cand = hiraToKata(kataToHira(cand));
           } else if (effectiveReadingSub === "kun") {
             const oKun = (typeof getEffectiveKunList === "function") ? getEffectiveKunList(other) : (other.kun || []);
             cand = kataToHira(cleanReading((oKun[0] || (other.kun && other.kun[0]) || "").split(".")[0]));
+            if (!isPlausibleReadingVariant(cand)) continue;
           } else {
             cand = kataToHira(cleanReading((other.kun && other.kun[0]) || (other.on && other.on[0]) || ""));
+            if (!isPlausibleReadingVariant(cand)) continue;
           }
         } else {
           cand = primaryMeaning(other);
+          if (!cand || meaningSlashCount(cand) !== targetSlashM) continue;
         }
         if (cand && !seen.has(cand)) {
+          seen.add(cand);
+          finalDistractors.push(cand);
+        }
+      }
+      // শেষ চেষ্টা: গঠন মেলানো না গেলে আগের মতোই (তবুও সমার্থক কাঞ্জি নয়)
+      if (finalDistractors.length < 3) {
+        for (const other of shuffle(KANJI)) {
+          if (finalDistractors.length === 3) break;
+          const cand = isKanjiChoice ? other.char : primaryMeaning(other);
+          if (!cand || seen.has(cand)) continue;
+          if (isKanjiChoice && primaryMeaning(other) === targetPrimaryM) continue;
           seen.add(cand);
           finalDistractors.push(cand);
         }
@@ -3510,6 +3573,7 @@ function answerQuestion(selected) {
     answer: q.answer,
     correct: isRight,
     selected,
+    mondaiType: q.mondaiType || "",
   });
 
   saveState();
@@ -4275,7 +4339,7 @@ function handleAction(event) {
       triggerPrintablePrint();
       break;
     case "mock-submit":
-      if (confirm("আপনি কি এখনই পরীক্ষা সমাপ্ত করে JLPT স্কোরকার্ড দেখতে চান?")) {
+      if (confirm("আপনি কি এখনই পরীক্ষা সমাপ্ত করে ফলাফল দেখতে চান?")) {
         finishMockExam();
       }
       break;

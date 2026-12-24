@@ -2073,6 +2073,150 @@ ruby rt {
   color: var(--muted);
 }
 
+/* Mock exam result breakdown (real score + per-section weak areas, no fake cutoff) */
+.mock-result-card {
+  margin: 16px 0 4px;
+  padding: 16px 16px 14px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: left;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.mock-result-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.mock-result-score {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.mock-result-score strong {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.mock-result-score span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.mock-result-meta {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--text-2);
+  line-height: 1.5;
+}
+
+.mock-section-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.mock-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mock-section-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  min-width: 0;
+}
+
+.mock-section-name small {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.mock-section-score {
+  flex: none;
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.mock-section-row.ok .mock-section-score {
+  color: var(--success);
+}
+
+.mock-section-row.weak .mock-section-score {
+  color: var(--danger);
+}
+
+.mock-section-bar {
+  height: 6px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.mock-section-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--success);
+}
+
+.mock-section-row.weak .mock-section-bar span {
+  background: var(--danger);
+}
+
+.mock-weak-note {
+  margin-top: 12px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--text-2);
+  background: rgba(255, 122, 122, 0.09);
+  border: 1px solid rgba(255, 122, 122, 0.25);
+}
+
+.mock-weak-note.ok {
+  background: rgba(98, 210, 155, 0.09);
+  border-color: rgba(98, 210, 155, 0.25);
+}
+
+.mock-weak-note strong {
+  color: var(--text);
+}
+
+.mock-disclaimer {
+  margin-top: 12px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted);
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+}
+
+.mock-disclaimer strong {
+  color: var(--text-2);
+}
+
 .results-actions {
   display: flex;
   gap: 9px;

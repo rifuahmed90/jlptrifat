@@ -109,7 +109,7 @@ const QUIZ_MODES = [
   { id: "reverse", label: "Reverse", icon: "refresh", eyebrow: "Which kanji matches this meaning?", hint: "বাংলা অর্থ দেখে সঠিক কাঞ্জিটি বাছাই করুন।" },
   { id: "listening", label: "Listening", icon: "volume", eyebrow: "Listen, then pick the meaning.", hint: "উচ্চারণ শুনে সঠিক বাংলা অর্থ বাছাই করুন।" },
   { id: "flashcard", label: "Flashcards", icon: "sparkles", eyebrow: "Anki-style recall card.", hint: "কাঞ্জি মনে করুন, ফ্লিপ করে উত্তর দেখুন এবং রেটিং দিন।" },
-  { id: "mock", label: "Mock Exam", icon: "target", eyebrow: "JLPT Timed Practice Exam", hint: "২৫টি প্রশ্ন, সময় ২৫ মিনিট ও বাস্তব JLPT স্কোরকার্ড।" },
+  { id: "mock", label: "Mock Exam", icon: "target", eyebrow: "JLPT Timed Practice Exam", hint: "২৫টি প্রশ্ন, সময় ২৫ মিনিট — সময় শেষে মোট নম্বর, শতাংশ ও কোন অংশে দুর্বল তা দেখুন।" },
 ];
 
 function categoryLabel(id) {
@@ -5195,7 +5195,6 @@ function renderQuizActive() {
             </button>
           </div>
         ` : ""}
-        ${q.promptEn ? `<div class="quiz-meta" style="font-size:14px;color:var(--text-2);margin-bottom:8px">${escapeHtml(q.promptEn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · ${strokesText(q.strokes)} · সঠিক কাঞ্জি রূপ বাছাই করুন</div>
       `}`;
   } else if (isReading || (isMock && q.mondaiType && q.mondaiType.includes("漢字読み"))) {
@@ -5207,7 +5206,6 @@ function renderQuizActive() {
         <div class="quiz-meta">JLPT ${q.level} · দাগ দেওয়া কাঞ্জিটির সঠিক রিডিং বাছাই করুন</div>
       ` : `
         <div class="quiz-char" lang="ja">${q.char}</div>
-        ${q.promptEn ? `<div class="quiz-meta" style="font-size:14px;color:var(--text-2);margin-bottom:4px">${escapeHtml(q.promptEn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · ${strokesText(q.strokes)} · ${q.readingTarget === 'on' ? "সঠিক On'yomi (কাতাকানা) বাছাই করুন" : q.readingTarget === 'kun' ? "সঠিক Kun'yomi (হিরাগানা) বাছাই করুন" : "সঠিক হিরাগানা উচ্চারণ বাছাই করুন"}</div>
       `}`;
   } else {
@@ -5292,38 +5290,97 @@ function renderQuizActive() {
   `;
 }
 
+// Mock exam sections — ordered the way the questions are distributed in startQuiz().
+const MOCK_SECTIONS = [
+  { key: "reading", label: "問題１ · 漢字読み", sub: "Reading (Kanji reading)", match: (t) => t.includes("漢字読み") || t.includes("On'yomi") || t.includes("Kun'yomi") },
+  { key: "reverse", label: "問題２ · 表記", sub: "Orthography (Kanji form)", match: (t) => t.includes("表記") || t.includes("কাঞ্জি") },
+  { key: "meaning", label: "意味 · Meaning", sub: "Meaning", match: (t) => t.includes("意味") || t.includes("Listening") || t.includes("聴解") },
+];
+
+function mockSectionKey(mondaiType) {
+  const t = String(mondaiType || "");
+  for (const s of MOCK_SECTIONS) {
+    if (s.match(t)) return s.key;
+  }
+  return "meaning";
+}
+
 function renderQuizResults() {
   const isMock = quiz.mode === "mock";
   const total = quiz.questions.length;
-  const pct = Math.round((quiz.score / total) * 100);
-  const scaledScore = isMock ? Math.round((quiz.score / total) * 60) : null;
-  const passed = isMock ? (scaledScore >= 19 && quiz.score >= 13) : null;
+  const pct = total ? Math.round((quiz.score / total) * 100) : 0;
 
   const message = isMock
-    ? (passed ? "合格 · PASSED!" : "不合格 · KEEP PRACTICING")
+    ? (pct === 100 ? "নিখুঁত! সবগুলো সঠিক" : pct >= 80 ? "দারুণ প্রস্তুতি!" : pct >= 50 ? "ভালো, আরেকটু অনুশীলন" : "আরেকটু অনুশীলন দরকার")
     : (pct === 100 ? "Perfect score!" : pct >= 80 ? "Great work!" : pct >= 50 ? "Getting there" : "Keep practicing");
+
+  // Mock: real breakdown by section, computed from the answers actually given.
+  let mockBreakdown = "";
+  if (isMock) {
+    const buckets = new Map();
+    for (const s of MOCK_SECTIONS) buckets.set(s.key, { ...s, total: 0, correct: 0 });
+    for (const a of quiz.answers) {
+      const key = mockSectionKey(a.mondaiType);
+      const b = buckets.get(key) || buckets.get("meaning");
+      b.total += 1;
+      if (a.correct) b.correct += 1;
+    }
+    const rows = Array.from(buckets.values()).filter((b) => b.total > 0);
+    const weak = rows.filter((b) => b.total > 0 && b.correct / b.total < 0.6).sort((x, y) => (x.correct / x.total) - (y.correct / y.total));
+    const answered = quiz.answers.length;
+    const unanswered = Math.max(0, total - answered);
+
+    mockBreakdown = `
+      <div class="mock-result-card">
+        <div class="mock-result-title">আপনার ফলাফল · Your result</div>
+        <div class="mock-result-score">
+          <strong>${quiz.score}/${total}</strong>
+          <span>সঠিক · ${pct}%</span>
+        </div>
+        <div class="mock-result-meta">
+          উত্তর দেওয়া হয়েছে ${answered}/${total}${unanswered ? ` · বাকি ${unanswered}টি (উত্তর দেওয়া হয়নি)` : ""} · প্রতিটি সঠিক উত্তরে ১ নম্বর
+        </div>
+        <div class="mock-section-list">
+          ${rows.map((b) => {
+            const sp = Math.round((b.correct / b.total) * 100);
+            const isWeak = sp < 60;
+            return `
+              <div class="mock-section-row ${isWeak ? "weak" : "ok"}">
+                <div class="mock-section-head">
+                  <span class="mock-section-name">${escapeHtml(b.label)}<small>${escapeHtml(b.sub)}</small></span>
+                  <span class="mock-section-score">${b.correct}/${b.total} · ${sp}%</span>
+                </div>
+                <div class="mock-section-bar"><span style="width:${sp}%"></span></div>
+              </div>`;
+          }).join("")}
+        </div>
+        ${weak.length ? `
+          <div class="mock-weak-note">
+            <strong>দুর্বল অংশ (৬০%-এর নিচে):</strong> ${weak.map((b) => `${escapeHtml(b.label)} (${b.correct}/${b.total})`).join(", ")} — এই অংশগুলো আগে আবার অনুশীলন করুন।
+          </div>
+        ` : `
+          <div class="mock-weak-note ok">
+            <strong>কোনো অংশ ৬০%-এর নিচে নয়।</strong> সব বিভাগেই স্থির পারফরম্যান্স — কঠিন লেভেল বা বেশি প্রশ্ন দিয়ে পরীক্ষা করুন।
+          </div>
+        `}
+        <div class="mock-disclaimer">
+          ⚠️ এটি শুধু অনুশীলনের ফলাফল — মোট নম্বর ও শতাংশ আপনার এই সেশনের সঠিক উত্তর থেকে হিসাব করা। <strong>এটি আসল JLPT-র পাস/ফেলের মানদণ্ড নয়</strong> — আসল JLPT-তে প্রতি সেকশনে আলাদা scaled score (০–৬০) ও সেকশনভিত্তিক ন্যূনতম নম্বর থাকে, যা এখানে হিসাব করা হয় না। তাই এই ফলাফল দেখে পাস/ফেল ধরে নেবেন না।
+        </div>
+      </div>`;
+  }
 
   return `
     <div class="results">
       <div class="ring" style="--p:${pct}">
         <div class="ring-inner">
-          <strong>${isMock ? `${scaledScore}/60` : `${quiz.score}/${total}`}</strong>
-          <span>${isMock ? `${quiz.score}/${total} correct` : `${pct}% correct`}</span>
+          <strong>${quiz.score}/${total}</strong>
+          <span>${pct}% correct</span>
         </div>
       </div>
       <span class="eyebrow">${quiz.level} ${isMock ? "JLPT Mock Exam" : "Quiz"} complete</span>
       <h2>${message}</h2>
 
-      ${isMock ? `
-        <div style="background:${passed ? "rgba(143,231,198,0.12)" : "rgba(255,154,143,0.12)"};border:1px solid ${passed ? "rgba(143,231,198,0.35)" : "rgba(255,154,143,0.35)"};border-radius:18px;padding:14px 18px;margin:14px 0 16px;text-align:center">
-          <strong style="font-size:16px;color:${passed ? "var(--primary)" : "var(--danger)"};display:block">
-            ${passed ? "অভিনন্দন! আপনি JLPT কাট-অফ পাস করেছেন!" : "আরেকটু অনুশীলন প্রয়োজন!"}
-          </strong>
-          <p style="margin:4px 0 0;font-size:12px;color:var(--text-2)">
-            JLPT সেকশনাল কাট-অফ: ১৯/৬০ (আপনার স্কোর: ${scaledScore}/60) · পাস মার্ক: ৫০%
-          </p>
-        </div>
-      ` : `
+      ${isMock ? mockBreakdown : `
         <p>${pct === 100
           ? "Flawless — every kanji landed. Try a harder level next."
           : pct >= 80
