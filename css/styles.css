@@ -63,8 +63,18 @@
   --radius-full: 999px;
   --shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
-  --font-jp: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
-  --font-bn: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  --font-jp: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans Bengali", sans-serif;
+  --font-bn: "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", sans-serif;
+}
+
+/* বাংলা ডিজিট (০–৯) সব ফন্ট স্ট্যাকে সঠিক glyph-এ দেখানোর জন্য */
+@font-face {
+  font-family: "BnDigits";
+  src: local("Noto Sans Bengali"), local("Noto Sans Bengali Regular"),
+       local("Hind Siliguri"), local("Hind Siliguri Regular"), local("Nirmala UI");
+  unicode-range: U+09E6-09EF;
+  font-weight: 400 700;
+  font-style: normal;
 }
 
 *,
@@ -93,7 +103,7 @@ body {
     radial-gradient(760px 520px at 108% 8%, rgba(201, 197, 255, 0.08), transparent 62%),
     var(--bg-deep);
   color: var(--text);
-  font-family: "Outfit", var(--font-bn), var(--font-jp), system-ui, -apple-system, sans-serif;
+  font-family: "BnDigits", "Outfit", var(--font-bn), var(--font-jp), system-ui, -apple-system, sans-serif;
   font-size: 15px;
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
@@ -101,7 +111,7 @@ body {
 }
 
 :lang(ja), [lang="ja"], .jp-font {
-  font-family: var(--font-jp) !important;
+  font-family: "BnDigits", var(--font-jp) !important;
 }
 
 :lang(bn), [lang="bn"], .bn-font {
@@ -9742,3 +9752,72 @@ button.srs-chip:hover {
 
 
 
+
+
+/* Reader word-tap Bangla meaning popup */
+.reader-word-pop {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(5, 8, 12, 0.68);
+  backdrop-filter: blur(4px);
+}
+
+.rwp-card {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  padding: 22px 20px 18px;
+  border-radius: 22px;
+  background: var(--surface, #182029);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+.rwp-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.rwp-word {
+  font-family: var(--font-jp);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.rwp-reading {
+  font-family: var(--font-jp);
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 4px;
+}
+
+.rwp-meaning {
+  font-family: var(--font-bn);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 14px 0 16px;
+  line-height: 1.5;
+}
+
+.rwp-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}

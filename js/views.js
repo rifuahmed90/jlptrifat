@@ -3024,6 +3024,7 @@ function renderGrammar() {
 
 let readerInputText = "";
 let readerAnalyzedTokens = null;
+let readerWordPopup = null;
 
 function renderReader() {
   return `
@@ -3055,7 +3056,7 @@ function renderReader() {
     ${readerAnalyzedTokens ? `
       <section style="background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-          <span class="eyebrow" style="color:var(--primary)">বিশ্লেষিত ফলাফল (কাঞ্জিতে ট্যাপ করে বিস্তারিত দেখুন)</span>
+          <span class="eyebrow" style="color:var(--primary)">শব্দে ট্যাপ করলে বাংলা অর্থ · কাঞ্জিতে ট্যাপ করলে বিস্তারিত</span>
           <button class="btn tonal small" data-action="speak" data-text="${escapeHtml(readerInputText)}">
             ${icon("volume", 14)} পুরো পাঠ শুনুন
           </button>
@@ -3065,6 +3066,21 @@ function renderReader() {
           ${readerAnalyzedTokens}
         </div>
       </section>
+    ` : ""}
+
+    ${readerWordPopup ? `
+      <div class="reader-word-pop" role="dialog" aria-label="শব্দের অর্থ">
+        <div class="rwp-card">
+          <button type="button" class="rwp-close" data-action="reader-word-close" aria-label="বন্ধ করুন">✕</button>
+          <div class="rwp-word" lang="ja">${escapeHtml(readerWordPopup.word)}</div>
+          <div class="rwp-reading" lang="ja">${escapeHtml(readerWordPopup.reading || "—")}</div>
+          <div class="rwp-meaning">${escapeHtml(readerWordPopup.meaning || "অর্থ পাওয়া যায়নি")}</div>
+          <div class="rwp-actions">
+            <button type="button" class="btn ghost small" data-action="reader-word-close">বন্ধ</button>
+            ${readerWordPopup.kanji ? `<button type="button" class="btn primary small" data-action="open-kanji" data-char="${escapeHtml(readerWordPopup.kanji)}">কাঞ্জি বিস্তারিত</button>` : ""}
+          </div>
+        </div>
+      </div>
     ` : ""}
   `;
 }
@@ -5632,31 +5648,31 @@ function renderProfile() {
   }
 
   const badges = [
-    { name: "First step", desc: "১ কানজি শেখা · Learn 1 kanji", iconName: "sparkles", ok: learnedCount >= 1 },
-    { name: "Ten down", desc: "১০ কানজি শেখা · Learn 10 kanji", iconName: "book", ok: learnedCount >= 10 },
-    { name: "Halfway", desc: `৫০% কানজি শেখা · Learn ${Math.ceil(KANJI.length / 2)} kanji`, iconName: "target", ok: learnedCount >= Math.ceil(KANJI.length / 2) },
-    { name: "Kanji master", desc: `সব কানজি শেখা · Learn all ${KANJI.length}`, iconName: "trophy", ok: learnedCount >= KANJI.length },
-    { name: "Quiz whiz", desc: "80% সঠিক · 80% accuracy", iconName: "quiz", ok: state.quiz.total >= 10 && acc >= 80 },
-    { name: "On a roll", desc: "৩ দিনের স্ট্রিক · 3-day streak", iconName: "flame", ok: streakCount >= 3 },
+    { name: "প্রথম পদক্ষেপ", desc: "১টি কাঞ্জি শেখা", iconName: "sparkles", ok: learnedCount >= 1 },
+    { name: "দশটি সম্পন্ন", desc: "১০টি কাঞ্জি শেখা", iconName: "book", ok: learnedCount >= 10 },
+    { name: "অর্ধপথ", desc: `${Math.ceil(KANJI.length / 2)}টি কাঞ্জি শেখা`, iconName: "target", ok: learnedCount >= Math.ceil(KANJI.length / 2) },
+    { name: "কাঞ্জি মাস্টার", desc: `সব ${KANJI.length}টি কাঞ্জি শেখা`, iconName: "trophy", ok: learnedCount >= KANJI.length },
+    { name: "কুইজ বিশারদ", desc: "৮০% সঠিকতা", iconName: "quiz", ok: state.quiz.total >= 10 && acc >= 80 },
+    { name: "ধারাবাহিকতা", desc: "৩ দিনের স্ট্রিক", iconName: "flame", ok: streakCount >= 3 },
   ];
   const unlocked = badges.filter((b) => b.ok).length;
 
   return `
     <div class="view-head">
-      <span class="eyebrow">Profile</span>
-      <h2>Your progress</h2>
+      <span class="eyebrow">প্রোফাইল</span>
+      <h2>আপনার অগ্রগতি</h2>
     </div>
 
     <section class="profile-card unified-profile-card ${user ? "is-logged-in" : "not-logged-in"}">
       <div class="profile-main-row">
         <div class="profile-avatar ${user && user.photoURL ? "has-photo" : ""}">
           ${user && user.photoURL
-            ? `<img src="${escapeHtml(user.photoURL)}" alt="Avatar" class="avatar-img" referrerpolicy="no-referrer" />`
+            ? `<img src="${escapeHtml(user.photoURL)}" alt="প্রোফাইল ছবি" class="avatar-img" referrerpolicy="no-referrer" />`
             : (user ? escapeHtml(user.displayName ? user.displayName[0] : "学") : (state.userName ? escapeHtml(state.userName[0].toUpperCase()) : "学"))}
         </div>
         <div class="profile-copy">
-          <h3>${user ? escapeHtml(user.displayName || "Kanji Learner") : escapeHtml(state.userName || "Kanji Learner")}</h3>
-          <p>${learnedCount} of ${KANJI.length} kanji learned${user && user.email ? ` · ${escapeHtml(user.email)}` : ""}</p>
+          <h3>${user ? escapeHtml(user.displayName || "কাঞ্জি শিক্ষার্থী") : escapeHtml(state.userName || "কাঞ্জি শিক্ষার্থী")}</h3>
+          <p>${learnedCount} / ${KANJI.length} কাঞ্জি শেখা হয়েছে${user && user.email ? ` · ${escapeHtml(user.email)}` : ""}</p>
           <div class="profile-badges-row">
             <span class="level-badge N5" title="কাঞ্জি শেখার বর্তমান ধাপ">${rank}</span>
             ${user ? `
@@ -5680,7 +5696,7 @@ function renderProfile() {
           <div class="profile-signin-prompt">
             <span>সব ডিভাইসে কাঞ্জি ও SRS প্রগ্রেস অটো-সিঙ্ক করতে Google কানেক্ট করুন</span>
             <button class="btn google-btn" data-action="google-signin">
-              ${icon("google", 18)} Continue with Google
+              ${icon("google", 18)} গুগল দিয়ে চালিয়ে যান
             </button>
           </div>
         `}
@@ -5690,25 +5706,25 @@ function renderProfile() {
     <div class="stat-grid">
       <div class="stat-tile">
         <span class="stat-icon">${icon("book", 18)}</span>
-        <span><span class="stat-value">${learnedCount}</span><span class="stat-label">Learned</span></span>
+        <span><span class="stat-value">${learnedCount}</span><span class="stat-label">শেখা</span></span>
       </div>
       <div class="stat-tile">
         <span class="stat-icon amber">${icon("flame", 18)}</span>
-        <span><span class="stat-value">${streakCount}</span><span class="stat-label">Day streak</span></span>
+        <span><span class="stat-value">${streakCount}</span><span class="stat-label">দিনের ধারাবাহিকতা</span></span>
       </div>
       <div class="stat-tile">
         <span class="stat-icon lav">${icon("target", 18)}</span>
-        <span><span class="stat-value">${acc}%</span><span class="stat-label">Quiz accuracy</span></span>
+        <span><span class="stat-value">${acc}%</span><span class="stat-label">কুইজ সঠিকতা</span></span>
       </div>
       <div class="stat-tile">
         <span class="stat-icon coral">${icon("starFilled", 18)}</span>
-        <span><span class="stat-value">${favCount}</span><span class="stat-label">Saved kanji</span></span>
+        <span><span class="stat-value">${favCount}</span><span class="stat-label">সংরক্ষিত কাঞ্জি</span></span>
       </div>
     </div>
 
     <section class="section jlpt-section">
       <div class="section-head">
-        <h3>JLPT progress</h3>
+        <h3>JLPT অগ্রগতি</h3>
         <span class="small muted">${learnedCount}/${KANJI.length}</span>
       </div>
       <div class="level-list">${levelRows()}</div>
@@ -5716,7 +5732,7 @@ function renderProfile() {
 
     <section class="section milestones-section">
       <div class="section-head">
-        <h3>মাইলফলক · Milestones</h3>
+        <h3>মাইলফলক</h3>
         <span class="small muted">${unlocked}/${badges.length}</span>
       </div>
       <div class="badges">
@@ -5729,12 +5745,12 @@ function renderProfile() {
     </section>
 
     <section class="section settings-section">
-      <div class="section-head"><h3>সেটিংস · Settings</h3></div>
+      <div class="section-head"><h3>সেটিংস</h3></div>
       <div class="settings-list">
         <button class="setting-row" data-action="open-settings">
           <span class="setting-icon">${icon("settings", 16)}</span>
           <span class="setting-copy">
-            <strong>রিডিং ডিসপ্লে · Reading display</strong>
+            <strong>পাঠ ও প্রদর্শন</strong>
             <span>${prefSummary()}</span>
           </span>
           <span class="chev">${icon("chevron", 17)}</span>
@@ -5747,16 +5763,16 @@ function renderProfile() {
             </svg>
           </span>
           <span class="setting-copy">
-            <strong>Keyboard shortcuts · কিবোর্ড ম্যানুয়াল</strong>
+            <strong>কিবোর্ড শর্টকাট</strong>
             <span>কিবোর্ড দিয়ে দ্রুত ব্যবহারের সকল শর্টকাট (?)</span>
           </span>
           <span class="chev">${icon("chevron", 17)}</span>
         </button>
         ${(typeof isAppInstalled === "function" && isAppInstalled()) ? `
-          <div class="setting-row is-installed-row" aria-label="App is installed">
+          <div class="setting-row is-installed-row" aria-label="অ্যাপটি ইনস্টল করা আছে">
             <span class="setting-icon" style="color:var(--primary)">${icon("check", 17)}</span>
             <span class="setting-copy">
-              <strong>অ্যাপটি ইনস্টল করা আছে · Installed</strong>
+              <strong>অ্যাপটি ইনস্টল করা আছে</strong>
               <span>আপনি এখন ডাউনলোড করা অফলাইন অ্যাপ মোডে আছেন</span>
             </span>
           </div>
@@ -5768,7 +5784,7 @@ function renderProfile() {
               </svg>
             </span>
             <span class="setting-copy">
-              <strong>Install offline app · অফলাইনে ইনস্টল করুন</strong>
+              <strong>অফলাইনে ইনস্টল করুন</strong>
               <span>পিসি বা মোবাইলে সফটওয়্যার হিসেবে ব্যবহার করুন</span>
             </span>
             <span class="chev">${icon("chevron", 17)}</span>
@@ -5776,27 +5792,27 @@ function renderProfile() {
         `}
         <button class="setting-row" data-action="show-about">
           <span class="setting-icon">${icon("info", 16)}</span>
-          <span>About</span>
+          <span>পরিচিতি</span>
           <span class="chev">${icon("chevron", 17)}</span>
         </button>
         <button class="setting-row danger" data-action="confirm-reset-all">
           <span class="setting-icon">${icon("trash", 16)}</span>
-          <span>Reset all progress</span>
+          <span>সব অগ্রগতি মুছুন</span>
           <span class="chev">${icon("chevron", 17)}</span>
         </button>
       </div>
     </section>
 
-    <p class="app-footer">友 · Kanji trainer · ${KANJI.length} characters · JLPT N5–N1</p>
+    <p class="app-footer">友 · কাঞ্জি প্রশিক্ষক · ${KANJI.length}টি কাঞ্জি · JLPT N5–N1</p>
 
-    <dialog class="confirm" id="reset-confirm-dialog" aria-label="Reset progress">
+    <dialog class="confirm" id="reset-confirm-dialog" aria-label="অগ্রগতি মুছুন">
       <div class="dialog-content">
-        <h3>Reset all progress?</h3>
-        <p>This will erase all your progress, learned kanji, and settings. This cannot be undone.</p>
+        <h3>সব অগ্রগতি মুছে ফেলবেন?</h3>
+        <p>এতে আপনার সব অগ্রগতি, শেখা কাঞ্জি ও সেটিংস মুছে যাবে। এটি ফিরানো যাবে না।</p>
       </div>
       <div class="dialog-actions">
-        <button class="btn ghost" data-action="close-dialog">Cancel</button>
-        <button class="btn danger" data-action="confirm-reset">Reset</button>
+        <button class="btn ghost" data-action="close-dialog">বাতিল</button>
+        <button class="btn danger" data-action="confirm-reset">মুছুন</button>
       </div>
     </dialog>
 
@@ -5894,7 +5910,7 @@ function renderSettings() {
           <span class="chev">${icon("chevron", 17)}</span>
         </button>
         ${(typeof isAppInstalled === "function" && isAppInstalled()) ? `
-          <div class="setting-row is-installed-row" aria-label="App is installed">
+          <div class="setting-row is-installed-row" aria-label="অ্যাপটি ইনস্টল করা আছে">
             <span class="setting-icon" style="color:var(--primary)">${icon("check", 17)}</span>
             <span class="setting-copy">
               <strong>অ্যাপটি ইনস্টল করা আছে · Installed</strong>
@@ -6046,6 +6062,39 @@ function sheetMarkup(k) {
       </div>
     ` : ""}
 
+    <!-- Japanese-First Hero Header -->
+    <div class="sheet-hero-header">
+      <div class="shh-jp-hero">
+        <h1 class="shh-kanji-char" lang="ja">${k.char}</h1>
+        <div class="shh-reading-flow" lang="ja">
+          ${primary ? `
+            <div class="shh-primary-reading-row">
+              <span class="shh-primary-tag">প্রধান পাঠ</span>
+              <span class="shh-primary-reading">${escapeHtml(primary.display)}</span>
+              <button type="button" class="shh-primary-speak" data-action="speak" data-text="${escapeHtml(cleanReadingForTts(primary.display))}" title="উচ্চারণ শুনতে ট্যাপ করুন: ${escapeHtml(primary.display)}" aria-label="Speak primary reading ${escapeHtml(primary.display)}">${icon("volume", 13)}</button>
+              ${primary.romaji ? `<span class="shh-primary-romaji">${escapeHtml(primary.romaji)}</span>` : ""}
+            </div>
+          ` : ""}
+          ${readingLine(k) ? `<div class="shh-kana-line${primary ? " secondary" : ""}">${readingLine(k)}</div>` : ""}
+          ${(k.onRomaji || k.kunRomaji) ? `
+            <div class="shh-romaji romaji-line">
+              ${k.onRomaji ? `<span class="romaji-tag on" title="On'yomi Romaji">ON: ${escapeHtml(k.onRomaji)}</span>` : ""}
+              ${k.kunRomaji ? `<span class="romaji-tag kun" title="Kun'yomi Romaji">KUN: ${escapeHtml(k.kunRomaji)}</span>` : ""}
+            </div>
+          ` : ""}
+        </div>
+      </div>
+      <div class="shh-meaning-block">
+        <h2 class="shh-bn-meaning meaning-bn-line">${escapeHtml(primaryMeaning(k))}</h2>
+        ${secondaryMeaning(k) ? `<p class="shh-en-meaning meaning-en-line">${escapeHtml(secondaryMeaning(k))}</p>` : ""}
+        <div class="shh-meta-tags">
+          <span class="shh-tag level-tag ${k.level}">JLPT ${k.level}</span>
+          <span class="shh-tag stroke-tag">${strokesText(k.strokes)}</span>
+          ${k.radical ? `<span class="shh-tag rad-tag" title="Radical">মূল: ${escapeHtml(k.radical)}</span>` : ""}
+        </div>
+      </div>
+    </div>
+
     <div class="kanji-stage-container" id="kanji-stage-container">
       <div class="kanji-stage" id="kanji-stage">
         <!-- 8-way Japanese calligraphy dashed practice grid -->
@@ -6170,39 +6219,6 @@ function sheetMarkup(k) {
 
       <div class="stage-status-line" id="stage-status-line">
         Stroke: <strong id="stroke-step-count">${strokePaths.length || k.strokes}</strong>/${strokePaths.length || k.strokes}
-      </div>
-    </div>
-
-    <!-- Japanese-First Hero Header -->
-    <div class="sheet-hero-header">
-      <div class="shh-jp-hero">
-        <h1 class="shh-kanji-char" lang="ja">${k.char}</h1>
-        <div class="shh-reading-flow" lang="ja">
-          ${primary ? `
-            <div class="shh-primary-reading-row">
-              <span class="shh-primary-tag">প্রধান পাঠ</span>
-              <span class="shh-primary-reading">${escapeHtml(primary.display)}</span>
-              <button type="button" class="shh-primary-speak" data-action="speak" data-text="${escapeHtml(cleanReadingForTts(primary.display))}" title="উচ্চারণ শুনতে ট্যাপ করুন: ${escapeHtml(primary.display)}" aria-label="Speak primary reading ${escapeHtml(primary.display)}">${icon("volume", 13)}</button>
-              ${primary.romaji ? `<span class="shh-primary-romaji">${escapeHtml(primary.romaji)}</span>` : ""}
-            </div>
-          ` : ""}
-          ${readingLine(k) ? `<div class="shh-kana-line${primary ? " secondary" : ""}">${readingLine(k)}</div>` : ""}
-          ${(k.onRomaji || k.kunRomaji) ? `
-            <div class="shh-romaji romaji-line">
-              ${k.onRomaji ? `<span class="romaji-tag on" title="On'yomi Romaji">ON: ${escapeHtml(k.onRomaji)}</span>` : ""}
-              ${k.kunRomaji ? `<span class="romaji-tag kun" title="Kun'yomi Romaji">KUN: ${escapeHtml(k.kunRomaji)}</span>` : ""}
-            </div>
-          ` : ""}
-        </div>
-      </div>
-      <div class="shh-meaning-block">
-        <h2 class="shh-bn-meaning meaning-bn-line">${escapeHtml(primaryMeaning(k))}</h2>
-        ${secondaryMeaning(k) ? `<p class="shh-en-meaning meaning-en-line">${escapeHtml(secondaryMeaning(k))}</p>` : ""}
-        <div class="shh-meta-tags">
-          <span class="shh-tag level-tag ${k.level}">JLPT ${k.level}</span>
-          <span class="shh-tag stroke-tag">${strokesText(k.strokes)}</span>
-          ${k.radical ? `<span class="shh-tag rad-tag" title="Radical">মূল: ${escapeHtml(k.radical)}</span>` : ""}
-        </div>
       </div>
     </div>
 

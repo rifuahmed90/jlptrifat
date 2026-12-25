@@ -1025,6 +1025,7 @@ function setView(name, fromHistory = false) {
   if (name === "quiz" && !fromHistory && quiz && !quiz.active) quiz = null;
   if (name === "browse" && !fromHistory) kanjiLimit = 72;
   closeSheet();
+  if (name !== "reader") readerWordPopup = null;
 
   if (!fromHistory && currentView && currentView !== name) {
     viewHistory.push(currentView);
@@ -3964,6 +3965,22 @@ function handleAction(event) {
     case "open-kanji":
       openKanji(target.dataset.char);
       break;
+    case "reader-word-popup": {
+      const word = target.dataset.word || "";
+      const firstKanji = [...word].find((c) => byChar[c]) || "";
+      readerWordPopup = {
+        word,
+        reading: target.dataset.reading || "",
+        meaning: target.dataset.meaning || "",
+        kanji: firstKanji,
+      };
+      render(false);
+      break;
+    }
+    case "reader-word-close":
+      readerWordPopup = null;
+      render(false);
+      break;
     case "sheet-back":
       sheetBack();
       break;
@@ -4819,6 +4836,7 @@ function clearRadicalSearch() {
 }
 
 function analyzeReaderText() {
+  if (typeof readerWordPopup !== "undefined") readerWordPopup = null;
   if (!readerInputText || !readerInputText.trim()) {
     readerAnalyzedTokens = null;
     return;
@@ -4903,7 +4921,7 @@ function analyzeReaderText() {
           ? escapeHtml(wordMeaningBn)
           : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
         const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
-        html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${matchedWord}" title="${titleLabel}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
+        html += `<ruby class="reader-ruby" data-action="reader-word-popup" data-word="${escapeHtml(matchedWord)}" data-reading="${escapeHtml(matchedReading)}" data-meaning="${escapeHtml(wordMeaningBn || primaryMeaning(byChar[matchedWord[0]]) || "")}" title="${escapeHtml(titleLabel)}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
         s = matchStart + matchedWord.length;
       } else {
         const singleCh = seg[s];
