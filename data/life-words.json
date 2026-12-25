@@ -1,0 +1,3909 @@
+{
+  "generatedBy": "scripts/apply-step15-life-words.js",
+  "source": "JMdict_e.gz (English glosses), Electronic Dictionary Research and Development Group (EDRDG)",
+  "sourceUrl": "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz",
+  "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "copyright": "Copyright James William Breen and The Electronic Dictionary Research and Development Group",
+  "wordCount": 110,
+  "pitchCount": 60,
+  "domainCounts": {
+    "shop": 18,
+    "hospital": 16,
+    "bank_post": 13,
+    "work": 18,
+    "transport": 12,
+    "housing": 17,
+    "government": 16
+  },
+  "words": [
+    {
+      "id": "w_life_値段",
+      "word": "値段",
+      "reading": "ねだん",
+      "romaji": "nedan",
+      "meaning_bn": "দাম",
+      "meaning_en": "price; cost",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ねだん",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この値段は ちょっと 高いです。",
+        "japanese_ruby": "この<ruby>値段<rt>ねだん</rt></ruby>は ちょっと <ruby>高<rt>たか</rt></ruby>いです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই দামটা একটু বেশি।",
+        "meaningEn": "",
+        "ruby": "この<ruby>値段<rt>ねだん</rt></ruby>は ちょっと <ruby>高<rt>たか</rt></ruby>いです。",
+        "tts": "この値段は ちょっと 高いです。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_レシート",
+      "word": "レシート",
+      "reading": "レシート",
+      "romaji": "reshiito",
+      "meaning_bn": "রিসিট (কেনাকাটার প্রমাণপত্র)",
+      "meaning_en": "receipt; cash-register slip",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>レシート<rt>レシート</rt></ruby>",
+      "tts": "レシート",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "買い物のあと、店員にレシートを もらいました。",
+        "japanese_ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のあと、<ruby>店員<rt>てんいん</rt></ruby>にレシートを もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কেনাকাটার পর দোকানদারের কাছ থেকে রিসিট নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のあと、<ruby>店員<rt>てんいん</rt></ruby>にレシートを もらいました。",
+        "tts": "買い物のあと、店員にレシートを もらいました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          2
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_お釣り",
+      "word": "お釣り",
+      "reading": "おつり",
+      "romaji": "otsuri",
+      "meaning_bn": "খুচরা / ফেরত টাকা",
+      "meaning_en": "change (for a purchase)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "おつり",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "千円を だして、お釣りを もらいました。",
+        "japanese_ruby": "<ruby>千<rt>せん</rt></ruby><ruby>円<rt>えん</rt></ruby>を だして、お<ruby>釣<rt>つ</rt></ruby>りを もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এক হাজার ইয়েন দিয়ে ফেরতের টাকা নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>千<rt>せん</rt></ruby><ruby>円<rt>えん</rt></ruby>を だして、お<ruby>釣<rt>つ</rt></ruby>りを もらいました。",
+        "tts": "千円を だして、お釣りを もらいました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_クレジットカード",
+      "word": "クレジットカード",
+      "reading": "クレジットカード",
+      "romaji": "kurejittokaado",
+      "meaning_bn": "ক্রেডিট কার্ড",
+      "meaning_en": "credit card",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>クレジットカード<rt>クレジットカード</rt></ruby>",
+      "tts": "クレジットカード",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "お金が ないので、クレジットカードで 払いました。",
+        "japanese_ruby": "お<ruby>金<rt>かね</rt></ruby>が ないので、クレジットカードで <ruby>払<rt>はら</rt></ruby>いました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নগদ টাকা না থাকায় ক্রেডিট কার্ডে পেমেন্ট করেছি।",
+        "meaningEn": "",
+        "ruby": "お<ruby>金<rt>かね</rt></ruby>が ないので、クレジットカードで <ruby>払<rt>はら</rt></ruby>いました。",
+        "tts": "お金が ないので、クレジットカードで 払いました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_領収書",
+      "word": "領収書",
+      "reading": "りょうしゅうしょ",
+      "romaji": "ryoushuusho",
+      "meaning_bn": "আনুষ্ঠানিক রিসিট (পেমেন্টের প্রমাণপত্র)",
+      "meaning_en": "formal receipt (of payment; oft. hand-written)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "りょうしゅうしょ",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "会社の 経費のために、領収書を もらいました。",
+        "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>経費<rt>けいひ</rt></ruby>のために、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অফিসের খরচের জন্য আনুষ্ঠানিক রিসিট নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>経費<rt>けいひ</rt></ruby>のために、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を もらいました。",
+        "tts": "会社の 経費のために、領収書を もらいました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_卸売",
+      "word": "卸売",
+      "reading": "おろしうり",
+      "romaji": "oroshiuri",
+      "meaning_bn": "পাইকারি বিক্রি",
+      "meaning_en": "wholesale; wholesaling",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "おろしうり",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 店は 卸売が おおいです。",
+        "japanese_ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>卸売<rt>おろしうり</rt></ruby>が おおいです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই দোকানে পাইকারি বিক্রি বেশি।",
+        "meaningEn": "",
+        "ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>卸売<rt>おろしうり</rt></ruby>が おおいです。",
+        "tts": "この 店は 卸売が おおいです。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_支払い",
+      "word": "支払い",
+      "reading": "しはらい",
+      "romaji": "shiharai",
+      "meaning_bn": "পেমেন্ট / টাকা দেওয়া",
+      "meaning_en": "payment",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しはらい",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "レジで 支払いを しました。",
+        "japanese_ruby": "レジで <ruby>支払<rt>しはら</rt></ruby>いを しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ক্যাশ কাউন্টারে পেমেন্ট করেছি।",
+        "meaningEn": "",
+        "ruby": "レジで <ruby>支払<rt>しはら</rt></ruby>いを しました。",
+        "tts": "レジで 支払いを しました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_値札",
+      "word": "値札",
+      "reading": "ねふだ",
+      "romaji": "nefuda",
+      "meaning_bn": "দামের লেবেল",
+      "meaning_en": "price tag; price label",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ねふだ",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "値札を みてから 買います。",
+        "japanese_ruby": "<ruby>値札<rt>ねふだ</rt></ruby>を みてから <ruby>買<rt>か</rt></ruby>います。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "দামের লেবেল দেখে তারপর কিনব।",
+        "meaningEn": "",
+        "ruby": "<ruby>値札<rt>ねふだ</rt></ruby>を みてから <ruby>買<rt>か</rt></ruby>います。",
+        "tts": "値札を みてから 買います。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_割引券",
+      "word": "割引券",
+      "reading": "わりびきけん",
+      "romaji": "waribikiken",
+      "meaning_bn": "ছাড়ের কুপন",
+      "meaning_en": "discount coupon; discount ticket",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "わりびきけん",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "割引券を もって 買い物に いきました。",
+        "japanese_ruby": "<ruby>割引券<rt>わりびきけん</rt></ruby>を もって <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に いきました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ছাড়ের কুপন নিয়ে কেনাকাটায় গেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>割引券<rt>わりびきけん</rt></ruby>を もって <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に いきました。",
+        "tts": "割引券を もって 買い物に いきました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_品揃え",
+      "word": "品揃え",
+      "reading": "しなぞろえ",
+      "romaji": "shinazoroe",
+      "meaning_bn": "পণ্যের সাজানো / পছন্দের বৈচিত্র্য",
+      "meaning_en": "assortment; product lineup",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しなぞろえ",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 店は 品揃えが いいです。",
+        "japanese_ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>品揃<rt>しなぞろ</rt></ruby>えが いいです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই দোকানে পণ্যের সাজানো ভালো।",
+        "meaningEn": "",
+        "ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>品揃<rt>しなぞろ</rt></ruby>えが いいです。",
+        "tts": "この 店は 品揃えが いいです。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_袋詰め",
+      "word": "袋詰め",
+      "reading": "ふくろづめ",
+      "romaji": "fukurozume",
+      "meaning_bn": "ব্যাগে ভরে দেওয়া",
+      "meaning_en": "packing (something) in a bag; bagging",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ふくろづめ",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "店員が 袋詰めを してくれました。",
+        "japanese_ruby": "<ruby>店員<rt>てんいん</rt></ruby>が <ruby>袋詰<rt>ふくろづ</rt></ruby>めを してくれました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "দোকানদার জিনিসগুলো ব্যাগে ভরে দিলেন।",
+        "meaningEn": "",
+        "ruby": "<ruby>店員<rt>てんいん</rt></ruby>が <ruby>袋詰<rt>ふくろづ</rt></ruby>めを してくれました。",
+        "tts": "店員が 袋詰めを してくれました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_決済",
+      "word": "決済",
+      "reading": "けっさい",
+      "romaji": "kessai",
+      "meaning_bn": "পেমেন্ট নিষ্পত্তি",
+      "meaning_en": "settlement (of an account); liquidation of debts; payment",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "けっさい",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "スマホで 決済が できます。",
+        "japanese_ruby": "スマホで <ruby>決済<rt>けっさい</rt></ruby>が できます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ফোন দিয়ে পেমেন্ট করা যায়।",
+        "meaningEn": "",
+        "ruby": "スマホで <ruby>決済<rt>けっさい</rt></ruby>が できます。",
+        "tts": "スマホで 決済が できます。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_現金払い",
+      "word": "現金払い",
+      "reading": "げんきんばらい",
+      "romaji": "genkinbarai",
+      "meaning_bn": "নগদ টাকায় পেমেন্ট",
+      "meaning_en": "cash payment; paying in cash",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "げんきんばらい",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "現金払いに します。",
+        "japanese_ruby": "<ruby>現金払<rt>げんきんばら</rt></ruby>いに します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নগদ টাকায় দেব।",
+        "meaningEn": "",
+        "ruby": "<ruby>現金払<rt>げんきんばら</rt></ruby>いに します。",
+        "tts": "現金払いに します。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_棚卸し",
+      "word": "棚卸し",
+      "reading": "たなおろし",
+      "romaji": "tanaoroshi",
+      "meaning_bn": "মালের হিসাব / ইনভেন্টরি",
+      "meaning_en": "stocktaking; inventory count",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "たなおろし",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょうは 店で 棚卸しを しました。",
+        "japanese_ruby": "きょうは <ruby>店<rt>みせ</rt></ruby>で <ruby>棚卸<rt>たなおろ</rt></ruby>しを しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজ দোকানে মালের হিসাব নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "きょうは <ruby>店<rt>みせ</rt></ruby>で <ruby>棚卸<rt>たなおろ</rt></ruby>しを しました。",
+        "tts": "きょうは 店で 棚卸しを しました。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_買い物かご",
+      "word": "買い物かご",
+      "reading": "かいものかご",
+      "romaji": "kaimonokago",
+      "meaning_bn": "কেনাকাটার ঝুড়ি",
+      "meaning_en": "shopping basket",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かいものかご",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "買い物かごを もって 店に いります。",
+        "japanese_ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>かごを もって <ruby>店<rt>みせ</rt></ruby>に いります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কেনাকাটার ঝুড়ি নিয়ে দোকানে যাই।",
+        "meaningEn": "",
+        "ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>かごを もって <ruby>店<rt>みせ</rt></ruby>に いります。",
+        "tts": "買い物かごを もって 店に いります。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_サービス料",
+      "word": "サービス料",
+      "reading": "サービスりょう",
+      "romaji": "saabisuryou",
+      "meaning_bn": "সার্ভিস চার্জ",
+      "meaning_en": "service charge",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>サービス料<rt>サービスりょう</rt></ruby>",
+      "tts": "サービスりょう",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "サービス料が 別に かかります。",
+        "japanese_ruby": "<ruby>サービス料<rt>サービスりょう</rt></ruby>が <ruby>別<rt>べつ</rt></ruby>に かかります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "সার্ভিস চার্জ আলাদাভাবে লাগবে।",
+        "meaningEn": "",
+        "ruby": "<ruby>サービス料<rt>サービスりょう</rt></ruby>が <ruby>別<rt>べつ</rt></ruby>に かかります。",
+        "tts": "サービス料が 別に かかります。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      }
+    },
+    {
+      "id": "w_life_税込",
+      "word": "税込",
+      "reading": "ぜいこみ",
+      "romaji": "zeikomi",
+      "meaning_bn": "ট্যাক্সসহ (দাম)",
+      "meaning_en": "including tax (of a price); pretax (income or profits); before tax",
+      "type": "",
+      "pos": "nouns which may take the genitive case particle 'no'",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ぜいこみ",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 値段は 税込です。",
+        "japanese_ruby": "この <ruby>値段<rt>ねだん</rt></ruby>は <ruby>税込<rt>ぜいこみ</rt></ruby>です。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই দামটা ট্যাক্সসহ।",
+        "meaningEn": "",
+        "ruby": "この <ruby>値段<rt>ねだん</rt></ruby>は <ruby>税込<rt>ぜいこみ</rt></ruby>です。",
+        "tts": "この 値段は 税込です。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_税抜",
+      "word": "税抜",
+      "reading": "ぜいぬき",
+      "romaji": "zeinuki",
+      "meaning_bn": "ট্যাক্স বাদে (দাম)",
+      "meaning_en": "tax excluded; excluding tax",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ぜいぬき",
+      "lifeDomains": [
+        "shop"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "税抜の 値段を かいておきます。",
+        "japanese_ruby": "<ruby>税抜<rt>ぜいぬき</rt></ruby>の <ruby>値段<rt>ねだん</rt></ruby>を かいておきます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ট্যাক্স বাদে দামটা লিখে রাখি।",
+        "meaningEn": "",
+        "ruby": "<ruby>税抜<rt>ぜいぬき</rt></ruby>の <ruby>値段<rt>ねだん</rt></ruby>を かいておきます。",
+        "tts": "税抜の 値段を かいておきます。",
+        "situationBn": "দোকান / কেনাকাটা",
+        "lifeDomains": [
+          "shop"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_医院",
+      "word": "医院",
+      "reading": "いいん",
+      "romaji": "iin",
+      "meaning_bn": "ছোট ক্লিনিক / ডাক্তারখানা",
+      "meaning_en": "doctor's office; doctor's surgery; clinic",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "いいん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "ちかくの 医院で 診察を うけました。",
+        "japanese_ruby": "ちかくの <ruby>医院<rt>いいん</rt></ruby>で <ruby>診察<rt>しんさつ</rt></ruby>を うけました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কাছের ক্লিনিকে ডাক্তার দেখিয়েছি।",
+        "meaningEn": "",
+        "ruby": "ちかくの <ruby>医院<rt>いいん</rt></ruby>で <ruby>診察<rt>しんさつ</rt></ruby>を うけました。",
+        "tts": "ちかくの 医院で 診察を うけました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_処方箋",
+      "word": "処方箋",
+      "reading": "しょほうせん",
+      "romaji": "shohousen",
+      "meaning_bn": "ওষুধের প্রেসক্রিপশন",
+      "meaning_en": "prescription",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しょほうせん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "医者から処方箋を もらって、薬局へ行きます。",
+        "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>処方箋<rt>しょほうせん</rt></ruby>を もらって、<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ডাক্তারের কাছ থেকে প্রেসক্রিপশন নিয়ে ওষুধের দোকানে যাই।",
+        "meaningEn": "",
+        "ruby": "<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>処方箋<rt>しょほうせん</rt></ruby>を もらって、<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "tts": "医者から処方箋を もらって、薬局へ行きます。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_看護師",
+      "word": "看護師",
+      "reading": "かんごし",
+      "romaji": "kangoshi",
+      "meaning_bn": "নার্স",
+      "meaning_en": "(hospital) nurse; registered nurse; RN",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かんごし",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "看護師が 体温を はかってくれました。",
+        "japanese_ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>体温<rt>たいおん</rt></ruby>を はかってくれました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নার্স আমার তাপমাত্রা মেপে দিলেন।",
+        "meaningEn": "",
+        "ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>体温<rt>たいおん</rt></ruby>を はかってくれました。",
+        "tts": "看護師が 体温を はかってくれました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_健康診断",
+      "word": "健康診断",
+      "reading": "けんこうしんだん",
+      "romaji": "kenkoushindan",
+      "meaning_bn": "স্বাস্থ্য পরীক্ষা",
+      "meaning_en": "health checkup; (general) medical examination; physical examination",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "けんこうしんだん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きのう 会社の 健康診断を うけました。",
+        "japanese_ruby": "きのう <ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>健康診断<rt>けんこうしんだん</rt></ruby>を うけました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "গতকাল অফিসের স্বাস্থ্য পরীক্ষা করিয়েছি।",
+        "meaningEn": "",
+        "ruby": "きのう <ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>健康診断<rt>けんこうしんだん</rt></ruby>を うけました。",
+        "tts": "きのう 会社の 健康診断を うけました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_保証書",
+      "word": "保証書",
+      "reading": "ほしょうしょ",
+      "romaji": "hoshousho",
+      "meaning_bn": "ওয়ারেন্টি কার্ড / লিখিত গ্যারান্টি",
+      "meaning_en": "written guarantee; guarantee letter; warranty",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ほしょうしょ",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "薬局で 買った 体温計の 保証書を とっておきます。",
+        "japanese_ruby": "<ruby>薬局<rt>やっきょく</rt></ruby>で <ruby>買<rt>か</rt></ruby>った <ruby>体温計<rt>たいおんけい</rt></ruby>の <ruby>保証書<rt>ほしょうしょ</rt></ruby>を とっておきます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ওষুধের দোকানে কেনা থার্মোমিটারের ওয়ারেন্টি কার্ডটা রেখে দিচ্ছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>薬局<rt>やっきょく</rt></ruby>で <ruby>買<rt>か</rt></ruby>った <ruby>体温計<rt>たいおんけい</rt></ruby>の <ruby>保証書<rt>ほしょうしょ</rt></ruby>を とっておきます。",
+        "tts": "薬局で 買った 体温計の 保証書を とっておきます。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_救急",
+      "word": "救急",
+      "reading": "きゅうきゅう",
+      "romaji": "kyuukyuu",
+      "meaning_bn": "জরুরি চিকিৎসা",
+      "meaning_en": "first-aid; emergency (aid)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "きゅうきゅう",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "救急の 受付に いきました。",
+        "japanese_ruby": "<ruby>救急<rt>きゅうきゅう</rt></ruby>の <ruby>受付<rt>うけつけ</rt></ruby>に いきました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "জরুরি বিভাগের রিসেপশনে গেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>救急<rt>きゅうきゅう</rt></ruby>の <ruby>受付<rt>うけつけ</rt></ruby>に いきました。",
+        "tts": "救急の 受付に いきました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_検温",
+      "word": "検温",
+      "reading": "けんおん",
+      "romaji": "kenon",
+      "meaning_bn": "তাপমাত্রা মাপা",
+      "meaning_en": "taking someone's temperature; thermometry",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "けんおん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "看護師が 検温を しました。",
+        "japanese_ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>検温<rt>けんおん</rt></ruby>を しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নার্স তাপমাত্রা মেপেছেন।",
+        "meaningEn": "",
+        "ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>検温<rt>けんおん</rt></ruby>を しました。",
+        "tts": "看護師が 検温を しました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_問診",
+      "word": "問診",
+      "reading": "もんしん",
+      "romaji": "monshin",
+      "meaning_bn": "ডাক্তারের প্রশ্নোত্তর / রোগের ইতিহাস জানা",
+      "meaning_en": "interview (with a doctor); history taking",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "もんしん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "医者の 問診に 答えました。",
+        "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>の <ruby>問診<rt>もんしん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ডাক্তারের প্রশ্নের উত্তর দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>医者<rt>いしゃ</rt></ruby>の <ruby>問診<rt>もんしん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
+        "tts": "医者の 問診に 答えました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_投薬",
+      "word": "投薬",
+      "reading": "とうやく",
+      "romaji": "touyaku",
+      "meaning_bn": "ওষুধ দেওয়া / সেবন",
+      "meaning_en": "administration; medication; dosage",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "とうやく",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 薬は いちにち 三回 投薬します。",
+        "japanese_ruby": "この <ruby>薬<rt>くすり</rt></ruby>は いちにち <ruby>三回<rt>さんかい</rt></ruby> <ruby>投薬<rt>とうやく</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই ওষুধটা দিনে তিনবার খেতে হবে।",
+        "meaningEn": "",
+        "ruby": "この <ruby>薬<rt>くすり</rt></ruby>は いちにち <ruby>三回<rt>さんかい</rt></ruby> <ruby>投薬<rt>とうやく</rt></ruby>します。",
+        "tts": "この 薬は いちにち 三回 投薬します。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_病棟",
+      "word": "病棟",
+      "reading": "びょうとう",
+      "romaji": "byoutou",
+      "meaning_bn": "হাসপাতালের ওয়ার্ড",
+      "meaning_en": "(hospital) ward",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "びょうとう",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "病棟の 面会に いきました。",
+        "japanese_ruby": "<ruby>病棟<rt>びょうとう</rt></ruby>の <ruby>面会<rt>めんかい</rt></ruby>に いきました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "হাসপাতালের ওয়ার্ডে দেখা করতে গেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>病棟<rt>びょうとう</rt></ruby>の <ruby>面会<rt>めんかい</rt></ruby>に いきました。",
+        "tts": "病棟の 面会に いきました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_救急車",
+      "word": "救急車",
+      "reading": "きゅうきゅうしゃ",
+      "romaji": "kyuukyuusha",
+      "meaning_bn": "অ্যাম্বুলেন্স",
+      "meaning_en": "ambulance",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "きゅうきゅうしゃ",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "救急車を よびました。",
+        "japanese_ruby": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を よびました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অ্যাম্বুলেন্স ডেকেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を よびました。",
+        "tts": "救急車を よびました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_診断書",
+      "word": "診断書",
+      "reading": "しんだんしょ",
+      "romaji": "shindansho",
+      "meaning_bn": "ডাক্তারি প্রমাণপত্র",
+      "meaning_en": "medical certificate",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しんだんしょ",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "会社に だす 診断書を もらいました。",
+        "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>に だす <ruby>診断書<rt>しんだんしょ</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অফিসে জমা দেওয়ার জন্য ডাক্তারি প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>に だす <ruby>診断書<rt>しんだんしょ</rt></ruby>を もらいました。",
+        "tts": "会社に だす 診断書を もらいました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_診察券",
+      "word": "診察券",
+      "reading": "しんさつけん",
+      "romaji": "shinsatsuken",
+      "meaning_bn": "হাসপাতালের রেজিস্ট্রেশন কার্ড",
+      "meaning_en": "patient's registration ticket",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しんさつけん",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "診察券を もって 病院に いきます。",
+        "japanese_ruby": "<ruby>診察券<rt>しんさつけん</rt></ruby>を もって <ruby>病院<rt>びょういん</rt></ruby>に いきます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "রেজিস্ট্রেশন কার্ড নিয়ে হাসপাতালে যাই।",
+        "meaningEn": "",
+        "ruby": "<ruby>診察券<rt>しんさつけん</rt></ruby>を もって <ruby>病院<rt>びょういん</rt></ruby>に いきます。",
+        "tts": "診察券を もって 病院に いきます。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_車いす",
+      "word": "車いす",
+      "reading": "くるまいす",
+      "romaji": "kurumaisu",
+      "meaning_bn": "হুইলচেয়ার",
+      "meaning_en": "wheelchair",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "くるまいす",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "病院で 車いすを かりました。",
+        "japanese_ruby": "<ruby>病院<rt>びょういん</rt></ruby>で <ruby>車<rt>くるま</rt></ruby>いすを かりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "হাসপাতাল থেকে হুইলচেয়ার ধার করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>病院<rt>びょういん</rt></ruby>で <ruby>車<rt>くるま</rt></ruby>いすを かりました。",
+        "tts": "病院で 車いすを かりました。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      }
+    },
+    {
+      "id": "w_life_発熱",
+      "word": "発熱",
+      "reading": "はつねつ",
+      "romaji": "hatsunetsu",
+      "meaning_bn": "জ্বর ওঠা",
+      "meaning_en": "(attack of) fever; pyrexia",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "はつねつ",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きのうから 発熱が あります。",
+        "japanese_ruby": "きのうから <ruby>発熱<rt>はつねつ</rt></ruby>が あります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "গতকাল থেকে জ্বর আছে।",
+        "meaningEn": "",
+        "ruby": "きのうから <ruby>発熱<rt>はつねつ</rt></ruby>が あります。",
+        "tts": "きのうから 発熱が あります。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_体調",
+      "word": "体調",
+      "reading": "たいちょう",
+      "romaji": "taichou",
+      "meaning_bn": "শরীরের অবস্থা / স্বাস্থ্য",
+      "meaning_en": "physical condition; state of health; shape",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "たいちょう",
+      "lifeDomains": [
+        "hospital"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょうは 体調が いいです。",
+        "japanese_ruby": "きょうは <ruby>体調<rt>たいちょう</rt></ruby>が いいです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজ শরীরের অবস্থা ভালো।",
+        "meaningEn": "",
+        "ruby": "きょうは <ruby>体調<rt>たいちょう</rt></ruby>が いいです。",
+        "tts": "きょうは 体調が いいです。",
+        "situationBn": "হাসপাতাল / ক্লিনিক",
+        "lifeDomains": [
+          "hospital"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_口座",
+      "word": "口座",
+      "reading": "こうざ",
+      "romaji": "kouza",
+      "meaning_bn": "(ব্যাংক) অ্যাকাউন্ট",
+      "meaning_en": "account (e.g. bank)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こうざ",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "銀行で あたらしい 口座を つくりました。",
+        "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で あたらしい <ruby>口座<rt>こうざ</rt></ruby>を つくりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ব্যাংকে নতুন অ্যাকাউন্ট খুলেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で あたらしい <ruby>口座<rt>こうざ</rt></ruby>を つくりました。",
+        "tts": "銀行で あたらしい 口座を つくりました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_振込",
+      "word": "振込",
+      "reading": "ふりこみ",
+      "romaji": "furikomi",
+      "meaning_bn": "টাকা পাঠানো / ট্রান্সফার",
+      "meaning_en": "payment made via bank deposit transfer",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ふりこみ",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "銀行から お金を 振り込みました。",
+        "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>から お<ruby>金<rt>かね</rt></ruby>を <ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ব্যাংক থেকে টাকা ট্রান্সফার করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>から お<ruby>金<rt>かね</rt></ruby>を <ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みました。",
+        "tts": "銀行から お金を 振り込みました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_引出し",
+      "word": "引出し",
+      "reading": "ひきだし",
+      "romaji": "hikidashi",
+      "meaning_bn": "(ব্যাংক থেকে টাকা) তোলা",
+      "meaning_en": "withdrawal (of money from an account)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ひきだし",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "銀行で お金の 引き出しを しました。",
+        "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で お<ruby>金<rt>かね</rt></ruby>の <ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>しを しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ব্যাংকে টাকা তুলেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で お<ruby>金<rt>かね</rt></ruby>の <ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>しを しました。",
+        "tts": "銀行で お金の 引き出しを しました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_手数料",
+      "word": "手数料",
+      "reading": "てすうりょう",
+      "romaji": "tesuuryou",
+      "meaning_bn": "সার্ভিস ফি / কমিশন",
+      "meaning_en": "(handling) fee; charge (e.g. for a cancellation); commission",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "てすうりょう",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "振込の 手数料が かかりました。",
+        "japanese_ruby": "<ruby>振込<rt>ふりこみ</rt></ruby>の <ruby>手数料<rt>てすうりょう</rt></ruby>が かかりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ট্রান্সফারের জন্য সার্ভিস ফি লেগেছে।",
+        "meaningEn": "",
+        "ruby": "<ruby>振込<rt>ふりこみ</rt></ruby>の <ruby>手数料<rt>てすうりょう</rt></ruby>が かかりました。",
+        "tts": "振込の 手数料が かかりました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_入金",
+      "word": "入金",
+      "reading": "にゅうきん",
+      "romaji": "nyuukin",
+      "meaning_bn": "টাকা জমা দেওয়া / জমা",
+      "meaning_en": "receipt of money; money received; receipts",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "にゅうきん",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "口座に 入金しました。",
+        "japanese_ruby": "<ruby>口座<rt>こうざ</rt></ruby>に <ruby>入金<rt>にゅうきん</rt></ruby>しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অ্যাকাউন্টে টাকা জমা করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>口座<rt>こうざ</rt></ruby>に <ruby>入金<rt>にゅうきん</rt></ruby>しました。",
+        "tts": "口座に 入金しました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_出金",
+      "word": "出金",
+      "reading": "しゅっきん",
+      "romaji": "shukkin",
+      "meaning_bn": "টাকা তোলা",
+      "meaning_en": "withdrawal (of money); payment; contribution",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しゅっきん",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "ATMで 出金します。",
+        "japanese_ruby": "ATMで <ruby>出金<rt>しゅっきん</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এটিএম থেকে টাকা তুলব।",
+        "meaningEn": "",
+        "ruby": "ATMで <ruby>出金<rt>しゅっきん</rt></ruby>します。",
+        "tts": "ATMで 出金します。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_口座番号",
+      "word": "口座番号",
+      "reading": "こうざばんごう",
+      "romaji": "kouzabangou",
+      "meaning_bn": "অ্যাকাউন্ট নম্বর",
+      "meaning_en": "account number (bank, etc.)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こうざばんごう",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "口座番号を 記入します。",
+        "japanese_ruby": "<ruby>口座番号<rt>こうざばんごう</rt></ruby>を <ruby>記入<rt>きにゅう</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অ্যাকাউন্ট নম্বর লিখব।",
+        "meaningEn": "",
+        "ruby": "<ruby>口座番号<rt>こうざばんごう</rt></ruby>を <ruby>記入<rt>きにゅう</rt></ruby>します。",
+        "tts": "口座番号を 記入します。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_郵便番号",
+      "word": "郵便番号",
+      "reading": "ゆうびんばんごう",
+      "romaji": "yuubinbangou",
+      "meaning_bn": "পোস্টাল কোড",
+      "meaning_en": "postal code",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ゆうびんばんごう",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "郵便番号を おしえてください。",
+        "japanese_ruby": "<ruby>郵便番号<rt>ゆうびんばんごう</rt></ruby>を おしえてください。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পোস্টাল কোডটা বলুন প্লিজ।",
+        "meaningEn": "",
+        "ruby": "<ruby>郵便番号<rt>ゆうびんばんごう</rt></ruby>を おしえてください。",
+        "tts": "郵便番号を おしえてください。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_受取人",
+      "word": "受取人",
+      "reading": "うけとりにん",
+      "romaji": "uketorinin",
+      "meaning_bn": "প্রাপক",
+      "meaning_en": "recipient (e.g. of mail); addressee; payee",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "うけとりにん",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "受取人の 名前を かきます。",
+        "japanese_ruby": "<ruby>受取人<rt>うけとりにん</rt></ruby>の <ruby>名前<rt>なまえ</rt></ruby>を かきます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "প্রাপকের নাম লিখি।",
+        "meaningEn": "",
+        "ruby": "<ruby>受取人<rt>うけとりにん</rt></ruby>の <ruby>名前<rt>なまえ</rt></ruby>を かきます。",
+        "tts": "受取人の 名前を かきます。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_送り状",
+      "word": "送り状",
+      "reading": "おくりじょう",
+      "romaji": "okurijou",
+      "meaning_bn": "পাঠানোর রশিদ / কনসাইনমেন্ট নোট",
+      "meaning_en": "consignment note; sender's copy; receipt of shipment",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "おくりじょう",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "小包に 送り状を はります。",
+        "japanese_ruby": "<ruby>小包<rt>こづつみ</rt></ruby>に <ruby>送り状<rt>おくりじょう</rt></ruby>を はります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পার্সেলে পাঠানোর রশিদ লাগাই।",
+        "meaningEn": "",
+        "ruby": "<ruby>小包<rt>こづつみ</rt></ruby>に <ruby>送り状<rt>おくりじょう</rt></ruby>を はります。",
+        "tts": "小包に 送り状を はります。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_郵便受け",
+      "word": "郵便受け",
+      "reading": "ゆうびんうけ",
+      "romaji": "yuubinuke",
+      "meaning_bn": "মেইলবক্স",
+      "meaning_en": "mailbox; letter box; letterbox",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ゆうびんうけ",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "郵便受けに 手紙が はいっていました。",
+        "japanese_ruby": "<ruby>郵便受<rt>ゆうびんうけ</rt></ruby>けに <ruby>手紙<rt>てがみ</rt></ruby>が はいっていました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "মেইলবক্সে চিঠি ছিল।",
+        "meaningEn": "",
+        "ruby": "<ruby>郵便受<rt>ゆうびんうけ</rt></ruby>けに <ruby>手紙<rt>てがみ</rt></ruby>が はいっていました。",
+        "tts": "郵便受けに 手紙が はいっていました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_キャッシュカード",
+      "word": "キャッシュカード",
+      "reading": "キャッシュカード",
+      "romaji": "kyasshukaado",
+      "meaning_bn": "ক্যাশ কার্ড / এটিএম কার্ড",
+      "meaning_en": "cash card; ATM card",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>キャッシュカード<rt>キャッシュカード</rt></ruby>",
+      "tts": "キャッシュカード",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "キャッシュカードと 通帳を もって いきます。",
+        "japanese_ruby": "<ruby>キャッシュカード<rt>キャッシュカード</rt></ruby>と <ruby>通帳<rt>つうちょう</rt></ruby>を もって いきます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ক্যাশ কার্ড ও পাসবুক নিয়ে যাই।",
+        "meaningEn": "",
+        "ruby": "<ruby>キャッシュカード<rt>キャッシュカード</rt></ruby>と <ruby>通帳<rt>つうちょう</rt></ruby>を もって いきます。",
+        "tts": "キャッシュカードと 通帳を もって いきます。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_為替レート",
+      "word": "為替レート",
+      "reading": "かわせレート",
+      "romaji": "kawasereeto",
+      "meaning_bn": "বিনিময় হার",
+      "meaning_en": "exchange rate",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>為替レート<rt>かわせレート</rt></ruby>",
+      "tts": "かわせレート",
+      "lifeDomains": [
+        "bank_post"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょうの 為替レートを みました。",
+        "japanese_ruby": "きょうの <ruby>為替レート<rt>かわせレート</rt></ruby>を みました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজকের বিনিময় হার দেখেছি।",
+        "meaningEn": "",
+        "ruby": "きょうの <ruby>為替レート<rt>かわせレート</rt></ruby>を みました。",
+        "tts": "きょうの 為替レートを みました。",
+        "situationBn": "ব্যাংক / পোস্ট অফিস",
+        "lifeDomains": [
+          "bank_post"
+        ]
+      }
+    },
+    {
+      "id": "w_life_履歴書",
+      "word": "履歴書",
+      "reading": "りれきしょ",
+      "romaji": "rirekisho",
+      "meaning_bn": "সিভি / জীবনবৃত্তান্ত",
+      "meaning_en": "personal history document; curriculum vitae; resume",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "りれきしょ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "面接の まえに 履歴書を かきました。",
+        "japanese_ruby": "<ruby>面接<rt>めんせつ</rt></ruby>の まえに <ruby>履歴書<rt>りれきしょ</rt></ruby>を かきました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ইন্টারভিউয়ের আগে সিভি লিখেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>面接<rt>めんせつ</rt></ruby>の まえに <ruby>履歴書<rt>りれきしょ</rt></ruby>を かきました。",
+        "tts": "面接の まえに 履歴書を かきました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_有給",
+      "word": "有給",
+      "reading": "ゆうきゅう",
+      "romaji": "yuukyuu",
+      "meaning_bn": "বেতনসহ ছুটি / পেইড লিভ",
+      "meaning_en": "paid vacation; paid holiday; paid leave",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ゆうきゅう",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "有給で やすみを とりました。",
+        "japanese_ruby": "<ruby>有給<rt>ゆうきゅう</rt></ruby>で やすみを とりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বেতনসহ ছুটি নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>有給<rt>ゆうきゅう</rt></ruby>で やすみを とりました。",
+        "tts": "有給で やすみを とりました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_職場",
+      "word": "職場",
+      "reading": "しょくば",
+      "romaji": "shokuba",
+      "meaning_bn": "কর্মস্থল / অফিস",
+      "meaning_en": "one's post; place of work; workplace",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しょくば",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "あたらしい 職場に なじんできました。",
+        "japanese_ruby": "あたらしい <ruby>職場<rt>しょくば</rt></ruby>に なじんできました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নতুন কর্মস্থলে মানিয়ে নিচ্ছি।",
+        "meaningEn": "",
+        "ruby": "あたらしい <ruby>職場<rt>しょくば</rt></ruby>に なじんできました。",
+        "tts": "あたらしい 職場に なじんできました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_社員",
+      "word": "社員",
+      "reading": "しゃいん",
+      "romaji": "shain",
+      "meaning_bn": "কোম্পানির কর্মচারী",
+      "meaning_en": "company employee",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しゃいん",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 会社には 社員が おおいです。",
+        "japanese_ruby": "この <ruby>会社<rt>かいしゃ</rt></ruby>には <ruby>社員<rt>しゃいん</rt></ruby>が おおいです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই কোম্পানিতে কর্মচারী বেশি।",
+        "meaningEn": "",
+        "ruby": "この <ruby>会社<rt>かいしゃ</rt></ruby>には <ruby>社員<rt>しゃいん</rt></ruby>が おおいです。",
+        "tts": "この 会社には 社員が おおいです。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_打ち合わせ",
+      "word": "打ち合わせ",
+      "reading": "うちあわせ",
+      "romaji": "uchiawase",
+      "meaning_bn": "আলোচনা / পূর্ব-বৈঠক",
+      "meaning_en": "(preparatory) meeting; briefing session; (making) advance arrangements",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "うちあわせ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "上司と あした 会議の 打ち合わせが あります。",
+        "japanese_ruby": "<ruby>上司<rt>じょうし</rt></ruby>と あした <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>打ち合わせ<rt>うちあわせ</rt></ruby>が あります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আগামীকাল বসের সাথে মিটিং নিয়ে আলোচনা আছে।",
+        "meaningEn": "",
+        "ruby": "<ruby>上司<rt>じょうし</rt></ruby>と あした <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>打ち合わせ<rt>うちあわせ</rt></ruby>が あります。",
+        "tts": "上司と あした 会議の 打ち合わせが あります。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_福利厚生",
+      "word": "福利厚生",
+      "reading": "ふくりこうせい",
+      "romaji": "fukurikousei",
+      "meaning_bn": "কর্মচারী কল্যাণ সুবিধা",
+      "meaning_en": "employee welfare; employee benefits; fringe benefits",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ふくりこうせい",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "福利厚生が しっかりしています。",
+        "japanese_ruby": "<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が しっかりしています。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কর্মচারী কল্যাণ সুবিধা ভালো আছে।",
+        "meaningEn": "",
+        "ruby": "<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が しっかりしています。",
+        "tts": "福利厚生が しっかりしています。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_就活",
+      "word": "就活",
+      "reading": "しゅうかつ",
+      "romaji": "shuukatsu",
+      "meaning_bn": "চাকরির খোঁজ",
+      "meaning_en": "job hunting; job searching",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しゅうかつ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "あした 就活で 面接を うけます。",
+        "japanese_ruby": "あした <ruby>就活<rt>しゅうかつ</rt></ruby>で <ruby>面接<rt>めんせつ</rt></ruby>を うけます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আগামীকাল চাকরির খোঁজে ইন্টারভিউ দেব।",
+        "meaningEn": "",
+        "ruby": "あした <ruby>就活<rt>しゅうかつ</rt></ruby>で <ruby>面接<rt>めんせつ</rt></ruby>を うけます。",
+        "tts": "あした 就活で 面接を うけます。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_内定",
+      "word": "内定",
+      "reading": "ないてい",
+      "romaji": "naitei",
+      "meaning_bn": "(চাকরির) প্রাথমিক গ্রহণ / অফার",
+      "meaning_en": "tentative decision; unofficial offer (esp. job offer); informal offer",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ないてい",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "内定を もらいました。",
+        "japanese_ruby": "<ruby>内定<rt>ないてい</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "চাকরির অফার পেয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>内定<rt>ないてい</rt></ruby>を もらいました。",
+        "tts": "内定を もらいました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_退勤",
+      "word": "退勤",
+      "reading": "たいきん",
+      "romaji": "taikin",
+      "meaning_bn": "কাজ শেষ করে অফিস ছেড়ে যাওয়া",
+      "meaning_en": "leaving work; clocking out",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "たいきん",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょうは はやく 退勤します。",
+        "japanese_ruby": "きょうは はやく <ruby>退勤<rt>たいきん</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজ তাড়াতাড়ি অফিস ছেড়ে যাব।",
+        "meaningEn": "",
+        "ruby": "きょうは はやく <ruby>退勤<rt>たいきん</rt></ruby>します。",
+        "tts": "きょうは はやく 退勤します。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_給与明細",
+      "word": "給与明細",
+      "reading": "きゅうよめいさい",
+      "romaji": "kyuuyomeisai",
+      "meaning_bn": "বেতনের বিবরণী / পেইস্লিপ",
+      "meaning_en": "payslip",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "きゅうよめいさい",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "給与明細を かくにんしました。",
+        "japanese_ruby": "<ruby>給与明細<rt>きゅうよめいさい</rt></ruby>を かくにんしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বেতনের বিবরণী দেখে নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>給与明細<rt>きゅうよめいさい</rt></ruby>を かくにんしました。",
+        "tts": "給与明細を かくにんしました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_有給休暇",
+      "word": "有給休暇",
+      "reading": "ゆうきゅうきゅうか",
+      "romaji": "yuukyuukyuuka",
+      "meaning_bn": "বেতনসহ ছুটি",
+      "meaning_en": "paid vacation; paid holiday; paid leave",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ゆうきゅうきゅうか",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "らいしゅう 有給休暇を とります。",
+        "japanese_ruby": "らいしゅう <ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を とります。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পরের সপ্তাহে বেতনসহ ছুটি নেব।",
+        "meaningEn": "",
+        "ruby": "らいしゅう <ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を とります。",
+        "tts": "らいしゅう 有給休暇を とります。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_部署",
+      "word": "部署",
+      "reading": "ぶしょ",
+      "romaji": "busho",
+      "meaning_bn": "বিভাগ / ডিপার্টমেন্ট",
+      "meaning_en": "one's post; one's station; department",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ぶしょ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 部署は にぎやかです。",
+        "japanese_ruby": "この <ruby>部署<rt>ぶしょ</rt></ruby>は にぎやかです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই বিভাগটা প্রাণবন্ত।",
+        "meaningEn": "",
+        "ruby": "この <ruby>部署<rt>ぶしょ</rt></ruby>は にぎやかです。",
+        "tts": "この 部署は にぎやかです。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_面接官",
+      "word": "面接官",
+      "reading": "めんせつかん",
+      "romaji": "mensetsukan",
+      "meaning_bn": "ইন্টারভিউকারী",
+      "meaning_en": "interviewer (for job, school, etc. interviews)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "めんせつかん",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "面接官の 質問に 答えました。",
+        "japanese_ruby": "<ruby>面接官<rt>めんせつかん</rt></ruby>の <ruby>質問<rt>しつもん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ইন্টারভিউকারীর প্রশ্নের উত্তর দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>面接官<rt>めんせつかん</rt></ruby>の <ruby>質問<rt>しつもん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
+        "tts": "面接官の 質問に 答えました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_職務経歴書",
+      "word": "職務経歴書",
+      "reading": "しょくむけいれきしょ",
+      "romaji": "shokumukeirekisho",
+      "meaning_bn": "কাজের অভিজ্ঞতার বিবরণী / রিজিউমে",
+      "meaning_en": "resume; curriculum vitae",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しょくむけいれきしょ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "職務経歴書も いっしょに だします。",
+        "japanese_ruby": "<ruby>職務経歴書<rt>しょくむけいれきしょ</rt></ruby>も いっしょに だします。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কাজের অভিজ্ঞতার বিবরণীও সঙ্গে জমা দেব।",
+        "meaningEn": "",
+        "ruby": "<ruby>職務経歴書<rt>しょくむけいれきしょ</rt></ruby>も いっしょに だします。",
+        "tts": "職務経歴書も いっしょに だします。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_残業代",
+      "word": "残業代",
+      "reading": "ざんぎょうだい",
+      "romaji": "zangyoudai",
+      "meaning_bn": "ওভারটাইম ভাতা",
+      "meaning_en": "overtime pay; overtime money; overtime payment",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ざんぎょうだい",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きのうの 残業代が はいりました。",
+        "japanese_ruby": "きのうの <ruby>残業代<rt>ざんぎょうだい</rt></ruby>が はいりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "গতকালের ওভারটাইম ভাতা পেয়েছি।",
+        "meaningEn": "",
+        "ruby": "きのうの <ruby>残業代<rt>ざんぎょうだい</rt></ruby>が はいりました。",
+        "tts": "きのうの 残業代が はいりました。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "w_life_始業",
+      "word": "始業",
+      "reading": "しぎょう",
+      "romaji": "shigyou",
+      "meaning_bn": "কাজ শুরুর সময়",
+      "meaning_en": "start of work; commencement; opening",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しぎょう",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "始業は 九時です。",
+        "japanese_ruby": "<ruby>始業<rt>しぎょう</rt></ruby>は <ruby>九時<rt>くじ</rt></ruby>です。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কাজ শুরু নটায়।",
+        "meaningEn": "",
+        "ruby": "<ruby>始業<rt>しぎょう</rt></ruby>は <ruby>九時<rt>くじ</rt></ruby>です。",
+        "tts": "始業は 九時です。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_終業",
+      "word": "終業",
+      "reading": "しゅうぎょう",
+      "romaji": "shuugyou",
+      "meaning_bn": "কাজ শেষের সময়",
+      "meaning_en": "end of the work day; close of business",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しゅうぎょう",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "終業は 六時です。",
+        "japanese_ruby": "<ruby>終業<rt>しゅうぎょう</rt></ruby>は <ruby>六時<rt>ろくじ</rt></ruby>です。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কাজ শেষ ছটায়।",
+        "meaningEn": "",
+        "ruby": "<ruby>終業<rt>しゅうぎょう</rt></ruby>は <ruby>六時<rt>ろくじ</rt></ruby>です。",
+        "tts": "終業は 六時です。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_退社",
+      "word": "退社",
+      "reading": "たいしゃ",
+      "romaji": "taisha",
+      "meaning_bn": "কোম্পানি ছেড়ে যাওয়া / পদত্যাগ",
+      "meaning_en": "resignation; leaving office",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "たいしゃ",
+      "lifeDomains": [
+        "work"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "会社を 退社する 予定です。",
+        "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>を <ruby>退社<rt>たいしゃ</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কোম্পানি ছেড়ে যাওয়ার পরিকল্পনা আছে।",
+        "meaningEn": "",
+        "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>を <ruby>退社<rt>たいしゃ</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
+        "tts": "会社を 退社する 予定です。",
+        "situationBn": "কাজ / ইন্টারভিউ",
+        "lifeDomains": [
+          "work"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_遅延",
+      "word": "遅延",
+      "reading": "ちえん",
+      "romaji": "chien",
+      "meaning_bn": "দেরি / বিলম্ব",
+      "meaning_en": "delay; latency",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ちえん",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "電車が 遅延したので、会社に おくれました。",
+        "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅延<rt>ちえん</rt></ruby>したので、<ruby>会社<rt>かいしゃ</rt></ruby>に おくれました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ট্রেন দেরি করায় অফিসে দেরিতে পৌঁছেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅延<rt>ちえん</rt></ruby>したので、<ruby>会社<rt>かいしゃ</rt></ruby>に おくれました。",
+        "tts": "電車が 遅延したので、会社に おくれました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_路線",
+      "word": "路線",
+      "reading": "ろせん",
+      "romaji": "rosen",
+      "meaning_bn": "(বাস/ট্রেনের) লাইন",
+      "meaning_en": "route (bus, train, air, etc.); line",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ろせん",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "この 路線は 駅から 空港まで 行きます。",
+        "japanese_ruby": "この <ruby>路線<rt>ろせん</rt></ruby>は <ruby>駅<rt>えき</rt></ruby>から <ruby>空港<rt>くうこう</rt></ruby>まで <ruby>行<rt>い</rt></ruby>きます。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "এই লাইনটি স্টেশন থেকে বিমানবন্দর পর্যন্ত যায়।",
+        "meaningEn": "",
+        "ruby": "この <ruby>路線<rt>ろせん</rt></ruby>は <ruby>駅<rt>えき</rt></ruby>から <ruby>空港<rt>くうこう</rt></ruby>まで <ruby>行<rt>い</rt></ruby>きます。",
+        "tts": "この 路線は 駅から 空港まで 行きます。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_乗り換え",
+      "word": "乗り換え",
+      "reading": "のりかえ",
+      "romaji": "norikae",
+      "meaning_bn": "গাড়ি বদলানো / ট্রান্সফার",
+      "meaning_en": "transfer (trains, buses, etc.); change; connection",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "のりかえ",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "駅で 乗り換えを します。",
+        "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>で <ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えを します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "স্টেশনে গাড়ি বদলাব।",
+        "meaningEn": "",
+        "ruby": "<ruby>駅<rt>えき</rt></ruby>で <ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えを します。",
+        "tts": "駅で 乗り換えを します。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_改札口",
+      "word": "改札口",
+      "reading": "かいさつぐち",
+      "romaji": "kaisatsuguchi",
+      "meaning_bn": "টিকিট গেট",
+      "meaning_en": "ticket barrier; ticket gate; wicket",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かいさつぐち",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "改札口で 切符を みせました。",
+        "japanese_ruby": "<ruby>改札口<rt>かいさつぐち</rt></ruby>で <ruby>切符<rt>きっぷ</rt></ruby>を みせました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "টিকিট গেটে টিকিট দেখিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>改札口<rt>かいさつぐち</rt></ruby>で <ruby>切符<rt>きっぷ</rt></ruby>を みせました。",
+        "tts": "改札口で 切符を みせました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_案内板",
+      "word": "案内板",
+      "reading": "あんないばん",
+      "romaji": "annaiban",
+      "meaning_bn": "নির্দেশনা বোর্ড",
+      "meaning_en": "information board; building directory",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "あんないばん",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "案内板を みて 出口を さがしました。",
+        "japanese_ruby": "<ruby>案内板<rt>あんないばん</rt></ruby>を みて <ruby>出口<rt>でぐち</rt></ruby>を さがしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "নির্দেশনা বোর্ড দেখে বের হওয়ার পথ খুঁজেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>案内板<rt>あんないばん</rt></ruby>を みて <ruby>出口<rt>でぐち</rt></ruby>を さがしました。",
+        "tts": "案内板を みて 出口を さがしました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_遅延証明書",
+      "word": "遅延証明書",
+      "reading": "ちえんしょうめいしょ",
+      "romaji": "chienshoumeisho",
+      "meaning_bn": "দেরির প্রমাণপত্র",
+      "meaning_en": "certificate of lateness (issued by a railroad company, etc.)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ちえんしょうめいしょ",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "電車が おくれたので、遅延証明書を もらいました。",
+        "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が おくれたので、<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ট্রেন দেরি করায় দেরির প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が おくれたので、<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>を もらいました。",
+        "tts": "電車が おくれたので、遅延証明書を もらいました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_定期代",
+      "word": "定期代",
+      "reading": "ていきだい",
+      "romaji": "teikidai",
+      "meaning_bn": "কমিউটার পাসের খরচ",
+      "meaning_en": "periodic fee (esp. for employee travel); commuting expenses",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ていきだい",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "定期代を 会社に だしました。",
+        "japanese_ruby": "<ruby>定期代<rt>ていきだい</rt></ruby>を <ruby>会社<rt>かいしゃ</rt></ruby>に だしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কমিউটার পাসের খরচ অফিসে জমা দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>定期代<rt>ていきだい</rt></ruby>を <ruby>会社<rt>かいしゃ</rt></ruby>に だしました。",
+        "tts": "定期代を 会社に だしました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_乗車券",
+      "word": "乗車券",
+      "reading": "じょうしゃけん",
+      "romaji": "joushaken",
+      "meaning_bn": "যাত্রীর টিকিট",
+      "meaning_en": "ticket (for bus, train, etc.); passenger ticket",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "じょうしゃけん",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "乗車券を 買いました。",
+        "japanese_ruby": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を <ruby>買<rt>か</rt></ruby>いました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ট্রেনের টিকিট কিনেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を <ruby>買<rt>か</rt></ruby>いました。",
+        "tts": "乗車券を 買いました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_快速",
+      "word": "快速",
+      "reading": "かいそく",
+      "romaji": "kaisoku",
+      "meaning_bn": "দ্রুতগতির ট্রেন / এক্সপ্রেস",
+      "meaning_en": "high speed; rapidity",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かいそく",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "快速の 電車に 乗りました。",
+        "japanese_ruby": "<ruby>快速<rt>かいそく</rt></ruby>の <ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>乗<rt>の</rt></ruby>りました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "দ্রুতগতির ট্রেনে উঠেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>快速<rt>かいそく</rt></ruby>の <ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>乗<rt>の</rt></ruby>りました。",
+        "tts": "快速の 電車に 乗りました。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_各駅停車",
+      "word": "各駅停車",
+      "reading": "かくえきていしゃ",
+      "romaji": "kakuekiteisha",
+      "meaning_bn": "সব স্টেশনে থামা ট্রেন / লোকাল",
+      "meaning_en": "train that stops at every station; local train",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かくえきていしゃ",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "各駅停車は おそいですが、安いです。",
+        "japanese_ruby": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>は おそいですが、<ruby>安<rt>やす</rt></ruby>いです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "লোকাল ট্রেন ধীর কিন্তু সস্তা।",
+        "meaningEn": "",
+        "ruby": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>は おそいですが、<ruby>安<rt>やす</rt></ruby>いです。",
+        "tts": "各駅停車は おそいですが、安いです。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_バス停",
+      "word": "バス停",
+      "reading": "バスてい",
+      "romaji": "basutei",
+      "meaning_bn": "বাস স্টপ",
+      "meaning_en": "bus stop",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>バス停<rt>バスてい</rt></ruby>",
+      "tts": "バスてい",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "バス停で バスを まっています。",
+        "japanese_ruby": "<ruby>バス停<rt>バスてい</rt></ruby>で バスを まっています。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বাস স্টপে বাসের অপেক্ষা করছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>バス停<rt>バスてい</rt></ruby>で バスを まっています。",
+        "tts": "バス停で バスを まっています。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      }
+    },
+    {
+      "id": "w_life_降車",
+      "word": "降車",
+      "reading": "こうしゃ",
+      "romaji": "kousha",
+      "meaning_bn": "গাড়ি থেকে নামা",
+      "meaning_en": "alighting (from a train, bus, etc.); getting off; getting out (of a car)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こうしゃ",
+      "lifeDomains": [
+        "transport"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "つぎの 駅で 降車します。",
+        "japanese_ruby": "つぎの <ruby>駅<rt>えき</rt></ruby>で <ruby>降車<rt>こうしゃ</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পরের স্টেশনে নামব।",
+        "meaningEn": "",
+        "ruby": "つぎの <ruby>駅<rt>えき</rt></ruby>で <ruby>降車<rt>こうしゃ</rt></ruby>します。",
+        "tts": "つぎの 駅で 降車します。",
+        "situationBn": "যাতায়াত",
+        "lifeDomains": [
+          "transport"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_管理人",
+      "word": "管理人",
+      "reading": "かんりにん",
+      "romaji": "kanrinin",
+      "meaning_bn": "ব্যবস্থাপক / দারোয়ান-কর্মকর্তা",
+      "meaning_en": "administrator; janitor; manager",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かんりにん",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "管理人が 玄関を 掃除しています。",
+        "japanese_ruby": "<ruby>管理人<rt>かんりにん</rt></ruby>が <ruby>玄関<rt>げんかん</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>しています。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ব্যবস্থাপক প্রবেশদ্বার পরিষ্কার করছেন।",
+        "meaningEn": "",
+        "ruby": "<ruby>管理人<rt>かんりにん</rt></ruby>が <ruby>玄関<rt>げんかん</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>しています。",
+        "tts": "管理人が 玄関を 掃除しています。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      }
+    },
+    {
+      "id": "w_life_鍵",
+      "word": "鍵",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "meaning_bn": "চাবি",
+      "meaning_en": "key",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "かぎ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "部屋の 鍵を なくしたので、管理人に いいました。",
+        "japanese_ruby": "<ruby>部屋<rt>へや</rt></ruby>の <ruby>鍵<rt>かぎ</rt></ruby>を なくしたので、<ruby>管理人<rt>かんりにん</rt></ruby>に いいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ঘরের চাবি হারিয়ে ফেলায় ব্যবস্থাপককে বলেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>部屋<rt>へや</rt></ruby>の <ruby>鍵<rt>かぎ</rt></ruby>を なくしたので、<ruby>管理人<rt>かんりにん</rt></ruby>に いいました。",
+        "tts": "部屋の 鍵を なくしたので、管理人に いいました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          2
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_ゴミ出し",
+      "word": "ゴミ出し",
+      "reading": "ごみだし",
+      "romaji": "gomidashi",
+      "meaning_bn": "গ্যারবেজ বের করে দেওয়া",
+      "meaning_en": "taking out the garbage",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>ゴミ出し<rt>ごみだし</rt></ruby>",
+      "tts": "ごみだし",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "あしたは ゴミ出しの ひです。",
+        "japanese_ruby": "あしたは <ruby>ゴミ出<rt>ごみだ</rt></ruby>しの ひです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আগামীকাল গ্যারবেজ বের করার দিন।",
+        "meaningEn": "",
+        "ruby": "あしたは <ruby>ゴミ出<rt>ごみだ</rt></ruby>しの ひです。",
+        "tts": "あしたは ゴミ出しの ひです。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_契約書",
+      "word": "契約書",
+      "reading": "けいやくしょ",
+      "romaji": "keiyakusho",
+      "meaning_bn": "লিখিত চুক্তিপত্র",
+      "meaning_en": "(written) contract; agreement",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "けいやくしょ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "契約書に 署名しました。",
+        "japanese_ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>に <ruby>署名<rt>しょめい</rt></ruby>しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "চুক্তিপত্রে স্বাক্ষর করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>に <ruby>署名<rt>しょめい</rt></ruby>しました。",
+        "tts": "契約書に 署名しました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      }
+    },
+    {
+      "id": "w_life_風呂",
+      "word": "風呂",
+      "reading": "ふろ",
+      "romaji": "furo",
+      "meaning_bn": "স্নান / বাথটাব",
+      "meaning_en": "bath; bathing; bathtub",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ふろ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょうは あついので 風呂に はいりました。",
+        "japanese_ruby": "きょうは あついので <ruby>風呂<rt>ふろ</rt></ruby>に はいりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজ গরম বলে স্নান করেছি।",
+        "meaningEn": "",
+        "ruby": "きょうは あついので <ruby>風呂<rt>ふろ</rt></ruby>に はいりました。",
+        "tts": "きょうは あついので 風呂に はいりました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          2,
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_寝室",
+      "word": "寝室",
+      "reading": "しんしつ",
+      "romaji": "shinshitsu",
+      "meaning_bn": "শয়নকক্ষ / বেডরুম",
+      "meaning_en": "bedroom",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しんしつ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "寝室は しずかで くらしやすいです。",
+        "japanese_ruby": "<ruby>寝室<rt>しんしつ</rt></ruby>は しずかで くらしやすいです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বেডরুমটা শান্ত ও আরামদায়ক।",
+        "meaningEn": "",
+        "ruby": "<ruby>寝室<rt>しんしつ</rt></ruby>は しずかで くらしやすいです。",
+        "tts": "寝室は しずかで くらしやすいです。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_リビング",
+      "word": "リビング",
+      "reading": "リビング",
+      "romaji": "ribingu",
+      "meaning_bn": "লিভিং রুম",
+      "meaning_en": "living room",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>リビング<rt>リビング</rt></ruby>",
+      "tts": "リビング",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "リビングで みんなと 話します。",
+        "japanese_ruby": "<ruby>リビング<rt>リビング</rt></ruby>で みんなと <ruby>話<rt>はな</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "লিভিং রুমে সবাইর সাথে কথা বলি।",
+        "meaningEn": "",
+        "ruby": "<ruby>リビング<rt>リビング</rt></ruby>で みんなと <ruby>話<rt>はな</rt></ruby>します。",
+        "tts": "リビングで みんなと 話します。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_賃貸",
+      "word": "賃貸",
+      "reading": "ちんたい",
+      "romaji": "chintai",
+      "meaning_bn": "ভাড়ার বাড়ি / ভাড়া দেওয়া",
+      "meaning_en": "leasing (out); renting out; hiring out",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ちんたい",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "賃貸の 部屋を さがしています。",
+        "japanese_ruby": "<ruby>賃貸<rt>ちんたい</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>を さがしています。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ভাড়ার ঘর খুঁজছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>賃貸<rt>ちんたい</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>を さがしています。",
+        "tts": "賃貸の 部屋を さがしています。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_ベランダ",
+      "word": "ベランダ",
+      "reading": "ベランダ",
+      "romaji": "beranda",
+      "meaning_bn": "ব্যালকনি",
+      "meaning_en": "balcony",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>ベランダ<rt>ベランダ</rt></ruby>",
+      "tts": "ベランダ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "ベランダで 洗濯を ほしました。",
+        "japanese_ruby": "<ruby>ベランダ<rt>ベランダ</rt></ruby>で <ruby>洗濯<rt>せんたく</rt></ruby>を ほしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ব্যালকনিতে কাপড় শুকিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>ベランダ<rt>ベランダ</rt></ruby>で <ruby>洗濯<rt>せんたく</rt></ruby>を ほしました。",
+        "tts": "ベランダで 洗濯を ほしました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_洗面所",
+      "word": "洗面所",
+      "reading": "せんめんじょ",
+      "romaji": "senmenjo",
+      "meaning_bn": "ওয়াশরুম / ধোয়ার ঘর",
+      "meaning_en": "washroom; bathroom",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "せんめんじょ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "洗面所で 手を あらいました。",
+        "japanese_ruby": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>で <ruby>手<rt>て</rt></ruby>を あらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ওয়াশরুমে হাত ধুয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>で <ruby>手<rt>て</rt></ruby>を あらいました。",
+        "tts": "洗面所で 手を あらいました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      }
+    },
+    {
+      "id": "w_life_収納",
+      "word": "収納",
+      "reading": "しゅうのう",
+      "romaji": "shuunou",
+      "meaning_bn": "রাখার জায়গা / স্টোরেজ",
+      "meaning_en": "storage; putting away",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しゅうのう",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "収納が おおくて べんりです。",
+        "japanese_ruby": "<ruby>収納<rt>しゅうのう</rt></ruby>が おおくて べんりです。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "রাখার জায়গা বেশি, সুবিধাজনক।",
+        "meaningEn": "",
+        "ruby": "<ruby>収納<rt>しゅうのう</rt></ruby>が おおくて べんりです。",
+        "tts": "収納が おおくて べんりです。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_敷金",
+      "word": "敷金",
+      "reading": "しききん",
+      "romaji": "shikikin",
+      "meaning_bn": "জামানত / সিকিউরিটি ডিপোজিট",
+      "meaning_en": "(security) deposit; caution money",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しききん",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "部屋を かりるとき、敷金を はらいました。",
+        "japanese_ruby": "<ruby>部屋<rt>へや</rt></ruby>を かりるとき、<ruby>敷金<rt>しききん</rt></ruby>を はらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ঘর ভাড়া নেওয়ার সময় জামানত দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>部屋<rt>へや</rt></ruby>を かりるとき、<ruby>敷金<rt>しききん</rt></ruby>を はらいました。",
+        "tts": "部屋を かりるとき、敷金を はらいました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          2
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_礼金",
+      "word": "礼金",
+      "reading": "れいきん",
+      "romaji": "reikin",
+      "meaning_bn": "ভাড়ার অগ্রিম ফি (রেইকিন)",
+      "meaning_en": "money (given as thanks); reward money; fee",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "れいきん",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "礼金は かえってきません。",
+        "japanese_ruby": "<ruby>礼金<rt>れいきん</rt></ruby>は かえってきません。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "রেইকিন ফেরত আসে না।",
+        "meaningEn": "",
+        "ruby": "<ruby>礼金<rt>れいきん</rt></ruby>は かえってきません。",
+        "tts": "礼金は かえってきません。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_更新料",
+      "word": "更新料",
+      "reading": "こうしんりょう",
+      "romaji": "koushinryou",
+      "meaning_bn": "চুক্তি নবায়ন ফি",
+      "meaning_en": "renewal charge; renewal fee",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こうしんりょう",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "契約の 更新料を はらいました。",
+        "japanese_ruby": "<ruby>契約<rt>けいやく</rt></ruby>の <ruby>更新料<rt>こうしんりょう</rt></ruby>を はらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "চুক্তি নবায়নের ফি দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>契約<rt>けいやく</rt></ruby>の <ruby>更新料<rt>こうしんりょう</rt></ruby>を はらいました。",
+        "tts": "契約の 更新料を はらいました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      }
+    },
+    {
+      "id": "w_life_ゴミ袋",
+      "word": "ゴミ袋",
+      "reading": "ごみぶくろ",
+      "romaji": "gomibukuro",
+      "meaning_bn": "গ্যারবেজ ব্যাগ",
+      "meaning_en": "garbage bag; trash bag; bin bag",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>ゴミ袋<rt>ごみぶくろ</rt></ruby>",
+      "tts": "ごみぶくろ",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "ゴミ袋を 買ってきました。",
+        "japanese_ruby": "<ruby>ゴミ袋<rt>ごみぶくろ</rt></ruby>を <ruby>買<rt>か</rt></ruby>ってきました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "গ্যারবেজ ব্যাগ কিনে এনেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>ゴミ袋<rt>ごみぶくろ</rt></ruby>を <ruby>買<rt>か</rt></ruby>ってきました。",
+        "tts": "ゴミ袋を 買ってきました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_搬入",
+      "word": "搬入",
+      "reading": "はんにゅう",
+      "romaji": "hannyuu",
+      "meaning_bn": "আসবাবপত্র ভেতরে নিয়ে আসা",
+      "meaning_en": "carrying in (esp. heavy objects, artwork, furniture); bringing in; taking in",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "はんにゅう",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "あした 家具の 搬入を します。",
+        "japanese_ruby": "あした <ruby>家具<rt>かぐ</rt></ruby>の <ruby>搬入<rt>はんにゅう</rt></ruby>を します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আগামীকাল আসবাবপত্র নিয়ে আসব।",
+        "meaningEn": "",
+        "ruby": "あした <ruby>家具<rt>かぐ</rt></ruby>の <ruby>搬入<rt>はんにゅう</rt></ruby>を します。",
+        "tts": "あした 家具の 搬入を します。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_大家さん",
+      "word": "大家さん",
+      "reading": "おおやさん",
+      "romaji": "ooyasan",
+      "meaning_bn": "বাড়ির মালিক",
+      "meaning_en": "landlord; landlady",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "おおやさん",
+      "lifeDomains": [
+        "housing"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "大家さんに 鍵を あずけました。",
+        "japanese_ruby": "<ruby>大家さん<rt>おおやさん</rt></ruby>に <ruby>鍵<rt>かぎ</rt></ruby>を あずけました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বাড়ির মালিকের কাছে চাবি রেখে দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>大家さん<rt>おおやさん</rt></ruby>に <ruby>鍵<rt>かぎ</rt></ruby>を あずけました。",
+        "tts": "大家さんに 鍵を あずけました。",
+        "situationBn": "বাসা / ডর্ম",
+        "lifeDomains": [
+          "housing"
+        ]
+      }
+    },
+    {
+      "id": "w_life_市役所",
+      "word": "市役所",
+      "reading": "しやくしょ",
+      "romaji": "shiyakusho",
+      "meaning_bn": "সিটি হল / পৌরসভা",
+      "meaning_en": "municipal office; council; city hall",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しやくしょ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "市役所で 住民票を とりました。",
+        "japanese_ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "সিটি হল থেকে বাসিন্দা প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
+        "tts": "市役所で 住民票を とりました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_区役所",
+      "word": "区役所",
+      "reading": "くやくしょ",
+      "romaji": "kuyakusho",
+      "meaning_bn": "ওয়ার্ড অফিস",
+      "meaning_en": "ward office; council (regional)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "くやくしょ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "区役所で 届けを だしました。",
+        "japanese_ruby": "<ruby>区役所<rt>くやくしょ</rt></ruby>で <ruby>届<rt>とど</rt></ruby>けを だしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ওয়ার্ড অফিসে নোটিশ জমা দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>区役所<rt>くやくしょ</rt></ruby>で <ruby>届<rt>とど</rt></ruby>けを だしました。",
+        "tts": "区役所で 届けを だしました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_住民票",
+      "word": "住民票",
+      "reading": "じゅうみんひょう",
+      "romaji": "juuminhyou",
+      "meaning_bn": "বাসিন্দা প্রমাণপত্র",
+      "meaning_en": "certificate of residence",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "じゅうみんひょう",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "市役所で 住民票を とりました。",
+        "japanese_ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "সিটি হল থেকে বাসিন্দা প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
+        "tts": "市役所で 住民票を とりました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_届け出",
+      "word": "届け出",
+      "reading": "とどけで",
+      "romaji": "todokede",
+      "meaning_bn": "নোটিশ / রিপোর্ট জমা দেওয়া",
+      "meaning_en": "report; notification",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "とどけで",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "引越しの 届け出を しました。",
+        "japanese_ruby": "<ruby>引越<rt>ひっこ</rt></ruby>しの <ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>を しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "বাসা বদলের নোটিশ দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>引越<rt>ひっこ</rt></ruby>しの <ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>を しました。",
+        "tts": "引越しの 届け出を しました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_証明書",
+      "word": "証明書",
+      "reading": "しょうめいしょ",
+      "romaji": "shoumeisho",
+      "meaning_bn": "প্রমাণপত্র",
+      "meaning_en": "certificate; credentials; testimonial",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しょうめいしょ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "学校から 証明書を もらいました。",
+        "japanese_ruby": "<ruby>学校<rt>がっこう</rt></ruby>から <ruby>証明書<rt>しょうめいしょ</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "স্কুল থেকে প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>学校<rt>がっこう</rt></ruby>から <ruby>証明書<rt>しょうめいしょ</rt></ruby>を もらいました。",
+        "tts": "学校から 証明書を もらいました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_ビザ",
+      "word": "ビザ",
+      "reading": "ビザ",
+      "romaji": "biza",
+      "meaning_bn": "ভিসা",
+      "meaning_en": "visa",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "<ruby>ビザ<rt>ビザ</rt></ruby>",
+      "tts": "ビザ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "ビザの 更新を しました。",
+        "japanese_ruby": "<ruby>ビザ<rt>ビザ</rt></ruby>の <ruby>更新<rt>こうしん</rt></ruby>を しました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "ভিসা নবায়ন করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>ビザ<rt>ビザ</rt></ruby>の <ruby>更新<rt>こうしん</rt></ruby>を しました。",
+        "tts": "ビザの 更新を しました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_年金",
+      "word": "年金",
+      "reading": "ねんきん",
+      "romaji": "nenkin",
+      "meaning_bn": "পেনশন",
+      "meaning_en": "annuity; pension",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ねんきん",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "きょう 年金が はいりました。",
+        "japanese_ruby": "きょう <ruby>年金<rt>ねんきん</rt></ruby>が はいりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আজ পেনশন এসেছে।",
+        "meaningEn": "",
+        "ruby": "きょう <ruby>年金<rt>ねんきん</rt></ruby>が はいりました。",
+        "tts": "きょう 年金が はいりました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_添付",
+      "word": "添付",
+      "reading": "てんぷ",
+      "romaji": "tenpu",
+      "meaning_bn": "(কাগজ) সঙ্গে যুক্ত করা",
+      "meaning_en": "attaching (documents, etc.); appending; affixing",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "てんぷ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "書類を 添付します。",
+        "japanese_ruby": "<ruby>書類<rt>しょるい</rt></ruby>を <ruby>添付<rt>てんぷ</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কাগজপত্র সংযুক্ত করব।",
+        "meaningEn": "",
+        "ruby": "<ruby>書類<rt>しょるい</rt></ruby>を <ruby>添付<rt>てんぷ</rt></ruby>します。",
+        "tts": "書類を 添付します。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_認可",
+      "word": "認可",
+      "reading": "にんか",
+      "romaji": "ninka",
+      "meaning_bn": "অনুমোদন / লাইসেন্স",
+      "meaning_en": "approval; license; licence",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "にんか",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "認可が おりました。",
+        "japanese_ruby": "<ruby>認可<rt>にんか</rt></ruby>が おりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "অনুমোদন এসে গেছে।",
+        "meaningEn": "",
+        "ruby": "<ruby>認可<rt>にんか</rt></ruby>が おりました。",
+        "tts": "認可が おりました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0,
+          1
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_申請書",
+      "word": "申請書",
+      "reading": "しんせいしょ",
+      "romaji": "shinseisho",
+      "meaning_bn": "আবেদনপত্র",
+      "meaning_en": "written application",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "しんせいしょ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "申請書に 記入します。",
+        "japanese_ruby": "<ruby>申請書<rt>しんせいしょ</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "আবেদনপত্র পূরণ করব।",
+        "meaningEn": "",
+        "ruby": "<ruby>申請書<rt>しんせいしょ</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>します。",
+        "tts": "申請書に 記入します。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_添付書類",
+      "word": "添付書類",
+      "reading": "てんぷしょるい",
+      "romaji": "tenpushorui",
+      "meaning_bn": "সংযুক্ত কাগজপত্র",
+      "meaning_en": "attached papers",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "てんぷしょるい",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "添付書類を すべて 揃えました。",
+        "japanese_ruby": "<ruby>添付書類<rt>てんぷしょるい</rt></ruby>を すべて <ruby>揃<rt>そろ</rt></ruby>えました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "সংযুক্ত কাগজপত্র সব জোগাড় করেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>添付書類<rt>てんぷしょるい</rt></ruby>を すべて <ruby>揃<rt>そろ</rt></ruby>えました。",
+        "tts": "添付書類を すべて 揃えました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_更新",
+      "word": "更新",
+      "reading": "こうしん",
+      "romaji": "koushin",
+      "meaning_bn": "নবায়ন",
+      "meaning_en": "renewal; update; replacement",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こうしん",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "パスポートを 更新します。",
+        "japanese_ruby": "<ruby>パスポート<rt>パスポート</rt></ruby>を <ruby>更新<rt>こうしん</rt></ruby>します。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পাসপোর্ট নবায়ন করব।",
+        "meaningEn": "",
+        "ruby": "<ruby>パスポート<rt>パスポート</rt></ruby>を <ruby>更新<rt>こうしん</rt></ruby>します。",
+        "tts": "パスポートを 更新します。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          0
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_印鑑証明",
+      "word": "印鑑証明",
+      "reading": "いんかんしょうめい",
+      "romaji": "inkanshoumei",
+      "meaning_bn": "সিলের নিবন্ধন প্রমাণপত্র",
+      "meaning_en": "certification of official registration of a seal",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "いんかんしょうめい",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "印鑑証明を もらいました。",
+        "japanese_ruby": "<ruby>印鑑証明<rt>いんかんしょうめい</rt></ruby>を もらいました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "সিলের নিবন্ধন প্রমাণপত্র নিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>印鑑証明<rt>いんかんしょうめい</rt></ruby>を もらいました。",
+        "tts": "印鑑証明を もらいました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_戸籍謄本",
+      "word": "戸籍謄本",
+      "reading": "こせきとうほん",
+      "romaji": "kosekitouhon",
+      "meaning_bn": "পারিবারিক নিবন্ধনের সরকারি কপি",
+      "meaning_en": "official copy of the family register",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "こせきとうほん",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "戸籍謄本を だしました。",
+        "japanese_ruby": "<ruby>戸籍謄本<rt>こせきとうほん</rt></ruby>を だしました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "পারিবারিক নিবন্ধনের সরকারি কপি জমা দিয়েছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>戸籍謄本<rt>こせきとうほん</rt></ruby>を だしました。",
+        "tts": "戸籍謄本を だしました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    },
+    {
+      "id": "w_life_控え",
+      "word": "控え",
+      "reading": "ひかえ",
+      "romaji": "hikae",
+      "meaning_bn": "নকল / কপি",
+      "meaning_en": "duplicate; copy; stub (of a ticket, etc.)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ひかえ",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "控えを もって かえりました。",
+        "japanese_ruby": "<ruby>控<rt>ひか</rt></ruby>えを もって かえりました。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "কপি নিয়ে ফিরেছি।",
+        "meaningEn": "",
+        "ruby": "<ruby>控<rt>ひか</rt></ruby>えを もって かえりました。",
+        "tts": "控えを もって かえりました。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      },
+      "pitchAccent": {
+        "accents": [
+          2,
+          3
+        ],
+        "source": "unidic"
+      }
+    },
+    {
+      "id": "w_life_有効期限",
+      "word": "有効期限",
+      "reading": "ゆうこうきげん",
+      "romaji": "yuukoukigen",
+      "meaning_bn": "মেয়াদ / বৈধতার শেষ তারিখ",
+      "meaning_en": "term of validity; expiration date (of medicine, credit card, etc.)",
+      "type": "",
+      "pos": "noun (common) (futsuumeishi)",
+      "topics": [],
+      "jlpt": null,
+      "ruby": "",
+      "tts": "ゆうこうきげん",
+      "lifeDomains": [
+        "government"
+      ],
+      "source": "JMdict (EDRDG, CC BY-SA 4.0)",
+      "example": {
+        "japanese": "有効期限を かくにんしてください。",
+        "japanese_ruby": "<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>を かくにんしてください。",
+        "reading": "",
+        "romaji": "",
+        "meaning_bn": "মেয়াদ শেষের তারিখ দেখে নিন।",
+        "meaningEn": "",
+        "ruby": "<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>を かくにんしてください。",
+        "tts": "有効期限を かくにんしてください。",
+        "situationBn": "সরকারি কাগজ",
+        "lifeDomains": [
+          "government"
+        ]
+      }
+    }
+  ]
+}

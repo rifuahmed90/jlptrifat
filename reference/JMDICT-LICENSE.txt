@@ -1,0 +1,27 @@
+JMdict (Japanese-Multilingual Dictionary) — Attribution & Licence Notice
+=======================================================================
+
+Source: JMdict_e.gz (English-language component)
+Project: The JMDict Project, Electronic Dictionary Research and Development Group (EDRDG)
+Project page: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+Download: http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz
+General dictionary licence statement: https://www.edrdg.org/edrdg/licence.html
+
+Copyright: James William Breen and The Electronic Dictionary Research and Development Group.
+
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Licence deed: https://creativecommons.org/licenses/by-sa/4.0/
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This application uses 110 word forms, readings and English glosses extracted
+verbatim from JMdict for the Life track vocabulary (see reference/jmdict-step15.json).
+Bangla meanings and example sentences are original additions; the addition of
+material does not diminish EDRDG's copyright over the JMdict material.
+
+Attribution requirements met:
+- About screen of this app acknowledges the usage and source of JMdict and links
+  to the EDRDG JMdict Project page and the CC BY-SA 4.0 licence.
+- This notice and licence reference are provided in the repository.
+- No endorsement by EDRDG or James William Breen is implied.
+
+The dictionary files are provided without warranty as to accuracy or suitability.

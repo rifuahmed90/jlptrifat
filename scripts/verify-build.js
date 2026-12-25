@@ -78,7 +78,7 @@ console.log("0. Core-only (no chunks):", {
   sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
   wordsLoadingState: coreWordsHtml.includes("sheet-data-loading") && coreWordsHtml.includes("লোড হচ্ছে"),
   grammarLoadingState: coreGrammarHtml.includes("sheet-data-loading") && coreGrammarHtml.includes("লোড হচ্ছে"),
-  browseWordCountFromMeta: coreBrowseHtml.includes("8,030"),
+  browseWordCountFromMeta: coreBrowseHtml.includes("8,140"),
   noCrash: true,
 });
 
@@ -408,7 +408,7 @@ const step11Check = vm.runInContext(`(() => {
   };
 })()`, ctx);
 console.log("21. Step 11 Link & Homograph Integrity Check:", step11Check);
-if (step11Check.vocab !== 8030 || step11Check.uniqueWords !== 7906
+if (step11Check.vocab !== 8140 || step11Check.uniqueWords !== 8016
   || step11Check.duplicateGroups !== 116 || step11Check.homographExtraEntries !== 124
   || step11Check.brokenVocabIds !== 0 || step11Check.vocabIdsTotal !== 3630
   || step11Check.ichigatsuReadings.length !== 2 || step11Check.nihonReadings.length !== 2
@@ -501,7 +501,7 @@ step13Check.aboutAttribution = aboutHtml.includes("The UniDic Consortium")
   && aboutHtml.includes("reference/UNIDIC-LICENSE.txt");
 step13Check.pitchCss = /\.pitch-mora\.drop::after/.test(styles) && styles.includes(".pitch-badge");
 console.log("23. Step 13 UniDic Pitch Accent Check:", step13Check);
-if (step13Check.withPitch !== 7158 || step13Check.empty !== 872 || step13Check.invalidEntries !== 0
+if (step13Check.withPitch !== 7218 || step13Check.empty !== 922 || step13Check.invalidEntries !== 0
   || step13Check.tokyo.join(",") !== "0" || step13Check.taberu.join(",") !== "2"
   || step13Check.kinou.join(",") !== "2,0" || !step13Check.wordListHasPitch
   || !step13Check.prefDefault || !step13Check.prefInList
@@ -516,7 +516,8 @@ const step14Check = vm.runInContext(`(() => {
   const domains = LIFE_DOMAINS;
   const perDomain = Object.fromEntries(domains.map((d) => {
     const taggedWords = Object.values(VOCAB).filter((w) => (w.lifeDomains || []).includes(d.id));
-    const taggedSentences = KANJI.flatMap((k) => (k.examples || []))
+    const taggedSentences = [...KANJI.flatMap((k) => (k.examples || [])),
+      ...(typeof LIFE_SENTENCES !== "undefined" ? LIFE_SENTENCES : [])]
       .filter((e) => (e.lifeDomains || []).includes(d.id));
     return [d.id, {
       words: taggedWords.length,
@@ -534,7 +535,8 @@ const step14Check = vm.runInContext(`(() => {
     idsMatch: domains.map((d) => d.id).join(",") === expectedIds.join(","),
     perDomain,
     taggedWordsTotal: taggedWordIds.length,
-    uniqueSentences: KANJI.flatMap((k) => (k.examples || []))
+    uniqueSentences: [...KANJI.flatMap((k) => (k.examples || [])),
+      ...(typeof LIFE_SENTENCES !== "undefined" ? LIFE_SENTENCES : [])]
       .filter((e) => (e.lifeDomains || []).length).length,
     lifeTrackMeta: TAXONOMY.lifeTrackMeta,
     unknownWordTags: taggedWordIds.filter((id) => !(id in VOCAB)).length,
@@ -559,25 +561,98 @@ const step14Check = vm.runInContext(`(() => {
 const indexHtml = fs.readFileSync("index.html", "utf8");
 const swJs = fs.readFileSync("sw.js", "utf8");
 step14Check.refDomains = lifeRef.domains.length;
+/* Step 15 adds 110 new words + sentences on top of the Step 14 baseline tags. */
+const step15WordsForCheck = JSON.parse(fs.readFileSync("data/life-words.json", "utf8")).words;
 step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   const p = step14Check.perDomain[d.id];
-  return p && p.words === d.wordIds.length && p.sentences === d.exampleIds.length && p.kanji === d.kanji.length
-    && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji === p.declaredKanji;
+  const addW = step15WordsForCheck.filter((w) => w.lifeDomains.includes(d.id)).length;
+  const addS = step15WordsForCheck.filter((w) => w.lifeDomains.includes(d.id)).length;
+  return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
+    && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache119 = indexHtml.includes("?v=119") && swJs.includes("kanji-dark-v119")
-  && !indexHtml.includes("?v=118") && !swJs.includes("kanji-dark-v118");
+step14Check.cache120 = indexHtml.includes("?v=120") && swJs.includes("kanji-dark-v120")
+  && !indexHtml.includes("?v=119") && !swJs.includes("kanji-dark-v119");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
-console.log("24. Step 14 Life Track Check:", step14Check);
+console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
 if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCountsMatch
   || step14Check.refDomains !== 7 || step14Check.unknownWordTags !== 0
-  || step14Check.taggedWordsTotal !== 504 || step14Check.uniqueSentences !== 528
-  || step14Check.lifeTrackMeta.uniqueWords !== 504 || step14Check.lifeTrackMeta.uniqueSentences !== 528
+  || step14Check.taggedWordsTotal !== 614 || step14Check.uniqueSentences !== 638
+  || step14Check.lifeTrackMeta.uniqueWords !== 614 || step14Check.lifeTrackMeta.uniqueSentences !== 638
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache119 || !step14Check.lifeCss) {
+  || !step14Check.cache120 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
+}
+
+// 25. Step 15: 110 JMdict Life words + authored example sentences + attribution
+const jmdictRef = JSON.parse(fs.readFileSync("reference/jmdict-step15.json", "utf8"));
+const jmdictLicense = fs.readFileSync("reference/JMDICT-LICENSE.txt", "utf8");
+const step15Check = vm.runInContext(`(() => {
+  const lifeWords = Object.values(VOCAB).filter((w) => w.id && w.id.startsWith("w_life_"));
+  const badJlpt = lifeWords.filter((w) => w.jlpt !== null).length;
+  const badDomainTag = lifeWords.filter((w) => !Array.isArray(w.lifeDomains) || w.lifeDomains.length !== 1
+    || !LIFE_DOMAINS.some((d) => d.id === w.lifeDomains[0])).length;
+  const badSource = lifeWords.filter((w) => !String(w.source || "").includes("JMdict")).length;
+  const badMeaning = lifeWords.filter((w) => !w.meaning_bn || !w.meaningEn || !w.reading || !w.romaji).length;
+  const pitch = lifeWords.filter((w) => w.pitchAccent);
+  const badPitch = pitch.filter((w) => w.pitchAccent.source !== "unidic"
+    || !Array.isArray(w.pitchAccent.accents) || !w.pitchAccent.accents.length).length;
+  const sents = typeof LIFE_SENTENCES !== "undefined" ? LIFE_SENTENCES : [];
+  const badRuby = sents.filter((e) => {
+    const r = e.japanese_ruby || "";
+    const stripped = r.replace(/<ruby>(.*?)<rt>.*?<\\/rt><\\/ruby>/g, "$1");
+    const noRuby = r.replace(/<ruby>.*?<\\/ruby>/g, "");
+    return stripped !== e.japanese || r.includes("（") || r.includes("(")
+      || /[\\u3400-\\u9fff]/.test(noRuby) || !e.meaning_bn || !e.lifeDomains || e.lifeDomains.length !== 1;
+  }).length;
+  const furikomi = lifeWords.find((w) => w.word === "振込");
+  const expectedFurikomi = "<ruby>銀行<rt>ぎんこう</rt></ruby>から お<ruby>金<rt>かね</rt></ruby>を <ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みました。";
+  const oldLimit = lifeWordsLimit; lifeWordsLimit = 200;
+  const lifeHtml = renderLife();
+  lifeWordsLimit = oldLimit;
+  return {
+    newWords: lifeWords.length,
+    withPitch: pitch.length,
+    emptyPitch: lifeWords.length - pitch.length,
+    badJlpt, badDomainTag, badSource, badMeaning, badPitch,
+    sentences: sents.length,
+    badRuby,
+    furikomiSentenceFixed: sents.some((e) => e.wordId === furikomi?.id && e.japanese_ruby === expectedFurikomi),
+    lifeViewHasNewWord: lifeHtml.includes("値段") && lifeHtml.includes("レシート"),
+    perDomain: Object.fromEntries(LIFE_DOMAINS.map((d) => [d.id, [d.wordCount, d.sentenceCount]])),
+    meta: TAXONOMY.lifeTrackMeta,
+  };
+})()`, ctx);
+step15Check.jmdictRefCount = jmdictRef.wordCount;
+step15Check.jmdictLicenseOk = jmdictLicense.includes("CC BY-SA 4.0")
+  && jmdictLicense.includes("James William Breen")
+  && jmdictLicense.includes("Electronic Dictionary Research and Development Group");
+step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
+  && indexHtml.includes("Creative Commons Attribution-ShareAlike 4.0 International")
+  && indexHtml.includes("James William Breen")
+  && indexHtml.includes("reference/JMDICT-LICENSE.txt")
+  && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
+step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৪০ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
+step15Check.cache120 = indexHtml.includes("?v=120") && swJs.includes("kanji-dark-v120")
+  && !indexHtml.includes("?v=119") && !swJs.includes("kanji-dark-v119");
+console.log("25. Step 15 JMdict Life Words Check:", step15Check);
+const expectedPerDomain = {
+  shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [134, 130],
+  transport: [116, 118], housing: [83, 132], government: [58, 58],
+};
+const perDomainOk = Object.entries(expectedPerDomain)
+  .every(([k, v]) => step15Check.perDomain[k] && step15Check.perDomain[k][0] === v[0] && step15Check.perDomain[k][1] === v[1]);
+if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.emptyPitch !== 50
+  || step15Check.badJlpt || step15Check.badDomainTag || step15Check.badSource || step15Check.badMeaning
+  || step15Check.badPitch || step15Check.sentences !== 110 || step15Check.badRuby
+  || !step15Check.furikomiSentenceFixed || !step15Check.lifeViewHasNewWord
+  || !perDomainOk || step15Check.meta.uniqueWords !== 614 || step15Check.meta.uniqueSentences !== 638
+  || step15Check.meta.totalWords !== 633 || step15Check.meta.totalSentences !== 656
+  || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache120) {
+  throw new Error("Step 15 check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");

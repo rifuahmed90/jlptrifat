@@ -1,0 +1,2564 @@
+{
+  "source": "JMdict_e.gz (English glosses), Electronic Dictionary Research and Development Group (EDRDG)",
+  "sourceUrl": "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz",
+  "projectUrl": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+  "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright": "Copyright James William Breen and The Electronic Dictionary Research and Development Group",
+  "extractedAt": "2026-12-25",
+  "wordCount": 110,
+  "entries": {
+    "キャッシュカード": {
+      "keb": [],
+      "reb": [
+        "キャッシュカード",
+        "キャッシュ・カード"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "cash card",
+            "ATM card"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "クレジットカード": {
+      "keb": [],
+      "reb": [
+        "クレジットカード",
+        "クレジット・カード"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "credit card"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "バス停": {
+      "keb": [
+        "バス停"
+      ],
+      "reb": [
+        "バスてい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "bus stop"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "ビザ": {
+      "keb": [],
+      "reb": [
+        "ビザ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "visa"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "ベランダ": {
+      "keb": [],
+      "reb": [
+        "ベランダ",
+        "ベランダー"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "balcony"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "veranda",
+            "verandah",
+            "porch"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "リビング": {
+      "keb": [],
+      "reb": [
+        "リビング"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "living",
+            "lifestyle"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "living room"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "レシート": {
+      "keb": [],
+      "reb": [
+        "レシート"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "receipt",
+            "cash-register slip"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "為替レート": {
+      "keb": [
+        "為替レート"
+      ],
+      "reb": [
+        "かわせレート"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "exchange rate"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "医院": {
+      "keb": [
+        "医院",
+        "醫院"
+      ],
+      "reb": [
+        "いいん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "doctor's office",
+            "doctor's surgery",
+            "clinic"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "印鑑証明": {
+      "keb": [
+        "印鑑証明"
+      ],
+      "reb": [
+        "いんかんしょうめい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "certification of official registration of a seal"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "快速": {
+      "keb": [
+        "快速"
+      ],
+      "reb": [
+        "かいそく"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "high speed",
+            "rapidity"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ]
+        },
+        {
+          "gloss": [
+            "rapid-service train (not as fast as express)",
+            "rapid train"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "改札口": {
+      "keb": [
+        "改札口"
+      ],
+      "reb": [
+        "かいさつぐち"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "ticket barrier",
+            "ticket gate",
+            "wicket"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "各駅停車": {
+      "keb": [
+        "各駅停車"
+      ],
+      "reb": [
+        "かくえきていしゃ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "train that stops at every station",
+            "local train"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ]
+        }
+      ]
+    },
+    "割引券": {
+      "keb": [
+        "割引券",
+        "割り引き券"
+      ],
+      "reb": [
+        "わりびきけん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "discount coupon",
+            "discount ticket"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "管理人": {
+      "keb": [
+        "管理人"
+      ],
+      "reb": [
+        "かんりにん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "administrator",
+            "janitor",
+            "manager",
+            "concierge",
+            "caretaker",
+            "superintendent",
+            "supervisor"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "custodian",
+            "executor"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "救急": {
+      "keb": [
+        "救急"
+      ],
+      "reb": [
+        "きゅうきゅう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "first-aid",
+            "emergency (aid)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "救急車": {
+      "keb": [
+        "救急車",
+        "ＱＱ車"
+      ],
+      "reb": [
+        "きゅうきゅうしゃ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "ambulance"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "区役所": {
+      "keb": [
+        "区役所"
+      ],
+      "reb": [
+        "くやくしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "ward office",
+            "council (regional)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "契約書": {
+      "keb": [
+        "契約書"
+      ],
+      "reb": [
+        "けいやくしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(written) contract",
+            "agreement"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "決済": {
+      "keb": [
+        "決済"
+      ],
+      "reb": [
+        "けっさい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "settlement (of an account)",
+            "liquidation of debts",
+            "payment"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "健康診断": {
+      "keb": [
+        "健康診断"
+      ],
+      "reb": [
+        "けんこうしんだん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "health checkup",
+            "(general) medical examination",
+            "physical examination"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "鍵": {
+      "keb": [
+        "鍵",
+        "鑰"
+      ],
+      "reb": [
+        "かぎ",
+        "カギ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "key"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "lock"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "key (to a problem, success, etc.)",
+            "clue"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "現金払い": {
+      "keb": [
+        "現金払い"
+      ],
+      "reb": [
+        "げんきんばらい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "cash payment",
+            "paying in cash"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "お釣り": {
+      "keb": [
+        "お釣り",
+        "お釣",
+        "御釣り",
+        "御釣"
+      ],
+      "reb": [
+        "おつり"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "change (for a purchase)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "toilet splashback"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "口座": {
+      "keb": [
+        "口座"
+      ],
+      "reb": [
+        "こうざ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "account (e.g. bank)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "控え": {
+      "keb": [
+        "控え",
+        "扣え"
+      ],
+      "reb": [
+        "ひかえ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "reserve",
+            "spare",
+            "backup"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "note",
+            "memorandum"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "duplicate",
+            "copy",
+            "stub (of a ticket, etc.)",
+            "receipt"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun, used as a suffix"
+          ]
+        },
+        {
+          "gloss": [
+            "waiting one's turn"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "更新": {
+      "keb": [
+        "更新"
+      ],
+      "reb": [
+        "こうしん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "renewal",
+            "update",
+            "replacement",
+            "renovation",
+            "breaking (a record)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "始業": {
+      "keb": [
+        "始業"
+      ],
+      "reb": [
+        "しぎょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "start of work",
+            "commencement",
+            "opening"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "市役所": {
+      "keb": [
+        "市役所"
+      ],
+      "reb": [
+        "しやくしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "municipal office",
+            "council",
+            "city hall"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "社員": {
+      "keb": [
+        "社員"
+      ],
+      "reb": [
+        "しゃいん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "company employee"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "member of a corporation",
+            "company stockholder (esp. in legal contexts)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "車いす": {
+      "keb": [
+        "車椅子",
+        "車いす",
+        "車イス"
+      ],
+      "reb": [
+        "くるまいす"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "wheelchair"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "手数料": {
+      "keb": [
+        "手数料"
+      ],
+      "reb": [
+        "てすうりょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(handling) fee",
+            "charge (e.g. for a cancellation)",
+            "commission",
+            "brokerage"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "収納": {
+      "keb": [
+        "収納"
+      ],
+      "reb": [
+        "しゅうのう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "storage",
+            "putting away"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "receipt (of funds, payment, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "harvesting"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "終業": {
+      "keb": [
+        "終業"
+      ],
+      "reb": [
+        "しゅうぎょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "end of the work day",
+            "close of business"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "end of the school term",
+            "end of the school year"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "住民票": {
+      "keb": [
+        "住民票"
+      ],
+      "reb": [
+        "じゅうみんひょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "certificate of residence"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "出金": {
+      "keb": [
+        "出金"
+      ],
+      "reb": [
+        "しゅっきん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "withdrawal (of money)",
+            "payment",
+            "contribution",
+            "investment",
+            "financing"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "証明書": {
+      "keb": [
+        "証明書"
+      ],
+      "reb": [
+        "しょうめいしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "certificate",
+            "credentials",
+            "testimonial"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "乗車券": {
+      "keb": [
+        "乗車券"
+      ],
+      "reb": [
+        "じょうしゃけん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "ticket (for bus, train, etc.)",
+            "passenger ticket"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "basic fare ticket (not valid on limited express trains without a supplemental express ticket)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "職場": {
+      "keb": [
+        "職場"
+      ],
+      "reb": [
+        "しょくば"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "one's post",
+            "place of work",
+            "workplace"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "寝室": {
+      "keb": [
+        "寝室"
+      ],
+      "reb": [
+        "しんしつ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "bedroom"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "申請書": {
+      "keb": [
+        "申請書"
+      ],
+      "reb": [
+        "しんせいしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "written application"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "診断書": {
+      "keb": [
+        "診断書"
+      ],
+      "reb": [
+        "しんだんしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "medical certificate"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "洗面所": {
+      "keb": [
+        "洗面所"
+      ],
+      "reb": [
+        "せんめんじょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "washroom",
+            "bathroom"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "体調": {
+      "keb": [
+        "体調"
+      ],
+      "reb": [
+        "たいちょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "physical condition",
+            "state of health",
+            "shape"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "退社": {
+      "keb": [
+        "退社"
+      ],
+      "reb": [
+        "たいしゃ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "resignation",
+            "leaving office"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "leaving work (e.g. at the end of the day)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "棚卸し": {
+      "keb": [
+        "棚卸し",
+        "棚卸",
+        "店卸",
+        "店卸し",
+        "たな卸",
+        "たな卸し",
+        "棚おろし"
+      ],
+      "reb": [
+        "たなおろし"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "stocktaking",
+            "inventory count"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "faultfinding"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "遅延": {
+      "keb": [
+        "遅延"
+      ],
+      "reb": [
+        "ちえん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "delay",
+            "latency"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb",
+            "nouns which may take the genitive case particle 'no'"
+          ]
+        }
+      ]
+    },
+    "賃貸": {
+      "keb": [
+        "賃貸"
+      ],
+      "reb": [
+        "ちんたい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "leasing (out)",
+            "renting out",
+            "hiring out",
+            "letting"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "添付": {
+      "keb": [
+        "添付",
+        "添附"
+      ],
+      "reb": [
+        "てんぷ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "attaching (documents, etc.)",
+            "appending",
+            "affixing"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "投薬": {
+      "keb": [
+        "投薬"
+      ],
+      "reb": [
+        "とうやく"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "administration",
+            "medication",
+            "dosage"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "届け出": {
+      "keb": [
+        "届け出",
+        "届出"
+      ],
+      "reb": [
+        "とどけで"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "report",
+            "notification"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "内定": {
+      "keb": [
+        "内定"
+      ],
+      "reb": [
+        "ないてい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "tentative decision",
+            "unofficial offer (esp. job offer)",
+            "informal offer"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "入金": {
+      "keb": [
+        "入金"
+      ],
+      "reb": [
+        "にゅうきん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "receipt of money",
+            "money received",
+            "receipts"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "depositing",
+            "deposit",
+            "payment",
+            "partial payment"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "認可": {
+      "keb": [
+        "認可"
+      ],
+      "reb": [
+        "にんか"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "approval",
+            "license",
+            "licence",
+            "permission"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "年金": {
+      "keb": [
+        "年金"
+      ],
+      "reb": [
+        "ねんきん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "annuity",
+            "pension"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ]
+        }
+      ]
+    },
+    "発熱": {
+      "keb": [
+        "発熱"
+      ],
+      "reb": [
+        "はつねつ",
+        "ほつねつ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "generation of heat"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "(attack of) fever",
+            "pyrexia"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "搬入": {
+      "keb": [
+        "搬入"
+      ],
+      "reb": [
+        "はんにゅう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "carrying in (esp. heavy objects, artwork, furniture)",
+            "bringing in",
+            "taking in"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "病棟": {
+      "keb": [
+        "病棟"
+      ],
+      "reb": [
+        "びょうとう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(hospital) ward"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "品揃え": {
+      "keb": [
+        "品揃え",
+        "品ぞろえ"
+      ],
+      "reb": [
+        "しなぞろえ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "assortment",
+            "product lineup"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "敷金": {
+      "keb": [
+        "敷金"
+      ],
+      "reb": [
+        "しききん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(security) deposit",
+            "caution money"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "風呂": {
+      "keb": [
+        "風呂"
+      ],
+      "reb": [
+        "ふろ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "bath",
+            "bathing",
+            "bathtub",
+            "bathroom"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "bathhouse",
+            "public bath"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "room for drying lacquerware"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "base (wooden joint connecting the blade of a hoe, spade, etc., to the handle)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "有給": {
+      "keb": [
+        "有給"
+      ],
+      "reb": [
+        "ゆうきゅう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "salaried",
+            "paid",
+            "with pay"
+          ],
+          "pos": [
+            "nouns which may take the genitive case particle 'no'",
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "paid vacation",
+            "paid holiday",
+            "paid leave"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "有給休暇": {
+      "keb": [
+        "有給休暇"
+      ],
+      "reb": [
+        "ゆうきゅうきゅうか"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "paid vacation",
+            "paid holiday",
+            "paid leave"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "有効期限": {
+      "keb": [
+        "有効期限"
+      ],
+      "reb": [
+        "ゆうこうきげん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "term of validity",
+            "expiration date (of medicine, credit card, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "郵便番号": {
+      "keb": [
+        "郵便番号"
+      ],
+      "reb": [
+        "ゆうびんばんごう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "postal code"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "履歴書": {
+      "keb": [
+        "履歴書"
+      ],
+      "reb": [
+        "りれきしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "personal history document",
+            "curriculum vitae",
+            "resume"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "領収書": {
+      "keb": [
+        "領収書"
+      ],
+      "reb": [
+        "りょうしゅうしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "formal receipt (of payment; oft. hand-written)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "礼金": {
+      "keb": [
+        "礼金"
+      ],
+      "reb": [
+        "れいきん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "money (given as thanks)",
+            "reward money",
+            "fee",
+            "recompense",
+            "remuneration",
+            "honorarium"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "key money",
+            "fee paid for rental rights"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "路線": {
+      "keb": [
+        "路線"
+      ],
+      "reb": [
+        "ろせん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "route (bus, train, air, etc.)",
+            "line"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "line (taken by a group, organization, etc.)",
+            "policy",
+            "course"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "打ち合わせ": {
+      "keb": [
+        "打ち合わせ",
+        "打合せ",
+        "打ち合せ",
+        "打合わせ",
+        "打ちあわせ",
+        "うち合わせ"
+      ],
+      "reb": [
+        "うちあわせ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(preparatory) meeting",
+            "briefing session",
+            "(making) advance arrangements"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "overlap (of a coat, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "making something match exactly"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru"
+          ]
+        }
+      ]
+    },
+    "卸売": {
+      "keb": [
+        "卸売",
+        "卸売り",
+        "卸し売り"
+      ],
+      "reb": [
+        "おろしうり"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "wholesale",
+            "wholesaling"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "支払い": {
+      "keb": [
+        "支払い",
+        "支払"
+      ],
+      "reb": [
+        "しはらい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "payment"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "税込": {
+      "keb": [
+        "税込み",
+        "税込"
+      ],
+      "reb": [
+        "ぜいこみ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "including tax (of a price)",
+            "pretax (income or profits)",
+            "before tax"
+          ],
+          "pos": [
+            "nouns which may take the genitive case particle 'no'",
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "値段": {
+      "keb": [
+        "値段",
+        "直段"
+      ],
+      "reb": [
+        "ねだん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "price",
+            "cost"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "乗り換え": {
+      "keb": [
+        "乗り換え",
+        "乗換",
+        "乗換え",
+        "乗り替え",
+        "乗替え",
+        "乗りかえ"
+      ],
+      "reb": [
+        "のりかえ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "transfer (trains, buses, etc.)",
+            "change",
+            "connection"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "switch (to another ideology, party, system, method, etc.)",
+            "change",
+            "conversion"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        },
+        {
+          "gloss": [
+            "switching (stock)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "chromosomal crossover",
+            "crossing over"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "引出し": {
+      "keb": [
+        "引き出し",
+        "引出し",
+        "抽き出し",
+        "抽斗",
+        "抽出し",
+        "抽匣"
+      ],
+      "reb": [
+        "ひきだし"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "drawer"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "withdrawal (of money from an account)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "variety of knowledge and experience useful for handling things impromptu"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "振込": {
+      "keb": [
+        "振込",
+        "振込み",
+        "振り込み"
+      ],
+      "reb": [
+        "ふりこみ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "payment made via bank deposit transfer"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "discarding a tile that becomes another player's winning tile"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "部署": {
+      "keb": [
+        "部署",
+        "部所"
+      ],
+      "reb": [
+        "ぶしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "one's post",
+            "one's station",
+            "department",
+            "bureau",
+            "section"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "降車": {
+      "keb": [
+        "降車"
+      ],
+      "reb": [
+        "こうしゃ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "alighting (from a train, bus, etc.)",
+            "getting off",
+            "getting out (of a car)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "受取人": {
+      "keb": [
+        "受取人",
+        "受け取り人",
+        "受取り人",
+        "受け取人"
+      ],
+      "reb": [
+        "うけとりにん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "recipient (e.g. of mail)",
+            "addressee",
+            "payee",
+            "beneficiary"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "値札": {
+      "keb": [
+        "値札"
+      ],
+      "reb": [
+        "ねふだ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "price tag",
+            "price label"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "問診": {
+      "keb": [
+        "問診"
+      ],
+      "reb": [
+        "もんしん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "interview (with a doctor)",
+            "history taking"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "戸籍謄本": {
+      "keb": [
+        "戸籍謄本"
+      ],
+      "reb": [
+        "こせきとうほん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "official copy of the family register"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "処方箋": {
+      "keb": [
+        "処方箋",
+        "処方せん"
+      ],
+      "reb": [
+        "しょほうせん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "prescription"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "診察券": {
+      "keb": [
+        "診察券"
+      ],
+      "reb": [
+        "しんさつけん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "patient's registration ticket"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "送り状": {
+      "keb": [
+        "送り状"
+      ],
+      "reb": [
+        "おくりじょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "invoice"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "consignment note",
+            "sender's copy",
+            "receipt of shipment"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "郵便受け": {
+      "keb": [
+        "郵便受け",
+        "郵便受"
+      ],
+      "reb": [
+        "ゆうびんうけ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "mailbox",
+            "letter box",
+            "letterbox",
+            "mail slot"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "保証書": {
+      "keb": [
+        "保証書"
+      ],
+      "reb": [
+        "ほしょうしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "written guarantee",
+            "guarantee letter",
+            "warranty",
+            "warranty card"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "検温": {
+      "keb": [
+        "検温"
+      ],
+      "reb": [
+        "けんおん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "taking someone's temperature",
+            "thermometry"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "福利厚生": {
+      "keb": [
+        "福利厚生"
+      ],
+      "reb": [
+        "ふくりこうせい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "employee welfare",
+            "employee benefits",
+            "fringe benefits"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "看護師": {
+      "keb": [
+        "看護師"
+      ],
+      "reb": [
+        "かんごし"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "(hospital) nurse",
+            "registered nurse",
+            "RN"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "添付書類": {
+      "keb": [
+        "添付書類"
+      ],
+      "reb": [
+        "てんぷしょるい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "attached papers"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        },
+        {
+          "gloss": [
+            "attachment (mail, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "就活": {
+      "keb": [
+        "就活"
+      ],
+      "reb": [
+        "しゅうかつ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "job hunting",
+            "job searching"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "税抜": {
+      "keb": [
+        "税抜き",
+        "税抜"
+      ],
+      "reb": [
+        "ぜいぬき"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "tax excluded",
+            "excluding tax"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ]
+        }
+      ]
+    },
+    "ゴミ袋": {
+      "keb": [
+        "ゴミ袋",
+        "ごみ袋",
+        "塵袋",
+        "芥袋"
+      ],
+      "reb": [
+        "ごみぶくろ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "garbage bag",
+            "trash bag",
+            "bin bag"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "面接官": {
+      "keb": [
+        "面接官"
+      ],
+      "reb": [
+        "めんせつかん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "interviewer (for job, school, etc. interviews)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "遅延証明書": {
+      "keb": [
+        "遅延証明書"
+      ],
+      "reb": [
+        "ちえんしょうめいしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "certificate of lateness (issued by a railroad company, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "口座番号": {
+      "keb": [
+        "口座番号"
+      ],
+      "reb": [
+        "こうざばんごう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "account number (bank, etc.)"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "職務経歴書": {
+      "keb": [
+        "職務経歴書"
+      ],
+      "reb": [
+        "しょくむけいれきしょ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "resume",
+            "curriculum vitae"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "退勤": {
+      "keb": [
+        "退勤"
+      ],
+      "reb": [
+        "たいきん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "leaving work",
+            "clocking out"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ]
+        }
+      ]
+    },
+    "給与明細": {
+      "keb": [
+        "給与明細"
+      ],
+      "reb": [
+        "きゅうよめいさい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "payslip"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "サービス料": {
+      "keb": [
+        "サービス料"
+      ],
+      "reb": [
+        "サービスりょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "service charge"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "更新料": {
+      "keb": [
+        "更新料"
+      ],
+      "reb": [
+        "こうしんりょう"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "renewal charge",
+            "renewal fee"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "残業代": {
+      "keb": [
+        "残業代"
+      ],
+      "reb": [
+        "ざんぎょうだい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "overtime pay",
+            "overtime money",
+            "overtime payment"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "大家さん": {
+      "keb": [
+        "大家さん",
+        "大屋さん"
+      ],
+      "reb": [
+        "おおやさん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "landlord",
+            "landlady"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "買い物かご": {
+      "keb": [
+        "買い物かご",
+        "買い物カゴ",
+        "買い物籠",
+        "買物カゴ",
+        "買物かご",
+        "買い物篭",
+        "買物籠",
+        "買物篭"
+      ],
+      "reb": [
+        "かいものかご"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "shopping basket"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "袋詰め": {
+      "keb": [
+        "袋詰め",
+        "袋詰",
+        "袋づめ"
+      ],
+      "reb": [
+        "ふくろづめ"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "packing (something) in a bag",
+            "bagging"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ]
+        }
+      ]
+    },
+    "案内板": {
+      "keb": [
+        "案内板"
+      ],
+      "reb": [
+        "あんないばん"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "information board",
+            "building directory"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "ゴミ出し": {
+      "keb": [
+        "ゴミ出し",
+        "ごみ出し"
+      ],
+      "reb": [
+        "ごみだし"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "taking out the garbage"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    },
+    "定期代": {
+      "keb": [
+        "定期代"
+      ],
+      "reb": [
+        "ていきだい"
+      ],
+      "senses": [
+        {
+          "gloss": [
+            "periodic fee (esp. for employee travel)",
+            "commuting expenses"
+          ],
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ]
+        }
+      ]
+    }
+  }
+}

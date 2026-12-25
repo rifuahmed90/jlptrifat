@@ -156,9 +156,13 @@ function lifeDomainWords(domainId) {
   return WORD_LIST.filter((w) => (w.lifeDomains || []).includes(domainId));
 }
 function lifeDomainExamples(domainId) {
-  return KANJI.flatMap((k) => (k.examples || [])
+  const fromKanji = KANJI.flatMap((k) => (k.examples || [])
     .filter((ex) => (ex.lifeDomains || []).includes(domainId))
     .map((ex) => ({ ...ex, kanjiChar: k.char, kanjiLevel: k.level })));
+  const fromLife = (typeof LIFE_SENTENCES !== "undefined" ? LIFE_SENTENCES : [])
+    .filter((ex) => (ex.lifeDomains || []).includes(domainId))
+    .map((ex) => ({ ...ex, kanjiChar: [...String(ex.word || "")].find((c) => /[\u3400-\u9fff]/.test(c)) || "", kanjiLevel: "" }));
+  return [...fromKanji, ...fromLife];
 }
 function lifeDueKanji(domainId) {
   const set = new Set((lifeDomainById(domainId)?.kanji) || []);
@@ -1863,7 +1867,7 @@ function renderLife() {
         <div class="sentence-list" id="life-sentence-list">
           ${shownExamples.map((ex) => `
             <div class="life-sentence-wrap">
-              <button class="life-sentence-kanji" data-action="open-kanji" data-char="${ex.kanjiChar}" lang="ja">${ex.kanjiChar}</button>
+              ${ex.kanjiChar ? `<button class="life-sentence-kanji" data-action="open-kanji" data-char="${ex.kanjiChar}" lang="ja">${ex.kanjiChar}</button>` : ""}
               ${sentenceMarkup(ex)}
             </div>`).join("")}
         </div>

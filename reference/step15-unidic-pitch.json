@@ -1,0 +1,371 @@
+{
+  "ビザ": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "ベランダ": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "リビング": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "レシート": {
+    "accents": [
+      2
+    ],
+    "source": "unidic"
+  },
+  "医院": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "快速": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "救急": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "決済": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "鍵": {
+    "accents": [
+      2
+    ],
+    "source": "unidic"
+  },
+  "口座": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "控え": {
+    "accents": [
+      2,
+      3
+    ],
+    "source": "unidic"
+  },
+  "更新": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "始業": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "社員": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "収納": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "終業": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "出金": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "職場": {
+    "accents": [
+      0,
+      3
+    ],
+    "source": "unidic"
+  },
+  "寝室": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "体調": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "退社": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "棚卸し": {
+    "accents": [
+      0,
+      3
+    ],
+    "source": "unidic"
+  },
+  "遅延": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "賃貸": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "添付": {
+    "accents": [
+      0,
+      1
+    ],
+    "source": "unidic"
+  },
+  "投薬": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "届け出": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "内定": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "入金": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "認可": {
+    "accents": [
+      0,
+      1
+    ],
+    "source": "unidic"
+  },
+  "年金": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "発熱": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "搬入": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "病棟": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "品揃え": {
+    "accents": [
+      3
+    ],
+    "source": "unidic"
+  },
+  "敷金": {
+    "accents": [
+      2
+    ],
+    "source": "unidic"
+  },
+  "風呂": {
+    "accents": [
+      2,
+      1
+    ],
+    "source": "unidic"
+  },
+  "有給": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "礼金": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "路線": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "打ち合わせ": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "卸売": {
+    "accents": [
+      0,
+      3
+    ],
+    "source": "unidic"
+  },
+  "支払い": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "税込": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "値段": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "乗り換え": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "引出し": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "振込": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "部署": {
+    "accents": [
+      1
+    ],
+    "source": "unidic"
+  },
+  "降車": {
+    "accents": [
+      0,
+      1
+    ],
+    "source": "unidic"
+  },
+  "値札": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "問診": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "送り状": {
+    "accents": [
+      0,
+      3
+    ],
+    "source": "unidic"
+  },
+  "検温": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "就活": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "税抜": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "ゴミ袋": {
+    "accents": [
+      3
+    ],
+    "source": "unidic"
+  },
+  "退勤": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "袋詰め": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  },
+  "ゴミ出し": {
+    "accents": [
+      0
+    ],
+    "source": "unidic"
+  }
+}
