@@ -27,7 +27,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>",
       "tts": "ねだん",
       "lifeDomains": [
         "shop"
@@ -103,7 +103,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "お<ruby>釣<rt>つ</rt></ruby>り",
       "tts": "おつり",
       "lifeDomains": [
         "shop"
@@ -167,7 +167,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>",
       "tts": "りょうしゅうしょ",
       "lifeDomains": [
         "shop"
@@ -199,7 +199,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>卸売<rt>おろしうり</rt></ruby>",
       "tts": "おろしうり",
       "lifeDomains": [
         "shop"
@@ -238,7 +238,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>支払<rt>しはら</rt></ruby>い",
       "tts": "しはらい",
       "lifeDomains": [
         "shop"
@@ -276,7 +276,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>値札<rt>ねふだ</rt></ruby>",
       "tts": "ねふだ",
       "lifeDomains": [
         "shop"
@@ -314,7 +314,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>割引券<rt>わりびきけん</rt></ruby>",
       "tts": "わりびきけん",
       "lifeDomains": [
         "shop"
@@ -346,7 +346,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>品揃<rt>しなぞろ</rt></ruby>え",
       "tts": "しなぞろえ",
       "lifeDomains": [
         "shop"
@@ -384,7 +384,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>袋詰<rt>ふくろづ</rt></ruby>め",
       "tts": "ふくろづめ",
       "lifeDomains": [
         "shop"
@@ -422,7 +422,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>決済<rt>けっさい</rt></ruby>",
       "tts": "けっさい",
       "lifeDomains": [
         "shop"
@@ -460,7 +460,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>現金払<rt>げんきんばら</rt></ruby>い",
       "tts": "げんきんばらい",
       "lifeDomains": [
         "shop"
@@ -492,7 +492,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>棚卸<rt>たなおろ</rt></ruby>し",
       "tts": "たなおろし",
       "lifeDomains": [
         "shop"
@@ -531,7 +531,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>かご",
       "tts": "かいものかご",
       "lifeDomains": [
         "shop"
@@ -595,7 +595,7 @@
       "pos": "nouns which may take the genitive case particle 'no'",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>税込<rt>ぜいこみ</rt></ruby>",
       "tts": "ぜいこみ",
       "lifeDomains": [
         "shop"
@@ -633,7 +633,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>税抜<rt>ぜいぬき</rt></ruby>",
       "tts": "ぜいぬき",
       "lifeDomains": [
         "shop"
@@ -671,7 +671,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>医院<rt>いいん</rt></ruby>",
       "tts": "いいん",
       "lifeDomains": [
         "hospital"
@@ -709,7 +709,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>処方箋<rt>しょほうせん</rt></ruby>",
       "tts": "しょほうせん",
       "lifeDomains": [
         "hospital"
@@ -741,7 +741,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>看護師<rt>かんごし</rt></ruby>",
       "tts": "かんごし",
       "lifeDomains": [
         "hospital"
@@ -773,7 +773,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>健康診断<rt>けんこうしんだん</rt></ruby>",
       "tts": "けんこうしんだん",
       "lifeDomains": [
         "hospital"
@@ -805,7 +805,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>保証書<rt>ほしょうしょ</rt></ruby>",
       "tts": "ほしょうしょ",
       "lifeDomains": [
         "hospital"
@@ -837,7 +837,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>救急<rt>きゅうきゅう</rt></ruby>",
       "tts": "きゅうきゅう",
       "lifeDomains": [
         "hospital"
@@ -875,7 +875,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>検温<rt>けんおん</rt></ruby>",
       "tts": "けんおん",
       "lifeDomains": [
         "hospital"
@@ -913,7 +913,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>問診<rt>もんしん</rt></ruby>",
       "tts": "もんしん",
       "lifeDomains": [
         "hospital"
@@ -951,7 +951,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>投薬<rt>とうやく</rt></ruby>",
       "tts": "とうやく",
       "lifeDomains": [
         "hospital"
@@ -989,7 +989,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>病棟<rt>びょうとう</rt></ruby>",
       "tts": "びょうとう",
       "lifeDomains": [
         "hospital"
@@ -1027,7 +1027,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
       "tts": "きゅうきゅうしゃ",
       "lifeDomains": [
         "hospital"
@@ -1059,7 +1059,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>診断書<rt>しんだんしょ</rt></ruby>",
       "tts": "しんだんしょ",
       "lifeDomains": [
         "hospital"
@@ -1091,7 +1091,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>診察券<rt>しんさつけん</rt></ruby>",
       "tts": "しんさつけん",
       "lifeDomains": [
         "hospital"
@@ -1123,7 +1123,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>いす",
       "tts": "くるまいす",
       "lifeDomains": [
         "hospital"
@@ -1155,7 +1155,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>発熱<rt>はつねつ</rt></ruby>",
       "tts": "はつねつ",
       "lifeDomains": [
         "hospital"
@@ -1193,7 +1193,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>体調<rt>たいちょう</rt></ruby>",
       "tts": "たいちょう",
       "lifeDomains": [
         "hospital"
@@ -1231,7 +1231,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>口座<rt>こうざ</rt></ruby>",
       "tts": "こうざ",
       "lifeDomains": [
         "bank_post"
@@ -1269,7 +1269,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>振込<rt>ふりこみ</rt></ruby>",
       "tts": "ふりこみ",
       "lifeDomains": [
         "bank_post"
@@ -1307,7 +1307,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>引出<rt>ひきだ</rt></ruby>し",
       "tts": "ひきだし",
       "lifeDomains": [
         "bank_post"
@@ -1345,7 +1345,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>手数料<rt>てすうりょう</rt></ruby>",
       "tts": "てすうりょう",
       "lifeDomains": [
         "bank_post"
@@ -1377,7 +1377,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>入金<rt>にゅうきん</rt></ruby>",
       "tts": "にゅうきん",
       "lifeDomains": [
         "bank_post"
@@ -1415,7 +1415,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>出金<rt>しゅっきん</rt></ruby>",
       "tts": "しゅっきん",
       "lifeDomains": [
         "bank_post"
@@ -1453,7 +1453,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>口座番号<rt>こうざばんごう</rt></ruby>",
       "tts": "こうざばんごう",
       "lifeDomains": [
         "bank_post"
@@ -1485,7 +1485,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>郵便番号<rt>ゆうびんばんごう</rt></ruby>",
       "tts": "ゆうびんばんごう",
       "lifeDomains": [
         "bank_post"
@@ -1517,7 +1517,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>受取人<rt>うけとりにん</rt></ruby>",
       "tts": "うけとりにん",
       "lifeDomains": [
         "bank_post"
@@ -1549,7 +1549,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>送<rt>おく</rt></ruby>り<ruby>状<rt>じょう</rt></ruby>",
       "tts": "おくりじょう",
       "lifeDomains": [
         "bank_post"
@@ -1588,7 +1588,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>郵便受<rt>ゆうびんう</rt></ruby>け",
       "tts": "ゆうびんうけ",
       "lifeDomains": [
         "bank_post"
@@ -1684,7 +1684,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>履歴書<rt>りれきしょ</rt></ruby>",
       "tts": "りれきしょ",
       "lifeDomains": [
         "work"
@@ -1716,7 +1716,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>有給<rt>ゆうきゅう</rt></ruby>",
       "tts": "ゆうきゅう",
       "lifeDomains": [
         "work"
@@ -1754,7 +1754,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>職場<rt>しょくば</rt></ruby>",
       "tts": "しょくば",
       "lifeDomains": [
         "work"
@@ -1793,7 +1793,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>社員<rt>しゃいん</rt></ruby>",
       "tts": "しゃいん",
       "lifeDomains": [
         "work"
@@ -1831,7 +1831,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせ",
       "tts": "うちあわせ",
       "lifeDomains": [
         "work"
@@ -1869,7 +1869,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>",
       "tts": "ふくりこうせい",
       "lifeDomains": [
         "work"
@@ -1901,7 +1901,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>就活<rt>しゅうかつ</rt></ruby>",
       "tts": "しゅうかつ",
       "lifeDomains": [
         "work"
@@ -1939,7 +1939,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>内定<rt>ないてい</rt></ruby>",
       "tts": "ないてい",
       "lifeDomains": [
         "work"
@@ -1977,7 +1977,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>退勤<rt>たいきん</rt></ruby>",
       "tts": "たいきん",
       "lifeDomains": [
         "work"
@@ -2015,7 +2015,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>給与明細<rt>きゅうよめいさい</rt></ruby>",
       "tts": "きゅうよめいさい",
       "lifeDomains": [
         "work"
@@ -2047,7 +2047,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>",
       "tts": "ゆうきゅうきゅうか",
       "lifeDomains": [
         "work"
@@ -2079,7 +2079,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>部署<rt>ぶしょ</rt></ruby>",
       "tts": "ぶしょ",
       "lifeDomains": [
         "work"
@@ -2117,7 +2117,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>面接官<rt>めんせつかん</rt></ruby>",
       "tts": "めんせつかん",
       "lifeDomains": [
         "work"
@@ -2149,7 +2149,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>職務経歴書<rt>しょくむけいれきしょ</rt></ruby>",
       "tts": "しょくむけいれきしょ",
       "lifeDomains": [
         "work"
@@ -2181,7 +2181,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>残業代<rt>ざんぎょうだい</rt></ruby>",
       "tts": "ざんぎょうだい",
       "lifeDomains": [
         "work"
@@ -2213,7 +2213,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>始業<rt>しぎょう</rt></ruby>",
       "tts": "しぎょう",
       "lifeDomains": [
         "work"
@@ -2251,7 +2251,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>終業<rt>しゅうぎょう</rt></ruby>",
       "tts": "しゅうぎょう",
       "lifeDomains": [
         "work"
@@ -2289,7 +2289,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>退社<rt>たいしゃ</rt></ruby>",
       "tts": "たいしゃ",
       "lifeDomains": [
         "work"
@@ -2327,7 +2327,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>遅延<rt>ちえん</rt></ruby>",
       "tts": "ちえん",
       "lifeDomains": [
         "transport"
@@ -2365,7 +2365,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>路線<rt>ろせん</rt></ruby>",
       "tts": "ろせん",
       "lifeDomains": [
         "transport"
@@ -2403,7 +2403,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>え",
       "tts": "のりかえ",
       "lifeDomains": [
         "transport"
@@ -2441,7 +2441,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>改札口<rt>かいさつぐち</rt></ruby>",
       "tts": "かいさつぐち",
       "lifeDomains": [
         "transport"
@@ -2473,7 +2473,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>案内板<rt>あんないばん</rt></ruby>",
       "tts": "あんないばん",
       "lifeDomains": [
         "transport"
@@ -2505,7 +2505,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>",
       "tts": "ちえんしょうめいしょ",
       "lifeDomains": [
         "transport"
@@ -2537,7 +2537,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>定期代<rt>ていきだい</rt></ruby>",
       "tts": "ていきだい",
       "lifeDomains": [
         "transport"
@@ -2569,7 +2569,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>",
       "tts": "じょうしゃけん",
       "lifeDomains": [
         "transport"
@@ -2601,7 +2601,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>快速<rt>かいそく</rt></ruby>",
       "tts": "かいそく",
       "lifeDomains": [
         "transport"
@@ -2639,7 +2639,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>",
       "tts": "かくえきていしゃ",
       "lifeDomains": [
         "transport"
@@ -2703,7 +2703,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>降車<rt>こうしゃ</rt></ruby>",
       "tts": "こうしゃ",
       "lifeDomains": [
         "transport"
@@ -2742,7 +2742,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>管理人<rt>かんりにん</rt></ruby>",
       "tts": "かんりにん",
       "lifeDomains": [
         "housing"
@@ -2774,7 +2774,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>鍵<rt>かぎ</rt></ruby>",
       "tts": "かぎ",
       "lifeDomains": [
         "housing"
@@ -2850,7 +2850,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>",
       "tts": "けいやくしょ",
       "lifeDomains": [
         "housing"
@@ -2882,7 +2882,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>風呂<rt>ふろ</rt></ruby>",
       "tts": "ふろ",
       "lifeDomains": [
         "housing"
@@ -2921,7 +2921,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>寝室<rt>しんしつ</rt></ruby>",
       "tts": "しんしつ",
       "lifeDomains": [
         "housing"
@@ -2997,7 +2997,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>賃貸<rt>ちんたい</rt></ruby>",
       "tts": "ちんたい",
       "lifeDomains": [
         "housing"
@@ -3073,7 +3073,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>",
       "tts": "せんめんじょ",
       "lifeDomains": [
         "housing"
@@ -3105,7 +3105,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>収納<rt>しゅうのう</rt></ruby>",
       "tts": "しゅうのう",
       "lifeDomains": [
         "housing"
@@ -3143,7 +3143,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>敷金<rt>しききん</rt></ruby>",
       "tts": "しききん",
       "lifeDomains": [
         "housing"
@@ -3181,7 +3181,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>礼金<rt>れいきん</rt></ruby>",
       "tts": "れいきん",
       "lifeDomains": [
         "housing"
@@ -3219,7 +3219,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>更新料<rt>こうしんりょう</rt></ruby>",
       "tts": "こうしんりょう",
       "lifeDomains": [
         "housing"
@@ -3289,7 +3289,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>搬入<rt>はんにゅう</rt></ruby>",
       "tts": "はんにゅう",
       "lifeDomains": [
         "housing"
@@ -3327,7 +3327,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>大家<rt>おおや</rt></ruby>さん",
       "tts": "おおやさん",
       "lifeDomains": [
         "housing"
@@ -3359,7 +3359,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>",
       "tts": "しやくしょ",
       "lifeDomains": [
         "government"
@@ -3391,7 +3391,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>区役所<rt>くやくしょ</rt></ruby>",
       "tts": "くやくしょ",
       "lifeDomains": [
         "government"
@@ -3423,7 +3423,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>住民票<rt>じゅうみんひょう</rt></ruby>",
       "tts": "じゅうみんひょう",
       "lifeDomains": [
         "government"
@@ -3455,7 +3455,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>",
       "tts": "とどけで",
       "lifeDomains": [
         "government"
@@ -3493,7 +3493,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>証明書<rt>しょうめいしょ</rt></ruby>",
       "tts": "しょうめいしょ",
       "lifeDomains": [
         "government"
@@ -3563,7 +3563,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>年金<rt>ねんきん</rt></ruby>",
       "tts": "ねんきん",
       "lifeDomains": [
         "government"
@@ -3601,7 +3601,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>添付<rt>てんぷ</rt></ruby>",
       "tts": "てんぷ",
       "lifeDomains": [
         "government"
@@ -3640,7 +3640,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>認可<rt>にんか</rt></ruby>",
       "tts": "にんか",
       "lifeDomains": [
         "government"
@@ -3679,7 +3679,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>申請書<rt>しんせいしょ</rt></ruby>",
       "tts": "しんせいしょ",
       "lifeDomains": [
         "government"
@@ -3711,7 +3711,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>添付書類<rt>てんぷしょるい</rt></ruby>",
       "tts": "てんぷしょるい",
       "lifeDomains": [
         "government"
@@ -3743,7 +3743,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>更新<rt>こうしん</rt></ruby>",
       "tts": "こうしん",
       "lifeDomains": [
         "government"
@@ -3781,7 +3781,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>印鑑証明<rt>いんかんしょうめい</rt></ruby>",
       "tts": "いんかんしょうめい",
       "lifeDomains": [
         "government"
@@ -3813,7 +3813,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>戸籍謄本<rt>こせきとうほん</rt></ruby>",
       "tts": "こせきとうほん",
       "lifeDomains": [
         "government"
@@ -3845,7 +3845,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>控<rt>ひか</rt></ruby>え",
       "tts": "ひかえ",
       "lifeDomains": [
         "government"
@@ -3884,7 +3884,7 @@
       "pos": "noun (common) (futsuumeishi)",
       "topics": [],
       "jlpt": null,
-      "ruby": "",
+      "ruby": "<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>",
       "tts": "ゆうこうきげん",
       "lifeDomains": [
         "government"

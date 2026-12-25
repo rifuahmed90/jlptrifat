@@ -570,8 +570,8 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache123 = indexHtml.includes("?v=123") && swJs.includes("kanji-dark-v123")
-  && !indexHtml.includes("?v=122") && !swJs.includes("kanji-dark-v122");
+step14Check.cache124 = indexHtml.includes("?v=124") && swJs.includes("kanji-dark-v124")
+  && !indexHtml.includes("?v=123") && !swJs.includes("kanji-dark-v123");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache123 || !step14Check.lifeCss) {
+  || !step14Check.cache124 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,8 +635,8 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache123 = indexHtml.includes("?v=123") && swJs.includes("kanji-dark-v123")
-  && !indexHtml.includes("?v=122") && !swJs.includes("kanji-dark-v122");
+step15Check.cache124 = indexHtml.includes("?v=124") && swJs.includes("kanji-dark-v124")
+  && !indexHtml.includes("?v=123") && !swJs.includes("kanji-dark-v123");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
   shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
@@ -651,8 +651,52 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache123) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache124) {
   throw new Error("Step 15 check failed");
+}
+
+// 26. Step 18: word_ruby furigana for N1/N2 kanji words + 99 Life words (好き嫌い excluded)
+const s18N1 = JSON.parse(fs.readFileSync("data/kanji_n1.json", "utf8")).vocabulary;
+const s18N2 = JSON.parse(fs.readFileSync("data/kanji_n2.json", "utf8")).vocabulary;
+const s18Life = JSON.parse(fs.readFileSync("data/life-words.json", "utf8")).words;
+const kanaNorm = (s) => String(s || "").replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+const hasKanjiS18 = (s) => /[\u3400-\u9fff]/.test(s || "");
+const s18StrictOk = (word, reading, ruby) => {
+  if (!ruby || !ruby.includes("<ruby>") || ruby.includes("（") || ruby.includes("(")) return false;
+  const stripped = ruby.replace(/<ruby>(.*?)<rt>.*?<\/rt><\/ruby>/g, "$1");
+  const recon = ruby.replace(/<ruby>.*?<rt>(.*?)<\/rt><\/ruby>/g, "$1");
+  return stripped === word && kanaNorm(recon) === kanaNorm(reading) && /^[ぁ-ゖー]+$/.test(kanaNorm(recon)) && !/<rt>[^<]*[\u3400-\u9fff]/.test(ruby);
+};
+const step18Check = vm.runInContext(`(() => ({
+  vocabTotal: Object.values(VOCAB).length,
+  vocabWithRubyTag: Object.values(VOCAB).filter((w) => (w.ruby || "").includes("<ruby>")).length,
+  lifeWithRubyTag: Object.values(VOCAB).filter((w) => w.id && w.id.startsWith("w_life_") && (w.ruby || "").includes("<ruby>")).length,
+  sukikiraiRuby: (VOCAB["w_n2_0822"] || {}).ruby || null,
+  vocabMap: Object.fromEntries(Object.values(VOCAB).map((w) => [w.id, w.ruby || ""])),
+}))()`, ctx);
+step18Check.n1WithTag = s18N1.filter((v) => (v.word_ruby || "").includes("<ruby>")).length;
+step18Check.n1KanjiNoTag = s18N1.filter((v) => !(v.word_ruby || "").includes("<ruby>") && hasKanjiS18(v.word)).length;
+step18Check.n2WithTag = s18N2.filter((v) => (v.word_ruby || "").includes("<ruby>")).length;
+step18Check.n2KanjiNoTag = s18N2.filter((v) => !(v.word_ruby || "").includes("<ruby>") && hasKanjiS18(v.word)).length;
+step18Check.lifeSrcWithTag = s18Life.filter((w) => (w.ruby || "").includes("<ruby>")).length;
+step18Check.lifeSrcEmpty = s18Life.filter((w) => !w.ruby).length;
+step18Check.strictOkN1 = s18N1.filter((v) => (v.word_ruby || "").includes("<ruby>") && s18StrictOk(v.word, v.reading, v.word_ruby)).length;
+step18Check.strictOkN2 = s18N2.filter((v) => (v.word_ruby || "").includes("<ruby>") && s18StrictOk(v.word, v.reading, v.word_ruby)).length;
+step18Check.strictOkLife = s18Life.filter((w) => (w.ruby || "").includes("<ruby>") && s18StrictOk(w.word, w.reading, w.ruby)).length;
+step18Check.compiledVsSourceMismatch =
+  s18N1.filter((v) => step18Check.vocabMap[v.id] !== v.word_ruby).length
+  + s18N2.filter((v) => step18Check.vocabMap[v.id] !== v.word_ruby).length
+  + s18Life.filter((w) => step18Check.vocabMap[w.id] !== w.ruby).length;
+delete step18Check.vocabMap;
+console.log("26. Step 18 Word Ruby Check:", step18Check);
+if (step18Check.vocabTotal !== 8136 || step18Check.vocabWithRubyTag !== 6990
+  || step18Check.lifeWithRubyTag !== 110 || step18Check.sukikiraiRuby !== "好き嫌い"
+  || step18Check.n1WithTag !== 2721 || step18Check.n1KanjiNoTag !== 0
+  || step18Check.n2WithTag !== 1399 || step18Check.n2KanjiNoTag !== 1
+  || step18Check.lifeSrcWithTag !== 110 || step18Check.lifeSrcEmpty !== 0
+  || step18Check.strictOkN1 !== 2721 || step18Check.strictOkN2 !== 1399 || step18Check.strictOkLife !== 110
+  || step18Check.compiledVsSourceMismatch !== 0) {
+  throw new Error("Step 18 check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
