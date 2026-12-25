@@ -1628,6 +1628,87 @@ ruby rt {
   user-select: none;
 }
 
+/* Step 13: pitch accent line + number badge above a word (UniDic aType) */
+.pitch-over {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 2px;
+  line-height: 1;
+}
+
+.pitch-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  height: 7px;
+}
+
+.pitch-mora {
+  position: relative;
+  display: inline-block;
+  width: 12px;
+  height: 5px;
+  border-top: 2px solid var(--primary);
+}
+
+.pitch-mora.low {
+  border-top: 1px dotted var(--muted);
+}
+
+.pitch-mora.drop::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: 0;
+  width: 2px;
+  height: 7px;
+  border-radius: 1px;
+  background: var(--primary);
+}
+
+.pitch-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: var(--font-bn);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pitch-alt {
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.about-credits {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.about-credits strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.about-credits p {
+  margin: 0;
+}
+
 .vocab-reading {
   display: none;
   margin-top: 2px;

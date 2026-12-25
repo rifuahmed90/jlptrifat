@@ -43,6 +43,13 @@ for (const item of allVocabList) {
   });
 }
 
+/* Step 13: exact UniDic 2.1.2 (BSD 3-Clause) aType lookup, word+reading only.
+   No prediction or guessing: entries absent from reference/unidic-pitch.json stay empty. */
+const unidicPitch = JSON.parse(fs.readFileSync(path.join(ROOT, "reference", "unidic-pitch.json"), "utf8"));
+for (const [id, accents] of Object.entries(unidicPitch)) {
+  if (vocab.has(id)) vocab.get(id).pitchAccent = { accents, source: "unidic" };
+}
+
 /* Step 12: data-derived primary reading.
    Count which reading of a kanji actually occurs in its linked vocabulary words;
    examples are a fallback only when vocabulary alone gives no reading at least

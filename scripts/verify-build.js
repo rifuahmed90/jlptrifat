@@ -465,6 +465,50 @@ if (step12Check.withPrimary !== 1366 || step12Check.empty !== 1011
   throw new Error("Step 12 check failed");
 }
 
+// 23. Step 13: UniDic BSD 3-Clause exact pitch accent
+const step13Check = vm.runInContext(`(() => {
+  const all = Object.values(VOCAB);
+  const withP = all.filter((v) => v.pitchAccent && Array.isArray(v.pitchAccent.accents) && v.pitchAccent.accents.length);
+  const bad = withP.filter((v) => v.pitchAccent.source !== "unidic"
+    || v.pitchAccent.accents.some((n) => !Number.isInteger(n) || n < 0 || n > 30)).length;
+  const byWord = (w) => all.find((v) => v.word === w);
+  const tokyo = byWord("東京"), taberu = byWord("食べる"), kinou = byWord("昨日"), den = byWord("電車");
+  const noPitch = all.find((v) => !v.pitchAccent);
+  const prefDefault = displayPrefs().pitchAccent !== false;
+  return {
+    withPitch: withP.length,
+    empty: all.length - withP.length,
+    multiAccent: withP.filter((v) => v.pitchAccent.accents.length > 1).length,
+    invalidEntries: bad,
+    tokyo: tokyo?.pitchAccent?.accents || [],
+    taberu: taberu?.pitchAccent?.accents || [],
+    kinou: kinou?.pitchAccent?.accents || [],
+    den: den?.pitchAccent?.accents || [],
+    wordListHasPitch: wordListMarkup([tokyo, noPitch]).includes("pitch-over")
+      && wordListMarkup([tokyo]).includes("pitch-bars")
+      && wordListMarkup([kinou]).includes("pitch-alt")
+      && !wordListMarkup([noPitch]).includes("pitch-over"),
+    prefDefault,
+    prefInList: DISPLAY_PREFS.some((p) => p.key === "pitchAccent"),
+  };
+})()`, ctx);
+const licenseTxt = fs.readFileSync("reference/UNIDIC-LICENSE.txt", "utf8");
+const aboutHtml = fs.readFileSync("index.html", "utf8");
+step13Check.bsdNotice = licenseTxt.includes("Copyright (c) 2011-2017, The UniDic Consortium")
+  && licenseTxt.includes("BSD 3-Clause");
+step13Check.aboutAttribution = aboutHtml.includes("The UniDic Consortium")
+  && aboutHtml.includes("BSD 3-Clause License")
+  && aboutHtml.includes("reference/UNIDIC-LICENSE.txt");
+step13Check.pitchCss = /\.pitch-mora\.drop::after/.test(styles) && styles.includes(".pitch-badge");
+console.log("23. Step 13 UniDic Pitch Accent Check:", step13Check);
+if (step13Check.withPitch !== 7158 || step13Check.empty !== 872 || step13Check.invalidEntries !== 0
+  || step13Check.tokyo.join(",") !== "0" || step13Check.taberu.join(",") !== "2"
+  || step13Check.kinou.join(",") !== "2,0" || !step13Check.wordListHasPitch
+  || !step13Check.prefDefault || !step13Check.prefInList
+  || !step13Check.bsdNotice || !step13Check.aboutAttribution || !step13Check.pitchCss) {
+  throw new Error("Step 13 check failed");
+}
+
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
 

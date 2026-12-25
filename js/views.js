@@ -205,6 +205,41 @@ function formatKunReadings(arr) {
   }).join("");
 }
 
+/* Step 13: pitch accent markup (UniDic aType, exact word+reading match only).
+   aType 0 = flat (all high); 1 = head-high (drop after 1st mora);
+   n = high through mora n, drop after mora n. No data -> no markup. */
+const PITCH_SMALL_KANA = new Set(["ゃ", "ゅ", "ょ", "ぁ", "ぃ", "ぅ", "ぇ", "ぉ", "ゎ", "ャ", "ュ", "ョ", "ァ", "ィ", "ゥ", "ェ", "ォ", "ヮ", "ゔ"]);
+
+function pitchMoras(reading) {
+  const moras = [];
+  for (const ch of [...String(reading || "").replace(/\s/g, "")]) {
+    if (ch === "ー" || ch === "＿") {
+      if (moras.length) moras[moras.length - 1] += ch;
+    } else if (PITCH_SMALL_KANA.has(ch) && moras.length) {
+      moras[moras.length - 1] += ch;
+    } else {
+      moras.push(ch);
+    }
+  }
+  return moras;
+}
+
+function pitchAccentMarkup(w) {
+  if (!w || !w.pitchAccent || !Array.isArray(w.pitchAccent.accents) || !w.pitchAccent.accents.length) return "";
+  if (typeof displayPrefs === "function" && displayPrefs().pitchAccent === false) return "";
+  const accents = w.pitchAccent.accents;
+  const main = accents[0];
+  const alts = accents.slice(1);
+  const moras = pitchMoras(w.reading);
+  const valid = Number.isInteger(main) && main >= 0 && moras.length > 0 && main <= moras.length;
+  const bars = valid ? moras.map((_, i) => {
+    const high = main === 0 || i < main;
+    const drop = main > 0 && i === main - 1;
+    return `<i class="pitch-mora ${high ? "high" : "low"}${drop ? " drop" : ""}"></i>`;
+  }).join("") : "";
+  return `<span class="pitch-over" title="UniDic pitch accent · ${accents.join(", ")}" aria-label="Pitch accent ${accents.join(", ")}">${bars ? `<span class="pitch-bars" aria-hidden="true">${bars}</span>` : ""}<span class="pitch-badge">${main}</span>${alts.length ? `<span class="pitch-alt">/${alts.join(",")}</span>` : ""}</span>`;
+}
+
 /* One sentence block — reused by the detail sheet and the settings preview. */
 function sentenceMarkup(ex) {
   return `
@@ -226,6 +261,7 @@ function sentenceMarkup(ex) {
 const DISPLAY_PREFS = [
   { key: "ruby", icon: "book", short: "Furigana", label: "Furigana above kanji (ফুরিগানা)", desc: "কাঞ্জির ওপর ছোট হিরাগানা ফুরিগানা উচ্চারণ দেখান" },
   { key: "reading", icon: "eye", short: "Kana", label: "Kana reading line", desc: "বাক্য ও শব্দের নিচে পূর্ণ হিরাগানা/কাতাকানা রিডিং লাইন" },
+  { key: "pitchAccent", icon: "volume", short: "Pitch", label: "পিচ অ্যাকসেন্ট (Pitch accent)", desc: "শব্দের ওপরে উঁচু-নিচু দাগ ও অ্যাকসেন্ট নম্বর (UniDic)" },
   { key: "bangla", icon: "lang", short: "বাংলা", label: "বাংলা অর্থ ও ব্যাখ্যা", desc: "কাঞ্জি ও শব্দের সহজ বাংলা অনুবাদ ও ভাবার্থ" },
   { key: "english", icon: "book", short: "English", label: "English Meanings", desc: "Show English vocabulary translations and definitions" },
   { key: "romaji", icon: "info", short: "Romaji", label: "রোমাজি উচ্চারণ (Romaji)", desc: "ইংরেজি অক্ষরে উচ্চারণ দেখান (নতুনদের জন্য ঐচ্ছিক, ডিফল্ট বন্ধ)" },
@@ -1608,6 +1644,7 @@ function wordListMarkup(list) {
     return `
       <article class="word-card">
         <span class="word-jp">
+          ${pitchAccentMarkup(w)}
           <span class="vocab-word">${w.ruby || escapeHtml(w.word)}</span>
           ${w.reading ? `<span class="vocab-reading">${escapeHtml(w.reading)}</span>` : ""}
         </span>
@@ -6488,6 +6525,7 @@ function sheetMarkup(k) {
             <div class="vocab-row">
               <div class="vocab-row-main">
                 <span class="vocab-jp" lang="ja">
+                  ${pitchAccentMarkup(v)}
                   <span class="vocab-word" lang="ja">${v.ruby || escapeHtml(v.word)}</span>
                   ${v.reading ? `<span class="vocab-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
                 </span>

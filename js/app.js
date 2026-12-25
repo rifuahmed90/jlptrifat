@@ -289,6 +289,7 @@ function freshState() {
     prefs: {
       ruby: true,
       reading: true,
+      pitchAccent: true,
       translation: true,
       bangla: true,
       english: true,
@@ -361,6 +362,7 @@ function loadState() {
       prefs: {
         ruby: pref(raw.prefs && raw.prefs.ruby, true),
         reading: pref(raw.prefs && raw.prefs.reading, true),
+        pitchAccent: pref(raw.prefs && raw.prefs.pitchAccent, true),
         translation: pref(raw.prefs && raw.prefs.translation, true),
         bangla: pref(raw.prefs && raw.prefs.bangla, true),
         english: pref(raw.prefs && raw.prefs.english, true),
@@ -702,6 +704,7 @@ if (window.firebaseSync) {
 const PREF_KEYS = [
   "ruby",
   "reading",
+  "pitchAccent",
   "bangla",
   "english",
   "romaji",
@@ -713,6 +716,7 @@ const PREF_KEYS = [
 const PREF_LABELS = {
   ruby: "Furigana (ফুরিগানা)",
   reading: "Kana reading line",
+  pitchAccent: "পিচ অ্যাকসেন্ট (UniDic)",
   bangla: "বাংলা অর্থ ও অনুবাদ",
   english: "English Meaning",
   romaji: "রোমাজি উচ্চারণ (Romaji)",
