@@ -2079,7 +2079,7 @@
           "situation_bn": "প্রকৃতি"
         },
         {
-          "id": "w_n5_0069",
+          "id": "w_n3_1148",
           "situation_tags": [
             "outdoors"
           ],
@@ -8655,7 +8655,7 @@
           "situation_bn": "বড় পড়াশোনা"
         },
         {
-          "id": "w_n5_0277",
+          "id": "w_n3_1627",
           "situation_tags": [
             "school"
           ],
@@ -10572,7 +10572,7 @@
           "situation_bn": "সবচেয়ে সাধারণ শব্দ"
         },
         {
-          "id": "w_n5_0323",
+          "id": "w_n3_1469",
           "situation_tags": [
             "school",
             "job"
@@ -10907,7 +10907,7 @@
           "situation_bn": "বাড়িতে — 'লাইট জ্বালাও' মানেও এই শব্দ"
         },
         {
-          "id": "w_n5_0331",
+          "id": "w_n2_1144",
           "situation_tags": [
             "shop"
           ],
@@ -12568,15 +12568,15 @@
       "word": "上る",
       "reading": "のぼる",
       "romaji": "noboru",
-      "meaning_bn": "ওপরে ওঠা",
-      "meaning_en": "to go up / climb",
-      "type": "Kun",
+      "meaning_bn": "ওপরে ওঠা; উঠা, আরোহণ করা",
+      "meaning_en": "to go up / climb; to ascend, to go up, to climb",
+      "type": "Kun; v5r",
       "topics": [
         "direction_position",
         "transport",
         "action_verbs"
       ],
-      "part_of_speech": "verb",
+      "part_of_speech": "verb; v5r, vi",
       "word_ruby": "<ruby>上<rt>のぼ</rt></ruby>る",
       "tts": "のぼる",
       "jlpt": "N2"
@@ -12768,13 +12768,13 @@
       "word": "女の人",
       "reading": "おんなのひと",
       "romaji": "onnanohito",
-      "meaning_bn": "মহিলা (ভদ্রভাবে)",
-      "meaning_en": "woman (polite)",
-      "type": "Kun",
+      "meaning_bn": "মহিলা (ভদ্রভাবে); নারী, মহিলা",
+      "meaning_en": "woman (polite); woman",
+      "type": "Kun; exp",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; exp, n",
       "word_ruby": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
       "tts": "おんなのひと",
       "jlpt": "N2"
@@ -12883,31 +12883,14 @@
       "romaji": "kazan",
       "meaning_bn": "আগ্নেয়গিরি",
       "meaning_en": "volcano",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, adj-no",
       "word_ruby": "<ruby>火山<rt>かざん</rt></ruby>",
       "tts": "かざん",
       "jlpt": "N2"
-    },
-    {
-      "id": "w_n5_0069",
-      "word": "登山",
-      "reading": "とざん",
-      "romaji": "tozan",
-      "meaning_bn": "পাহাড়ে ওঠা",
-      "meaning_en": "mountain climbing",
-      "type": "On",
-      "topics": [
-        "nature_weather",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>登山<rt>とざん</rt></ruby>",
-      "tts": "とざん",
-      "jlpt": "N3"
     },
     {
       "id": "w_n5_0070",
@@ -12996,13 +12979,13 @@
       "word": "河川",
       "reading": "かせん",
       "romaji": "kasen",
-      "meaning_bn": "নদ-নদী",
+      "meaning_bn": "নদ-নদী; নদী, নদী ব্যবস্থা",
       "meaning_en": "rivers",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>河川<rt>かせん</rt></ruby>",
       "tts": "かせん",
       "jlpt": "N1"
@@ -13013,12 +12996,12 @@
       "reading": "つち",
       "romaji": "tsuchi",
       "meaning_bn": "মাটি",
-      "meaning_en": "soil / earth",
-      "type": "Kun",
+      "meaning_en": "soil / earth; earth, soil",
+      "type": "Kun; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>土<rt>つち</rt></ruby>",
       "tts": "つち",
       "jlpt": "N3"
@@ -13061,14 +13044,14 @@
       "word": "土地",
       "reading": "とち",
       "romaji": "tochi",
-      "meaning_bn": "জমি",
-      "meaning_en": "land",
-      "type": "On",
+      "meaning_bn": "জমি; জমি, ভূখণ্ড",
+      "meaning_en": "land; plot of land, lot, soil",
+      "type": "On; n",
       "topics": [
         "nature_weather",
         "work"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>土地<rt>とち</rt></ruby>",
       "tts": "とち",
       "jlpt": "N3"
@@ -13275,14 +13258,14 @@
       "word": "小学生",
       "reading": "しょうがくせい",
       "romaji": "shougakusei",
-      "meaning_bn": "প্রাথমিক স্কুলের ছাত্র",
-      "meaning_en": "elementary school student",
-      "type": "On",
+      "meaning_bn": "প্রাথমিক স্কুলের ছাত্র; প্রাথমিক বিদ্যালয়ের ছাত্র",
+      "meaning_en": "elementary school student; grade school student",
+      "type": "On; n",
       "topics": [
         "people_family",
         "school_study"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>小学生<rt>しょうがくせい</rt></ruby>",
       "tts": "しょうがくせい",
       "jlpt": "N2"
@@ -13583,13 +13566,13 @@
       "word": "円",
       "reading": "えん",
       "romaji": "en",
-      "meaning_bn": "ইয়েন (জাপানি টাকা)",
-      "meaning_en": "yen",
-      "type": "On",
+      "meaning_bn": "ইয়েন (জাপানি টাকা); বৃত্ত; ইয়েন (মুদ্রা)",
+      "meaning_en": "yen; circle, money",
+      "type": "On; n",
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>円<rt>えん</rt></ruby>",
       "tts": "えん",
       "jlpt": "N3"
@@ -13631,13 +13614,13 @@
       "word": "円い",
       "reading": "まるい",
       "romaji": "marui",
-      "meaning_bn": "গোল",
-      "meaning_en": "round",
-      "type": "Kun",
+      "meaning_bn": "গোল; গোলাকার, বৃত্তাকার",
+      "meaning_en": "round; round, circular, spherical",
+      "type": "Kun; adj-i",
       "topics": [
         "adjectives"
       ],
-      "part_of_speech": "i_adjective",
+      "part_of_speech": "i_adjective; adj-i",
       "word_ruby": "<ruby>円<rt>まる</rt></ruby>い",
       "tts": "まるい",
       "jlpt": "N2"
@@ -13695,13 +13678,13 @@
       "word": "天井",
       "reading": "てんじょう",
       "romaji": "tenjou",
-      "meaning_bn": "সিলিং / ছাদ (ভিতরের)",
-      "meaning_en": "ceiling",
-      "type": "On",
+      "meaning_bn": "সিলিং / ছাদ (ভিতরের); ছাদ, সর্বোচ্চ সীমা",
+      "meaning_en": "ceiling; ceiling, ceiling price",
+      "type": "On; n",
       "topics": [
         "things_clothes"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>天井<rt>てんじょう</rt></ruby>",
       "tts": "てんじょう",
       "jlpt": "N1"
@@ -13711,13 +13694,13 @@
       "word": "天国",
       "reading": "てんごく",
       "romaji": "tengoku",
-      "meaning_bn": "স্বর্গ",
-      "meaning_en": "heaven",
-      "type": "On",
+      "meaning_bn": "স্বর্গ; স্বর্গ, জান্নাত",
+      "meaning_en": "heaven; paradise, heaven, Kingdom of Heaven",
+      "type": "On; n",
       "topics": [
         "expressions"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>天国<rt>てんごく</rt></ruby>",
       "tts": "てんごく",
       "jlpt": "N1"
@@ -13926,13 +13909,13 @@
       "word": "大木",
       "reading": "たいぼく",
       "romaji": "taiboku",
-      "meaning_bn": "বড় গাছ",
+      "meaning_bn": "বড় গাছ; বিশাল গাছ",
       "meaning_en": "large tree",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>大木<rt>たいぼく</rt></ruby>",
       "tts": "たいぼく",
       "jlpt": "N2"
@@ -14775,13 +14758,13 @@
       "word": "友人",
       "reading": "ゆうじん",
       "romaji": "yuujin",
-      "meaning_bn": "বন্ধু (আনুষ্ঠানিক)",
-      "meaning_en": "friend (formal)",
-      "type": "On",
+      "meaning_bn": "বন্ধু (আনুষ্ঠানিক); বন্ধু",
+      "meaning_en": "friend (formal); friend",
+      "type": "On; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>友人<rt>ゆうじん</rt></ruby>",
       "tts": "ゆうじん",
       "jlpt": "N3"
@@ -14807,14 +14790,14 @@
       "word": "友好",
       "reading": "ゆうこう",
       "romaji": "yuukou",
-      "meaning_bn": "বন্ধুত্বপূর্ণ সম্পর্ক",
-      "meaning_en": "friendship / goodwill",
-      "type": "On",
+      "meaning_bn": "বন্ধুত্বপূর্ণ সম্পর্ক; বন্ধুত্ব",
+      "meaning_en": "friendship / goodwill; friendship",
+      "type": "On; n",
       "topics": [
         "people_family",
         "expressions"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>友好<rt>ゆうこう</rt></ruby>",
       "tts": "ゆうこう",
       "jlpt": "N2"
@@ -14872,13 +14855,13 @@
       "word": "父親",
       "reading": "ちちおや",
       "romaji": "chichioya",
-      "meaning_bn": "বাবা (আনুষ্ঠানিক)",
-      "meaning_en": "father (formal)",
-      "type": "Kun",
+      "meaning_bn": "বাবা (আনুষ্ঠানিক); বাবা",
+      "meaning_en": "father (formal); father",
+      "type": "Kun; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>父親<rt>ちちおや</rt></ruby>",
       "tts": "ちちおや",
       "jlpt": "N3"
@@ -14905,13 +14888,13 @@
       "word": "父母",
       "reading": "ふぼ",
       "romaji": "fubo",
-      "meaning_bn": "পিতামাতা",
-      "meaning_en": "parents",
-      "type": "On",
+      "meaning_bn": "পিতামাতা; বাবা-মা, মা-বাবা",
+      "meaning_en": "parents; father and mother, parents",
+      "type": "On; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>父母<rt>ふぼ</rt></ruby>",
       "tts": "ふぼ",
       "jlpt": "N2"
@@ -15116,13 +15099,13 @@
       "reading": "がいしゅつ",
       "romaji": "gaishutsu",
       "meaning_bn": "বাইরে যাওয়া",
-      "meaning_en": "going out",
-      "type": "On",
+      "meaning_en": "going out; outing, going out",
+      "type": "On; n",
       "topics": [
         "work",
         "expressions"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, vs, vi",
       "word_ruby": "<ruby>外出<rt>がいしゅつ</rt></ruby>",
       "tts": "がいしゅつ",
       "jlpt": "N3"
@@ -15164,13 +15147,13 @@
       "word": "母親",
       "reading": "ははおや",
       "romaji": "hahaoya",
-      "meaning_bn": "মা (আনুষ্ঠানিক)",
-      "meaning_en": "mother (formal)",
-      "type": "Kun",
+      "meaning_bn": "মা (আনুষ্ঠানিক); মা, মাতা",
+      "meaning_en": "mother (formal); mother",
+      "type": "Kun; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>母親<rt>ははおや</rt></ruby>",
       "tts": "ははおや",
       "jlpt": "N3"
@@ -15397,14 +15380,14 @@
       "word": "先に",
       "reading": "さきに",
       "romaji": "sakini",
-      "meaning_bn": "আগেই / পূর্বে",
-      "meaning_en": "ahead / First",
-      "type": "Kun",
+      "meaning_bn": "আগেই / পূর্বে; আগে, আগেভাগে",
+      "meaning_en": "ahead / First; before, earlier than, ahead, beyond, away, previously, recently",
+      "type": "Kun; adv",
       "topics": [
         "time",
         "expressions"
       ],
-      "part_of_speech": "adverb",
+      "part_of_speech": "adverb; adv",
       "word_ruby": "<ruby>先<rt>さき</rt></ruby>に",
       "tts": "さきに",
       "jlpt": "N1"
@@ -15446,14 +15429,14 @@
       "word": "名刺",
       "reading": "めいし",
       "romaji": "meishi",
-      "meaning_bn": "বিজনেস কার্ড / নামের কার্ড",
+      "meaning_bn": "বিজনেস কার্ড / নামের কার্ড; বিজনেস কার্ড",
       "meaning_en": "business card",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "things_clothes",
         "work"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>名刺<rt>めいし</rt></ruby>",
       "tts": "めいし",
       "jlpt": "N2"
@@ -15724,13 +15707,13 @@
       "word": "男の人",
       "reading": "おとこのひと",
       "romaji": "otokonohito",
-      "meaning_bn": "পুরুষ (ভদ্রভাবে)",
-      "meaning_en": "man (polite)",
-      "type": "Kun",
+      "meaning_bn": "পুরুষ (ভদ্রভাবে); পুরুষ মানুষ, লোক",
+      "meaning_en": "man (polite); man",
+      "type": "Kun; exp",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; exp, n",
       "word_ruby": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
       "tts": "おとこのひと",
       "jlpt": "N3"
@@ -15740,13 +15723,13 @@
       "word": "男子",
       "reading": "だんし",
       "romaji": "danshi",
-      "meaning_bn": "ছেলে / পুরুষ",
-      "meaning_en": "boy / male",
-      "type": "On",
+      "meaning_bn": "ছেলে / পুরুষ; ছেলে, পুরুষ",
+      "meaning_en": "boy / male; youth, young man",
+      "type": "On; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>男子<rt>だんし</rt></ruby>",
       "tts": "だんし",
       "jlpt": "N3"
@@ -16097,13 +16080,13 @@
       "word": "西日",
       "reading": "にしび",
       "romaji": "nishibi",
-      "meaning_bn": "বিকালের রোদ",
-      "meaning_en": "afternoon sun",
-      "type": "Kun",
+      "meaning_bn": "বিকালের রোদ; পশ্চিমা সূর্যের আলো, বিকেলের সূর্য",
+      "meaning_en": "afternoon sun; westering sun",
+      "type": "Kun; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>西日<rt>にしび</rt></ruby>",
       "tts": "にしび",
       "jlpt": "N1"
@@ -16114,12 +16097,12 @@
       "reading": "とうざい",
       "romaji": "touzai",
       "meaning_bn": "পূর্ব ও পশ্চিম",
-      "meaning_en": "east and West",
-      "type": "On",
+      "meaning_en": "east and West; East and West, whole country",
+      "type": "On; n",
       "topics": [
         "direction_position"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, adj-no",
       "word_ruby": "<ruby>東西<rt>とうざい</rt></ruby>",
       "tts": "とうざい",
       "jlpt": "N2"
@@ -16131,11 +16114,11 @@
       "romaji": "nani",
       "meaning_bn": "কী",
       "meaning_en": "what",
-      "type": "Kun",
+      "type": "Kun; pn",
       "topics": [
         "expressions"
       ],
-      "part_of_speech": "pronoun",
+      "part_of_speech": "pronoun; pn",
       "word_ruby": "<ruby>何<rt>なに</rt></ruby>",
       "tts": "なに",
       "reading_alt": [
@@ -16281,32 +16264,16 @@
       "word": "学ぶ",
       "reading": "まなぶ",
       "romaji": "manabu",
-      "meaning_bn": "শেখা",
-      "meaning_en": "to learn",
-      "type": "Kun",
+      "meaning_bn": "শেখা; শেখা, অধ্যয়ন করা",
+      "meaning_en": "to learn; to study (in depth), to learn, to take lessons in",
+      "type": "Kun; v5b",
       "topics": [
         "school_study",
         "action_verbs"
       ],
-      "part_of_speech": "verb",
+      "part_of_speech": "verb; v5b, vt",
       "word_ruby": "<ruby>学<rt>まな</rt></ruby>ぶ",
       "tts": "まなぶ",
-      "jlpt": "N3"
-    },
-    {
-      "id": "w_n5_0277",
-      "word": "留学",
-      "reading": "りゅうがく",
-      "romaji": "ryuugaku",
-      "meaning_bn": "বিদেশে উচ্চশিক্ষা",
-      "meaning_en": "studying abroad",
-      "type": "On",
-      "topics": [
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>留学<rt>りゅうがく</rt></ruby>",
-      "tts": "りゅうがく",
       "jlpt": "N3"
     },
     {
@@ -16330,13 +16297,13 @@
       "word": "金",
       "reading": "かね",
       "romaji": "kane",
-      "meaning_bn": "টাকা / ধাতু",
-      "meaning_en": "money / metal",
-      "type": "Kun",
+      "meaning_bn": "টাকা / ধাতু; টাকা, অর্থ",
+      "meaning_en": "money / metal; money",
+      "type": "Kun; n",
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>金<rt>かね</rt></ruby>",
       "tts": "かね",
       "jlpt": "N3"
@@ -16429,11 +16396,11 @@
       "romaji": "uten",
       "meaning_bn": "বৃষ্টির আবহাওয়া",
       "meaning_en": "rainy weather",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>雨天<rt>うてん</rt></ruby>",
       "tts": "うてん",
       "jlpt": "N1"
@@ -16443,13 +16410,13 @@
       "word": "梅雨",
       "reading": "つゆ",
       "romaji": "tsuyu",
-      "meaning_bn": "বর্ষাকাল (জাপানের)",
-      "meaning_en": "rainy season",
-      "type": "Special",
+      "meaning_bn": "বর্ষাকাল (জাপানের); বর্ষাকাল",
+      "meaning_en": "rainy season; rainy season, rain during the rainy season",
+      "type": "Special; n",
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>梅雨<rt>つゆ</rt></ruby>",
       "tts": "つゆ",
       "jlpt": "N3"
@@ -16475,14 +16442,14 @@
       "word": "国語",
       "reading": "こくご",
       "romaji": "kokugo",
-      "meaning_bn": "জাতীয় ভাষা (জাপানে জাপানি ভাষা বিষয়)",
-      "meaning_en": "national language / Japanese class",
-      "type": "On",
+      "meaning_bn": "জাতীয় ভাষা (জাপানে জাপানি ভাষা বিষয়); জাতীয় ভাষা, জাপানি ভাষা (পাঠ্যবিষয়)",
+      "meaning_en": "national language / Japanese class; national language",
+      "type": "On; n",
       "topics": [
         "school_study",
         "language"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>国語<rt>こくご</rt></ruby>",
       "tts": "こくご",
       "jlpt": "N3"
@@ -16722,13 +16689,13 @@
       "word": "南北",
       "reading": "なんぼく",
       "romaji": "nanboku",
-      "meaning_bn": "উত্তর-দক্ষিণ",
-      "meaning_en": "north and south",
-      "type": "On",
+      "meaning_bn": "উত্তর-দক্ষিণ; দক্ষিণ ও উত্তর",
+      "meaning_en": "north and south; south and north",
+      "type": "On; n",
       "topics": [
         "direction_position"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>南北<rt>なんぼく</rt></ruby>",
       "tts": "なんぼく",
       "jlpt": "N2"
@@ -16740,12 +16707,12 @@
       "romaji": "nanbei",
       "meaning_bn": "দক্ষিণ আমেরিকা",
       "meaning_en": "South America",
-      "type": "On",
+      "type": "On; n",
       "topics": [
         "direction_position",
         "places"
       ],
-      "part_of_speech": "proper_noun",
+      "part_of_speech": "proper_noun; n",
       "word_ruby": "<ruby>南米<rt>なんべい</rt></ruby>",
       "tts": "なんべい",
       "jlpt": "N2"
@@ -16905,13 +16872,13 @@
       "word": "時",
       "reading": "とき",
       "romaji": "toki",
-      "meaning_bn": "সময় / যখন",
-      "meaning_en": "time / when",
-      "type": "Kun",
+      "meaning_bn": "সময় / যখন; সময়, ক্ষণ",
+      "meaning_en": "time / when; time, hour, occasion, moment",
+      "type": "Kun; n",
       "topics": [
         "time"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>時<rt>とき</rt></ruby>",
       "tts": "とき",
       "jlpt": "N3"
@@ -16955,13 +16922,13 @@
       "word": "一時",
       "reading": "いちじ",
       "romaji": "ichiji",
-      "meaning_bn": "একটা বাজে",
-      "meaning_en": "1 o'clock",
-      "type": "On",
+      "meaning_bn": "একটা বাজে; ক্ষণিক, মুহূর্ত; একটা (সময়)",
+      "meaning_en": "1 o'clock; moment, time",
+      "type": "On; adv",
       "topics": [
         "time"
       ],
-      "part_of_speech": "counter",
+      "part_of_speech": "counter; adv, n, adj-no",
       "word_ruby": "<ruby>一時<rt>いちじ</rt></ruby>",
       "tts": "いちじ",
       "jlpt": "N3"
@@ -17048,22 +17015,6 @@
       "word_ruby": "<ruby>間<rt>あいだ</rt></ruby>",
       "tts": "あいだ",
       "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0323",
-      "word": "間違い",
-      "reading": "まちがい",
-      "romaji": "machigai",
-      "meaning_bn": "ভুল",
-      "meaning_en": "mistake",
-      "type": "Kun",
-      "topics": [
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>間違<rt>まちが</rt></ruby>い",
-      "tts": "まちがい",
-      "jlpt": "N3"
     },
     {
       "id": "w_n5_0324",
@@ -17182,23 +17133,6 @@
       "jlpt": "N4"
     },
     {
-      "id": "w_n5_0331",
-      "word": "電池",
-      "reading": "でんち",
-      "romaji": "denchi",
-      "meaning_bn": "ব্যাটারি",
-      "meaning_en": "battery",
-      "type": "On",
-      "topics": [
-        "money_shopping",
-        "things_clothes"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>電池<rt>でんち</rt></ruby>",
-      "tts": "でんち",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n5_0332",
       "word": "聞く",
       "reading": "きく",
@@ -17254,13 +17188,13 @@
       "word": "聞き取り",
       "reading": "ききとり",
       "romaji": "kikitori",
-      "meaning_bn": "শুনে বোঝা (শ্রবণ অনুশীলন)",
+      "meaning_bn": "শুনে বোঝা (শ্রবণ অনুশীলন); শোনার দক্ষতা, শ্রবণ বোঝা",
       "meaning_en": "listening comprehension",
-      "type": "Kun",
+      "type": "Kun; n",
       "topics": [
         "language"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>聞<rt>き</rt></ruby>き<ruby>取<rt>と</rt></ruby>り",
       "tts": "ききとり",
       "jlpt": "N1"
@@ -17320,14 +17254,14 @@
       "word": "単語",
       "reading": "たんご",
       "romaji": "tango",
-      "meaning_bn": "শব্দভাণ্ডার / একক শব্দ",
-      "meaning_en": "vocabulary word",
-      "type": "On",
+      "meaning_bn": "শব্দভাণ্ডার / একক শব্দ; শব্দ",
+      "meaning_en": "vocabulary word; word, vocabulary, (usually) single-character word",
+      "type": "On; n",
       "topics": [
         "school_study",
         "language"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>単語<rt>たんご</rt></ruby>",
       "tts": "たんご",
       "jlpt": "N3"
@@ -17388,12 +17322,12 @@
       "reading": "どくしょ",
       "romaji": "dokusho",
       "meaning_bn": "বই পড়া",
-      "meaning_en": "reading books",
-      "type": "On",
+      "meaning_en": "reading books; reading",
+      "type": "On; n",
       "topics": [
         "language"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, vs, vi",
       "word_ruby": "<ruby>読書<rt>どくしょ</rt></ruby>",
       "tts": "どくしょ",
       "jlpt": "N3"
@@ -17555,13 +17489,13 @@
       "word": "分ける",
       "reading": "わける",
       "romaji": "wakeru",
-      "meaning_bn": "ভাগ করা",
-      "meaning_en": "to divide / share",
-      "type": "Kun",
+      "meaning_bn": "ভাগ করা; ভাগ করা, আলাদা করা",
+      "meaning_en": "to divide / share; to divide, to separate",
+      "type": "Kun; v1",
       "topics": [
         "action_verbs"
       ],
-      "part_of_speech": "verb",
+      "part_of_speech": "verb; v1, vt",
       "word_ruby": "<ruby>分<rt>わ</rt></ruby>ける",
       "tts": "わける",
       "jlpt": "N3"

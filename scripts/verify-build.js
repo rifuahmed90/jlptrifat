@@ -78,7 +78,7 @@ console.log("0. Core-only (no chunks):", {
   sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
   wordsLoadingState: coreWordsHtml.includes("sheet-data-loading") && coreWordsHtml.includes("লোড হচ্ছে"),
   grammarLoadingState: coreGrammarHtml.includes("sheet-data-loading") && coreGrammarHtml.includes("লোড হচ্ছে"),
-  browseWordCountFromMeta: coreBrowseHtml.includes("8,324"),
+  browseWordCountFromMeta: coreBrowseHtml.includes("8,030"),
   noCrash: true,
 });
 
@@ -304,7 +304,7 @@ console.log("18. Limit Expansion, Resume & Popup-Closed Guard Check:", {
 const expectedKanji = {
   tokyo: "東京行銀", "tōkyō": "東京行銀", "とうきょう": "東京行", "東京": "東京行",
   "Tōkyō": "東京行銀", "টোকিও": "東京行銀", "পানি": "水泉人円国長語田会社室道",
-  water: "水滝澪道飲船戸河清薄浴湯", book: "本籍巻栞読書店紙教屋開科",
+  water: "水滝澪田海道飲船戸河清薄", book: "本籍巻栞読書古図店紙教屋",
   I: "私予我俺麿", i: "私予我俺麿", "গাছ": "木樹槙槻梓梢梧椋草並植枯",
   tree: "木幹梢道向並植角松継街樹",
 };
@@ -314,9 +314,9 @@ const expectedWords = {
   "とうきょう": "東京,東京行き", "東京": "東京,東京行き",
   "Tōkyō": "東京,東京行き,下り,上京,関東,上り,帰京,銀座",
   "টোকিও": "東京,上京,帰京,東京行き,下り,銀座",
-  "পানি": "水,水道,水筒,断水,水田,水田,排水,会社,戸,社長,畳,湯",
+  "পানি": "水,水道,水筒,断水,水田,排水,会社,戸,社長,畳,湯,布団",
   water: "水,水道,水準,井戸,水蒸気,水平,滝,断水,噴水,湯,船,あわてる",
-  book: "本,書籍,著書,編,本棚,書物,図書,回数券,書店,書店,書評,本屋",
+  book: "本,書籍,著書,編,本棚,書物,図書,回数券,書店,書評,本屋,ノート",
   I: "私", i: "私",
   "গাছ": "木,樹木,梢,木陰,稲,桜,松,植物,枯れる,植木,杉,大木",
   tree: "木,樹木,梢,道,街,株,向かい,桜,松,端,通り,梅",
@@ -380,6 +380,40 @@ if (step10Check.ujoukyouCount !== 1 || !step10Check.bnMerged || !step10Check.enM
   || !step10Check.posMerged || !step10Check.droppedIdGone || !step10Check.nounFilterOk
   || !Object.values(cssChecks).every(Boolean)) {
   throw new Error("Step 10 check failed");
+}
+
+// 21. Step 11: duplicate-word merge integrity (zero broken kanji links, homographs intact, jlpt null kept)
+const step11Check = vm.runInContext(`(() => {
+  const byWord = new Map();
+  for (const v of Object.values(VOCAB)) {
+    if (!byWord.has(v.word)) byWord.set(v.word, []);
+    byWord.get(v.word).push(v);
+  }
+  const dupGroups = [...byWord.entries()].filter(([, a]) => a.length > 1);
+  const vocabIds = KANJI.reduce((s, k) => s + (k.vocabIds || []).length, 0);
+  const broken = KANJI.reduce((s, k) => s + (k.vocabIds || []).filter((id) => !VOCAB[id]).length, 0);
+  const nullJlptWords = ["姉妹", "朝ご飯", "使い方", "早起き", "研究者"];
+  return {
+    vocab: Object.keys(VOCAB).length,
+    wordList: WORD_LIST.length,
+    uniqueWords: byWord.size,
+    duplicateGroups: dupGroups.length,
+    homographExtraEntries: dupGroups.reduce((s, [, a]) => s + a.length - 1, 0),
+    linkedUniqueIds: new Set(KANJI.flatMap((k) => k.vocabIds || [])).size,
+    vocabIdsTotal: vocabIds,
+    brokenVocabIds: broken,
+    ichigatsuReadings: (byWord.get("一月") || []).map((v) => v.reading).sort(),
+    nihonReadings: (byWord.get("日本") || []).map((v) => v.reading).sort(),
+    nullJlptKeptNull: nullJlptWords.every((w) => (byWord.get(w) || []).every((v) => !v.jlpt)),
+  };
+})()`, ctx);
+console.log("21. Step 11 Link & Homograph Integrity Check:", step11Check);
+if (step11Check.vocab !== 8030 || step11Check.uniqueWords !== 7906
+  || step11Check.duplicateGroups !== 116 || step11Check.homographExtraEntries !== 124
+  || step11Check.brokenVocabIds !== 0 || step11Check.vocabIdsTotal !== 3630
+  || step11Check.ichigatsuReadings.length !== 2 || step11Check.nihonReadings.length !== 2
+  || !step11Check.nullJlptKeptNull) {
+  throw new Error("Step 11 check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");

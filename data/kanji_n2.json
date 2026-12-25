@@ -46,7 +46,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0869"
+          "id": "w_n2_0869",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "উঁচু জায়গায় (尚) সম্মানিত লোক দাঁড়িয়ে, তাঁর পায়ের (儿) নিচে অনুসারীরা জড়ো — একই আদর্শে বিশ্বাসীদের এই জড়ো হওয়াই 'দল বা পক্ষ' (党)।",
@@ -226,7 +228,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0925"
+          "id": "w_n2_0925",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সবার (公) সুতো (糸) এক গোছায় বাঁধলে কোনোটা হারায় না — সবটা একসাথে ধরে রাখাই 'সামগ্রিক বা মোট' (総)।",
@@ -335,13 +339,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0398"
+          "id": "w_n2_0398",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0426"
+          "id": "w_n2_0426",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0404"
+          "id": "w_n2_0404",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "একটা ঘেরা বাক্সে (匚) ভেতরে ভাগের দাগ (㐅) টানা — শহর ভাগ করে বাঁধাই 'এলাকা বা ওয়ার্ড' (区)।",
@@ -428,13 +438,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1713"
+          "id": "w_n2_1713",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1745"
+          "id": "w_n2_1745",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1746"
+          "id": "w_n2_1746",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাথা (頁) যার, সে-ই আদেশ (令) দেয় আর ভূমির মালিকানা পায় — শাসনাধীন এই ভূখণ্ডই 'অঞ্চল বা টেরিটরি' (領)।",
@@ -541,7 +557,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0478"
+          "id": "w_n2_0478",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সরকার নিজের চোখ (目) বাঁকা রেখার (ノ) মতো নির্দেশে জমি দেখে সীমা বাঁধে — চোখে দেখা এই প্রশাসনিক ভাগই 'জেলা বা প্রিফেকচার' (県)।",
@@ -717,19 +735,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0223"
+          "id": "w_n2_0223",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0229"
+          "id": "w_n2_0229",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0231"
+          "id": "w_n2_0231",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0043"
+          "id": "w_n2_0043",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0044"
+          "id": "w_n2_0044",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নিজের (己) ভুল খুঁজে লাঠির (攴) ঘা দিয়ে শুধরে নেওয়া — নিজেকে নতুন করে গড়াই 'সংস্কার বা পরিবর্তন' (改)।",
@@ -908,7 +936,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0733"
+          "id": "w_n2_0733",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (木) নিচে বসে একের (一) সত্যের মাপে স্তূপের (且) মতো তথ্য জমা করা — সত্য খোঁজাই 'তদন্ত' (査)।",
@@ -1169,10 +1199,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1013"
+          "id": "w_n2_1013",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0617"
+          "id": "w_n2_0617",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "এক দলের লোক এক ঘেরা জায়গায় (囗) খুঁটির (才) মতো দাঁড়িয়ে — একসাথে ঘেরা এই দলই 'গ্রুপ বা অ্যাসোসিয়েশন' (団)।",
@@ -1265,13 +1299,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0195"
+          "id": "w_n2_0195",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0252"
+          "id": "w_n2_0252",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0255"
+          "id": "w_n2_0255",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "যার মুখের (口) কাছে যাই পা ফেলে (夂) পৌঁছে যায় — সবার কাছে যা যায় তাই 'প্রত্যেকটি' (各)।",
@@ -1362,10 +1402,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1353"
+          "id": "w_n2_1353",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1755"
+          "id": "w_n2_1755",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নদী (川) দিয়ে ঘিরে যা পাহাড়ের (山) মতো ভাঙ্গা — জলবেষ্টিত এই ভাঙা পাহাড়ই 'দ্বীপ' (島)।",
@@ -1543,7 +1587,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1273"
+          "id": "w_n2_1273",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছপালা (木) ঘিরে মাপ (寸) নিয়ে লোকেরা বাসা বসায় — গাছপালার ভেতরে এই বাসাই 'গ্রাম বা টাউন' (村)।",
@@ -1627,7 +1673,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0653"
+          "id": "w_n2_0653",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শক্তিশালী কর্মকর্তার (士) শক্তি (力) যখন জোরের দিকে মোড়ায় — তখনই 'শক্তি বা এনার্জি' (勢) নামে।",
@@ -1739,7 +1787,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0914"
+          "id": "w_n2_0914",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বরফের (冫) গলে পানি (水) আর মাপা (工) জায়গার চাকা-সংকোচন — পানি কমলে যা হয় তাই 'হ্রাস' (減)।",
@@ -1833,7 +1883,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0577"
+          "id": "w_n2_0577",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "খোলা ঘেরা চিহ্নের (冂) নিচে একটা রেখা (一) — পুরনো চিহ্ন আবার ঘুরে আসায় তাই 'আবার বা দ্বিতীয়বার' (再)।",
@@ -1925,13 +1977,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0280"
+          "id": "w_n2_0280",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0859"
+          "id": "w_n2_0859",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1634"
+          "id": "w_n2_1634",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধানগাছের (禾) ফসল থেকে সরকারের কাছে পা ফেলে (夂) কর দেওয়া — ফসলের এই ভাগই 'কর বা ট্যাক্স' (税)।",
@@ -2128,7 +2186,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1357"
+          "id": "w_n2_1357",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুইটা জিনিস (匕) পাশাপাশি বসিয়ে (匕) তুলনা করা — দুই জিনিসের সম্পর্ক মাপাই 'তুলনা বা অনুপাত' (比)।",
@@ -2215,13 +2275,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1503"
+          "id": "w_n2_1503",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1511"
+          "id": "w_n2_1511",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0763"
+          "id": "w_n2_0763",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ভারী ঢাল (阜) এ দাগ কাটা (刅) — ঢালে দাগ বাঁধাই 'প্রতিরোধ বা রক্ষা' (防)।",
@@ -2314,7 +2380,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0169"
+          "id": "w_n2_0169",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পোশাকের (衣) অভাব প্রধানের (甫) আদেশে পূরণ করা — যেখানে না আছে তা পূরণের কাজই 'পূরণ বা সাহায্য' (補)।",
@@ -2417,7 +2485,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0387"
+          "id": "w_n2_0387",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) সীমানা রাজধানীর (京) চতুর্দিকে টানা — রাজধানীকে ঘিরে এই সীমাই 'সীমানা বা বর্ডার' (境)।",
@@ -2626,7 +2696,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1424"
+          "id": "w_n2_1424",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "একটা জিনিস (一) দুইবার (冂) ভেঙেছে, পাশের (リ) লক্ষণ দিয়ে দেখা যায় — 'সহকারী বা দুই-পক্ষ' (副)।",
@@ -2730,19 +2802,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0625"
+          "id": "w_n2_0625",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0948"
+          "id": "w_n2_0948",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1362"
+          "id": "w_n2_1362",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1773"
+          "id": "w_n2_1773",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0263"
+          "id": "w_n2_0263",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) বৃত্তে চোখ (目) দিয়ে দশ (十) গুণ হিসাব — বাঁশের বৃত্তে দশ গুণ হিসাব 'হিসাব বা অ্যাকাউন্ট' (算)।",
@@ -2849,10 +2931,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1694"
+          "id": "w_n2_1694",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1695"
+          "id": "w_n2_1695",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাড়ির (車) ভিতরে (俞) বসে মাঝ দিয়ে যাতায়াত — চাকার গাড়ি দিয়ে যাওয়াই 'পরিবহন বা ট্রান্সপোর্ট' (輸)।",
@@ -2962,7 +3048,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0727"
+          "id": "w_n2_0727",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথে (辶) নদীর (川) ধারে হাঁটা — নদীর ধারে এই পথ বর্ণনা করা 'বর্ণনা বা বলতে' (述)।",
@@ -3048,22 +3136,34 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0282"
+          "id": "w_n2_0282",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0393"
+          "id": "w_n2_0393",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0505"
+          "id": "w_n2_0505",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0910"
+          "id": "w_n2_0910",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0991"
+          "id": "w_n2_0991",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1055"
+          "id": "w_n2_1055",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতো দিয়ে দুইবার (糸+糸) রেখা টানা — সুতোর রেখাই 'রেখা বা লাইন' (線)।",
@@ -3172,13 +3272,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1273"
+          "id": "w_n2_1273",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1275"
+          "id": "w_n2_1275",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1272"
+          "id": "w_n2_1272",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ড্রাগনের (辰) সময় বাদে ভূমি ঘোরানো (曲) — ড্রাগন-সময়ের ভূমি ঘোরাই 'কৃষি বা ফার্মিং' (農)।",
@@ -3365,7 +3471,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1438"
+          "id": "w_n2_1438",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুইবার খুঁটির (弋+弋) মতো চিহ্ন দিয়ে একটা তীরের (ト) আকৃতি — সামরিক কৌশলে 'সামরিক বা ওয়ারিয়র' (武)।",
@@ -3467,7 +3575,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1037"
+          "id": "w_n2_1037",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই হাতের (⺈+⺈) জোরে শূকরের (豕) মতো ভারী পাশা-চোঙ — হাতের জোরে শূকরের মতো চাপাই 'হাতি' (象)।",
@@ -3562,10 +3672,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0398"
+          "id": "w_n2_0398",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1741"
+          "id": "w_n2_1741",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) সীমানা আর মাটির দিক (或) — মাটির চারপাশের সীমাই 'অঞ্চল বা রেঞ্জ' (域)।",
@@ -3766,7 +3880,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0155"
+          "id": "w_n2_0155",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাই (欠) তোলার পুতলা-আকৃতি আর বড় (大) পুতলা — পুতলার এই বড়-আকৃতি 'ইউরোপ' (欧) নামে।",
@@ -3862,7 +3978,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0297"
+          "id": "w_n2_0297",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাতে (手) ভোরের (旦) কাজে শুরু করে বাহন করা — হাত দিয়ে ভোরের বাহন 'বাহন বা শোল্ডারিং' (担)।",
@@ -3958,13 +4076,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0366"
+          "id": "w_n2_0366",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0367"
+          "id": "w_n2_0367",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1401"
+          "id": "w_n2_1401",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (水) লেভেল দিয়ে দশ (十) ভাগে মাপা — পানির লেভেলের দশ ভাগ মাপ 'সেমি- / মান' (準)।",
@@ -4074,13 +4198,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0338"
+          "id": "w_n2_0338",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0747"
+          "id": "w_n2_0747",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0760"
+          "id": "w_n2_0760",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "উঁচু সম্মানের (尚) খোলস-মুদ্রা (貝) দিয়ে পুরস্কার দেওয়া — খোলসের জামানত-পুতলার 'পুরস্কার বা রিওয়ার্ড' (賞)।",
@@ -4189,7 +4319,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0716"
+          "id": "w_n2_0716",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথে (辶) হেঁটে পাশের (圭) দুই দাগ দেখা — পথের পাশের জায়গাই 'পার্শ্ব বা সীমান্ত' (辺)।",
@@ -4280,16 +4412,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0231"
+          "id": "w_n2_0231",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0507"
+          "id": "w_n2_0507",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0791"
+          "id": "w_n2_0791",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0919"
+          "id": "w_n2_0919",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথে (辶) হেঁটে গিয়ে (告) জানতে দিয়ে গড়া — হেঁটে গিয়ে জানতে গড়াই 'নির্মাণ বা তৈরি' (造)।",
@@ -4390,7 +4530,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0312"
+          "id": "w_n2_0312",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "চামড়ার (皮) পোশাক (衣) দিয়ে বেঁধে ধরা — পোশাক-চামড়ার ঢাকাই 'আক্রান্ত বা প্রাপ্ত' (被)।",
@@ -4572,7 +4714,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1109"
+          "id": "w_n2_1109",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মানুষের (人) অবয়বের নিচে পানি (氵) ঢেলে দিলে যা হয় তাই 'নিম্ন বা লো' (低)।",
@@ -4667,7 +4811,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0154"
+          "id": "w_n2_0154",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পা ফেলে (彳) আবার ফিরে আসার (复) চিহ্ন — পথে ফেরার এই চিহ্নই 'আবার বা ফেরা' (復)।",
@@ -4770,7 +4916,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0080"
+          "id": "w_n2_0080",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধানগাছের (禾) স্থান সূর্যের (日) দিকে ঘোরিয়ে নেওয়া — ধানগাছের সূর্যদিকে স্থানান্তর 'স্থানান্তর' (移)।",
@@ -4872,10 +5020,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0277"
+          "id": "w_n2_0277",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0546"
+          "id": "w_n2_0546",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মানুষের (人) প্রতীক মুখে বলা (可) করে স্বীকৃত — 'টি বা ইন্ডিভিজুয়াল' (個)।",
@@ -4968,7 +5120,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0876"
+          "id": "w_n2_0876",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুইবার দরজার (門) মতো গেট আকৃতি — দুই দরজার গেটই 'দরজা বা গেট' (門)।",
@@ -5064,13 +5218,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0280"
+          "id": "w_n2_0280",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0303"
+          "id": "w_n2_0303",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1253"
+          "id": "w_n2_1253",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কথার (言) মাধ্যমে শিক্ষার ফল (果) পাওয়া — কথার ফল পাওয়াই 'পাঠ বা চ্যাপ্টার' (課)।",
@@ -5177,7 +5337,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0840"
+          "id": "w_n2_0840",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "চাঁদের (月) মতো নিচের বাঁকা রেখার (ノ) আকৃতির গজাই 'মস্তিষ্ক' (脳)।",
@@ -5279,13 +5441,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1236"
+          "id": "w_n2_1236",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1523"
+          "id": "w_n2_1523",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0746"
+          "id": "w_n2_0746",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (木) গায়ে জোর দিয়ে চাপা (亟) দেওয়া — গাছের জোর চাপাই 'চরম বা এক্সট্রিম' (極)।",
@@ -5395,7 +5563,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1427"
+          "id": "w_n2_1427",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "এখন (今) মুখে (口) ধরে রাখা — মুখে ধরে রাখাই 'অন্তর্ভুক্ত বা কন্টেইন' (含)।",
@@ -5489,7 +5659,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1059"
+          "id": "w_n2_1059",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাস-পাতার (艹) ভাণ্ডারে নিজের (自) জিনিস রেখে রাখা — ঘাস-পাতার নিজস্ব স্টোর 'ভাণ্ডার বা স্টোরহাউস' (蔵)।",
@@ -5592,16 +5764,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0719"
+          "id": "w_n2_0719",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0931"
+          "id": "w_n2_0931",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1301"
+          "id": "w_n2_1301",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1479"
+          "id": "w_n2_1479",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সূর্যের (日) দশ (十) দিনের পরিমাণ মাপা — সূর্যের দশ দিনের মাপই 'পরিমাণ বা কুয়ান্টিটি' (量)।",
@@ -5873,13 +6053,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0800"
+          "id": "w_n2_0800",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1342"
+          "id": "w_n2_1342",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1504"
+          "id": "w_n2_1504",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) দশ (十) গুণের ধার — ধাতুর দশ-গুণের ধার 'সুঁচ বা নিডল' (針)।",
@@ -5978,7 +6164,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0900"
+          "id": "w_n2_0900",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "একনিষ্ঠভাবে (专) সঠিক পরিমাপ (寸) করা — 'বিশেষ' (専)।",
@@ -6221,7 +6409,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1005"
+          "id": "w_n2_1005",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের (阝) ধাপে ধাপে সবার (皆) মতো উঠা — 'তলা' (階)।",
@@ -6418,7 +6608,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1485"
+          "id": "w_n2_1485",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের চূড়ায় (丘) দুই পাশে (八) দাঁড়িয়ে — 'সৈনিক' (兵)।",
@@ -6512,22 +6704,34 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0152"
+          "id": "w_n2_0152",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0340"
+          "id": "w_n2_0340",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0882"
+          "id": "w_n2_0882",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0886"
+          "id": "w_n2_0886",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1636"
+          "id": "w_n2_1636",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0884"
+          "id": "w_n2_0884",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (扌) দিয়ে সেবাকরী (妾) মিলিয়ে একসাথে রাখা — 'সংযোগ' (接)।",
@@ -6720,7 +6924,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0525"
+          "id": "w_n2_0525",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই দিকে ছড়ানোর (交) শক্তি (力) যোগানো — 'ফলাফল' (効)।",
@@ -6981,7 +7187,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1762"
+          "id": "w_n4_0164",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) পাতায় তথ্য সংগ্রহ (录) — 'রেকর্ড' (録)।",
@@ -7093,10 +7301,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0767"
+          "id": "w_n2_0767",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1349"
+          "id": "w_n2_1349",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘরের (宀) ভেতরে দেবদূতের (示) নিদর্শন — 'মন্ত্রণালয়' (省)।",
@@ -7272,7 +7484,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1129"
+          "id": "w_n2_1129",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠ দিয়ে (木) উঁচু (喬) সেতু তৈরি — 'সেতু' (橋)।",
@@ -7465,10 +7679,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0142"
+          "id": "w_n2_0142",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0716"
+          "id": "w_n2_0716",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সীমানা (冂) চারপাশের শুভ (吉) ভাগ — 'সপ্তাহ' (周)।",
@@ -7563,10 +7781,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0583"
+          "id": "w_n2_0583",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1642"
+          "id": "w_n2_1642",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) প্রতি খণ্ডে ক্ষমতা (才) — 'উপাদান' (材)।",
@@ -7657,16 +7879,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0032"
+          "id": "w_n2_0032",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0082"
+          "id": "w_n2_0082",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1190"
+          "id": "w_n2_1190",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0887"
+          "id": "w_n2_0887",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছাউনির (广) তলে দরজা (丁) — 'দরজা' (戸)।",
@@ -7827,10 +8057,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0227"
+          "id": "w_n2_0227",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1111"
+          "id": "w_n2_1111",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হারবিল (耒) ছুরি (刀) দিয়ে কাটা — 'টিকেট' (券)।",
@@ -7923,16 +8157,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0035"
+          "id": "w_n2_0035",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0036"
+          "id": "w_n2_0036",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1015"
+          "id": "w_n2_1015",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1495"
+          "id": "w_n2_1495",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতো (糸) দিয়ে চাপা (扁) পেঁচানো — 'সম্পাদনা' (編)।",
@@ -8042,7 +8284,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0587"
+          "id": "w_n2_0587",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (扌) দিয়ে বৃদ্ধের (叟) সূত্র অনুসরণ — 'খোঁজা' (捜)।",
@@ -8138,7 +8382,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0983"
+          "id": "w_n2_0983",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) কচি ডাল বেঁকে — 'বাঁশ' (竹)।",
@@ -8229,13 +8475,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0543"
+          "id": "w_n2_0543",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1042"
+          "id": "w_n2_1042",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0526"
+          "id": "w_n2_0526",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দৌড়ে (走) ডাকাই (召) — 'অতিক্রম' (超)।",
@@ -8339,10 +8591,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1231"
+          "id": "w_n2_1231",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1483"
+          "id": "w_n2_1483",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই খুঁটি (二) এক সারি (一) পাশাপাশি — 'পাশাপাশি' (並)।",
@@ -8545,10 +8801,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0580"
+          "id": "w_n2_0580",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1204"
+          "id": "w_n2_1204",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছ থেকে (釆) হাত (手) দিয়ে তোলা — 'গ্রহণ' (採)।",
@@ -8654,7 +8914,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0798"
+          "id": "w_n2_0798",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "তিন গাছ (木木木) একসাথে — 'বন' (森)।",
@@ -8762,7 +9024,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0447"
+          "id": "w_n2_0447",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই দাঁড়ানো (立立) পর ভাইয়ের (兄) মাধ্যম — 'প্রতিযোগিতা' (競)।",
@@ -8956,7 +9220,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0248"
+          "id": "w_n2_0248",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (木) পাহাড়ে (艮) মূল — 'মূল' (根)।",
@@ -9240,7 +9506,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0741"
+          "id": "w_n2_0741",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাশের (爿) সন্ধ্যা (夕) দেখে হাত (寸) চালালে — 'নেতৃত্ব' (将)।",
@@ -9434,7 +9702,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0908"
+          "id": "w_n2_0908",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নৌকা (舟) ছেড়ে দিলে (殳) — 'সাধারণ' (般)।",
@@ -9609,10 +9879,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0381"
+          "id": "w_n2_0381",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0495"
+          "id": "w_n2_0495",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কথা (言) দিয়ে সবাইকে (襄) সম্মিলিত — 'বক্তৃতা' (講)।",
@@ -9723,10 +9997,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0629"
+          "id": "w_n2_0629",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0798"
+          "id": "w_n2_0798",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই গাছ (木木) পাশাপাশি — 'জঙ্গল' (林)।",
@@ -9821,7 +10099,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1505"
+          "id": "w_n2_1505",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শক্তিশালী (壮) কাপড়ে পোশাক (衣) পরলে — 'শোভা' (装)।",
@@ -10032,7 +10312,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0141"
+          "id": "w_n2_0141",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথ (彳) ছুরি (刂) দিয়ে গোল (丸) করা — 'নাটক' (劇)।",
@@ -10139,7 +10421,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0129"
+          "id": "w_n2_0129",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) বহনযোগ্য (可) ঢাল — 'নদী' (河)।",
@@ -10318,13 +10602,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0675"
+          "id": "w_n2_0675",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1129"
+          "id": "w_n2_1129",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1131"
+          "id": "w_n2_1131",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) নির্দিষ্ট টুকরা — 'লোহা' (鉄)।",
@@ -10429,13 +10719,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0058"
+          "id": "w_n2_0058",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0676"
+          "id": "w_n2_0676",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1704"
+          "id": "w_n2_1704",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই পায়ে (儿) ছোট (匕) শিশু — 'শিশু' (児)।",
@@ -10622,10 +10918,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1626"
+          "id": "w_n2_1626",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1674"
+          "id": "w_n2_1674",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নখের (爪) ছাপ মোহর (卩) দিয়ে দিলে — 'ছাপ' (印)।",
@@ -10718,10 +11018,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0585"
+          "id": "w_n2_0585",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0586"
+          "id": "w_n2_0586",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথ (辶) ছেড়ে বিভিন্ন (各) দিকে গেল — 'উল্টো' (逆)।",
@@ -10821,10 +11125,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0335"
+          "id": "w_n2_0335",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1286"
+          "id": "w_n2_1286",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (扌) দিয়ে দুই জিনিস খুলে (奐) — 'বিনিময়' (換)।",
@@ -11002,16 +11310,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1006"
+          "id": "w_n2_1006",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1008"
+          "id": "w_n2_1008",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1015"
+          "id": "w_n2_1015",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1048"
+          "id": "w_n2_1048",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "তীরের (矢) দৈর্ঘ্য কম মাত্র — 'সংক্ষিপ্ত' (短)।",
@@ -11114,10 +11430,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1170"
+          "id": "w_n2_1170",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1696"
+          "id": "w_n2_1696",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) উৎস (由) থেকে তরল — 'তেল' (油)।",
@@ -11218,10 +11538,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1733"
+          "id": "w_n2_1733",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0028"
+          "id": "w_n2_0028",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সূর্য (日), সাধারণ (共) ও পানি (水) একসাথে — 'সহিংসতা' (暴)।",
@@ -11332,7 +11656,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0702"
+          "id": "w_n2_0702",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাড়ির (車) চাকা সমানভাবে (侖) ঘোরে — 'চাকা' (輪)।",
@@ -11441,7 +11767,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0119"
+          "id": "w_n2_0119",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দাগ (卜) দিয়ে স্থান (口) আঁকলে — 'আয়ত্ত' (占)।",
@@ -11521,10 +11849,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0096"
+          "id": "w_n2_0096",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0974"
+          "id": "w_n2_0974",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছ (木) সোজা (直) পাতা — 'রোপণ' (植)।",
@@ -11628,16 +11960,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0385"
+          "id": "w_n2_0385",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0848"
+          "id": "w_n2_0848",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0863"
+          "id": "w_n2_0863",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0866"
+          "id": "w_n2_0866",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) তাজা নীল (青) — 'শুদ্ধ' (清)।",
@@ -12005,13 +12345,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0024"
+          "id": "w_n2_0024",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0356"
+          "id": "w_n2_0356",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0460"
+          "id": "w_n2_0460",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঢাল (厂) মাটি (土) খাঁচি (丁) — 'চাপ' (圧)।",
@@ -12105,16 +12451,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0140"
+          "id": "w_n2_0140",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0446"
+          "id": "w_n2_0446",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0492"
+          "id": "w_n2_0492",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1471"
+          "id": "w_n2_1471",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাস (艹) মেঘের (云) মতো — 'শিল্প' (芸)।",
@@ -12215,7 +12569,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0763"
+          "id": "w_n2_0763",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "জালে (罒) কারিগরের (者) দিন (日) — 'অফিস' (署)।",
@@ -12401,13 +12757,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1113"
+          "id": "w_n2_1113",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1114"
+          "id": "w_n2_1114",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1115"
+          "id": "w_n2_1115",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মানুষ (亻) আশ্রয় (亭) খুঁজে থামে — 'থামান' (停)।",
@@ -12775,7 +13137,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1149"
+          "id": "w_n2_1149",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) পৃষ্ঠতলে ঢেউ (皮) — 'ঢেউ' (波)।",
@@ -12870,10 +13234,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1269"
+          "id": "w_n2_1269",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1270"
+          "id": "w_n2_1270",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কুকুর (犬) পরিমিত (寸) দিকে — 'লক্ষ্য করা' (狙)।",
@@ -12975,16 +13343,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0215"
+          "id": "w_n2_0215",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0344"
+          "id": "w_n2_0344",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1026"
+          "id": "w_n2_1026",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1507"
+          "id": "w_n2_1507",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাপড়ের (巾) পশ্চাতে পানি (水) আর সোজা সারি (一) — 'বেল্ট' (帯)।",
@@ -13084,13 +13460,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0144"
+          "id": "w_n2_0144",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1281"
+          "id": "w_n2_1281",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1282"
+          "id": "w_n2_1282",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দীর্ঘ (廴) সঠিক (正) পদক্ষেপ — 'বিস্তার' (延)।",
@@ -13263,10 +13645,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0285"
+          "id": "w_n2_0285",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0289"
+          "id": "w_n2_0289",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পুরনো (古) জিনিস ঘেরাও (囗) — 'কঠিন' (固)।",
@@ -13364,10 +13750,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1506"
+          "id": "w_n2_1506",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1420"
+          "id": "w_n2_1420",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছুরি (刀) পরিমিত (寸) নিয়ম — 'নিয়ম' (則)।",
@@ -13466,7 +13856,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1733"
+          "id": "w_n2_1733",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁকা (乚) আর ছুরি (⺈) মিলে সব ছিন্নভিন্ন — 'বিশৃঙ্খলা' (乱)।",
@@ -13565,7 +13957,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1421"
+          "id": "w_n2_1421",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সব (并) সূর্যের (日) নিচে — 'সার্বজনীন' (普)।",
@@ -13669,16 +14063,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0343"
+          "id": "w_n2_0343",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0930"
+          "id": "w_n2_0930",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0931"
+          "id": "w_n2_0931",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1300"
+          "id": "w_n2_1300",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) প্রকৃতি (昩) মাপলে — 'পরিমাপ' (測)।",
@@ -13880,7 +14282,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0023"
+          "id": "w_n2_0023",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঢালে (厂) মানুষ (人) দুই স্তরে (二) — 'মোটা' (厚)।",
@@ -14253,10 +14657,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0767"
+          "id": "w_n2_0767",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1740"
+          "id": "w_n2_1740",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাঠের (田) বিভিন্ন (各) ধরন — 'খানিকটা' (略)।",
@@ -14367,7 +14775,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0101"
+          "id": "w_n2_0101",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (手) বোঝার (了) বিন্দু (丶) — 'গ্রহণ' (承)।",
@@ -14464,13 +14874,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0734"
+          "id": "w_n2_0734",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0735"
+          "id": "w_n2_0735",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1586"
+          "id": "w_n2_1586",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নদীর (川) প্রবাহের মতো মাথা (頁) — 'ক্রম' (順)।",
@@ -14571,7 +14987,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1700"
+          "id": "w_n2_1700",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের (山) পাথর (石) — 'পাথর' (岩)।",
@@ -14850,7 +15268,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0718"
+          "id": "w_n2_0718",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শেষ (了) করার হুক (亅) — 'শেষ' (了)।",
@@ -14931,10 +15351,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0346"
+          "id": "w_n2_0346",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0478"
+          "id": "w_n2_0478",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছাউনির (广) তলে দরজা (丁) — 'অফিস' (庁)।",
@@ -15192,10 +15616,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0506"
+          "id": "w_n2_0506",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0965"
+          "id": "w_n2_0965",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শোওয়ার (尸) মুদ্রা (曾) কাজের (工) ধাপ — 'স্তর' (層)।",
@@ -15449,25 +15877,39 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0257"
+          "id": "w_n2_0257",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0624"
+          "id": "w_n2_0624",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0639"
+          "id": "w_n2_0639",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0881"
+          "id": "w_n2_0881",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1060"
+          "id": "w_n2_1060",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1499"
+          "id": "w_n2_1499",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1555"
+          "id": "w_n2_1555",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গরুর শিংয়ের মতোই 'কোণ' (角)।",
@@ -15652,7 +16094,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0951"
+          "id": "w_n2_0951",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (扌) দিয়ে কিছু নাচলে ক্ষতি (損) — 'ক্ষতি' (損)।",
@@ -15751,7 +16195,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1520"
+          "id": "w_n2_1520",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গুরুতর (肅) শক্তি (力) দিয়ে — 'সংগ্রহ' (募)।",
@@ -15854,10 +16300,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0118"
+          "id": "w_n2_0118",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0117"
+          "id": "w_n2_0117",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দূরত্ব (里) পোশাক (衣) — 'পেছন' (裏)।",
@@ -16037,10 +16487,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0504"
+          "id": "w_n2_0504",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0665"
+          "id": "w_n2_0665",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতো (糸) দিয়ে সাফল্য জমা (積) — 'সাফল্য / অর্জন' (績)।",
@@ -16249,10 +16703,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0318"
+          "id": "w_n2_0318",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1069"
+          "id": "w_n2_1069",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কড়ি (貝) একসাথে (合) — 'পণ্য' (貨)।",
@@ -16353,16 +16811,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0572"
+          "id": "w_n2_0572",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1546"
+          "id": "w_n2_1546",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1548"
+          "id": "w_n2_1548",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1551"
+          "id": "w_n2_1551",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) মূল্যবান (貴) জিনিস মেশালে — 'মিশ্রণ' (混)।",
@@ -16549,10 +17015,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1144"
+          "id": "w_n2_1144",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0348"
+          "id": "w_n2_0348",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) এই জায়গায় (也) — 'হ্রদ' (池)।",
@@ -16638,13 +17108,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0460"
+          "id": "w_n2_0460",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0461"
+          "id": "w_n2_0461",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1694"
+          "id": "w_n2_1694",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "রক্তপাতের পাত্রের মতোই 'রক্ত' (血)।",
@@ -16735,13 +17211,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0213"
+          "id": "w_n2_0213",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0214"
+          "id": "w_n2_0214",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0215"
+          "id": "w_n2_0215",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) উষ্ণ ঔষধ (昷) — 'উষ্ণ' (温)।",
@@ -16848,7 +17330,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0642"
+          "id": "w_n2_0642",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধানগাছের (禾) ফল (子) — 'ঋতু' (季)।",
@@ -17022,7 +17506,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1212"
+          "id": "w_n2_1212",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (永) মতো চিরকাল ধরে — 'চিরকাল' (永)।",
@@ -17111,7 +17597,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0045"
+          "id": "w_n2_0045",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাসের (艹) উপর উঁচু মন্দির — 'বিখ্যাত' (著)।",
@@ -17311,10 +17799,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0695"
+          "id": "w_n2_0695",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0915"
+          "id": "w_n2_0915",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছাউনির (广) তলে গাড়ি (車) কড়ি (貝) — 'ভাণ্ডার' (庫)।",
@@ -17414,7 +17906,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1685"
+          "id": "w_n2_1685",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছুরি (刀) মাটি (干) — 'প্রকাশ' (刊)।",
@@ -17593,7 +18087,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0502"
+          "id": "w_n2_0502",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধানগাছের (禾) দিন (日) — 'সুগন্ধ' (香)।",
@@ -17860,10 +18356,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1476"
+          "id": "w_n2_1476",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0617"
+          "id": "w_n2_0617",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাপড় (巾) পিতার (父) হাত দিয়ে — 'কাপড়' (布)।",
@@ -17955,7 +18455,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0634"
+          "id": "w_n2_0634",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) পরিমাপ (寸) — 'মন্দির' (寺)।",
@@ -18559,10 +19061,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0531"
+          "id": "w_n2_0531",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0773"
+          "id": "w_n2_0773",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) পরীক্ষা (睪) — 'নিবন্ধন' (籍)।",
@@ -18679,7 +19185,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1717"
+          "id": "w_n2_1717",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) মহা সমৃদ্ধ (呉) ময়লা — 'ময়লা' (汚)।",
@@ -18775,7 +19283,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1535"
+          "id": "w_n2_1535",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) মা (母) মতো টুকরা — 'টি' (枚)।",
@@ -18859,10 +19369,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1425"
+          "id": "w_n2_1425",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1426"
+          "id": "w_n2_1426",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) ডেমে জটিলতা (夋) — 'জটিল' (複)।",
@@ -18967,7 +19481,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1687"
+          "id": "w_n2_1687",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "টিন (缶) থেকে (由) — 'ডাক' (郵)।",
@@ -19066,10 +19582,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1213"
+          "id": "w_n2_1213",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1218"
+          "id": "w_n2_1218",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই মানুষের (亻) মাঝ (中) — 'মধ্য' (仲)।",
@@ -19249,7 +19769,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0223"
+          "id": "w_n2_0223",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) দুই (二) — 'ট্যাগ' (札)।",
@@ -19328,7 +19850,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0352"
+          "id": "w_n2_0352",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠ (木) উল্টো দিকে (反) রাখলে — 'খাতা' (板)।",
@@ -19515,7 +20039,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0291"
+          "id": "w_n2_0291",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাথা (頁) নিচে থামা (止) মানুষ — 'ঢেলে পড়া' (傾)।",
@@ -19718,10 +20244,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1267"
+          "id": "w_n2_1267",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1538"
+          "id": "w_n2_1538",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "স্ক্রলের (龹) দুই ভাগ (八) নিজ (己) — 'মোটা' (巻)।",
@@ -19821,7 +20351,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1659"
+          "id": "w_n2_1659",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বনের (林) আগুন (火) — 'জ্বলন' (燃)।",
@@ -19939,7 +20471,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0016"
+          "id": "w_n2_0016",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাঁটার (辶) সেই কাঠের (亦+木) চিহ্ন — 'চিহ্ন' (跡)।",
@@ -20044,10 +20578,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1505"
+          "id": "w_n2_1505",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1507"
+          "id": "w_n2_1507",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "জড়িয়ে (勹) রাখলে — 'ব্যাক' (包)।",
@@ -20231,7 +20769,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0694"
+          "id": "w_n2_0694",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধনুকে (弓) দুর্বলতা — 'দুর্বল' (弱)।",
@@ -20524,13 +21064,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0331"
+          "id": "w_n2_0331",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0508"
+          "id": "w_n2_0508",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0358"
+          "id": "w_n2_0358",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দিন (日) মুখ (口) দুই হাত (廾) — 'প্রতিস্থাপন' (替)।",
@@ -20635,7 +21181,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0018"
+          "id": "w_n2_0018",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাথা দিয়ে (頁) আগে দিলে (予) — 'অগ্রিম' (預)।",
@@ -21129,7 +21677,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0394"
+          "id": "w_n2_0394",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পথে (彳) শুনানি — 'নিয়ম' (律)।",
@@ -21334,13 +21884,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0960"
+          "id": "w_n2_0960",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1138"
+          "id": "w_n2_1138",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1137"
+          "id": "w_n2_1137",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "জ্যোতি (昭) আগুন — 'আলো' (照)।",
@@ -21447,10 +22003,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0104"
+          "id": "w_n2_0104",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0105"
+          "id": "w_n2_0105",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাস (艹) পুরুষ — 'পাতলা' (薄)।",
@@ -21569,7 +22129,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1609"
+          "id": "w_n2_1609",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "প্রভুর (君) ভেড়া — 'দল' (群)।",
@@ -21856,13 +22418,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0347"
+          "id": "w_n2_0347",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1414"
+          "id": "w_n2_1414",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1098"
+          "id": "w_n2_1098",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কথা (言) দায়িত্ব — 'চাপ' (詰)।",
@@ -22044,7 +22612,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0493"
+          "id": "w_n2_0493",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বৃদ্ধের (耂) শিশু — 'শ্রদ্ধা' (孝)।",
@@ -22126,16 +22696,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0605"
+          "id": "w_n2_0605",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0606"
+          "id": "w_n2_0606",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1612"
+          "id": "w_n5_0225",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0600"
+          "id": "w_n2_0600",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (朿) ছুরি — 'ছুরি' (刺)।",
@@ -22234,10 +22812,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0736"
+          "id": "w_n2_0736",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0737"
+          "id": "w_n2_0737",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতো (糸) জড়ানো — 'খাঁটি' (純)।",
@@ -22420,7 +23002,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0228"
+          "id": "w_n2_0228",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মনের (忄) ফল — 'দ্রুত' (快)।",
@@ -22508,19 +23092,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0290"
+          "id": "w_n2_0290",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1334"
+          "id": "w_n2_1334",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0286"
+          "id": "w_n2_0286",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0287"
+          "id": "w_n2_0287",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0292"
+          "id": "w_n2_0292",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "অর্ধেক টুকরার মতোই 'খণ্ড' (片)।",
@@ -22613,10 +23207,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0116"
+          "id": "w_n2_0116",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0439"
+          "id": "w_n2_0439",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "যত্নে (苟) চাবুক — 'সম্মান' (敬)।",
@@ -22809,7 +23407,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0214"
+          "id": "w_n2_0214",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সাদা (白) পানি — 'পানিস্রোত' (泉)।",
@@ -22901,13 +23501,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0452"
+          "id": "w_n2_0452",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1388"
+          "id": "w_n2_1388",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1395"
+          "id": "w_n2_1395",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "চামড়ার মতোই 'ত্বক' (皮)।",
@@ -22996,10 +23602,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0392"
+          "id": "w_n2_0392",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1744"
+          "id": "w_n2_1744",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানিতে (氵) মাছ — 'মাছ ধরা' (漁)।",
@@ -23107,7 +23717,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0039"
+          "id": "w_n2_0039",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাসের (艹) হলুদ শুকানো চারণ (黄) — 'নির্জন' (荒)।",
@@ -23204,7 +23816,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1059"
+          "id": "w_n2_1059",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কড়ি (貝) জমা রাখলে — 'জমা' (貯)।",
@@ -23389,7 +24003,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0115"
+          "id": "w_n2_0115",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) নিচে গ্রাম — 'পুঁত' (埋)।",
@@ -23493,7 +24109,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1145"
+          "id": "w_n2_1145",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) প্রভু — 'স্তম্ভ' (柱)।",
@@ -23590,10 +24208,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0578"
+          "id": "w_n2_0578",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1561"
+          "id": "w_n2_1561",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দেবতার (示) মাংস — 'উৎসব' (祭)।",
@@ -23696,7 +24318,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0995"
+          "id": "w_n2_0995",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পোশাক (衣) পরিবর্তন — 'ব্যাগ' (袋)।",
@@ -23788,16 +24412,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0667"
+          "id": "w_n2_0667",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0811"
+          "id": "w_n2_0811",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1372"
+          "id": "w_n2_1372",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1377"
+          "id": "w_n2_1377",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) কাঠে লেখার (聿) — 'কলম' (筆)।",
@@ -23994,10 +24626,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1692"
+          "id": "w_n2_1692",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0225"
+          "id": "w_n4_0211",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) কাঠ (木) দাদার — 'স্নান' (浴)।",
@@ -24097,10 +24733,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0676"
+          "id": "w_n2_0676",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1172"
+          "id": "w_n2_1172",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দাঁড়ানো (立) গ্রামের (里) শিশু — 'শিশু' (童)।",
@@ -24535,10 +25175,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0770"
+          "id": "w_n2_0770",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0637"
+          "id": "w_n2_0637",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) লবণ — 'লবণ' (塩)।",
@@ -24905,10 +25549,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0368"
+          "id": "w_n2_0368",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1187"
+          "id": "w_n2_1187",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "আশ্রয়ের (广) কাঠ — 'বিছানা' (床)।",
@@ -24997,13 +25645,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0443"
+          "id": "w_n2_0443",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0452"
+          "id": "w_n2_0452",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1711"
+          "id": "w_n2_1711",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "লম্বা লোম (毛) — 'চুল' (毛)।",
@@ -25273,7 +25927,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0722"
+          "id": "w_n2_0722",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দেবতার (示) ভাই — 'অভিনন্দন' (祝)।",
@@ -25548,7 +26204,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1274"
+          "id": "w_n2_1274",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) কৃষি — 'ঘন' (濃)।",
@@ -25649,10 +26307,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0134"
+          "id": "w_n2_0134",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0461"
+          "id": "w_n2_0461",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) রাত — 'তরল' (液)।",
@@ -25746,10 +26408,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1692"
+          "id": "w_n2_1692",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0065"
+          "id": "w_n2_0065",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাথার ওপর কাপড় (衣) — 'পোশাক' (衣)।",
@@ -25925,7 +26591,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1750"
+          "id": "w_n2_1750",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বৃষ্টি (雨) আদেশ (令) — 'শূন্য' (零)।",
@@ -26032,13 +26700,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1704"
+          "id": "w_n2_1704",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1706"
+          "id": "w_n2_1706",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1707"
+          "id": "w_n2_1707",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই ছোট (小) ব্যাঘাত (幺) — 'অল্পবয়সী' (幼)।",
@@ -26213,7 +26887,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1198"
+          "id": "w_n2_1198",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) সাদা — 'অবস্থান' (泊)।",
@@ -26399,7 +27075,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0729"
+          "id": "w_n2_0729",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বয়স (耆) পরিমাপ — 'দীর্ঘজীবন' (寿)।",
@@ -26491,7 +27169,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0033"
+          "id": "w_n2_0033",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মিষ্টির মতোই 'মিষ্টি' (甘)।",
@@ -26578,7 +27258,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0925"
+          "id": "w_n2_0925",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "রাজার চাকর (臣) — 'বশীন' (臣)।",
@@ -26749,10 +27431,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0866"
+          "id": "w_n2_0866",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1304"
+          "id": "w_n2_1304",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাতের (扌) ব্রাশ — 'মোছা' (掃)।",
@@ -26940,7 +27626,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1527"
+          "id": "w_n2_1527",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত দিয়ে খনন (掘) — 'খনন' (掘)।",
@@ -27036,7 +27724,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0649"
+          "id": "w_n2_0649",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত ছাড়লে ত্যাগ (捨) — 'ত্যাগ' (捨)।",
@@ -27132,7 +27822,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1683"
+          "id": "w_n2_1683",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাড়ির (車) নরম (軟) অংশ — 'নরম' (軟)।",
@@ -27316,10 +28008,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1751"
+          "id": "w_n2_1751",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0535"
+          "id": "w_n2_0535",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বরফ (冫) মাঝে — 'বরফ' (凍)।",
@@ -27495,10 +28191,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0673"
+          "id": "w_n2_0673",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0485"
+          "id": "w_n2_0485",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মনের (心) আকর্ষণ — 'প্রেম' (恋)।",
@@ -27599,10 +28299,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0419"
+          "id": "w_n2_0419",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0521"
+          "id": "w_n2_0521",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতো (糸) কাজ — 'লাল' (紅)।",
@@ -27779,10 +28483,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0538"
+          "id": "w_n2_0538",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0539"
+          "id": "w_n2_0539",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাংসের (肉) কোমর (腰) — 'মেরুক' (腰)।",
@@ -27887,7 +28595,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1007"
+          "id": "w_n2_1007",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের (山) ভস্ম — 'কয়লা' (炭)।",
@@ -28135,7 +28845,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0064"
+          "id": "w_n2_0064",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শক্তি (力) দিয়ে সাহস — 'সাহস' (勇)।",
@@ -28227,7 +28939,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0357"
+          "id": "w_n2_0357",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) যন্ত্র (械) — 'যন্ত্র' (械)।",
@@ -28736,7 +29450,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1521"
+          "id": "w_n2_1521",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দশ (十) সারি — 'নির্যাস' (干)।",
@@ -28898,7 +29614,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0853"
+          "id": "w_n2_0853",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) দিয়ে ছাড়ানো লেপ আর নমকরের মতো ঘন ভাব (咸) — পাত্রে এমন করে মাখানো হওয়াই 'মুদ্রণ বা রঙ' (刷)।",
@@ -28986,10 +29704,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1693"
+          "id": "w_n2_1693",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1698"
+          "id": "w_n2_1698",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) আগুনের উপর কষালেই ঘন ধোঁয়া ও গরম — চোখের সামনে জলের দানাই 'গরম পানি বা তসর' (湯)।",
@@ -29092,19 +29814,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1177"
+          "id": "w_n2_1177",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1700"
+          "id": "w_n2_1700",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1174"
+          "id": "w_n2_1174",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1185"
+          "id": "w_n2_1185",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1184"
+          "id": "w_n2_1184",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) সব ভেতরে ঢুকিয়ে ধরে রাখে (容) — বরফ পাতলে বা চিনি মেশালে গলে মিশে যাওয়াই 'দ্রবীভূত' (溶)।",
@@ -29211,10 +29943,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0518"
+          "id": "w_n2_0518",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1007"
+          "id": "w_n2_1007",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) খনির ভেতর গভীরে লুকিয়ে থাকা পাথর — মাটির নিচের সেই মূল উপাদানই 'খনিজ' (鉱)।",
@@ -29475,7 +30211,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0656"
+          "id": "w_n2_0656",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শিশু (子) বংশের বরন — 'নাতি' (孫)।",
@@ -29932,7 +30670,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0757"
+          "id": "w_n2_0757",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নিষেধ (毋) আর কম (欠) মিলে বিষ (毒) — 'বিষ' (毒)।",
@@ -30094,7 +30834,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0167"
+          "id": "w_n2_0167",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত (扌) নামিয়ে জানু বাঁকিয়ে ঝুঁকে — 'প্রণাম বা ধন্যবাদ' (拝)।",
@@ -30258,16 +31000,24 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0341"
+          "id": "w_n2_0341",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0351"
+          "id": "w_n2_0351",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0329"
+          "id": "w_n2_0329",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0348"
+          "id": "w_n2_0348",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটি বাঁকা ও শুকনো ভাব (乙+十) — ধুলা মিশে শুকানো মাটিই 'শুকনো বা মরুভূমি' (乾)।",
@@ -30711,7 +31461,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0443"
+          "id": "w_n2_0443",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সুতার ডিমপ্লেট (糸) — 'সুতা বা সুতা' (糸)।",
@@ -30974,7 +31726,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1154"
+          "id": "w_n2_1154",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) ভেতরের রঙ (同) — তামার রঙের 'তামা বা তামা' (銅)।",
@@ -31081,13 +31835,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0662"
+          "id": "w_n2_0662",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0666"
+          "id": "w_n2_0666",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0689"
+          "id": "w_n2_0689",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানি (氵) দিয়ে আর্দ্রতার ভাব (显) — 'আর্দ্র বা মসৃন' (湿)।",
@@ -31194,7 +31954,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1414"
+          "id": "w_n2_1414",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (瓦) দুই ভাগ (並) বোতল — 'বোতল' (瓶)।",
@@ -31443,10 +32205,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0347"
+          "id": "w_n2_0347",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1665"
+          "id": "w_n2_1665",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির পাত্রের ডিমপ্লেট (缶) — 'মাটির পাত্র বা মাটির পাত্র' (缶)।",
@@ -31621,7 +32387,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0029"
+          "id": "w_n2_0029",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাংস (月) ভেতরে চর্বি জমা (旨) — 'চর্বি বা চর্বি' (脂)।",
@@ -31710,19 +32478,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0742"
+          "id": "w_n2_0742",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0759"
+          "id": "w_n2_0759",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1606"
+          "id": "w_n2_1606",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0805"
+          "id": "w_n2_0805",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1604"
+          "id": "w_n2_1604",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাসের পাতা ভাপে (艹) ভেজে — 'ভাপ বা ভাপ' (蒸)।",
@@ -31830,7 +32608,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1315"
+          "id": "w_n2_1315",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাংসের (月) ত্বকের ভাব (几) — 'ত্বক বা ত্বক' (肌)।",
@@ -31911,10 +32691,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0509"
+          "id": "w_n2_0509",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0978"
+          "id": "w_n2_0978",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "লাঙল (耒) দিয়ে মাটি খনন — 'চাষ বা চাষ' (耕)।",
@@ -32013,7 +32797,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1255"
+          "id": "w_n2_1255",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) কবচের মতো ধীর ভাব (盾) — 'ধীর বা ধীর' (鈍)।",
@@ -32296,13 +33082,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1165"
+          "id": "w_n2_1165",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1170"
+          "id": "w_n2_1170",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0440"
+          "id": "w_n2_0440",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "আগুনের (火) আলোর ভাব (丁) — 'আলো বা আলো' (灯)।",
@@ -32392,7 +33184,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0637"
+          "id": "w_n2_0637",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "তিতাসের ভাব (辛) — 'তিতাস বা তিতাস' (辛)।",
@@ -32488,7 +33282,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1335"
+          "id": "w_n2_1335",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাথর (石) দিয়ে ঘষানো ভাব (麻) — 'ঘষা বা ঘষা' (磨)।",
@@ -32595,7 +33391,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0941"
+          "id": "w_n2_0941",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গমের ডিমপ্লেট (麦) — 'গম বা গম' (麦)।",
@@ -32688,7 +33486,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0858"
+          "id": "w_n2_0858",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নারীর (女) নামের কথা (声) — 'পরিবারের নাম বা নাম' (姓)।",
@@ -32782,7 +33582,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0810"
+          "id": "w_n2_0810",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) নলের ভাব (甬) — 'নল বা নল' (筒)।",
@@ -32969,7 +33771,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1094"
+          "id": "w_n2_1094",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "চালের (米) দানার ভাব (孚) — 'দানার বা দানার' (粒)।",
@@ -33070,19 +33874,29 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1424"
+          "id": "w_n2_1424",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1613"
+          "id": "w_n2_1613",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0449"
+          "id": "w_n2_0449",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0969"
+          "id": "w_n2_0969",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0450"
+          "id": "w_n2_0450",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কথার (言) আদেশ ভাব (司) — 'শব্দ বা শব্দ' (詞)।",
@@ -33262,7 +34076,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0986"
+          "id": "w_n2_0986",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "তাতার ডিমপ্লেট (畳) — 'তাতা বা তাতা' (畳)।",
@@ -33446,7 +34262,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1395"
+          "id": "w_n2_1395",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাংসের (月) ত্বকের ভাব (甫) — 'ত্বক বা ত্বক' (膚)।",
@@ -33827,7 +34645,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1290"
+          "id": "w_n2_1290",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "আগুনের (火) মচলের ভাব (凡) — 'মচল বা মচল' (灰)।",
@@ -34096,7 +34916,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0326"
+          "id": "w_n2_0326",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (木) শুকনো ভাব (亏) — 'শুকনো বা শুকনো' (枯)।",
@@ -34194,7 +35016,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0313"
+          "id": "w_n2_0313",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ধাতুর (金) চুলার ভাব (旨) — 'চুলা বা চুলা' (釜)।",
@@ -34293,7 +35117,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0831"
+          "id": "w_n2_0831",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) ঠান্ডা ভাব (京) — 'ঠান্ডা বা ঠান্ডা' (涼)।",
@@ -34459,7 +35285,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0220"
+          "id": "w_n2_0220",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শঙ্খের খোসার ডিমপ্লেট (貝) — 'খোসা বা খোসা' (貝)।",
@@ -34552,7 +35380,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1432"
+          "id": "w_n2_1432",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) চিহ্নের ভাব (オ) — 'চিহ্ন বা চিহ্ন' (符)।",
@@ -34642,13 +35472,19 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1245"
+          "id": "w_n2_1245",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1246"
+          "id": "w_n2_1246",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1247"
+          "id": "w_n2_1247",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মনের (心) ঘৃণার ভাব (曽) — 'ঘৃণা বা ঘৃণা' (憎)।",
@@ -34829,7 +35665,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0512"
+          "id": "w_n2_0512",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "সূর্যের (日) চিহ্ন আর মাংসের (月) ভাব — 'সম্মতি বা সম্মতি' (肯)।",
@@ -34924,7 +35762,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0341"
+          "id": "w_n2_0341",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "আগুনের (火) শুকনো ভাব (喿) — 'শুকনো বা শুকনো' (燥)।",
@@ -35037,7 +35877,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1518"
+          "id": "w_n2_1518",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাঠের (田) ভেতরে পশু জমিয়ে রাখা (廿) — 'পশু বা পশু' (畜)।",
@@ -35120,10 +35962,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0332"
+          "id": "w_n2_0332",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1757"
+          "id": "w_n2_1757",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির টাইলের ডিমপ্লেট (瓦) — 'টাইল বা টাইল' (瓦)।",
@@ -35213,10 +36059,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1308"
+          "id": "w_n2_1308",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1307"
+          "id": "w_n2_1307",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "দুই হাতে (手) মাটি চাপ দেওয়া (夹) — 'চাপা বা চাপা' (挟)।",
@@ -35415,7 +36265,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0809"
+          "id": "w_n2_0809",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) ফোঁটার ভাব (啇) — 'ফোঁটা বা ফোঁটা' (滴)।",
@@ -35508,7 +36360,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1100"
+          "id": "w_n2_1100",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নখের ডিমপ্লেট (爪) — 'নখ বা নখ' (爪)।",
@@ -35596,7 +36450,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1541"
+          "id": "w_n2_1541",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাঠের (木) বালিশের ঠান্ডা ভাব (冫) — 'বালিশ বা বালিশ' (枕)।",
@@ -35692,7 +36548,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1207"
+          "id": "w_n2_1207",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "উপরে ঢাকনা (亠), নিচে বিন্দু (八) — 'পাতিল' (丼)।",
@@ -35774,7 +36632,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0395"
+          "id": "w_n2_0395",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কুড়াল (斤) দিয়ে কাটার ভাব (十) — 'কাটা বা কাটা' (斬)।",
@@ -35869,7 +36729,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1649"
+          "id": "w_n2_1649",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "খাওয়ার (食) নামের ভাব (名) — 'রুটি বা রুটি' (餅)।",
@@ -35980,7 +36842,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0785"
+          "id": "w_n2_0785",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাসের (艸) কেন্দ্রের ভাব (十) — 'কেন্দ্র বা কেন্দ্র' (芯)।",
@@ -36151,7 +37015,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1243"
+          "id": "w_n2_1243",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "জড়িয়ে রাখা (勹) ভাব (句) — 'সুগন্ধ বা সুগন্ধ' (匂)।",
@@ -36228,7 +37094,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1453"
+          "id": "w_n2_1453",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের (山) হরিণের ভাব (鹿) — 'পাহাড় বা পাহাড়' (麓)।",
@@ -36345,7 +37213,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0438"
+          "id": "w_n2_0438",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "শস্যের (禾) বিবেচনার ভাব (追) — 'বিবেচনা বা বিবেচনা' (稽)।",
@@ -36455,7 +37325,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0468"
+          "id": "w_n2_0468",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পায়ের (足) কিকের ভাব (卒) — 'কিক বা কিক' (蹴)।",
@@ -36573,7 +37445,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1442"
+          "id": "w_n2_1442",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ঘাসের (艹) ঢকের ভাব (合) — 'ঢক বা ঢক' (蓋)।",
@@ -36684,10 +37558,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1423"
+          "id": "w_n2_1423",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1133"
+          "id": "w_n2_1133",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাতের (扌) মুছার ভাব (折) — 'মুছা বা মুছা' (拭)।",
@@ -36786,7 +37664,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0087"
+          "id": "w_n2_0087",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "আগুনে (火) আগে (前) ভাজলে — 'ভাজানো' (煎)।",
@@ -36883,7 +37763,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0250"
+          "id": "w_n2_0250",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মুখের (口) ঘ্রাণের ভাব (臭) — 'ঘ্রাণ বা ঘ্রাণ' (嗅)।",
@@ -36988,10 +37870,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1435"
+          "id": "w_n2_1435",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1434"
+          "id": "w_n2_1434",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাটির (土) বন্ধের ভাব (亜) — 'বন্ধ বা বন্ধ' (塞)।",
@@ -37099,7 +37985,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0025"
+          "id": "w_n2_0025",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ছাদের (宀) ঠিকের ভাব (了) — 'ঠিক বা ঠিক' (宛)।",
@@ -37192,7 +38080,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0913"
+          "id": "w_n2_0913",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কাপড়ের ডিমপ্লেট (巾) — 'কাপড় বা কাপড়' (巾)।",
@@ -37270,7 +38160,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1390"
+          "id": "w_n2_1390",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "হাত দিয়ে (扌) মাথা ঘষতে গিঁট (捻) — 'গিঁট' (捻)।",
@@ -37365,7 +38257,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0458"
+          "id": "w_n2_0458",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "গাছের (木) কলমের ভাব (正) — 'কলম বা কলম' (桁)।",
@@ -37464,10 +38358,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1095"
+          "id": "w_n2_1095",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_1096"
+          "id": "w_n2_1096",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পানির (氵) ভাঙার ভাব (鬼) — 'ভাঙা বা ভাঙা' (潰)।",
@@ -37579,7 +38477,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1413"
+          "id": "w_n2_1413",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "বাঁশের (竹) পাতার ভাব (前) — 'পাতা বা পাতা' (箋)।",
@@ -37686,10 +38586,14 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0123"
+          "id": "w_n2_0123",
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
-          "id": "w_n2_0122"
+          "id": "w_n2_0122",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "ভেড়ার (羊) ঈর্ষার ভাব (次) — 'ঈর্ষা বা ঈর্ষা' (羨)।",
@@ -37796,7 +38700,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_1367"
+          "id": "w_n2_1367",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "মাংসের (月) কনুইয়ের ভাব (才) — 'কনুই বা কনুই' (肘)।",
@@ -37889,7 +38795,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0477"
+          "id": "w_n2_0477",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "নম্রভাবে হেঁটে (辶) — 'নম্র' (遜)।",
@@ -37998,7 +38906,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0588"
+          "id": "w_n2_0588",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "স্রোতের (辶) উল্টোদিকে শুরু (朔) — 'উপরিমুখে' (遡)।",
@@ -38106,7 +39016,9 @@
       ],
       "vocabulary": [
         {
-          "id": "w_n2_0825"
+          "id": "w_n2_0825",
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "পাহাড়ের (阜) ফাঁকের ভাব (小) — 'ফাঁক বা ফাঁক' (隙)।",
@@ -38770,19 +39682,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0046",
-      "word": "有難い",
-      "reading": "ありがたい",
-      "romaji": "arigatai",
-      "meaning_bn": "কৃতজ্ঞতা জানানোর মতো, কল্যাণকর",
-      "meaning_en": "grateful, thankful, welcome, appreciated, evoking gratitude",
-      "type": "adj-i",
-      "part_of_speech": "adj-i",
-      "word_ruby": "有難い",
-      "tts": "ありがたい",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0047",
       "word": "あれこれ",
       "reading": "あれこれ",
@@ -39030,19 +39929,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0066",
-      "word": "意地悪",
-      "reading": "いじわる",
-      "romaji": "ijiwaru",
-      "meaning_bn": "দুষ্টু মেজাজ, কুৎসিত",
-      "meaning_en": "malicious, ill-tempered, unkind",
-      "type": "adj-na",
-      "part_of_speech": "adj-na, n",
-      "word_ruby": "<ruby>意地悪<rt>いじわる</rt></ruby>",
-      "tts": "いじわる",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0067",
       "word": "いちいち",
       "reading": "いちいち",
@@ -39248,19 +40134,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>井戸<rt>いど</rt></ruby>",
       "tts": "いど",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0083",
-      "word": "従姉妹",
-      "reading": "いとこ",
-      "romaji": "itoko",
-      "meaning_bn": "কাজিন (মেয়ে)",
-      "meaning_en": "cousin (female)",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>従姉妹<rt>いとこ</rt></ruby>",
-      "tts": "いとこ",
       "jlpt": "N2"
     },
     {
@@ -39612,32 +40485,6 @@
       "part_of_speech": "v5s, vt",
       "word_ruby": "映す",
       "tts": "うつす",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0111",
-      "word": "映る",
-      "reading": "うつる",
-      "romaji": "utsuru",
-      "meaning_bn": "প্রতিফলিত হওয়া, ফুটে ওঠা",
-      "meaning_en": "to be reflected, to harmonize with, to come out (photo)",
-      "type": "v5r",
-      "part_of_speech": "v5r, vi",
-      "word_ruby": "映る",
-      "tts": "うつる",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0112",
-      "word": "写る",
-      "reading": "うつる",
-      "romaji": "utsuru",
-      "meaning_bn": "ছবি তোলা হওয়া, প্রক্ষিপ্ত হওয়া",
-      "meaning_en": "to be photographed, to be projected",
-      "type": "v5r",
-      "part_of_speech": "v5r, vi",
-      "word_ruby": "写る",
-      "tts": "うつる",
       "jlpt": "N2"
     },
     {
@@ -40993,19 +41840,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0217",
-      "word": "女の人",
-      "reading": "おんなのひと",
-      "romaji": "onnanohito",
-      "meaning_bn": "নারী, মহিলা",
-      "meaning_en": "woman",
-      "type": "exp",
-      "part_of_speech": "exp, n",
-      "word_ruby": "女の人",
-      "tts": "おんなのひと",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0218",
       "word": "蚊",
       "reading": "か",
@@ -41094,19 +41928,6 @@
       "part_of_speech": "n, vs, vt, vi",
       "word_ruby": "<ruby>解散<rt>かいさん</rt></ruby>",
       "tts": "かいさん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0225",
-      "word": "海水浴",
-      "reading": "かいすいよく",
-      "romaji": "kaisuiyoku",
-      "meaning_bn": "সমুদ্রে স্নান",
-      "meaning_en": "sea bathing, seawater bath",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "海水浴",
-      "tts": "かいすいよく",
       "jlpt": "N2"
     },
     {
@@ -41223,19 +42044,6 @@
       "type": "n",
       "part_of_speech": "n, vs, vi",
       "word_ruby": "<ruby>解答<rt>かいとう</rt></ruby>",
-      "tts": "かいとう",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0235",
-      "word": "回答",
-      "reading": "かいとう",
-      "romaji": "kaitou",
-      "meaning_bn": "উত্তর, জবাব",
-      "meaning_en": "reply, answer",
-      "type": "n",
-      "part_of_speech": "n, vs, vt, vi",
-      "word_ruby": "<ruby>回答<rt>かいとう</rt></ruby>",
       "tts": "かいとう",
       "jlpt": "N2"
     },
@@ -41682,19 +42490,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0270",
-      "word": "火山",
-      "reading": "かざん",
-      "romaji": "kazan",
-      "meaning_bn": "আগ্নেয়গিরি",
-      "meaning_en": "volcano",
-      "type": "n",
-      "part_of_speech": "n, adj-no",
-      "word_ruby": "<ruby>火山<rt>かざん</rt></ruby>",
-      "tts": "かざん",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0271",
       "word": "かしこまりました",
       "reading": "かしこまりました",
@@ -41705,19 +42500,6 @@
       "part_of_speech": "exp",
       "word_ruby": "かしこまりました",
       "tts": "かしこまりました",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0272",
-      "word": "貸し出し",
-      "reading": "かしだし",
-      "romaji": "kashidashi",
-      "meaning_bn": "ধার দেওয়া, লোন",
-      "meaning_en": "lending, loaning",
-      "type": "n",
-      "part_of_speech": "n, vs",
-      "word_ruby": "貸し出し",
-      "tts": "かしだし",
       "jlpt": "N2"
     },
     {
@@ -41757,19 +42539,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>貸間<rt>かしま</rt></ruby>",
       "tts": "かしま",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0276",
-      "word": "貸家",
-      "reading": "かしや",
-      "romaji": "kashiya",
-      "meaning_bn": "ভাড়া দেওয়ার বাড়ি",
-      "meaning_en": "house for rent",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "貸家",
-      "tts": "かしや",
       "jlpt": "N2"
     },
     {
@@ -42004,19 +42773,6 @@
       "part_of_speech": "n",
       "word_ruby": "学会",
       "tts": "がっかい",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0295",
-      "word": "楽器",
-      "reading": "がっき",
-      "romaji": "gakki",
-      "meaning_bn": "বাদ্যযন্ত্র",
-      "meaning_en": "musical instrument",
-      "type": "n",
-      "part_of_speech": "n, adj-no",
-      "word_ruby": "<ruby>楽器<rt>がっき</rt></ruby>",
-      "tts": "がっき",
       "jlpt": "N2"
     },
     {
@@ -42761,19 +43517,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0353",
-      "word": "看病",
-      "reading": "かんびょう",
-      "romaji": "kanbyou",
-      "meaning_bn": "রোগীর যত্ন",
-      "meaning_en": "nursing (a patient)",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
-      "word_ruby": "看病",
-      "tts": "かんびょう",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0354",
       "word": "冠",
       "reading": "かんむり",
@@ -42784,19 +43527,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>冠<rt>かんむり</rt></ruby>",
       "tts": "かんむり",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0355",
-      "word": "漢和",
-      "reading": "かんわ",
-      "romaji": "kanwa",
-      "meaning_bn": "চীনা-জাপানিজ (অভিধান)",
-      "meaning_en": "Chinese Character-Japanese (e.g. dictionary)",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "漢和",
-      "tts": "かんわ",
       "jlpt": "N2"
     },
     {
@@ -43330,19 +44060,6 @@
       "part_of_speech": "exp, v1",
       "word_ruby": "気を付ける",
       "tts": "きをつける",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0397",
-      "word": "金魚",
-      "reading": "きんぎょ",
-      "romaji": "kingyo",
-      "meaning_bn": "সোনালি মাছ",
-      "meaning_en": "goldfish",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>金魚<rt>きんぎょ</rt></ruby>",
-      "tts": "きんぎょ",
       "jlpt": "N2"
     },
     {
@@ -44347,19 +45064,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0475",
-      "word": "研修",
-      "reading": "けんしゅう",
-      "romaji": "kenshuu",
-      "meaning_bn": "প্রশিক্ষণ",
-      "meaning_en": "training",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
-      "word_ruby": "研修",
-      "tts": "けんしゅう",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0476",
       "word": "厳重",
       "reading": "げんじゅう",
@@ -44555,19 +45259,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0491",
-      "word": "公共",
-      "reading": "こうきょう",
-      "romaji": "koukyou",
-      "meaning_bn": "জনসাধারণের, পাবলিক",
-      "meaning_en": "public, community, public service, society, communal",
-      "type": "adj-no",
-      "part_of_speech": "adj-no, n",
-      "word_ruby": "公共",
-      "tts": "こうきょう",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0492",
       "word": "工芸",
       "reading": "こうげい",
@@ -44617,19 +45308,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>講師<rt>こうし</rt></ruby>",
       "tts": "こうし",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0496",
-      "word": "工事",
-      "reading": "こうじ",
-      "romaji": "kouji",
-      "meaning_bn": "নির্মাণকাজ",
-      "meaning_en": "construction work",
-      "type": "n",
-      "part_of_speech": "n, vs, vt, vi",
-      "word_ruby": "<ruby>工事<rt>こうじ</rt></ruby>",
-      "tts": "こうじ",
       "jlpt": "N2"
     },
     {
@@ -45088,19 +45766,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0532",
-      "word": "国立",
-      "reading": "こくりつ",
-      "romaji": "kokuritsu",
-      "meaning_bn": "রাষ্ট্রীয়, জাতীয়",
-      "meaning_en": "national",
-      "type": "adj-no",
-      "part_of_speech": "adj-no, n",
-      "word_ruby": "国立",
-      "tts": "こくりつ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0533",
       "word": "ごくろうさま",
       "reading": "ごくろうさま",
@@ -45332,19 +45997,6 @@
       "part_of_speech": "adv, adv-to",
       "word_ruby": "こっそり",
       "tts": "こっそり",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0551",
-      "word": "古典",
-      "reading": "こてん",
-      "romaji": "koten",
-      "meaning_bn": "ধ্রুপদী সাহিত্য, প্রাচীন গ্রন্থ",
-      "meaning_en": "old book, classics, classic",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>古典<rt>こてん</rt></ruby>",
-      "tts": "こてん",
       "jlpt": "N2"
     },
     {
@@ -46154,19 +46806,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0614",
-      "word": "早速",
-      "reading": "さっそく",
-      "romaji": "sassoku",
-      "meaning_bn": "অবিলম্বে, এক্ষুনি",
-      "meaning_en": "at once, immediately, without delay, promptly",
-      "type": "adv",
-      "part_of_speech": "adv",
-      "word_ruby": "<ruby>早速<rt>さっそく</rt></ruby>",
-      "tts": "さっそく",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0615",
       "word": "錆",
       "reading": "さび",
@@ -46713,19 +47352,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0657",
-      "word": "死体",
-      "reading": "したい",
-      "romaji": "shitai",
-      "meaning_bn": "মৃতদেহ",
-      "meaning_en": "corpse",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>死体<rt>したい</rt></ruby>",
-      "tts": "したい",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0658",
       "word": "下書き",
       "reading": "したがき",
@@ -46736,19 +47362,6 @@
       "part_of_speech": "n, vs",
       "word_ruby": "下書き",
       "tts": "したがき",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0659",
-      "word": "下町",
-      "reading": "したまち",
-      "romaji": "shitamachi",
-      "meaning_bn": "শহরের নিচু/পুরনো এলাকা",
-      "meaning_en": "Shitamachi, lower parts of town",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>下町<rt>したまち</rt></ruby>",
-      "tts": "したまち",
       "jlpt": "N2"
     },
     {
@@ -46952,12 +47565,15 @@
       "reading": "してつ",
       "romaji": "shitetsu",
       "meaning_bn": "বেসরকারি রেল",
-      "meaning_en": "private railway",
-      "type": "n",
-      "part_of_speech": "n",
+      "meaning_en": "Private Railway; private railway",
+      "type": "On; n",
+      "part_of_speech": "noun; n",
       "word_ruby": "私鉄",
       "tts": "してつ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "topics": [
+        "transport"
+      ]
     },
     {
       "id": "w_n2_0676",
@@ -47376,32 +47992,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0708",
-      "word": "集合",
-      "reading": "しゅうごう",
-      "romaji": "shuugou",
-      "meaning_bn": "জমায়েত, সেট (গণিত)",
-      "meaning_en": "gathering, assembly, meeting, set (math)",
-      "type": "n",
-      "part_of_speech": "n, vs, vi",
-      "word_ruby": "<ruby>集合<rt>しゅうごう</rt></ruby>",
-      "tts": "しゅうごう",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0709",
-      "word": "習字",
-      "reading": "しゅうじ",
-      "romaji": "shuuji",
-      "meaning_bn": "ক্যালিগ্রাফি, সুন্দর হাতের লেখা",
-      "meaning_en": "penmanship",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "習字",
-      "tts": "しゅうじ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0710",
       "word": "修繕",
       "reading": "しゅうぜん",
@@ -47438,19 +48028,6 @@
       "part_of_speech": "n",
       "word_ruby": "じゅうたん",
       "tts": "じゅうたん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0713",
-      "word": "終点",
-      "reading": "しゅうてん",
-      "romaji": "shuuten",
-      "meaning_bn": "শেষ স্টেশন, টার্মিনাস",
-      "meaning_en": "terminus, last stop (e.g train)",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>終点<rt>しゅうてん</rt></ruby>",
-      "tts": "しゅうてん",
       "jlpt": "N2"
     },
     {
@@ -47581,32 +48158,6 @@
       "part_of_speech": "n, vs, vt, vi",
       "word_ruby": "<ruby>縮小<rt>しゅくしょう</rt></ruby>",
       "tts": "しゅくしょう",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0724",
-      "word": "受験",
-      "reading": "じゅけん",
-      "romaji": "juken",
-      "meaning_bn": "পরীক্ষায় বসা",
-      "meaning_en": "taking an examination",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
-      "word_ruby": "<ruby>受験<rt>じゅけん</rt></ruby>",
-      "tts": "じゅけん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0725",
-      "word": "主語",
-      "reading": "しゅご",
-      "romaji": "shugo",
-      "meaning_bn": "উদ্দেশ্য (ব্যাকরণ)",
-      "meaning_en": "(gram) subject",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>主語<rt>しゅご</rt></ruby>",
-      "tts": "しゅご",
       "jlpt": "N2"
     },
     {
@@ -47776,19 +48327,6 @@
       "part_of_speech": "n, vs, vt",
       "word_ruby": "<ruby>消化<rt>しょうか</rt></ruby>",
       "tts": "しょうか",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0739",
-      "word": "小学生",
-      "reading": "しょうがくせい",
-      "romaji": "shougakusei",
-      "meaning_bn": "প্রাথমিক বিদ্যালয়ের ছাত্র",
-      "meaning_en": "grade school student",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>小学生<rt>しょうがくせい</rt></ruby>",
-      "tts": "しょうがくせい",
       "jlpt": "N2"
     },
     {
@@ -48260,19 +48798,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0776",
-      "word": "書店",
-      "reading": "しょてん",
-      "romaji": "shoten",
-      "meaning_bn": "বইয়ের দোকান",
-      "meaning_en": "bookshop",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>書店<rt>しょてん</rt></ruby>",
-      "tts": "しょてん",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0777",
       "word": "書道",
       "reading": "しょどう",
@@ -48325,19 +48850,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0781",
-      "word": "私立",
-      "reading": "しりつ",
-      "romaji": "shiritsu",
-      "meaning_bn": "বেসরকারি",
-      "meaning_en": "private (establishment)",
-      "type": "n",
-      "part_of_speech": "n, adj-no",
-      "word_ruby": "<ruby>私立<rt>しりつ</rt></ruby>",
-      "tts": "しりつ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0782",
       "word": "資料",
       "reading": "しりょう",
@@ -48387,19 +48899,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>芯<rt>しん</rt></ruby>",
       "tts": "しん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0786",
-      "word": "新幹線",
-      "reading": "しんかんせん",
-      "romaji": "shinkansen",
-      "meaning_bn": "শিনকানসেন (বুলেট ট্রেন)",
-      "meaning_en": "bullet train (very high speed), shinkansen",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "新幹線",
-      "tts": "しんかんせん",
       "jlpt": "N2"
     },
     {
@@ -48832,19 +49331,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0820",
-      "word": "図鑑",
-      "reading": "ずかん",
-      "romaji": "zukan",
-      "meaning_bn": "চিত্র-সংকলন গ্রন্থ",
-      "meaning_en": "picture book",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "図鑑",
-      "tts": "ずかん",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0821",
       "word": "杉",
       "reading": "すぎ",
@@ -49144,19 +49630,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0844",
-      "word": "住まい",
-      "reading": "すまい",
-      "romaji": "sumai",
-      "meaning_bn": "বাসস্থান",
-      "meaning_en": "dwelling, house, residence, address",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "住まい",
-      "tts": "すまい",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0845",
       "word": "すまない",
       "reading": "すまない",
@@ -49375,19 +49848,6 @@
       "part_of_speech": "n, vs, vt",
       "word_ruby": "製作",
       "tts": "せいさく",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0862",
-      "word": "性質",
-      "reading": "せいしつ",
-      "romaji": "seishitsu",
-      "meaning_bn": "প্রকৃতি, স্বভাব",
-      "meaning_en": "nature, property, disposition",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>性質<rt>せいしつ</rt></ruby>",
-      "tts": "せいしつ",
       "jlpt": "N2"
     },
     {
@@ -50210,19 +50670,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0926",
-      "word": "送料",
-      "reading": "そうりょう",
-      "romaji": "souryou",
-      "meaning_bn": "ডাকমাসুল, বহন খরচ",
-      "meaning_en": "postage, carriage",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "送料",
-      "tts": "そうりょう",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0927",
       "word": "属する",
       "reading": "ぞくする",
@@ -50574,32 +51021,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_0954",
-      "word": "大学院",
-      "reading": "だいがくいん",
-      "romaji": "daigakuin",
-      "meaning_bn": "স্নাতকোত্তর শিক্ষাপ্রতিষ্ঠান",
-      "meaning_en": "graduate school",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>大学院<rt>だいがくいん</rt></ruby>",
-      "tts": "だいがくいん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0955",
-      "word": "大工",
-      "reading": "だいく",
-      "romaji": "daiku",
-      "meaning_bn": "কাঠমিস্ত্রি",
-      "meaning_en": "carpenter",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "大工",
-      "tts": "だいく",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_0956",
       "word": "体系",
       "reading": "たいけい",
@@ -50740,32 +51161,6 @@
       "part_of_speech": "adv",
       "word_ruby": "大分",
       "tts": "だいぶん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0967",
-      "word": "大木",
-      "reading": "たいぼく",
-      "romaji": "taiboku",
-      "meaning_bn": "বিশাল গাছ",
-      "meaning_en": "large tree",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>大木<rt>たいぼく</rt></ruby>",
-      "tts": "たいぼく",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_0968",
-      "word": "題名",
-      "reading": "だいめい",
-      "romaji": "daimei",
-      "meaning_bn": "শিরোনাম",
-      "meaning_en": "title",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>題名<rt>だいめい</rt></ruby>",
-      "tts": "だいめい",
       "jlpt": "N2"
     },
     {
@@ -51377,19 +51772,6 @@
       "part_of_speech": "n",
       "word_ruby": "短編",
       "tts": "たんぺん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1016",
-      "word": "田んぼ",
-      "reading": "たんぼ",
-      "romaji": "tanbo",
-      "meaning_bn": "ধানক্ষেত",
-      "meaning_en": "paddy field, farm",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "田んぼ",
-      "tts": "たんぼ",
       "jlpt": "N2"
     },
     {
@@ -53050,11 +53432,15 @@
       "romaji": "denchi",
       "meaning_bn": "ব্যাটারি",
       "meaning_en": "battery",
-      "type": "n",
-      "part_of_speech": "n",
+      "type": "On; n",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>電池<rt>でんち</rt></ruby>",
       "tts": "でんち",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "topics": [
+        "money_shopping",
+        "things_clothes"
+      ]
     },
     {
       "id": "w_n2_1145",
@@ -53161,19 +53547,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1153",
-      "word": "問い合わせ",
-      "reading": "といあわせ",
-      "romaji": "toiawase",
-      "meaning_bn": "জিজ্ঞাসা, ইনকোয়ারি",
-      "meaning_en": "enquiry, ENQ",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "問い合わせ",
-      "tts": "といあわせ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1154",
       "word": "銅",
       "reading": "どう",
@@ -53249,19 +53622,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>動作<rt>どうさ</rt></ruby>",
       "tts": "どうさ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1160",
-      "word": "東西",
-      "reading": "とうざい",
-      "romaji": "touzai",
-      "meaning_bn": "পূর্ব ও পশ্চিম",
-      "meaning_en": "East and West, whole country",
-      "type": "n",
-      "part_of_speech": "n, adj-no",
-      "word_ruby": "東西",
-      "tts": "とうざい",
       "jlpt": "N2"
     },
     {
@@ -53392,19 +53752,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>灯油<rt>とうゆ</rt></ruby>",
       "tts": "とうゆ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1171",
-      "word": "東洋",
-      "reading": "とうよう",
-      "romaji": "touyou",
-      "meaning_bn": "প্রাচ্য",
-      "meaning_en": "Orient",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>東洋<rt>とうよう</rt></ruby>",
-      "tts": "とうよう",
       "jlpt": "N2"
     },
     {
@@ -54292,32 +54639,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1240",
-      "word": "南米",
-      "reading": "なんべい",
-      "romaji": "nanbei",
-      "meaning_bn": "দক্ষিণ আমেরিকা",
-      "meaning_en": "South America",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>南米<rt>なんべい</rt></ruby>",
-      "tts": "なんべい",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1241",
-      "word": "南北",
-      "reading": "なんぼく",
-      "romaji": "nanboku",
-      "meaning_bn": "দক্ষিণ ও উত্তর",
-      "meaning_en": "south and north",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "南北",
-      "tts": "なんぼく",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1242",
       "word": "煮える",
       "reading": "にえる",
@@ -54864,19 +55185,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1284",
-      "word": "上る",
-      "reading": "のぼる",
-      "romaji": "noboru",
-      "meaning_bn": "উঠা, আরোহণ করা",
-      "meaning_en": "to ascend, to go up, to climb",
-      "type": "v5r",
-      "part_of_speech": "v5r, vi",
-      "word_ruby": "上る",
-      "tts": "のぼる",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1285",
       "word": "糊",
       "reading": "のり",
@@ -54968,19 +55276,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1292",
-      "word": "売店",
-      "reading": "ばいてん",
-      "romaji": "baiten",
-      "meaning_bn": "ছোট দোকান, স্টল",
-      "meaning_en": "shop, stand",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>売店<rt>ばいてん</rt></ruby>",
-      "tts": "ばいてん",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1293",
       "word": "バイバイ",
       "reading": "バイバイ",
@@ -54991,19 +55286,6 @@
       "part_of_speech": "int",
       "word_ruby": "バイバイ",
       "tts": "バイバイ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1294",
-      "word": "売買",
-      "reading": "ばいばい",
-      "romaji": "baibai",
-      "meaning_bn": "ক্রয়-বিক্রয়",
-      "meaning_en": "trade, buying and selling",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
-      "word_ruby": "<ruby>売買<rt>ばいばい</rt></ruby>",
-      "tts": "ばいばい",
       "jlpt": "N2"
     },
     {
@@ -55449,19 +55731,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1329",
-      "word": "花火",
-      "reading": "はなび",
-      "romaji": "hanabi",
-      "meaning_bn": "আতশবাজি",
-      "meaning_en": "fireworks",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>花火<rt>はなび</rt></ruby>",
-      "tts": "はなび",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1330",
       "word": "花嫁",
       "reading": "はなよめ",
@@ -55797,19 +56066,6 @@
       "part_of_speech": "n",
       "word_ruby": "日当たり",
       "tts": "ひあたり",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1356",
-      "word": "日帰り",
-      "reading": "ひがえり",
-      "romaji": "higaeri",
-      "meaning_bn": "দিনব্যাপী সফর, একদিনের ভ্রমণ",
-      "meaning_en": "day trip",
-      "type": "n",
-      "part_of_speech": "n, vs, vi",
-      "word_ruby": "日帰り",
-      "tts": "ひがえり",
       "jlpt": "N2"
     },
     {
@@ -56359,19 +56615,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1399",
-      "word": "表紙",
-      "reading": "ひょうし",
-      "romaji": "hyoushi",
-      "meaning_bn": "বইয়ের প্রচ্ছদ, মলাট",
-      "meaning_en": "front cover, binding",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "表紙",
-      "tts": "ひょうし",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1400",
       "word": "標識",
       "reading": "ひょうしき",
@@ -56486,19 +56729,6 @@
       "part_of_speech": "n",
       "word_ruby": "広さ",
       "tts": "ひろさ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1409",
-      "word": "広場",
-      "reading": "ひろば",
-      "romaji": "hiroba",
-      "meaning_bn": "উদ্যান, চত্বর, প্লাজা",
-      "meaning_en": "plaza",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>広場<rt>ひろば</rt></ruby>",
-      "tts": "ひろば",
       "jlpt": "N2"
     },
     {
@@ -56701,13 +56931,16 @@
       "word": "複写",
       "reading": "ふくしゃ",
       "romaji": "fukusha",
-      "meaning_bn": "অনুলিপি, কপি",
-      "meaning_en": "copy, duplicate",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
+      "meaning_bn": "ফটোকপি; অনুলিপি, কপি",
+      "meaning_en": "Photocopy; copy, duplicate",
+      "type": "On; n",
+      "part_of_speech": "noun; n, vs, vt",
       "word_ruby": "<ruby>複写<rt>ふくしゃ</rt></ruby>",
       "tts": "ふくしゃ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "topics": [
+        "work"
+      ]
     },
     {
       "id": "w_n2_1426",
@@ -57032,19 +57265,6 @@
       "part_of_speech": "n",
       "word_ruby": "吹雪",
       "tts": "ふぶき",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1451",
-      "word": "父母",
-      "reading": "ふぼ",
-      "romaji": "fubo",
-      "meaning_bn": "বাবা-মা, মা-বাবা",
-      "meaning_en": "father and mother, parents",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>父母<rt>ふぼ</rt></ruby>",
-      "tts": "ふぼ",
       "jlpt": "N2"
     },
     {
@@ -58361,19 +58581,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1553",
-      "word": "待合室",
-      "reading": "まちあいしつ",
-      "romaji": "machiaishitsu",
-      "meaning_bn": "অপেক্ষার কক্ষ",
-      "meaning_en": "waiting room",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>待合室<rt>まちあいしつ</rt></ruby>",
-      "tts": "まちあいしつ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1554",
       "word": "待ち合わせる",
       "reading": "まちあわせる",
@@ -58413,32 +58620,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1557",
-      "word": "真っ黒",
-      "reading": "まっくろ",
-      "romaji": "makkuro",
-      "meaning_bn": "কালো, পিচকালো",
-      "meaning_en": "pitch black",
-      "type": "adj-na",
-      "part_of_speech": "adj-na, adj-no, n",
-      "word_ruby": "真っ黒",
-      "tts": "まっくろ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1558",
-      "word": "真っ青",
-      "reading": "まっさお",
-      "romaji": "massao",
-      "meaning_bn": "গাঢ় নীল, ফ্যাকাশে",
-      "meaning_en": "deep blue, ghastly pale",
-      "type": "adj-na",
-      "part_of_speech": "adj-na, n",
-      "word_ruby": "真っ青",
-      "tts": "まっさお",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1559",
       "word": "真っ先",
       "reading": "まっさき",
@@ -58449,19 +58630,6 @@
       "part_of_speech": "n",
       "word_ruby": "真っ先",
       "tts": "まっさき",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1560",
-      "word": "真っ白",
-      "reading": "まっしろ",
-      "romaji": "masshiro",
-      "meaning_bn": "সাদা, একেবারে সাদা",
-      "meaning_en": "pure white",
-      "type": "adj-na",
-      "part_of_speech": "adj-na, adj-no, n",
-      "word_ruby": "真っ白",
-      "tts": "まっしろ",
       "jlpt": "N2"
     },
     {
@@ -58595,19 +58763,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1571",
-      "word": "円い",
-      "reading": "まるい",
-      "romaji": "marui",
-      "meaning_bn": "গোলাকার, বৃত্তাকার",
-      "meaning_en": "round, circular, spherical",
-      "type": "adj-i",
-      "part_of_speech": "adj-i",
-      "word_ruby": "円い",
-      "tts": "まるい",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1572",
       "word": "稀",
       "reading": "まれ",
@@ -58670,19 +58825,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>満点<rt>まんてん</rt></ruby>",
       "tts": "まんてん",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1577",
-      "word": "見送る",
-      "reading": "みおくる",
-      "romaji": "miokuru",
-      "meaning_bn": "বিদায় জানানো, পাশ করে যেতে দেওয়া",
-      "meaning_en": "to see off, to farewell, to escort, to let pass",
-      "type": "v5r",
-      "part_of_speech": "v5r, vt",
-      "word_ruby": "見送る",
-      "tts": "みおくる",
       "jlpt": "N2"
     },
     {
@@ -59125,19 +59267,6 @@
       "part_of_speech": "n",
       "word_ruby": "名作",
       "tts": "めいさく",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1612",
-      "word": "名刺",
-      "reading": "めいし",
-      "romaji": "meishi",
-      "meaning_bn": "বিজনেস কার্ড",
-      "meaning_en": "business card",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>名刺<rt>めいし</rt></ruby>",
-      "tts": "めいし",
       "jlpt": "N2"
     },
     {
@@ -59648,19 +59777,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1652",
-      "word": "元々",
-      "reading": "もともと",
-      "romaji": "motomoto",
-      "meaning_bn": "মূলত, শুরু থেকে",
-      "meaning_en": "originally, by nature, from the start",
-      "type": "adv",
-      "part_of_speech": "adv, adj-no",
-      "word_ruby": "<ruby>元々<rt>もともと</rt></ruby>",
-      "tts": "もともと",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1653",
       "word": "物置",
       "reading": "ものおき",
@@ -59775,19 +59891,6 @@
       "part_of_speech": "v5r, vt",
       "word_ruby": "盛る",
       "tts": "もる",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1662",
-      "word": "問答",
-      "reading": "もんどう",
-      "romaji": "mondou",
-      "meaning_bn": "প্রশ্নোত্তর, কথোপকথন",
-      "meaning_en": "questions and answers, dialogue",
-      "type": "n",
-      "part_of_speech": "n, vs, vt, vi",
-      "word_ruby": "問答",
-      "tts": "もんどう",
       "jlpt": "N2"
     },
     {
@@ -60090,19 +60193,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1686",
-      "word": "友好",
-      "reading": "ゆうこう",
-      "romaji": "yuukou",
-      "meaning_bn": "বন্ধুত্ব",
-      "meaning_en": "friendship",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "友好",
-      "tts": "ゆうこう",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1687",
       "word": "郵送",
       "reading": "ゆうそう",
@@ -60129,19 +60219,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1689",
-      "word": "夕日",
-      "reading": "ゆうひ",
-      "romaji": "yuuhi",
-      "meaning_bn": "সন্ধ্যার সূর্য, অস্তমিত সূর্য",
-      "meaning_en": "(in) the evening sun, setting sun",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>夕日<rt>ゆうひ</rt></ruby>",
-      "tts": "ゆうひ",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1690",
       "word": "悠々",
       "reading": "ゆうゆう",
@@ -60152,19 +60229,6 @@
       "part_of_speech": "adj-t, adv-to",
       "word_ruby": "悠々",
       "tts": "ゆうゆう",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1691",
-      "word": "有料",
-      "reading": "ゆうりょう",
-      "romaji": "yuuryou",
-      "meaning_bn": "টাকা লাগে, পেইড",
-      "meaning_en": "admission-paid, toll",
-      "type": "adj-no",
-      "part_of_speech": "adj-no, n",
-      "word_ruby": "<ruby>有料<rt>ゆうりょう</rt></ruby>",
-      "tts": "ゆうりょう",
       "jlpt": "N2"
     },
     {
@@ -61078,19 +61142,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n2_1762",
-      "word": "録音",
-      "reading": "ろくおん",
-      "romaji": "rokuon",
-      "meaning_bn": "রেকর্ডিং, শব্দধারণ",
-      "meaning_en": "(audio) recording",
-      "type": "n",
-      "part_of_speech": "n, vs, vt",
-      "word_ruby": "<ruby>録音<rt>ろくおん</rt></ruby>",
-      "tts": "ろくおん",
-      "jlpt": "N2"
-    },
-    {
       "id": "w_n2_1763",
       "word": "ロッカー",
       "reading": "ロッカー",
@@ -61192,19 +61243,6 @@
       "part_of_speech": "v1, vt",
       "word_ruby": "詫びる",
       "tts": "わびる",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n2_1771",
-      "word": "和服",
-      "reading": "わふく",
-      "romaji": "wafuku",
-      "meaning_bn": "জাপানি পোশাক",
-      "meaning_en": "Japanese clothes",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>和服<rt>わふく</rt></ruby>",
-      "tts": "わふく",
       "jlpt": "N2"
     },
     {
