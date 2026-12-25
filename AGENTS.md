@@ -19,6 +19,7 @@ Live: GitHub Pages from `main`. Local work happens on `master`, pushed as `git p
 8. Quiz/mock must never change the SRS schedule. Only due review grades SRS.
 9. Count before and after. Report exact numbers; if a count does not match the task's expectation, stop and report instead of proceeding.
 10. নতুন বিষয়/ডেটা (শব্দ, বাক্য, অর্থ) তৈরি করা যাবে, কিন্তু প্রথমে ছোট নমুনা দিতে হবে; auditor নমুনা যাচাই করে অনুমোদন দিলে তবেই বড় ব্যাচ। নমুনা ছাড়া সরাসরি বড় ব্যাচ নয়।
+11. ডেটা যাচাইয়ে শুধু `id` নয়, natural key-তেও ডুপ্লিকেট গুনবে — KANJI: `char`, VOCAB: `(word+reading)` ও `word`, GRAMMAR: `pattern`, RADICALS: `number` ও `char`। `meaning_bn`/`story_bn`-এ বাংলা অক্ষর আছে কিনা, `reading`-এ কাঞ্জি/ল্যাটিন ঢুকেছে কিনা, `reference` ফাইলের stale `id` আছে কিনা — এগুলোও যাচাই করবে।
 
 ## Every task ends with
 1. `node scripts/build-data.js`
