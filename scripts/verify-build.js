@@ -78,7 +78,7 @@ console.log("0. Core-only (no chunks):", {
   sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
   wordsLoadingState: coreWordsHtml.includes("sheet-data-loading") && coreWordsHtml.includes("লোড হচ্ছে"),
   grammarLoadingState: coreGrammarHtml.includes("sheet-data-loading") && coreGrammarHtml.includes("লোড হচ্ছে"),
-  browseWordCountFromMeta: coreBrowseHtml.includes("8,140"),
+  browseWordCountFromMeta: coreBrowseHtml.includes("8,136"),
   noCrash: true,
 });
 
@@ -408,8 +408,8 @@ const step11Check = vm.runInContext(`(() => {
   };
 })()`, ctx);
 console.log("21. Step 11 Link & Homograph Integrity Check:", step11Check);
-if (step11Check.vocab !== 8140 || step11Check.uniqueWords !== 8016
-  || step11Check.duplicateGroups !== 116 || step11Check.homographExtraEntries !== 124
+if (step11Check.vocab !== 8136 || step11Check.uniqueWords !== 8016
+  || step11Check.duplicateGroups !== 116 || step11Check.homographExtraEntries !== 120
   || step11Check.brokenVocabIds !== 0 || step11Check.vocabIdsTotal !== 3630
   || step11Check.ichigatsuReadings.length !== 2 || step11Check.nihonReadings.length !== 2
   || !step11Check.nullJlptKeptNull) {
@@ -501,7 +501,7 @@ step13Check.aboutAttribution = aboutHtml.includes("The UniDic Consortium")
   && aboutHtml.includes("reference/UNIDIC-LICENSE.txt");
 step13Check.pitchCss = /\.pitch-mora\.drop::after/.test(styles) && styles.includes(".pitch-badge");
 console.log("23. Step 13 UniDic Pitch Accent Check:", step13Check);
-if (step13Check.withPitch !== 7218 || step13Check.empty !== 922 || step13Check.invalidEntries !== 0
+if (step13Check.withPitch !== 7214 || step13Check.empty !== 922 || step13Check.invalidEntries !== 0
   || step13Check.tokyo.join(",") !== "0" || step13Check.taberu.join(",") !== "2"
   || step13Check.kinou.join(",") !== "2,0" || !step13Check.wordListHasPitch
   || !step13Check.prefDefault || !step13Check.prefInList
@@ -570,19 +570,19 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache120 = indexHtml.includes("?v=120") && swJs.includes("kanji-dark-v120")
-  && !indexHtml.includes("?v=119") && !swJs.includes("kanji-dark-v119");
+step14Check.cache121 = indexHtml.includes("?v=121") && swJs.includes("kanji-dark-v121")
+  && !indexHtml.includes("?v=120") && !swJs.includes("kanji-dark-v120");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
 if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCountsMatch
   || step14Check.refDomains !== 7 || step14Check.unknownWordTags !== 0
-  || step14Check.taggedWordsTotal !== 614 || step14Check.uniqueSentences !== 638
-  || step14Check.lifeTrackMeta.uniqueWords !== 614 || step14Check.lifeTrackMeta.uniqueSentences !== 638
+  || step14Check.taggedWordsTotal !== 613 || step14Check.uniqueSentences !== 638
+  || step14Check.lifeTrackMeta.uniqueWords !== 613 || step14Check.lifeTrackMeta.uniqueSentences !== 638
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache120 || !step14Check.lifeCss) {
+  || !step14Check.cache121 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -634,12 +634,12 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("James William Breen")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
-step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৪০ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache120 = indexHtml.includes("?v=120") && swJs.includes("kanji-dark-v120")
-  && !indexHtml.includes("?v=119") && !swJs.includes("kanji-dark-v119");
+step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
+step15Check.cache121 = indexHtml.includes("?v=121") && swJs.includes("kanji-dark-v121")
+  && !indexHtml.includes("?v=120") && !swJs.includes("kanji-dark-v120");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
-  shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [134, 130],
+  shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
   transport: [116, 118], housing: [83, 132], government: [58, 58],
 };
 const perDomainOk = Object.entries(expectedPerDomain)
@@ -648,10 +648,10 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || step15Check.badJlpt || step15Check.badDomainTag || step15Check.badSource || step15Check.badMeaning
   || step15Check.badPitch || step15Check.sentences !== 110 || step15Check.badRuby
   || !step15Check.furikomiSentenceFixed || !step15Check.lifeViewHasNewWord
-  || !perDomainOk || step15Check.meta.uniqueWords !== 614 || step15Check.meta.uniqueSentences !== 638
-  || step15Check.meta.totalWords !== 633 || step15Check.meta.totalSentences !== 656
+  || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
+  || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache120) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache121) {
   throw new Error("Step 15 check failed");
 }
 

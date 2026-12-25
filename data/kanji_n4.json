@@ -13226,7 +13226,7 @@
           "role_bn": "বাম অংশ — পাথরে ঘষে ধার দেওয়া"
         },
         {
-          "component": "开",
+          "component": "開",
           "meaning_bn": "খোলা / সমান করা",
           "role_bn": "ডান অংশ — ঘষে সমান করা"
         }
@@ -13388,7 +13388,7 @@
           "situation_bn": "জায়গা জিজ্ঞেস করতে"
         },
         {
-          "id": "w_n4_0270",
+          "id": "w_n4_0006",
           "situation_tags": [
             "job"
           ],
@@ -15858,7 +15858,7 @@
           "role_bn": "বাম-নিচের অংশ — পথে পাঠিয়ে দেওয়া"
         },
         {
-          "component": "关",
+          "component": "関",
           "meaning_bn": "পাঠানোর অংশ",
           "role_bn": "ডান অংশ — জিনিস এগিয়ে দেওয়া"
         }
@@ -17730,7 +17730,7 @@
           "role_bn": "বাইরের অংশ"
         },
         {
-          "component": "开",
+          "component": "開",
           "meaning_bn": "দুই হাতে ঠেলে খোলার আকার",
           "role_bn": "ভিতরের অংশ"
         }
@@ -25788,11 +25788,11 @@
       "word": "少女",
       "reading": "しょうじょ",
       "romaji": "shoujo",
-      "meaning_bn": "বালিকা",
-      "meaning_en": "Girl",
-      "type": "On",
+      "meaning_bn": "বালিকা; কিশোরী, ছোট মেয়ে",
+      "meaning_en": "Girl; daughter, young lady, virgin, maiden, little girl",
+      "type": "On; n",
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>少女<rt>しょうじょ</rt></ruby>",
       "tts": "しょうじょ",
       "jlpt": "N3"
@@ -28518,11 +28518,11 @@
       "word": "夜中",
       "reading": "よなか",
       "romaji": "yonaka",
-      "meaning_bn": "গভীর রাত / মাঝরাত",
-      "meaning_en": "Middle Of The Night",
-      "type": "Kun",
+      "meaning_bn": "গভীর রাত / মাঝরাত; মাঝরাত",
+      "meaning_en": "Middle Of The Night; midnight, dead of night",
+      "type": "Kun; n",
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, adv",
       "word_ruby": "<ruby>夜中<rt>よなか</rt></ruby>",
       "tts": "よなか",
       "jlpt": "N3"
@@ -30289,22 +30289,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>場所<rt>ばしょ</rt></ruby>",
       "tts": "ばしょ",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n4_0270",
-      "word": "工場",
-      "reading": "こうじょう",
-      "romaji": "koujou",
-      "meaning_bn": "কারখানা",
-      "meaning_en": "factory",
-      "type": "On",
-      "topics": [
-        "work"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>工場<rt>こうじょう</rt></ruby>",
-      "tts": "こうじょう",
       "jlpt": "N4"
     },
     {

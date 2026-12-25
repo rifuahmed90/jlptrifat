@@ -53054,19 +53054,6 @@
       "jlpt": "N3"
     },
     {
-      "id": "w_n3_0745",
-      "word": "少女",
-      "reading": "しょうじょ",
-      "romaji": "shoujo",
-      "meaning_bn": "কিশোরী, ছোট মেয়ে",
-      "meaning_en": "daughter, young lady, virgin, maiden, little girl",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>少女<rt>しょうじょ</rt></ruby>",
-      "tts": "しょうじょ",
-      "jlpt": "N3"
-    },
-    {
       "id": "w_n3_0746",
       "word": "少々",
       "reading": "しょうしょう",
@@ -53405,19 +53392,6 @@
       "part_of_speech": "n",
       "word_ruby": "<ruby>書斎<rt>しょさい</rt></ruby>",
       "tts": "しょさい",
-      "jlpt": "N3"
-    },
-    {
-      "id": "w_n3_0774",
-      "word": "女子",
-      "reading": "じょし",
-      "romaji": "joshi",
-      "meaning_bn": "মেয়ে, নারী",
-      "meaning_en": "woman, girl",
-      "type": "n",
-      "part_of_speech": "n",
-      "word_ruby": "<ruby>女子<rt>じょし</rt></ruby>",
-      "tts": "じょし",
       "jlpt": "N3"
     },
     {
@@ -63510,19 +63484,6 @@
       "part_of_speech": "n",
       "word_ruby": "ヨット",
       "tts": "ヨット",
-      "jlpt": "N3"
-    },
-    {
-      "id": "w_n3_1605",
-      "word": "夜中",
-      "reading": "よなか",
-      "romaji": "yonaka",
-      "meaning_bn": "মাঝরাত",
-      "meaning_en": "midnight, dead of night",
-      "type": "n",
-      "part_of_speech": "n, adv",
-      "word_ruby": "<ruby>夜中<rt>よなか</rt></ruby>",
-      "tts": "よなか",
       "jlpt": "N3"
     },
     {

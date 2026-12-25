@@ -12800,13 +12800,13 @@
       "word": "女子",
       "reading": "じょし",
       "romaji": "joshi",
-      "meaning_bn": "মেয়ে / ছাত্রী",
-      "meaning_en": "girl / female student",
-      "type": "On",
+      "meaning_bn": "মেয়ে / ছাত্রী; মেয়ে, নারী",
+      "meaning_en": "girl / female student; woman, girl",
+      "type": "On; n",
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n",
       "word_ruby": "<ruby>女子<rt>じょし</rt></ruby>",
       "tts": "じょし",
       "jlpt": "N3"

@@ -1979,7 +1979,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "প্রমাণের কথা"
         },
@@ -2011,7 +2011,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথার (讠) সত্য (正) — 'প্রমাণ' (証)।",
+      "story_bn": "কথার (言) সত্য (正) — 'প্রমাণ' (証)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -2397,7 +2397,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "রক্ষার কথা"
         },
@@ -2439,7 +2439,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা দিয়ে (讠) রক্ষা — 'রক্ষা' (護)।",
+      "story_bn": "কথা দিয়ে (言) রক্ষা — 'রক্ষা' (護)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -4267,7 +4267,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "অভিযোগের কথা"
         },
@@ -4289,7 +4289,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথায় (讠) অভিযোগ — 'অভিযোগ' (訴)।",
+      "story_bn": "কথায় (言) অভিযোগ — 'অভিযোগ' (訴)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -4895,7 +4895,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "মূল্যায়নের কথা"
         },
@@ -4922,7 +4922,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথায় (讠) সম (平) মূল্যায়ন — 'মূল্যায়ন' (評)।",
+      "story_bn": "কথায় (言) সম (平) মূল্যায়ন — 'মূল্যায়ন' (評)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -6470,7 +6470,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "অনুরোধের কথা"
         },
@@ -6492,7 +6492,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথায় (讠) অনুরোধ (請) — 'অনুরোধ' (請)।",
+      "story_bn": "কথায় (言) অনুরোধ (請) — 'অনুরোধ' (請)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -6827,7 +6827,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "আলোচনার কথা"
         },
@@ -6849,7 +6849,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (讠) আলোচনা (討) — 'আলোচনা' (討)।",
+      "story_bn": "কথা (言) আলোচনা (討) — 'আলোচনা' (討)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -9662,7 +9662,7 @@
           "role_bn": "কঠোর ছাদ"
         },
         {
-          "component": "页",
+          "component": "頁",
           "meaning_bn": "মাথা",
           "role_bn": "কঠোর মাথা"
         }
@@ -9679,7 +9679,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "ছাদের (广) নিচে কঠোর মাথা (页) — \"কঠোর\" (厳)।",
+      "story_bn": "ছাদের (广) নিচে কঠোর মাথা (頁) — \"কঠোর\" (厳)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -17862,7 +17862,7 @@
       },
       "components": [
         {
-          "component": "开",
+          "component": "開",
           "meaning_bn": "খোলা",
           "role_bn": "খোলার চাকা"
         },
@@ -17889,7 +17889,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "খোলার (开) চাকা দিয়ে (刂) দেওয়া — 'শাস্তি' (刑)।",
+      "story_bn": "খোলার (開) চাকা দিয়ে (刂) দেওয়া — 'শাস্তি' (刑)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22330,9 +22330,9 @@
       "id": "k_n1_0208",
       "character": "徹",
       "strokes": 15,
-      "meaning_bn": "贯",
+      "meaning_bn": "ভেদ করা, স্পষ্ট, সম্পূর্ণভাবে করা, রাত জাগা",
       "meaning_en": "penetrate, clear, pierce, strike home, sit up (all night)",
-      "meaning_display": "贯 (penetrate, clear, pierce, strike home, sit up (all night))",
+      "meaning_display": "ভেদ করা, স্পষ্ট, সম্পূর্ণভাবে করা, রাত জাগা (penetrate, clear, pierce, strike home, sit up (all night))",
       "on_reading": "テツ",
       "on_romaji": "",
       "kun_reading": "",
@@ -23274,7 +23274,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -23296,7 +23296,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (讠) দিয়ে উপর (上) থেকে দুই হাতে (廾) হস্তান্তর — 'হস্তান্তর/অনুমতি দেওয়া' (譲)।",
+      "story_bn": "কথা (言) দিয়ে উপর (上) থেকে দুই হাতে (廾) হস্তান্তর — 'হস্তান্তর/অনুমতি দেওয়া' (譲)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23856,7 +23856,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -23883,7 +23883,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "চতুর (秀) কথায় (讠) মন ভোলানো — 'প্রলুব্ধ করা/আমন্ত্রণ' (誘)।",
+      "story_bn": "চতুর (秀) কথায় (言) মন ভোলানো — 'প্রলুব্ধ করা/আমন্ত্রণ' (誘)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25552,7 +25552,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -25574,7 +25574,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "রোগীর কথা (讠) শুনে দেহের সূক্ষ্ম রেখা (彡) পরীক্ষা — 'রোগ নির্ণয়' (診)।",
+      "story_bn": "রোগীর কথা (言) শুনে দেহের সূক্ষ্ম রেখা (彡) পরীক্ষা — 'রোগ নির্ণয়' (診)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25662,7 +25662,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -25679,7 +25679,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথায় (讠) হাতল (乇) ধরিয়ে দেওয়া — 'আমানত/অর্পণ' (託)।",
+      "story_bn": "কথায় (言) হাতল (乇) ধরিয়ে দেওয়া — 'আমানত/অর্পণ' (託)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25869,7 +25869,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -25880,7 +25880,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "কথায় (讠) জীবন বিস্তারের (延) সংবাদ — 'জন্ম/জন্মদিন' (誕)।",
+      "story_bn": "কথায় (言) জীবন বিস্তারের (延) সংবাদ — 'জন্ম/জন্মদিন' (誕)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27531,7 +27531,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -27553,7 +27553,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (讠) ক্রম দিয়ে (爻) অন্য ভাষায় বদলানো — 'অনুবাদ/কারণ' (訳)।",
+      "story_bn": "কথা (言) ক্রম দিয়ে (爻) অন্য ভাষায় বদলানো — 'অনুবাদ/কারণ' (訳)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -33041,7 +33041,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -33063,7 +33063,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (讠) দিয়ে কাজ সাধন (成) — 'আন্তরিকতা/সত্য' (誠)।",
+      "story_bn": "কথা (言) দিয়ে কাজ সাধন (成) — 'আন্তরিকতা/সত্য' (誠)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -34010,7 +34010,7 @@
       },
       "components": [
         {
-          "component": "齐",
+          "component": "斉",
           "meaning_bn": "সম",
           "role_bn": "বাম অংশ"
         },
@@ -34021,7 +34021,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "সম (齐) মাপে খাঁটি দিয়ে (刂) কেটে ফেলা — 'ওষুধের মাত্রা' (剤)।",
+      "story_bn": "সম (斉) মাপে খাঁটি দিয়ে (刂) কেটে ফেলা — 'ওষুধের মাত্রা' (剤)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -35899,7 +35899,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -35916,7 +35916,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (讠) জাওলার (荊) মতো খোলা — 'বিস্তারিত/সুস্পষ্ট' (詳)।",
+      "story_bn": "কথা (言) জাওলার (荊) মতো খোলা — 'বিস্তারিত/সুস্পষ্ট' (詳)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -37057,7 +37057,7 @@
       },
       "components": [
         {
-          "component": "讠",
+          "component": "言",
           "meaning_bn": "কথা",
           "role_bn": "বাম অংশ"
         },
@@ -37073,7 +37073,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "কথা (讠) মাটির (土) মাপে ইঞ্চি (寸) দিয়ে গুটি — 'কবিতা/রসকল্যা' (詩)।",
+      "story_bn": "কথা (言) মাটির (土) মাপে ইঞ্চি (寸) দিয়ে গুটি — 'কবিতা/রসকল্যা' (詩)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -46890,7 +46890,7 @@
       },
       "components": [
         {
-          "component": "龟",
+          "component": "亀",
           "meaning_bn": "কচ্ছপ",
           "role_bn": "মূল কাঞ্জি/স্বয়ংসম্পূর্ণ"
         }
@@ -52507,13 +52507,13 @@
           "role_bn": "অর্থ"
         },
         {
-          "component": "厉",
+          "component": "厲",
           "meaning_bn": "শাখা",
           "role_bn": "শব্দ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "গাছের (木) বিশেষ শাখায় (厉) লাগা শুকনো বাদামফল — 'চেস্টনাট' (栃)।",
+      "story_bn": "গাছের (木) বিশেষ শাখায় (厲) লাগা শুকনো বাদামফল — 'চেস্টনাট' (栃)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -82507,13 +82507,13 @@
           "role_bn": "অর্থ"
         },
         {
-          "component": "维",
+          "component": "維",
           "meaning_bn": "আটকা",
           "role_bn": "শব্দ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "জালের (网) মধ্য দিয়ে আটকা (维) — 'পাতলা/সুইজ' (羅)।",
+      "story_bn": "জালের (网) মধ্য দিয়ে আটকা (維) — 'পাতলা/সুইজ' (羅)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -92211,7 +92211,7 @@
       },
       "components": [
         {
-          "component": "门",
+          "component": "門",
           "meaning_bn": "দরজা",
           "role_bn": "আকৃতি"
         },
@@ -92233,7 +92233,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দরজার (门) ভেতর মুখ (頁) — 'অন্ধকার' (闇)।",
+      "story_bn": "দরজার (門) ভেতর মুখ (頁) — 'অন্ধকার' (闇)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -96991,7 +96991,7 @@
           "role_bn": "অর্থ"
         },
         {
-          "component": "厉",
+          "component": "厲",
           "meaning_bn": "তীব্র",
           "role_bn": "শব্দ"
         }
@@ -97003,7 +97003,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "অসুস্থতার (疒) তীব্রতা (厉) — 'ডায়রিয়া/বমন' (痢)।",
+      "story_bn": "অসুস্থতার (疒) তীব্রতা (厲) — 'ডায়রিয়া/বমন' (痢)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -98408,7 +98408,7 @@
           "role_bn": "অর্থ"
         },
         {
-          "component": "长",
+          "component": "長",
           "meaning_bn": "দীর্ঘ/বড়",
           "role_bn": "শব্দ"
         }
@@ -98420,7 +98420,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "নারীর (女) দীর্ঘ চুল (长) — 'লিঙ্গ/মেয়ে' (嬢)।",
+      "story_bn": "নারীর (女) দীর্ঘ চুল (長) — 'লিঙ্গ/মেয়ে' (嬢)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -109993,7 +109993,7 @@
       },
       "components": [
         {
-          "component": "贝",
+          "component": "貝",
           "meaning_bn": "ককক/মূল্য",
           "role_bn": "অর্থ"
         },
@@ -110004,7 +110004,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "কককের (贝) ছাপ মুক্ত করে ছড়ানো (免) — 'বিতরণ/প্রচার' (頒)।",
+      "story_bn": "কককের (貝) ছাপ মুক্ত করে ছড়ানো (免) — 'বিতরণ/প্রচার' (頒)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -118057,7 +118057,7 @@
       },
       "components": [
         {
-          "component": "杀",
+          "component": "殺",
           "meaning_bn": "ছুরি",
           "role_bn": "অর্থ"
         },
@@ -118068,7 +118068,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "ছুরির (杀) সাদা (白) মন্দির — 'মন্দির/সময়কাল' (刹)।",
+      "story_bn": "ছুরির (殺) সাদা (白) মন্দির — 'মন্দির/সময়কাল' (刹)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -124843,13 +124843,13 @@
           "role_bn": "অর্থ"
         },
         {
-          "component": "离",
+          "component": "離",
           "meaning_bn": "বিচ্ছেদ",
           "role_bn": "শব্দ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "রত্নের (王) বিচ্ছেদ (离) — 'কাঁচ' (璃)।",
+      "story_bn": "রত্নের (王) বিচ্ছেদ (離) — 'কাঁচ' (璃)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [

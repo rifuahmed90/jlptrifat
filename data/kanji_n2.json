@@ -14370,7 +14370,7 @@
       },
       "components": [
         {
-          "component": "齿",
+          "component": "歯",
           "meaning_bn": "দাঁত",
           "role_bn": "বার্ধক্যের চিহ্ন"
         },
@@ -14381,7 +14381,7 @@
         }
       ],
       "vocabulary": [],
-      "story_bn": "দাঁত (齿) আর ধ্বনি (齢) মিলে — 'বয়স' (齢)।",
+      "story_bn": "দাঁত (歯) আর ধ্বনি (齢) মিলে — 'বয়স' (齢)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -31828,7 +31828,7 @@
           "role_bn": "আর্দ্রতার পানি"
         },
         {
-          "component": "显",
+          "component": "顕",
           "meaning_bn": "দেখানো",
           "role_bn": "পাম্পেটের পানি — পাম্পেটের দৃশ্য"
         }
@@ -31850,7 +31850,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানি (氵) দিয়ে আর্দ্রতার ভাব (显) — 'আর্দ্র বা মসৃন' (湿)।",
+      "story_bn": "পানি (氵) দিয়ে আর্দ্রতার ভাব (顕) — 'আর্দ্র বা মসৃন' (湿)।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
