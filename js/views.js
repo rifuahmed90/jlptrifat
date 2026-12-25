@@ -1229,6 +1229,7 @@ function kanjiCardMarkup(k, idx = 0) {
         ${fav ? `<span class="kc-fav">${icon("starFilled", 12)}</span>` : ""}
       </span>
       <span class="kc-char" lang="ja">${k.char}</span>
+      ${k.primaryReading ? `<span class="kc-primary-reading" lang="ja">${escapeHtml(k.primaryReading.display)}</span>` : ""}
       <span class="kc-meaning">${primaryMeaning(k)}</span>
       ${learned ? `<span class="kc-learned">${icon("check", 10)}</span>` : ""}
     </button>`;
@@ -5776,6 +5777,7 @@ function sheetMarkup(k) {
   const family = radicalSiblings(k);
   const onList = Array.isArray(k.on) ? k.on.filter(Boolean) : [];
   const kunList = (typeof getEffectiveKunList === "function") ? getEffectiveKunList(k) : (k.kun || []);
+  const primary = k.primaryReading || null;
   const allOnTts = onList.map((r) => cleanReadingForTts(r)).filter(Boolean).join("、");
   const allKunTts = kunList.map((r) => cleanReadingForTts(r)).filter(Boolean).join("、");
 
@@ -6009,7 +6011,15 @@ function sheetMarkup(k) {
       <div class="shh-jp-hero">
         <h1 class="shh-kanji-char" lang="ja">${k.char}</h1>
         <div class="shh-reading-flow" lang="ja">
-          ${readingLine(k) ? `<div class="shh-kana-line">${readingLine(k)}</div>` : ""}
+          ${primary ? `
+            <div class="shh-primary-reading-row">
+              <span class="shh-primary-tag">প্রধান পাঠ</span>
+              <span class="shh-primary-reading">${escapeHtml(primary.display)}</span>
+              <button type="button" class="shh-primary-speak" data-action="speak" data-text="${escapeHtml(cleanReadingForTts(primary.display))}" title="উচ্চারণ শুনতে ট্যাপ করুন: ${escapeHtml(primary.display)}" aria-label="Speak primary reading ${escapeHtml(primary.display)}">${icon("volume", 13)}</button>
+              ${primary.romaji ? `<span class="shh-primary-romaji">${escapeHtml(primary.romaji)}</span>` : ""}
+            </div>
+          ` : ""}
+          ${readingLine(k) ? `<div class="shh-kana-line${primary ? " secondary" : ""}">${readingLine(k)}</div>` : ""}
           ${(k.onRomaji || k.kunRomaji) ? `
             <div class="shh-romaji romaji-line">
               ${k.onRomaji ? `<span class="romaji-tag on" title="On'yomi Romaji">ON: ${escapeHtml(k.onRomaji)}</span>` : ""}

@@ -43,12 +43,167 @@ for (const item of allVocabList) {
   });
 }
 
+/* Step 12: data-derived primary reading.
+   Count which reading of a kanji actually occurs in its linked vocabulary words;
+   examples are a fallback only when vocabulary alone gives no reading at least
+   twice. At least 2 distinct supporting items are required, otherwise null
+   (never guess a reading). Ties break by the order in the source reading lists. */
+const READING_HIRA = (s) => String(s || "")
+  .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+const READING_NORM = (s) => READING_HIRA(s).replace(/[.\-\s]/g, "");
+const IS_KANJI_CHAR = (ch) => /[\u3400-\u9fff]/.test(ch);
+const IS_KANA_CHAR = (ch) => /[\u3040-\u30ff]/.test(ch);
+
+function readingCandidates(entry) {
+  const on = splitReadings(entry.on_reading);
+  const onTts = Array.isArray(entry.on_tts) ? entry.on_tts : [];
+  const onRomaji = splitReadings(entry.on_romaji);
+  const kun = splitReadings(entry.kun_reading);
+  const kunTts = Array.isArray(entry.kun_tts) ? entry.kun_tts : [];
+  const kunRomaji = splitReadings(entry.kun_romaji);
+  const byKana = new Map();
+
+  const add = (kana, display, romaji, type) => {
+    if (!kana || byKana.has(kana)) return;
+    byKana.set(kana, { kana, display, romaji: romaji || "", type, order: byKana.size });
+  };
+  on.forEach((r, i) => {
+    const kana = READING_NORM(onTts[i] || r);
+    if (kana) add(kana, r, onRomaji[i] || "", "on");
+  });
+  kun.forEach((r, i) => {
+    const full = READING_NORM(kunTts[i] || r);
+    const cut = r.search(/[.\-]/);
+    const kana = cut >= 0 ? READING_NORM(r.slice(0, cut)) : full;
+    if (kana) add(kana, r, (kunRomaji[i] || "").split(".")[0], "kun");
+  });
+  return byKana;
+}
+
+function alignWordReading(word, reading, known) {
+  const w = [...String(word || "")];
+  const r = [...READING_NORM(reading)];
+  const n = w.length, m = r.length, INF = 1e9;
+  const dp = Array.from({ length: n + 1 }, () => Array(m + 1).fill(INF));
+  const back = Array.from({ length: n + 1 }, () => Array(m + 1).fill(null));
+  dp[0][0] = 0;
+  for (let i = 0; i <= n; i++) {
+    for (let j = 0; j <= m; j++) {
+      if (dp[i][j] === INF || i === n) continue;
+      const ch = w[i];
+      if (IS_KANJI_CHAR(ch)) {
+        for (let len = 1; j + len <= m && len <= 10; len++) {
+          const seg = r.slice(j, j + len).join("");
+          const cost = known.has(seg) ? 0 : 2;
+          if (dp[i][j] + cost < dp[i + 1][j + len]) {
+            dp[i + 1][j + len] = dp[i][j] + cost;
+            back[i + 1][j + len] = { i, j, seg };
+          }
+        }
+      } else if (IS_KANA_CHAR(ch)) {
+        if (j < m && READING_NORM(ch) === r[j] && dp[i][j] < dp[i + 1][j + 1]) {
+          dp[i + 1][j + 1] = dp[i][j];
+          back[i + 1][j + 1] = { i, j, seg: r[j] };
+        }
+      } else {
+        if (dp[i][j] < dp[i + 1][j]) {
+          dp[i + 1][j] = dp[i][j];
+          back[i + 1][j] = { i, j, seg: "" };
+        }
+        if (j < m && dp[i][j] + 2 < dp[i + 1][j + 1]) {
+          dp[i + 1][j + 1] = dp[i][j] + 2;
+          back[i + 1][j + 1] = { i, j, seg: r[j] };
+        }
+      }
+    }
+  }
+  let bestJ = -1, best = INF;
+  for (let j = 0; j <= m; j++) {
+    if (dp[n][j] < best) { best = dp[n][j]; bestJ = j; }
+  }
+  if (bestJ < 0) return null;
+  const segs = [];
+  let ci = n, cj = bestJ;
+  while (ci > 0 || cj > 0) {
+    const step = back[ci][cj];
+    if (!step) return null;
+    segs.push(step);
+    ci = step.i; cj = step.j;
+  }
+  return segs.reverse();
+}
+
+function tallyReadingEvidence(entry, items, byKana, known) {
+  const counts = new Map();
+  const char = entry.character;
+  for (const [word, reading] of items) {
+    const w = [...String(word || "")];
+    const segs = alignWordReading(word, reading, known);
+    if (!segs) continue;
+    const hits = new Set();
+    for (const s of segs) {
+      if (s.i != null && w[s.i] === char && byKana.has(s.seg)) hits.add(s.seg);
+    }
+    for (const kana of hits) counts.set(kana, (counts.get(kana) || 0) + 1);
+  }
+  return counts;
+}
+
+function rankReadingCounts(counts, byKana) {
+  return [...counts.entries()].sort((a, b) =>
+    b[1] - a[1] || byKana.get(a[0]).order - byKana.get(b[0]).order);
+}
+
+function derivePrimaryReading(entry, vocabMap) {
+  const byKana = readingCandidates(entry);
+  if (!byKana.size) return null;
+  const known = new Set(byKana.keys());
+  const vocabItems = (entry.vocabulary || [])
+    .map((link) => vocabMap.get(link.id))
+    .filter((v) => v && v.word && v.reading)
+    .map((v) => [v.word, v.reading]);
+  const exampleItems = (entry.examples || [])
+    .filter((ex) => ex && ex.japanese && ex.reading)
+    .map((ex) => [ex.japanese, ex.reading]);
+
+  const vocabCounts = tallyReadingEvidence(entry, vocabItems, byKana, known);
+  const vocabRanked = rankReadingCounts(vocabCounts, byKana);
+  if (vocabRanked.length && vocabRanked[0][1] >= 2) {
+    const pick = byKana.get(vocabRanked[0][0]);
+    return {
+      display: pick.display,
+      kana: pick.kana,
+      romaji: pick.romaji,
+      type: pick.type,
+      evidence: vocabRanked[0][1],
+      source: "vocab",
+    };
+  }
+  const combined = new Map(vocabCounts);
+  const exampleCounts = tallyReadingEvidence(entry, exampleItems, byKana, known);
+  for (const [kana, count] of exampleCounts) combined.set(kana, (combined.get(kana) || 0) + count);
+  const combinedRanked = rankReadingCounts(combined, byKana);
+  if (combinedRanked.length && combinedRanked[0][1] >= 2) {
+    const pick = byKana.get(combinedRanked[0][0]);
+    return {
+      display: pick.display,
+      kana: pick.kana,
+      romaji: pick.romaji,
+      type: pick.type,
+      evidence: combinedRanked[0][1],
+      source: "vocab+examples",
+    };
+  }
+  return null;
+}
+
 function convert(entry) {
   const vocabIds = (entry.vocabulary || []).map((link) => link.id);
   const first = vocab.get(vocabIds[0]);
 
   return {
     id: entry.id,
+    primaryReading: derivePrimaryReading(entry, vocab),
     char: entry.character,
     meaning: entry.meaning_en || entry.meaning_bn || "",
     meaning_bn: entry.meaning_bn || "",
@@ -235,7 +390,7 @@ const banner = `/* Generated by scripts/build-data.js — do not edit by hand.
    Every key of every kanji must belong to exactly one of the two kanji lists. */
 const CORE_KANJI_FIELDS = [
   "id", "char", "meaning", "meaning_bn", "meaningEn", "level", "listSource",
-  "strokes", "categories", "on", "kun", "onRomaji", "kunRomaji", "readingType",
+  "strokes", "categories", "on", "kun", "onRomaji", "kunRomaji", "readingType", "primaryReading",
   "radical", "onTts", "kunTts", "vocabIds", "example",
 ];
 const EXTRA_KANJI_FIELDS = [

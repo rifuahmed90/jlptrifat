@@ -1172,6 +1172,18 @@ button:focus-visible {
   color: var(--text);
 }
 
+.kc-primary-reading {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-jp);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--primary);
+}
+
 .kc-meaning {
   max-width: 100%;
   overflow: hidden;
@@ -8659,12 +8671,66 @@ dialog.install-dialog::backdrop {
   gap: 4px;
 }
 
+.shh-primary-reading-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.shh-primary-tag {
+  font-family: var(--font-bn);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+
+.shh-primary-reading {
+  font-family: var(--font-jp);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--primary);
+  letter-spacing: 0.02em;
+}
+
+.shh-primary-speak {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.shh-primary-romaji {
+  font-size: 11px;
+  color: var(--muted);
+}
+
 .shh-kana-line {
   font-family: var(--font-jp);
   font-size: 17px;
   font-weight: 600;
   color: var(--primary);
   letter-spacing: 0.02em;
+}
+
+.shh-kana-line.secondary {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
 }
 
 .shh-romaji.romaji-line {

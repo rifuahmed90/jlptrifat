@@ -416,6 +416,55 @@ if (step11Check.vocab !== 8030 || step11Check.uniqueWords !== 7906
   throw new Error("Step 11 check failed");
 }
 
+// 22. Step 12: data-derived primary reading (>=2 distinct evidences, no guessing)
+const step12Check = vm.runInContext(`(() => {
+  const withP = KANJI.filter((k) => k.primaryReading);
+  const byChar = (c) => KANJI.find((k) => k.char === c);
+  const samples = {
+    "一": "イチ", "人": "ジン", "日": "ニチ", "水": "スイ", "食": "た.べる",
+    "行": "コウ", "上": "あ.げる", "年": "ネン", "学": "ガク", "電": "デン",
+    "火": "カ", "木": "モク", "中": "チュウ", "大": "おお-", "小": "ショウ",
+    "山": "サン", "川": "かわ", "手": "て", "目": "め", "語": "ゴ",
+  };
+  const badSamples = Object.entries(samples)
+    .filter(([ch, want]) => (byChar(ch)?.primaryReading?.display || "") !== want)
+    .map(([ch, want]) => ch + ": " + (byChar(ch)?.primaryReading?.display || "EMPTY") + " != " + want);
+  const invalidDisplay = withP.filter((k) =>
+    !(k.on || []).includes(k.primaryReading.display) && !(k.kun || []).includes(k.primaryReading.display)).length;
+  const sheet = sheetMarkup(KANJI[0]);
+  const card = kanjiCardMarkup(byChar("一"), 0);
+  const emptyCard = kanjiCardMarkup(byChar("所"), 0);
+  return {
+    withPrimary: withP.length,
+    empty: KANJI.length - withP.length,
+    vocabSource: withP.filter((k) => k.primaryReading.source === "vocab").length,
+    exampleFallback: withP.filter((k) => k.primaryReading.source === "vocab+examples").length,
+    minEvidence: Math.min(...withP.map((k) => k.primaryReading.evidence)),
+    on: withP.filter((k) => k.primaryReading.type === "on").length,
+    kun: withP.filter((k) => k.primaryReading.type === "kun").length,
+    invalidDisplay,
+    badSamples,
+    sheetPrimaryFirst: sheet.indexOf("shh-primary-reading-row") < sheet.indexOf("shh-kana-line"),
+    sheetSecondaryLine: sheet.includes("shh-kana-line secondary"),
+    sheetCollapsedAllReadings: sheet.includes("advanced-readings") && sheet.includes("formatOnReadings") === false && sheet.includes("On'yomi (音読み)"),
+    cardPrimaryLine: card.includes("kc-primary-reading") && card.includes("イチ"),
+    emptyCardNoPrimaryLine: !emptyCard.includes("kc-primary-reading"),
+  };
+})()`, ctx);
+const appJsForStep12 = fs.readFileSync("js/app.js", "utf8");
+step12Check.quizSelectionUntouched = !appJsForStep12.includes("primaryReading")
+  && appJsForStep12.includes("k.on && k.on[0]")
+  && appJsForStep12.includes("getEffectiveKunList");
+console.log("22. Step 12 Primary Reading Check:", step12Check);
+if (step12Check.withPrimary !== 1366 || step12Check.empty !== 1011
+  || step12Check.minEvidence < 2 || step12Check.invalidDisplay !== 0
+  || step12Check.badSamples.length || !step12Check.sheetPrimaryFirst
+  || !step12Check.sheetSecondaryLine || !step12Check.sheetCollapsedAllReadings
+  || !step12Check.cardPrimaryLine || !step12Check.emptyCardNoPrimaryLine
+  || !step12Check.quizSelectionUntouched) {
+  throw new Error("Step 12 check failed");
+}
+
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
 
