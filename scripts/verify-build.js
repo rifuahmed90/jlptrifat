@@ -570,8 +570,8 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache121 = indexHtml.includes("?v=121") && swJs.includes("kanji-dark-v121")
-  && !indexHtml.includes("?v=120") && !swJs.includes("kanji-dark-v120");
+step14Check.cache122 = indexHtml.includes("?v=122") && swJs.includes("kanji-dark-v122")
+  && !indexHtml.includes("?v=121") && !swJs.includes("kanji-dark-v121");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache121 || !step14Check.lifeCss) {
+  || !step14Check.cache122 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,8 +635,8 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache121 = indexHtml.includes("?v=121") && swJs.includes("kanji-dark-v121")
-  && !indexHtml.includes("?v=120") && !swJs.includes("kanji-dark-v120");
+step15Check.cache122 = indexHtml.includes("?v=122") && swJs.includes("kanji-dark-v122")
+  && !indexHtml.includes("?v=121") && !swJs.includes("kanji-dark-v121");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
   shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
@@ -651,7 +651,7 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache121) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache122) {
   throw new Error("Step 15 check failed");
 }
 

@@ -36,7 +36,7 @@
       "example": {
         "japanese": "この値段は ちょっと 高いです。",
         "japanese_ruby": "この<ruby>値段<rt>ねだん</rt></ruby>は ちょっと <ruby>高<rt>たか</rt></ruby>いです。",
-        "reading": "",
+        "reading": "このねだんは ちょっと たかいです。",
         "romaji": "",
         "meaning_bn": "এই দামটা একটু বেশি।",
         "meaningEn": "",
@@ -74,7 +74,7 @@
       "example": {
         "japanese": "買い物のあと、店員にレシートを もらいました。",
         "japanese_ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のあと、<ruby>店員<rt>てんいん</rt></ruby>にレシートを もらいました。",
-        "reading": "",
+        "reading": "かいもののあと、てんいんにれしーとを もらいました。",
         "romaji": "",
         "meaning_bn": "কেনাকাটার পর দোকানদারের কাছ থেকে রিসিট নিয়েছি।",
         "meaningEn": "",
@@ -112,7 +112,7 @@
       "example": {
         "japanese": "千円を だして、お釣りを もらいました。",
         "japanese_ruby": "<ruby>千<rt>せん</rt></ruby><ruby>円<rt>えん</rt></ruby>を だして、お<ruby>釣<rt>つ</rt></ruby>りを もらいました。",
-        "reading": "",
+        "reading": "せんえんを だして、おつりを もらいました。",
         "romaji": "",
         "meaning_bn": "এক হাজার ইয়েন দিয়ে ফেরতের টাকা নিয়েছি।",
         "meaningEn": "",
@@ -144,7 +144,7 @@
       "example": {
         "japanese": "お金が ないので、クレジットカードで 払いました。",
         "japanese_ruby": "お<ruby>金<rt>かね</rt></ruby>が ないので、クレジットカードで <ruby>払<rt>はら</rt></ruby>いました。",
-        "reading": "",
+        "reading": "おかねが ないので、くれじっとかーどで はらいました。",
         "romaji": "",
         "meaning_bn": "নগদ টাকা না থাকায় ক্রেডিট কার্ডে পেমেন্ট করেছি।",
         "meaningEn": "",
@@ -176,7 +176,7 @@
       "example": {
         "japanese": "会社の 経費のために、領収書を もらいました。",
         "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>経費<rt>けいひ</rt></ruby>のために、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "かいしゃの けいひのために、りょうしゅうしょを もらいました。",
         "romaji": "",
         "meaning_bn": "অফিসের খরচের জন্য আনুষ্ঠানিক রিসিট নিয়েছি।",
         "meaningEn": "",
@@ -208,7 +208,7 @@
       "example": {
         "japanese": "この 店は 卸売が おおいです。",
         "japanese_ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>卸売<rt>おろしうり</rt></ruby>が おおいです。",
-        "reading": "",
+        "reading": "この みせは おろしうりが おおいです。",
         "romaji": "",
         "meaning_bn": "এই দোকানে পাইকারি বিক্রি বেশি।",
         "meaningEn": "",
@@ -247,7 +247,7 @@
       "example": {
         "japanese": "レジで 支払いを しました。",
         "japanese_ruby": "レジで <ruby>支払<rt>しはら</rt></ruby>いを しました。",
-        "reading": "",
+        "reading": "れじで しはらいを しました。",
         "romaji": "",
         "meaning_bn": "ক্যাশ কাউন্টারে পেমেন্ট করেছি।",
         "meaningEn": "",
@@ -285,7 +285,7 @@
       "example": {
         "japanese": "値札を みてから 買います。",
         "japanese_ruby": "<ruby>値札<rt>ねふだ</rt></ruby>を みてから <ruby>買<rt>か</rt></ruby>います。",
-        "reading": "",
+        "reading": "ねふだを みてから かいます。",
         "romaji": "",
         "meaning_bn": "দামের লেবেল দেখে তারপর কিনব।",
         "meaningEn": "",
@@ -323,7 +323,7 @@
       "example": {
         "japanese": "割引券を もって 買い物に いきました。",
         "japanese_ruby": "<ruby>割引券<rt>わりびきけん</rt></ruby>を もって <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に いきました。",
-        "reading": "",
+        "reading": "わりびきけんを もって かいものに いきました。",
         "romaji": "",
         "meaning_bn": "ছাড়ের কুপন নিয়ে কেনাকাটায় গেছি।",
         "meaningEn": "",
@@ -355,7 +355,7 @@
       "example": {
         "japanese": "この 店は 品揃えが いいです。",
         "japanese_ruby": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>品揃<rt>しなぞろ</rt></ruby>えが いいです。",
-        "reading": "",
+        "reading": "この みせは しなぞろえが いいです。",
         "romaji": "",
         "meaning_bn": "এই দোকানে পণ্যের সাজানো ভালো।",
         "meaningEn": "",
@@ -393,7 +393,7 @@
       "example": {
         "japanese": "店員が 袋詰めを してくれました。",
         "japanese_ruby": "<ruby>店員<rt>てんいん</rt></ruby>が <ruby>袋詰<rt>ふくろづ</rt></ruby>めを してくれました。",
-        "reading": "",
+        "reading": "てんいんが ふくろづめを してくれました。",
         "romaji": "",
         "meaning_bn": "দোকানদার জিনিসগুলো ব্যাগে ভরে দিলেন।",
         "meaningEn": "",
@@ -431,7 +431,7 @@
       "example": {
         "japanese": "スマホで 決済が できます。",
         "japanese_ruby": "スマホで <ruby>決済<rt>けっさい</rt></ruby>が できます。",
-        "reading": "",
+        "reading": "すまほで けっさいが できます。",
         "romaji": "",
         "meaning_bn": "ফোন দিয়ে পেমেন্ট করা যায়।",
         "meaningEn": "",
@@ -469,7 +469,7 @@
       "example": {
         "japanese": "現金払いに します。",
         "japanese_ruby": "<ruby>現金払<rt>げんきんばら</rt></ruby>いに します。",
-        "reading": "",
+        "reading": "げんきんばらいに します。",
         "romaji": "",
         "meaning_bn": "নগদ টাকায় দেব।",
         "meaningEn": "",
@@ -501,7 +501,7 @@
       "example": {
         "japanese": "きょうは 店で 棚卸しを しました。",
         "japanese_ruby": "きょうは <ruby>店<rt>みせ</rt></ruby>で <ruby>棚卸<rt>たなおろ</rt></ruby>しを しました。",
-        "reading": "",
+        "reading": "きょうは みせで たなおろしを しました。",
         "romaji": "",
         "meaning_bn": "আজ দোকানে মালের হিসাব নিয়েছি।",
         "meaningEn": "",
@@ -540,7 +540,7 @@
       "example": {
         "japanese": "買い物かごを もって 店に いります。",
         "japanese_ruby": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>かごを もって <ruby>店<rt>みせ</rt></ruby>に いります。",
-        "reading": "",
+        "reading": "かいものかごを もって みせに いります。",
         "romaji": "",
         "meaning_bn": "কেনাকাটার ঝুড়ি নিয়ে দোকানে যাই।",
         "meaningEn": "",
@@ -572,7 +572,7 @@
       "example": {
         "japanese": "サービス料が 別に かかります。",
         "japanese_ruby": "<ruby>サービス料<rt>サービスりょう</rt></ruby>が <ruby>別<rt>べつ</rt></ruby>に かかります。",
-        "reading": "",
+        "reading": "さーびすりょうが べつに かかります。",
         "romaji": "",
         "meaning_bn": "সার্ভিস চার্জ আলাদাভাবে লাগবে।",
         "meaningEn": "",
@@ -604,7 +604,7 @@
       "example": {
         "japanese": "この 値段は 税込です。",
         "japanese_ruby": "この <ruby>値段<rt>ねだん</rt></ruby>は <ruby>税込<rt>ぜいこみ</rt></ruby>です。",
-        "reading": "",
+        "reading": "この ねだんは ぜいこみです。",
         "romaji": "",
         "meaning_bn": "এই দামটা ট্যাক্সসহ।",
         "meaningEn": "",
@@ -642,7 +642,7 @@
       "example": {
         "japanese": "税抜の 値段を かいておきます。",
         "japanese_ruby": "<ruby>税抜<rt>ぜいぬき</rt></ruby>の <ruby>値段<rt>ねだん</rt></ruby>を かいておきます。",
-        "reading": "",
+        "reading": "ぜいぬきの ねだんを かいておきます。",
         "romaji": "",
         "meaning_bn": "ট্যাক্স বাদে দামটা লিখে রাখি।",
         "meaningEn": "",
@@ -680,7 +680,7 @@
       "example": {
         "japanese": "ちかくの 医院で 診察を うけました。",
         "japanese_ruby": "ちかくの <ruby>医院<rt>いいん</rt></ruby>で <ruby>診察<rt>しんさつ</rt></ruby>を うけました。",
-        "reading": "",
+        "reading": "ちかくの いいんで しんさつを うけました。",
         "romaji": "",
         "meaning_bn": "কাছের ক্লিনিকে ডাক্তার দেখিয়েছি।",
         "meaningEn": "",
@@ -718,7 +718,7 @@
       "example": {
         "japanese": "医者から処方箋を もらって、薬局へ行きます。",
         "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>処方箋<rt>しょほうせん</rt></ruby>を もらって、<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
-        "reading": "",
+        "reading": "いしゃからしょほうせんを もらって、やっきょくへいきます。",
         "romaji": "",
         "meaning_bn": "ডাক্তারের কাছ থেকে প্রেসক্রিপশন নিয়ে ওষুধের দোকানে যাই।",
         "meaningEn": "",
@@ -750,7 +750,7 @@
       "example": {
         "japanese": "看護師が 体温を はかってくれました。",
         "japanese_ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>体温<rt>たいおん</rt></ruby>を はかってくれました。",
-        "reading": "",
+        "reading": "かんごしが たいおんを はかってくれました。",
         "romaji": "",
         "meaning_bn": "নার্স আমার তাপমাত্রা মেপে দিলেন।",
         "meaningEn": "",
@@ -782,7 +782,7 @@
       "example": {
         "japanese": "きのう 会社の 健康診断を うけました。",
         "japanese_ruby": "きのう <ruby>会社<rt>かいしゃ</rt></ruby>の <ruby>健康診断<rt>けんこうしんだん</rt></ruby>を うけました。",
-        "reading": "",
+        "reading": "きのう かいしゃの けんこうしんだんを うけました。",
         "romaji": "",
         "meaning_bn": "গতকাল অফিসের স্বাস্থ্য পরীক্ষা করিয়েছি।",
         "meaningEn": "",
@@ -814,7 +814,7 @@
       "example": {
         "japanese": "薬局で 買った 体温計の 保証書を とっておきます。",
         "japanese_ruby": "<ruby>薬局<rt>やっきょく</rt></ruby>で <ruby>買<rt>か</rt></ruby>った <ruby>体温計<rt>たいおんけい</rt></ruby>の <ruby>保証書<rt>ほしょうしょ</rt></ruby>を とっておきます。",
-        "reading": "",
+        "reading": "やっきょくで かった たいおんけいの ほしょうしょを とっておきます。",
         "romaji": "",
         "meaning_bn": "ওষুধের দোকানে কেনা থার্মোমিটারের ওয়ারেন্টি কার্ডটা রেখে দিচ্ছি।",
         "meaningEn": "",
@@ -846,7 +846,7 @@
       "example": {
         "japanese": "救急の 受付に いきました。",
         "japanese_ruby": "<ruby>救急<rt>きゅうきゅう</rt></ruby>の <ruby>受付<rt>うけつけ</rt></ruby>に いきました。",
-        "reading": "",
+        "reading": "きゅうきゅうの うけつけに いきました。",
         "romaji": "",
         "meaning_bn": "জরুরি বিভাগের রিসেপশনে গেছি।",
         "meaningEn": "",
@@ -884,7 +884,7 @@
       "example": {
         "japanese": "看護師が 検温を しました。",
         "japanese_ruby": "<ruby>看護師<rt>かんごし</rt></ruby>が <ruby>検温<rt>けんおん</rt></ruby>を しました。",
-        "reading": "",
+        "reading": "かんごしが けんおんを しました。",
         "romaji": "",
         "meaning_bn": "নার্স তাপমাত্রা মেপেছেন।",
         "meaningEn": "",
@@ -922,7 +922,7 @@
       "example": {
         "japanese": "医者の 問診に 答えました。",
         "japanese_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>の <ruby>問診<rt>もんしん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
-        "reading": "",
+        "reading": "いしゃの もんしんに こたえました。",
         "romaji": "",
         "meaning_bn": "ডাক্তারের প্রশ্নের উত্তর দিয়েছি।",
         "meaningEn": "",
@@ -960,7 +960,7 @@
       "example": {
         "japanese": "この 薬は いちにち 三回 投薬します。",
         "japanese_ruby": "この <ruby>薬<rt>くすり</rt></ruby>は いちにち <ruby>三回<rt>さんかい</rt></ruby> <ruby>投薬<rt>とうやく</rt></ruby>します。",
-        "reading": "",
+        "reading": "この くすりは いちにち さんかい とうやくします。",
         "romaji": "",
         "meaning_bn": "এই ওষুধটা দিনে তিনবার খেতে হবে।",
         "meaningEn": "",
@@ -998,7 +998,7 @@
       "example": {
         "japanese": "病棟の 面会に いきました。",
         "japanese_ruby": "<ruby>病棟<rt>びょうとう</rt></ruby>の <ruby>面会<rt>めんかい</rt></ruby>に いきました。",
-        "reading": "",
+        "reading": "びょうとうの めんかいに いきました。",
         "romaji": "",
         "meaning_bn": "হাসপাতালের ওয়ার্ডে দেখা করতে গেছি।",
         "meaningEn": "",
@@ -1036,7 +1036,7 @@
       "example": {
         "japanese": "救急車を よびました。",
         "japanese_ruby": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を よびました。",
-        "reading": "",
+        "reading": "きゅうきゅうしゃを よびました。",
         "romaji": "",
         "meaning_bn": "অ্যাম্বুলেন্স ডেকেছি।",
         "meaningEn": "",
@@ -1068,7 +1068,7 @@
       "example": {
         "japanese": "会社に だす 診断書を もらいました。",
         "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>に だす <ruby>診断書<rt>しんだんしょ</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "かいしゃに だす しんだんしょを もらいました。",
         "romaji": "",
         "meaning_bn": "অফিসে জমা দেওয়ার জন্য ডাক্তারি প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -1100,7 +1100,7 @@
       "example": {
         "japanese": "診察券を もって 病院に いきます。",
         "japanese_ruby": "<ruby>診察券<rt>しんさつけん</rt></ruby>を もって <ruby>病院<rt>びょういん</rt></ruby>に いきます。",
-        "reading": "",
+        "reading": "しんさつけんを もって びょういんに いきます。",
         "romaji": "",
         "meaning_bn": "রেজিস্ট্রেশন কার্ড নিয়ে হাসপাতালে যাই।",
         "meaningEn": "",
@@ -1132,7 +1132,7 @@
       "example": {
         "japanese": "病院で 車いすを かりました。",
         "japanese_ruby": "<ruby>病院<rt>びょういん</rt></ruby>で <ruby>車<rt>くるま</rt></ruby>いすを かりました。",
-        "reading": "",
+        "reading": "びょういんで くるまいすを かりました。",
         "romaji": "",
         "meaning_bn": "হাসপাতাল থেকে হুইলচেয়ার ধার করেছি।",
         "meaningEn": "",
@@ -1164,7 +1164,7 @@
       "example": {
         "japanese": "きのうから 発熱が あります。",
         "japanese_ruby": "きのうから <ruby>発熱<rt>はつねつ</rt></ruby>が あります。",
-        "reading": "",
+        "reading": "きのうから はつねつが あります。",
         "romaji": "",
         "meaning_bn": "গতকাল থেকে জ্বর আছে।",
         "meaningEn": "",
@@ -1202,7 +1202,7 @@
       "example": {
         "japanese": "きょうは 体調が いいです。",
         "japanese_ruby": "きょうは <ruby>体調<rt>たいちょう</rt></ruby>が いいです。",
-        "reading": "",
+        "reading": "きょうは たいちょうが いいです。",
         "romaji": "",
         "meaning_bn": "আজ শরীরের অবস্থা ভালো।",
         "meaningEn": "",
@@ -1240,7 +1240,7 @@
       "example": {
         "japanese": "銀行で あたらしい 口座を つくりました。",
         "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で あたらしい <ruby>口座<rt>こうざ</rt></ruby>を つくりました。",
-        "reading": "",
+        "reading": "ぎんこうで あたらしい こうざを つくりました。",
         "romaji": "",
         "meaning_bn": "ব্যাংকে নতুন অ্যাকাউন্ট খুলেছি।",
         "meaningEn": "",
@@ -1278,7 +1278,7 @@
       "example": {
         "japanese": "銀行から お金を 振り込みました。",
         "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>から お<ruby>金<rt>かね</rt></ruby>を <ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みました。",
-        "reading": "",
+        "reading": "ぎんこうから おかねを ふりこみました。",
         "romaji": "",
         "meaning_bn": "ব্যাংক থেকে টাকা ট্রান্সফার করেছি।",
         "meaningEn": "",
@@ -1316,7 +1316,7 @@
       "example": {
         "japanese": "銀行で お金の 引き出しを しました。",
         "japanese_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>で お<ruby>金<rt>かね</rt></ruby>の <ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>しを しました。",
-        "reading": "",
+        "reading": "ぎんこうで おかねの ひきだしを しました。",
         "romaji": "",
         "meaning_bn": "ব্যাংকে টাকা তুলেছি।",
         "meaningEn": "",
@@ -1354,7 +1354,7 @@
       "example": {
         "japanese": "振込の 手数料が かかりました。",
         "japanese_ruby": "<ruby>振込<rt>ふりこみ</rt></ruby>の <ruby>手数料<rt>てすうりょう</rt></ruby>が かかりました。",
-        "reading": "",
+        "reading": "ふりこみの てすうりょうが かかりました。",
         "romaji": "",
         "meaning_bn": "ট্রান্সফারের জন্য সার্ভিস ফি লেগেছে।",
         "meaningEn": "",
@@ -1386,7 +1386,7 @@
       "example": {
         "japanese": "口座に 入金しました。",
         "japanese_ruby": "<ruby>口座<rt>こうざ</rt></ruby>に <ruby>入金<rt>にゅうきん</rt></ruby>しました。",
-        "reading": "",
+        "reading": "こうざに にゅうきんしました。",
         "romaji": "",
         "meaning_bn": "অ্যাকাউন্টে টাকা জমা করেছি।",
         "meaningEn": "",
@@ -1424,7 +1424,7 @@
       "example": {
         "japanese": "ATMで 出金します。",
         "japanese_ruby": "ATMで <ruby>出金<rt>しゅっきん</rt></ruby>します。",
-        "reading": "",
+        "reading": "ATMで しゅっきんします。",
         "romaji": "",
         "meaning_bn": "এটিএম থেকে টাকা তুলব।",
         "meaningEn": "",
@@ -1462,7 +1462,7 @@
       "example": {
         "japanese": "口座番号を 記入します。",
         "japanese_ruby": "<ruby>口座番号<rt>こうざばんごう</rt></ruby>を <ruby>記入<rt>きにゅう</rt></ruby>します。",
-        "reading": "",
+        "reading": "こうざばんごうを きにゅうします。",
         "romaji": "",
         "meaning_bn": "অ্যাকাউন্ট নম্বর লিখব।",
         "meaningEn": "",
@@ -1494,7 +1494,7 @@
       "example": {
         "japanese": "郵便番号を おしえてください。",
         "japanese_ruby": "<ruby>郵便番号<rt>ゆうびんばんごう</rt></ruby>を おしえてください。",
-        "reading": "",
+        "reading": "ゆうびんばんごうを おしえてください。",
         "romaji": "",
         "meaning_bn": "পোস্টাল কোডটা বলুন প্লিজ।",
         "meaningEn": "",
@@ -1526,7 +1526,7 @@
       "example": {
         "japanese": "受取人の 名前を かきます。",
         "japanese_ruby": "<ruby>受取人<rt>うけとりにん</rt></ruby>の <ruby>名前<rt>なまえ</rt></ruby>を かきます。",
-        "reading": "",
+        "reading": "うけとりにんの なまえを かきます。",
         "romaji": "",
         "meaning_bn": "প্রাপকের নাম লিখি।",
         "meaningEn": "",
@@ -1558,7 +1558,7 @@
       "example": {
         "japanese": "小包に 送り状を はります。",
         "japanese_ruby": "<ruby>小包<rt>こづつみ</rt></ruby>に <ruby>送り状<rt>おくりじょう</rt></ruby>を はります。",
-        "reading": "",
+        "reading": "こづつみに おくりじょうを はります。",
         "romaji": "",
         "meaning_bn": "পার্সেলে পাঠানোর রশিদ লাগাই।",
         "meaningEn": "",
@@ -1597,7 +1597,7 @@
       "example": {
         "japanese": "郵便受けに 手紙が はいっていました。",
         "japanese_ruby": "<ruby>郵便受<rt>ゆうびんうけ</rt></ruby>けに <ruby>手紙<rt>てがみ</rt></ruby>が はいっていました。",
-        "reading": "",
+        "reading": "ゆうびんうけけに てがみが はいっていました。",
         "romaji": "",
         "meaning_bn": "মেইলবক্সে চিঠি ছিল।",
         "meaningEn": "",
@@ -1629,7 +1629,7 @@
       "example": {
         "japanese": "キャッシュカードと 通帳を もって いきます。",
         "japanese_ruby": "<ruby>キャッシュカード<rt>キャッシュカード</rt></ruby>と <ruby>通帳<rt>つうちょう</rt></ruby>を もって いきます。",
-        "reading": "",
+        "reading": "きゃっしゅかーどと つうちょうを もって いきます。",
         "romaji": "",
         "meaning_bn": "ক্যাশ কার্ড ও পাসবুক নিয়ে যাই।",
         "meaningEn": "",
@@ -1661,7 +1661,7 @@
       "example": {
         "japanese": "きょうの 為替レートを みました。",
         "japanese_ruby": "きょうの <ruby>為替レート<rt>かわせレート</rt></ruby>を みました。",
-        "reading": "",
+        "reading": "きょうの かわせれーとを みました。",
         "romaji": "",
         "meaning_bn": "আজকের বিনিময় হার দেখেছি।",
         "meaningEn": "",
@@ -1693,7 +1693,7 @@
       "example": {
         "japanese": "面接の まえに 履歴書を かきました。",
         "japanese_ruby": "<ruby>面接<rt>めんせつ</rt></ruby>の まえに <ruby>履歴書<rt>りれきしょ</rt></ruby>を かきました。",
-        "reading": "",
+        "reading": "めんせつの まえに りれきしょを かきました。",
         "romaji": "",
         "meaning_bn": "ইন্টারভিউয়ের আগে সিভি লিখেছি।",
         "meaningEn": "",
@@ -1725,7 +1725,7 @@
       "example": {
         "japanese": "有給で やすみを とりました。",
         "japanese_ruby": "<ruby>有給<rt>ゆうきゅう</rt></ruby>で やすみを とりました。",
-        "reading": "",
+        "reading": "ゆうきゅうで やすみを とりました。",
         "romaji": "",
         "meaning_bn": "বেতনসহ ছুটি নিয়েছি।",
         "meaningEn": "",
@@ -1763,7 +1763,7 @@
       "example": {
         "japanese": "あたらしい 職場に なじんできました。",
         "japanese_ruby": "あたらしい <ruby>職場<rt>しょくば</rt></ruby>に なじんできました。",
-        "reading": "",
+        "reading": "あたらしい しょくばに なじんできました。",
         "romaji": "",
         "meaning_bn": "নতুন কর্মস্থলে মানিয়ে নিচ্ছি।",
         "meaningEn": "",
@@ -1802,7 +1802,7 @@
       "example": {
         "japanese": "この 会社には 社員が おおいです。",
         "japanese_ruby": "この <ruby>会社<rt>かいしゃ</rt></ruby>には <ruby>社員<rt>しゃいん</rt></ruby>が おおいです。",
-        "reading": "",
+        "reading": "この かいしゃには しゃいんが おおいです。",
         "romaji": "",
         "meaning_bn": "এই কোম্পানিতে কর্মচারী বেশি।",
         "meaningEn": "",
@@ -1840,7 +1840,7 @@
       "example": {
         "japanese": "上司と あした 会議の 打ち合わせが あります。",
         "japanese_ruby": "<ruby>上司<rt>じょうし</rt></ruby>と あした <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>打ち合わせ<rt>うちあわせ</rt></ruby>が あります。",
-        "reading": "",
+        "reading": "じょうしと あした かいぎの うちあわせが あります。",
         "romaji": "",
         "meaning_bn": "আগামীকাল বসের সাথে মিটিং নিয়ে আলোচনা আছে।",
         "meaningEn": "",
@@ -1878,7 +1878,7 @@
       "example": {
         "japanese": "福利厚生が しっかりしています。",
         "japanese_ruby": "<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が しっかりしています。",
-        "reading": "",
+        "reading": "ふくりこうせいが しっかりしています。",
         "romaji": "",
         "meaning_bn": "কর্মচারী কল্যাণ সুবিধা ভালো আছে।",
         "meaningEn": "",
@@ -1910,7 +1910,7 @@
       "example": {
         "japanese": "あした 就活で 面接を うけます。",
         "japanese_ruby": "あした <ruby>就活<rt>しゅうかつ</rt></ruby>で <ruby>面接<rt>めんせつ</rt></ruby>を うけます。",
-        "reading": "",
+        "reading": "あした しゅうかつで めんせつを うけます。",
         "romaji": "",
         "meaning_bn": "আগামীকাল চাকরির খোঁজে ইন্টারভিউ দেব।",
         "meaningEn": "",
@@ -1948,7 +1948,7 @@
       "example": {
         "japanese": "内定を もらいました。",
         "japanese_ruby": "<ruby>内定<rt>ないてい</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "ないていを もらいました。",
         "romaji": "",
         "meaning_bn": "চাকরির অফার পেয়েছি।",
         "meaningEn": "",
@@ -1986,7 +1986,7 @@
       "example": {
         "japanese": "きょうは はやく 退勤します。",
         "japanese_ruby": "きょうは はやく <ruby>退勤<rt>たいきん</rt></ruby>します。",
-        "reading": "",
+        "reading": "きょうは はやく たいきんします。",
         "romaji": "",
         "meaning_bn": "আজ তাড়াতাড়ি অফিস ছেড়ে যাব।",
         "meaningEn": "",
@@ -2024,7 +2024,7 @@
       "example": {
         "japanese": "給与明細を かくにんしました。",
         "japanese_ruby": "<ruby>給与明細<rt>きゅうよめいさい</rt></ruby>を かくにんしました。",
-        "reading": "",
+        "reading": "きゅうよめいさいを かくにんしました。",
         "romaji": "",
         "meaning_bn": "বেতনের বিবরণী দেখে নিয়েছি।",
         "meaningEn": "",
@@ -2056,7 +2056,7 @@
       "example": {
         "japanese": "らいしゅう 有給休暇を とります。",
         "japanese_ruby": "らいしゅう <ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を とります。",
-        "reading": "",
+        "reading": "らいしゅう ゆうきゅうきゅうかを とります。",
         "romaji": "",
         "meaning_bn": "পরের সপ্তাহে বেতনসহ ছুটি নেব।",
         "meaningEn": "",
@@ -2088,7 +2088,7 @@
       "example": {
         "japanese": "この 部署は にぎやかです。",
         "japanese_ruby": "この <ruby>部署<rt>ぶしょ</rt></ruby>は にぎやかです。",
-        "reading": "",
+        "reading": "この ぶしょは にぎやかです。",
         "romaji": "",
         "meaning_bn": "এই বিভাগটা প্রাণবন্ত।",
         "meaningEn": "",
@@ -2126,7 +2126,7 @@
       "example": {
         "japanese": "面接官の 質問に 答えました。",
         "japanese_ruby": "<ruby>面接官<rt>めんせつかん</rt></ruby>の <ruby>質問<rt>しつもん</rt></ruby>に <ruby>答<rt>こた</rt></ruby>えました。",
-        "reading": "",
+        "reading": "めんせつかんの しつもんに こたえました。",
         "romaji": "",
         "meaning_bn": "ইন্টারভিউকারীর প্রশ্নের উত্তর দিয়েছি।",
         "meaningEn": "",
@@ -2158,7 +2158,7 @@
       "example": {
         "japanese": "職務経歴書も いっしょに だします。",
         "japanese_ruby": "<ruby>職務経歴書<rt>しょくむけいれきしょ</rt></ruby>も いっしょに だします。",
-        "reading": "",
+        "reading": "しょくむけいれきしょも いっしょに だします。",
         "romaji": "",
         "meaning_bn": "কাজের অভিজ্ঞতার বিবরণীও সঙ্গে জমা দেব।",
         "meaningEn": "",
@@ -2190,7 +2190,7 @@
       "example": {
         "japanese": "きのうの 残業代が はいりました。",
         "japanese_ruby": "きのうの <ruby>残業代<rt>ざんぎょうだい</rt></ruby>が はいりました。",
-        "reading": "",
+        "reading": "きのうの ざんぎょうだいが はいりました。",
         "romaji": "",
         "meaning_bn": "গতকালের ওভারটাইম ভাতা পেয়েছি।",
         "meaningEn": "",
@@ -2222,7 +2222,7 @@
       "example": {
         "japanese": "始業は 九時です。",
         "japanese_ruby": "<ruby>始業<rt>しぎょう</rt></ruby>は <ruby>九時<rt>くじ</rt></ruby>です。",
-        "reading": "",
+        "reading": "しぎょうは くじです。",
         "romaji": "",
         "meaning_bn": "কাজ শুরু নটায়।",
         "meaningEn": "",
@@ -2260,7 +2260,7 @@
       "example": {
         "japanese": "終業は 六時です。",
         "japanese_ruby": "<ruby>終業<rt>しゅうぎょう</rt></ruby>は <ruby>六時<rt>ろくじ</rt></ruby>です。",
-        "reading": "",
+        "reading": "しゅうぎょうは ろくじです。",
         "romaji": "",
         "meaning_bn": "কাজ শেষ ছটায়।",
         "meaningEn": "",
@@ -2298,7 +2298,7 @@
       "example": {
         "japanese": "会社を 退社する 予定です。",
         "japanese_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>を <ruby>退社<rt>たいしゃ</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
-        "reading": "",
+        "reading": "かいしゃを たいしゃする よていです。",
         "romaji": "",
         "meaning_bn": "কোম্পানি ছেড়ে যাওয়ার পরিকল্পনা আছে।",
         "meaningEn": "",
@@ -2336,7 +2336,7 @@
       "example": {
         "japanese": "電車が 遅延したので、会社に おくれました。",
         "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅延<rt>ちえん</rt></ruby>したので、<ruby>会社<rt>かいしゃ</rt></ruby>に おくれました。",
-        "reading": "",
+        "reading": "でんしゃが ちえんしたので、かいしゃに おくれました。",
         "romaji": "",
         "meaning_bn": "ট্রেন দেরি করায় অফিসে দেরিতে পৌঁছেছি।",
         "meaningEn": "",
@@ -2374,7 +2374,7 @@
       "example": {
         "japanese": "この 路線は 駅から 空港まで 行きます。",
         "japanese_ruby": "この <ruby>路線<rt>ろせん</rt></ruby>は <ruby>駅<rt>えき</rt></ruby>から <ruby>空港<rt>くうこう</rt></ruby>まで <ruby>行<rt>い</rt></ruby>きます。",
-        "reading": "",
+        "reading": "この ろせんは えきから くうこうまで いきます。",
         "romaji": "",
         "meaning_bn": "এই লাইনটি স্টেশন থেকে বিমানবন্দর পর্যন্ত যায়।",
         "meaningEn": "",
@@ -2412,7 +2412,7 @@
       "example": {
         "japanese": "駅で 乗り換えを します。",
         "japanese_ruby": "<ruby>駅<rt>えき</rt></ruby>で <ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えを します。",
-        "reading": "",
+        "reading": "えきで のりかえを します。",
         "romaji": "",
         "meaning_bn": "স্টেশনে গাড়ি বদলাব।",
         "meaningEn": "",
@@ -2450,7 +2450,7 @@
       "example": {
         "japanese": "改札口で 切符を みせました。",
         "japanese_ruby": "<ruby>改札口<rt>かいさつぐち</rt></ruby>で <ruby>切符<rt>きっぷ</rt></ruby>を みせました。",
-        "reading": "",
+        "reading": "かいさつぐちで きっぷを みせました。",
         "romaji": "",
         "meaning_bn": "টিকিট গেটে টিকিট দেখিয়েছি।",
         "meaningEn": "",
@@ -2482,7 +2482,7 @@
       "example": {
         "japanese": "案内板を みて 出口を さがしました。",
         "japanese_ruby": "<ruby>案内板<rt>あんないばん</rt></ruby>を みて <ruby>出口<rt>でぐち</rt></ruby>を さがしました。",
-        "reading": "",
+        "reading": "あんないばんを みて でぐちを さがしました。",
         "romaji": "",
         "meaning_bn": "নির্দেশনা বোর্ড দেখে বের হওয়ার পথ খুঁজেছি।",
         "meaningEn": "",
@@ -2514,7 +2514,7 @@
       "example": {
         "japanese": "電車が おくれたので、遅延証明書を もらいました。",
         "japanese_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が おくれたので、<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "でんしゃが おくれたので、ちえんしょうめいしょを もらいました。",
         "romaji": "",
         "meaning_bn": "ট্রেন দেরি করায় দেরির প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -2546,7 +2546,7 @@
       "example": {
         "japanese": "定期代を 会社に だしました。",
         "japanese_ruby": "<ruby>定期代<rt>ていきだい</rt></ruby>を <ruby>会社<rt>かいしゃ</rt></ruby>に だしました。",
-        "reading": "",
+        "reading": "ていきだいを かいしゃに だしました。",
         "romaji": "",
         "meaning_bn": "কমিউটার পাসের খরচ অফিসে জমা দিয়েছি।",
         "meaningEn": "",
@@ -2578,7 +2578,7 @@
       "example": {
         "japanese": "乗車券を 買いました。",
         "japanese_ruby": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を <ruby>買<rt>か</rt></ruby>いました。",
-        "reading": "",
+        "reading": "じょうしゃけんを かいました。",
         "romaji": "",
         "meaning_bn": "ট্রেনের টিকিট কিনেছি।",
         "meaningEn": "",
@@ -2610,7 +2610,7 @@
       "example": {
         "japanese": "快速の 電車に 乗りました。",
         "japanese_ruby": "<ruby>快速<rt>かいそく</rt></ruby>の <ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>乗<rt>の</rt></ruby>りました。",
-        "reading": "",
+        "reading": "かいそくの でんしゃに のりました。",
         "romaji": "",
         "meaning_bn": "দ্রুতগতির ট্রেনে উঠেছি।",
         "meaningEn": "",
@@ -2648,7 +2648,7 @@
       "example": {
         "japanese": "各駅停車は おそいですが、安いです。",
         "japanese_ruby": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>は おそいですが、<ruby>安<rt>やす</rt></ruby>いです。",
-        "reading": "",
+        "reading": "かくえきていしゃは おそいですが、やすいです。",
         "romaji": "",
         "meaning_bn": "লোকাল ট্রেন ধীর কিন্তু সস্তা।",
         "meaningEn": "",
@@ -2680,7 +2680,7 @@
       "example": {
         "japanese": "バス停で バスを まっています。",
         "japanese_ruby": "<ruby>バス停<rt>バスてい</rt></ruby>で バスを まっています。",
-        "reading": "",
+        "reading": "ばすていで ばすを まっています。",
         "romaji": "",
         "meaning_bn": "বাস স্টপে বাসের অপেক্ষা করছি।",
         "meaningEn": "",
@@ -2712,7 +2712,7 @@
       "example": {
         "japanese": "つぎの 駅で 降車します。",
         "japanese_ruby": "つぎの <ruby>駅<rt>えき</rt></ruby>で <ruby>降車<rt>こうしゃ</rt></ruby>します。",
-        "reading": "",
+        "reading": "つぎの えきで こうしゃします。",
         "romaji": "",
         "meaning_bn": "পরের স্টেশনে নামব।",
         "meaningEn": "",
@@ -2751,7 +2751,7 @@
       "example": {
         "japanese": "管理人が 玄関を 掃除しています。",
         "japanese_ruby": "<ruby>管理人<rt>かんりにん</rt></ruby>が <ruby>玄関<rt>げんかん</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>しています。",
-        "reading": "",
+        "reading": "かんりにんが げんかんを そうじしています。",
         "romaji": "",
         "meaning_bn": "ব্যবস্থাপক প্রবেশদ্বার পরিষ্কার করছেন।",
         "meaningEn": "",
@@ -2783,7 +2783,7 @@
       "example": {
         "japanese": "部屋の 鍵を なくしたので、管理人に いいました。",
         "japanese_ruby": "<ruby>部屋<rt>へや</rt></ruby>の <ruby>鍵<rt>かぎ</rt></ruby>を なくしたので、<ruby>管理人<rt>かんりにん</rt></ruby>に いいました。",
-        "reading": "",
+        "reading": "へやの かぎを なくしたので、かんりにんに いいました。",
         "romaji": "",
         "meaning_bn": "ঘরের চাবি হারিয়ে ফেলায় ব্যবস্থাপককে বলেছি।",
         "meaningEn": "",
@@ -2821,7 +2821,7 @@
       "example": {
         "japanese": "あしたは ゴミ出しの ひです。",
         "japanese_ruby": "あしたは <ruby>ゴミ出<rt>ごみだ</rt></ruby>しの ひです。",
-        "reading": "",
+        "reading": "あしたは ごみだしの ひです。",
         "romaji": "",
         "meaning_bn": "আগামীকাল গ্যারবেজ বের করার দিন।",
         "meaningEn": "",
@@ -2859,7 +2859,7 @@
       "example": {
         "japanese": "契約書に 署名しました。",
         "japanese_ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>に <ruby>署名<rt>しょめい</rt></ruby>しました。",
-        "reading": "",
+        "reading": "けいやくしょに しょめいしました。",
         "romaji": "",
         "meaning_bn": "চুক্তিপত্রে স্বাক্ষর করেছি।",
         "meaningEn": "",
@@ -2891,7 +2891,7 @@
       "example": {
         "japanese": "きょうは あついので 風呂に はいりました。",
         "japanese_ruby": "きょうは あついので <ruby>風呂<rt>ふろ</rt></ruby>に はいりました。",
-        "reading": "",
+        "reading": "きょうは あついので ふろに はいりました。",
         "romaji": "",
         "meaning_bn": "আজ গরম বলে স্নান করেছি।",
         "meaningEn": "",
@@ -2930,7 +2930,7 @@
       "example": {
         "japanese": "寝室は しずかで くらしやすいです。",
         "japanese_ruby": "<ruby>寝室<rt>しんしつ</rt></ruby>は しずかで くらしやすいです。",
-        "reading": "",
+        "reading": "しんしつは しずかで くらしやすいです。",
         "romaji": "",
         "meaning_bn": "বেডরুমটা শান্ত ও আরামদায়ক।",
         "meaningEn": "",
@@ -2968,7 +2968,7 @@
       "example": {
         "japanese": "リビングで みんなと 話します。",
         "japanese_ruby": "<ruby>リビング<rt>リビング</rt></ruby>で みんなと <ruby>話<rt>はな</rt></ruby>します。",
-        "reading": "",
+        "reading": "りびんぐで みんなと はなします。",
         "romaji": "",
         "meaning_bn": "লিভিং রুমে সবাইর সাথে কথা বলি।",
         "meaningEn": "",
@@ -3006,7 +3006,7 @@
       "example": {
         "japanese": "賃貸の 部屋を さがしています。",
         "japanese_ruby": "<ruby>賃貸<rt>ちんたい</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>を さがしています。",
-        "reading": "",
+        "reading": "ちんたいの へやを さがしています。",
         "romaji": "",
         "meaning_bn": "ভাড়ার ঘর খুঁজছি।",
         "meaningEn": "",
@@ -3044,7 +3044,7 @@
       "example": {
         "japanese": "ベランダで 洗濯を ほしました。",
         "japanese_ruby": "<ruby>ベランダ<rt>ベランダ</rt></ruby>で <ruby>洗濯<rt>せんたく</rt></ruby>を ほしました。",
-        "reading": "",
+        "reading": "べらんだで せんたくを ほしました。",
         "romaji": "",
         "meaning_bn": "ব্যালকনিতে কাপড় শুকিয়েছি।",
         "meaningEn": "",
@@ -3082,7 +3082,7 @@
       "example": {
         "japanese": "洗面所で 手を あらいました。",
         "japanese_ruby": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>で <ruby>手<rt>て</rt></ruby>を あらいました。",
-        "reading": "",
+        "reading": "せんめんじょで てを あらいました。",
         "romaji": "",
         "meaning_bn": "ওয়াশরুমে হাত ধুয়েছি।",
         "meaningEn": "",
@@ -3114,7 +3114,7 @@
       "example": {
         "japanese": "収納が おおくて べんりです。",
         "japanese_ruby": "<ruby>収納<rt>しゅうのう</rt></ruby>が おおくて べんりです。",
-        "reading": "",
+        "reading": "しゅうのうが おおくて べんりです。",
         "romaji": "",
         "meaning_bn": "রাখার জায়গা বেশি, সুবিধাজনক।",
         "meaningEn": "",
@@ -3152,7 +3152,7 @@
       "example": {
         "japanese": "部屋を かりるとき、敷金を はらいました。",
         "japanese_ruby": "<ruby>部屋<rt>へや</rt></ruby>を かりるとき、<ruby>敷金<rt>しききん</rt></ruby>を はらいました。",
-        "reading": "",
+        "reading": "へやを かりるとき、しききんを はらいました。",
         "romaji": "",
         "meaning_bn": "ঘর ভাড়া নেওয়ার সময় জামানত দিয়েছি।",
         "meaningEn": "",
@@ -3190,7 +3190,7 @@
       "example": {
         "japanese": "礼金は かえってきません。",
         "japanese_ruby": "<ruby>礼金<rt>れいきん</rt></ruby>は かえってきません。",
-        "reading": "",
+        "reading": "れいきんは かえってきません。",
         "romaji": "",
         "meaning_bn": "রেইকিন ফেরত আসে না।",
         "meaningEn": "",
@@ -3228,7 +3228,7 @@
       "example": {
         "japanese": "契約の 更新料を はらいました。",
         "japanese_ruby": "<ruby>契約<rt>けいやく</rt></ruby>の <ruby>更新料<rt>こうしんりょう</rt></ruby>を はらいました。",
-        "reading": "",
+        "reading": "けいやくの こうしんりょうを はらいました。",
         "romaji": "",
         "meaning_bn": "চুক্তি নবায়নের ফি দিয়েছি।",
         "meaningEn": "",
@@ -3260,7 +3260,7 @@
       "example": {
         "japanese": "ゴミ袋を 買ってきました。",
         "japanese_ruby": "<ruby>ゴミ袋<rt>ごみぶくろ</rt></ruby>を <ruby>買<rt>か</rt></ruby>ってきました。",
-        "reading": "",
+        "reading": "ごみぶくろを かってきました。",
         "romaji": "",
         "meaning_bn": "গ্যারবেজ ব্যাগ কিনে এনেছি।",
         "meaningEn": "",
@@ -3298,7 +3298,7 @@
       "example": {
         "japanese": "あした 家具の 搬入を します。",
         "japanese_ruby": "あした <ruby>家具<rt>かぐ</rt></ruby>の <ruby>搬入<rt>はんにゅう</rt></ruby>を します。",
-        "reading": "",
+        "reading": "あした かぐの はんにゅうを します。",
         "romaji": "",
         "meaning_bn": "আগামীকাল আসবাবপত্র নিয়ে আসব।",
         "meaningEn": "",
@@ -3336,7 +3336,7 @@
       "example": {
         "japanese": "大家さんに 鍵を あずけました。",
         "japanese_ruby": "<ruby>大家さん<rt>おおやさん</rt></ruby>に <ruby>鍵<rt>かぎ</rt></ruby>を あずけました。",
-        "reading": "",
+        "reading": "おおやさんに かぎを あずけました。",
         "romaji": "",
         "meaning_bn": "বাড়ির মালিকের কাছে চাবি রেখে দিয়েছি।",
         "meaningEn": "",
@@ -3368,7 +3368,7 @@
       "example": {
         "japanese": "市役所で 住民票を とりました。",
         "japanese_ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
-        "reading": "",
+        "reading": "しやくしょで じゅうみんひょうを とりました。",
         "romaji": "",
         "meaning_bn": "সিটি হল থেকে বাসিন্দা প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -3400,7 +3400,7 @@
       "example": {
         "japanese": "区役所で 届けを だしました。",
         "japanese_ruby": "<ruby>区役所<rt>くやくしょ</rt></ruby>で <ruby>届<rt>とど</rt></ruby>けを だしました。",
-        "reading": "",
+        "reading": "くやくしょで とどけを だしました。",
         "romaji": "",
         "meaning_bn": "ওয়ার্ড অফিসে নোটিশ জমা দিয়েছি।",
         "meaningEn": "",
@@ -3432,7 +3432,7 @@
       "example": {
         "japanese": "市役所で 住民票を とりました。",
         "japanese_ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>で <ruby>住民票<rt>じゅうみんひょう</rt></ruby>を とりました。",
-        "reading": "",
+        "reading": "しやくしょで じゅうみんひょうを とりました。",
         "romaji": "",
         "meaning_bn": "সিটি হল থেকে বাসিন্দা প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -3464,7 +3464,7 @@
       "example": {
         "japanese": "引越しの 届け出を しました。",
         "japanese_ruby": "<ruby>引越<rt>ひっこ</rt></ruby>しの <ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>を しました。",
-        "reading": "",
+        "reading": "ひっこしの とどけでを しました。",
         "romaji": "",
         "meaning_bn": "বাসা বদলের নোটিশ দিয়েছি।",
         "meaningEn": "",
@@ -3502,7 +3502,7 @@
       "example": {
         "japanese": "学校から 証明書を もらいました。",
         "japanese_ruby": "<ruby>学校<rt>がっこう</rt></ruby>から <ruby>証明書<rt>しょうめいしょ</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "がっこうから しょうめいしょを もらいました。",
         "romaji": "",
         "meaning_bn": "স্কুল থেকে প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -3534,7 +3534,7 @@
       "example": {
         "japanese": "ビザの 更新を しました。",
         "japanese_ruby": "<ruby>ビザ<rt>ビザ</rt></ruby>の <ruby>更新<rt>こうしん</rt></ruby>を しました。",
-        "reading": "",
+        "reading": "びざの こうしんを しました。",
         "romaji": "",
         "meaning_bn": "ভিসা নবায়ন করেছি।",
         "meaningEn": "",
@@ -3572,7 +3572,7 @@
       "example": {
         "japanese": "きょう 年金が はいりました。",
         "japanese_ruby": "きょう <ruby>年金<rt>ねんきん</rt></ruby>が はいりました。",
-        "reading": "",
+        "reading": "きょう ねんきんが はいりました。",
         "romaji": "",
         "meaning_bn": "আজ পেনশন এসেছে।",
         "meaningEn": "",
@@ -3610,7 +3610,7 @@
       "example": {
         "japanese": "書類を 添付します。",
         "japanese_ruby": "<ruby>書類<rt>しょるい</rt></ruby>を <ruby>添付<rt>てんぷ</rt></ruby>します。",
-        "reading": "",
+        "reading": "しょるいを てんぷします。",
         "romaji": "",
         "meaning_bn": "কাগজপত্র সংযুক্ত করব।",
         "meaningEn": "",
@@ -3649,7 +3649,7 @@
       "example": {
         "japanese": "認可が おりました。",
         "japanese_ruby": "<ruby>認可<rt>にんか</rt></ruby>が おりました。",
-        "reading": "",
+        "reading": "にんかが おりました。",
         "romaji": "",
         "meaning_bn": "অনুমোদন এসে গেছে।",
         "meaningEn": "",
@@ -3688,7 +3688,7 @@
       "example": {
         "japanese": "申請書に 記入します。",
         "japanese_ruby": "<ruby>申請書<rt>しんせいしょ</rt></ruby>に <ruby>記入<rt>きにゅう</rt></ruby>します。",
-        "reading": "",
+        "reading": "しんせいしょに きにゅうします。",
         "romaji": "",
         "meaning_bn": "আবেদনপত্র পূরণ করব।",
         "meaningEn": "",
@@ -3720,7 +3720,7 @@
       "example": {
         "japanese": "添付書類を すべて 揃えました。",
         "japanese_ruby": "<ruby>添付書類<rt>てんぷしょるい</rt></ruby>を すべて <ruby>揃<rt>そろ</rt></ruby>えました。",
-        "reading": "",
+        "reading": "てんぷしょるいを すべて そろえました。",
         "romaji": "",
         "meaning_bn": "সংযুক্ত কাগজপত্র সব জোগাড় করেছি।",
         "meaningEn": "",
@@ -3752,7 +3752,7 @@
       "example": {
         "japanese": "パスポートを 更新します。",
         "japanese_ruby": "<ruby>パスポート<rt>パスポート</rt></ruby>を <ruby>更新<rt>こうしん</rt></ruby>します。",
-        "reading": "",
+        "reading": "ぱすぽーとを こうしんします。",
         "romaji": "",
         "meaning_bn": "পাসপোর্ট নবায়ন করব।",
         "meaningEn": "",
@@ -3790,7 +3790,7 @@
       "example": {
         "japanese": "印鑑証明を もらいました。",
         "japanese_ruby": "<ruby>印鑑証明<rt>いんかんしょうめい</rt></ruby>を もらいました。",
-        "reading": "",
+        "reading": "いんかんしょうめいを もらいました。",
         "romaji": "",
         "meaning_bn": "সিলের নিবন্ধন প্রমাণপত্র নিয়েছি।",
         "meaningEn": "",
@@ -3822,7 +3822,7 @@
       "example": {
         "japanese": "戸籍謄本を だしました。",
         "japanese_ruby": "<ruby>戸籍謄本<rt>こせきとうほん</rt></ruby>を だしました。",
-        "reading": "",
+        "reading": "こせきとうほんを だしました。",
         "romaji": "",
         "meaning_bn": "পারিবারিক নিবন্ধনের সরকারি কপি জমা দিয়েছি।",
         "meaningEn": "",
@@ -3854,7 +3854,7 @@
       "example": {
         "japanese": "控えを もって かえりました。",
         "japanese_ruby": "<ruby>控<rt>ひか</rt></ruby>えを もって かえりました。",
-        "reading": "",
+        "reading": "ひかえを もって かえりました。",
         "romaji": "",
         "meaning_bn": "কপি নিয়ে ফিরেছি।",
         "meaningEn": "",
@@ -3893,7 +3893,7 @@
       "example": {
         "japanese": "有効期限を かくにんしてください。",
         "japanese_ruby": "<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>を かくにんしてください。",
-        "reading": "",
+        "reading": "ゆうこうきげんを かくにんしてください。",
         "romaji": "",
         "meaning_bn": "মেয়াদ শেষের তারিখ দেখে নিন।",
         "meaningEn": "",
