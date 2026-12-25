@@ -509,6 +509,77 @@ if (step13Check.withPitch !== 7158 || step13Check.empty !== 872 || step13Check.i
   throw new Error("Step 13 check failed");
 }
 
+// 24. Step 14 (ক): Life track — existing-data domain tags, UI, kanji-based SRS filter
+const lifeRef = JSON.parse(fs.readFileSync("reference/life-domains.json", "utf8"));
+const step14Check = vm.runInContext(`(() => {
+  const expectedIds = ["shop", "hospital", "bank_post", "work", "transport", "housing", "government"];
+  const domains = LIFE_DOMAINS;
+  const perDomain = Object.fromEntries(domains.map((d) => {
+    const taggedWords = Object.values(VOCAB).filter((w) => (w.lifeDomains || []).includes(d.id));
+    const taggedSentences = KANJI.flatMap((k) => (k.examples || []))
+      .filter((e) => (e.lifeDomains || []).includes(d.id));
+    return [d.id, {
+      words: taggedWords.length,
+      sentences: taggedSentences.length,
+      kanji: d.kanji.length,
+      declaredWords: d.wordCount,
+      declaredSentences: d.sentenceCount,
+      declaredKanji: d.kanjiCount,
+    }];
+  }));
+  const taggedWordIds = Object.keys(VOCAB).filter((id) => (VOCAB[id].lifeDomains || []).length);
+  const allSrsKeys = Object.keys(state.srs || {});
+  return {
+    domainCount: domains.length,
+    idsMatch: domains.map((d) => d.id).join(",") === expectedIds.join(","),
+    perDomain,
+    taggedWordsTotal: taggedWordIds.length,
+    uniqueSentences: KANJI.flatMap((k) => (k.examples || []))
+      .filter((e) => (e.lifeDomains || []).length).length,
+    lifeTrackMeta: TAXONOMY.lifeTrackMeta,
+    unknownWordTags: taggedWordIds.filter((id) => !(id in VOCAB)).length,
+    homeCard: renderHome().includes("life-card") && renderHome().includes("open-life"),
+    lifeView: (() => {
+      const h = renderLife();
+      return {
+        chips: expectedIds.every((id) => h.includes('data-domain="' + id + '"')),
+        srsFilter: h.includes("start-life-srs-review") && h.includes("life-srs-box"),
+        wordList: h.includes('id="life-word-list"'),
+        sentenceList: h.includes('id="life-sentence-list"'),
+        loadingBannerClearedWhenReady: !h.includes("sheet-data-loading"),
+      };
+    })(),
+    srsReviewUsesExistingGradePath: startLifeSrsReview.toString().includes("lifeDueKanji")
+      && startLifeSrsReview.toString().includes("{ gradeSrs: true }"),
+    fsrsWeights: FSRS_W.length,
+    fsrsWeightsExact: FSRS_W.join(",") === "0.212,1.2931,2.3065,8.2956,6.4133,0.8334,3.0194,0.001,1.8722,0.1666,0.796,1.4835,0.0614,0.2629,1.6483,0.6014,1.8729,0.5425,0.0912,0.0658,0.1542",
+    srsShapeUntouched: allSrsKeys.length === 0,
+  };
+})()`, ctx);
+const indexHtml = fs.readFileSync("index.html", "utf8");
+const swJs = fs.readFileSync("sw.js", "utf8");
+step14Check.refDomains = lifeRef.domains.length;
+step14Check.refCountsMatch = lifeRef.domains.every((d) => {
+  const p = step14Check.perDomain[d.id];
+  return p && p.words === d.wordIds.length && p.sentences === d.exampleIds.length && p.kanji === d.kanji.length
+    && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji === p.declaredKanji;
+});
+step14Check.cache119 = indexHtml.includes("?v=119") && swJs.includes("kanji-dark-v119")
+  && !indexHtml.includes("?v=118") && !swJs.includes("kanji-dark-v118");
+step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
+  && styles.includes(".life-sentence-wrap");
+console.log("24. Step 14 Life Track Check:", step14Check);
+if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCountsMatch
+  || step14Check.refDomains !== 7 || step14Check.unknownWordTags !== 0
+  || step14Check.taggedWordsTotal !== 504 || step14Check.uniqueSentences !== 528
+  || step14Check.lifeTrackMeta.uniqueWords !== 504 || step14Check.lifeTrackMeta.uniqueSentences !== 528
+  || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
+  || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
+  || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
+  || !step14Check.cache119 || !step14Check.lifeCss) {
+  throw new Error("Step 14 check failed");
+}
+
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
 

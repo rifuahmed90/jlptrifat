@@ -146,6 +146,51 @@ function situationLabel(id) {
   return TAXONOMY.situations[id] || SITUATION_EXTRA[id] || id;
 }
 
+/* Step 14 (ক): Life track — seven daily-life domains derived ONLY from existing
+   situation/topic tags and exact existing words (reference/life-domains.json). */
+const LIFE_DOMAINS = Array.isArray(TAXONOMY.lifeDomains) ? TAXONOMY.lifeDomains : [];
+function lifeDomainById(id) {
+  return LIFE_DOMAINS.find((d) => d.id === id) || LIFE_DOMAINS[0] || null;
+}
+function lifeDomainWords(domainId) {
+  return WORD_LIST.filter((w) => (w.lifeDomains || []).includes(domainId));
+}
+function lifeDomainExamples(domainId) {
+  return KANJI.flatMap((k) => (k.examples || [])
+    .filter((ex) => (ex.lifeDomains || []).includes(domainId))
+    .map((ex) => ({ ...ex, kanjiChar: k.char, kanjiLevel: k.level })));
+}
+function lifeDueKanji(domainId) {
+  const set = new Set((lifeDomainById(domainId)?.kanji) || []);
+  const due = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
+  return due.filter((k) => set.has(k.char))
+    .sort((a, b) => (state.srs[a.char]?.nextReview || 0) - (state.srs[b.char]?.nextReview || 0));
+}
+function lifeAllDueCount() {
+  const set = new Set(LIFE_DOMAINS.flatMap((d) => d.kanji || []));
+  return ((typeof srsDueKanji === "function") ? srsDueKanji() : []).filter((k) => set.has(k.char)).length;
+}
+function lifeHomeCardMarkup() {
+  if (!LIFE_DOMAINS.length) return "";
+  const meta = TAXONOMY.lifeTrackMeta || {};
+  const totalWords = meta.uniqueWords || LIFE_DOMAINS.reduce((s, d) => s + (d.wordCount || 0), 0);
+  const totalSentences = meta.uniqueSentences || LIFE_DOMAINS.reduce((s, d) => s + (d.sentenceCount || 0), 0);
+  const dueCount = lifeAllDueCount();
+  return `
+    <section class="life-card">
+      <div class="life-card-head">
+        <span class="srs-badge">${icon("pin", 13)} Life track</span>
+        <span class="small muted">${LIFE_DOMAINS.length} ক্ষেত্র</span>
+      </div>
+      <h3>দৈনন্দিন জীবন ও কাজের জাপানি</h3>
+      <p>দোকান, হাসপাতাল, ব্যাংক, কাজ, যাতায়াত, বাসা ও সরকারি কাগজ — বিদ্যমান শব্দ ও বাক্য দিয়ে ক্ষেত্রভিত্তিক অনুশীলন।</p>
+      <div class="life-card-foot">
+        <span class="small muted">${totalWords} শব্দ · ${totalSentences} বাক্য · ${dueCount} due কাঞ্জি</span>
+        <button class="btn tonal" data-action="open-life">${icon("arrowRight", 15)} Life track</button>
+      </div>
+    </section>`;
+}
+
 function quizPool(level = quizLevel, category = quizCategory) {
   return KANJI.filter((k) => (level === "all" || k.level === level) && (category === "all" || (k.categories || []).includes(category)));
 }
@@ -1160,6 +1205,8 @@ function renderHome() {
         </button>` : ""}
     </section>
 
+    ${lifeHomeCardMarkup()}
+
     <section class="progress-card">
       <div class="ring" style="--p:${pct}">
         <div class="ring-inner"><strong>${pct}%</strong><span>of ${totalPoolLen}</span></div>
@@ -1739,6 +1786,92 @@ function renderWords() {
     <button class="btn tonal wide ${remaining > 0 ? "" : "hidden"}" id="words-more" data-action="words-more" style="margin-top:14px">
       Show ${Math.min(remaining, 60)} more · ${remaining} left
     </button>
+  `;
+}
+
+function renderLife() {
+  const domain = lifeDomainById(typeof lifeDomain !== "undefined" ? lifeDomain : "shop");
+  const loaders = [typeof VocabDataLoader !== "undefined" ? VocabDataLoader : null,
+    typeof KanjiDataLoader !== "undefined" ? KanjiDataLoader : null].filter(Boolean);
+  const loadingBanner = dataLoadingBanner(loaders, "দৈনন্দিন জীবনের তথ্য");
+  const words = domain ? lifeDomainWords(domain.id) : [];
+  const examples = domain ? lifeDomainExamples(domain.id) : [];
+  const due = domain ? lifeDueKanji(domain.id) : [];
+  const wLimit = typeof lifeWordsLimit !== "undefined" ? lifeWordsLimit : 60;
+  const eLimit = typeof lifeExamplesLimit !== "undefined" ? lifeExamplesLimit : 20;
+  const shownWords = words.slice(0, wLimit);
+  const shownExamples = examples.slice(0, eLimit);
+  const wordsLeft = words.length - shownWords.length;
+  const examplesLeft = examples.length - shownExamples.length;
+
+  return `
+    <button class="back-link" data-action="open-home">${icon("arrowLeft", 15)} হোম</button>
+
+    <div class="view-head">
+      <span class="eyebrow">Life track</span>
+      <h2>দৈনন্দিন জীবন ও কাজের জাপানি</h2>
+      <p>বিদ্যমান শব্দ ও বাক্য থেকে ক্ষেত্রভিত্তিক তালিকা — কেনাকাটা, হাসপাতাল, অফিস, যাতায়াত আরও অনেক কিছু।</p>
+    </div>
+
+    ${loadingBanner}
+
+    <div class="filter-block">
+      <div class="filter-block-head">
+        <span class="eyebrow">ক্ষেত্র</span>
+        <span class="small muted">${LIFE_DOMAINS.length}টি ক্ষেত্র</span>
+      </div>
+      <div class="chips soft-chips scroll-hint-chips" role="group" aria-label="Life track ক্ষেত্র বাছাই">
+        ${LIFE_DOMAINS.map((d) => `
+          <button class="chip ${domain && domain.id === d.id ? "active" : ""}" data-action="life-domain" data-domain="${d.id}" aria-pressed="${domain && domain.id === d.id}">${escapeHtml(d.bn)}</button>`).join("")}
+      </div>
+    </div>
+
+    ${domain ? `
+      <section class="life-srs-box ${due.length ? "is-due" : ""}">
+        <div class="life-srs-head">
+          <span class="srs-badge">${icon("refresh", 13)} কাঞ্জি রিভিশন (FSRS)</span>
+          <span class="small muted">${due.length} due / ${domain.kanji.length} কাঞ্জি</span>
+        </div>
+        <p>${escapeHtml(domain.hintBn)} — এই ক্ষেত্রের শব্দে যে কাঞ্জিগুলো আছে, শিখা কাঞ্জিগুলোর মাত্র due হলে রিভিশন দেখানো হয়।</p>
+        ${due.length ? `
+          <div class="srs-chips">
+            ${due.slice(0, 12).map((k) => `<button class="srs-chip" data-action="open-kanji" data-char="${k.char}" lang="ja">${k.char}</button>`).join("")}
+            ${due.length > 12 ? `<span class="small muted">+${due.length - 12}</span>` : ""}
+          </div>
+          <button class="btn primary wide" data-action="start-life-srs-review">
+            ${icon("sparkles", 16)} এই ক্ষেত্রের কাঞ্জি রিভিউ (${due.length})
+          </button>` : `<span class="small muted">এই ক্ষেত্রের কোনো কাঞ্জি রিভিশন বাকি নেই।</span>`}
+      </section>
+
+      <section class="life-section">
+        <div class="section-head">
+          <h3>শব্দ (${words.length})</h3>
+          <span class="small muted">${escapeHtml(domain.bn)}</span>
+        </div>
+        <div class="word-list" id="life-word-list">${wordListMarkup(shownWords)}</div>
+        ${wordsLeft > 0 ? `
+          <button class="btn tonal wide" data-action="life-words-more" style="margin-top:12px">
+            আরও ${Math.min(wordsLeft, 60)}টি শব্দ · ${wordsLeft} বাকি
+          </button>` : ""}
+      </section>
+
+      <section class="life-section">
+        <div class="section-head">
+          <h3>বাক্য (${examples.length})</h3>
+          <span class="small muted">ব্যবহার দেখুন</span>
+        </div>
+        <div class="sentence-list" id="life-sentence-list">
+          ${shownExamples.map((ex) => `
+            <div class="life-sentence-wrap">
+              <button class="life-sentence-kanji" data-action="open-kanji" data-char="${ex.kanjiChar}" lang="ja">${ex.kanjiChar}</button>
+              ${sentenceMarkup(ex)}
+            </div>`).join("")}
+        </div>
+        ${examplesLeft > 0 ? `
+          <button class="btn tonal wide" data-action="life-examples-more" style="margin-top:12px">
+            আরও ${Math.min(examplesLeft, 20)}টি বাক্য · ${examplesLeft} বাকি
+          </button>` : ""}
+      </section>` : ""}
   `;
 }
 

@@ -50,6 +50,14 @@ for (const [id, accents] of Object.entries(unidicPitch)) {
   if (vocab.has(id)) vocab.get(id).pitchAccent = { accents, source: "unidic" };
 }
 
+/* Step 14 (ক): Life track domain tags derived from existing data only
+   (reference/life-domains.json is produced by scripts/apply-step14-life-tags.js).
+   No words, readings or meanings are invented. */
+const lifeDomains = JSON.parse(fs.readFileSync(path.join(ROOT, "reference", "life-domains.json"), "utf8"));
+for (const [id, domains] of Object.entries(lifeDomains.wordDomainMap)) {
+  if (vocab.has(id)) vocab.get(id).lifeDomains = domains;
+}
+
 /* Step 12: data-derived primary reading.
    Count which reading of a kanji actually occurs in its linked vocabulary words;
    examples are a fallback only when vocabulary alone gives no reading at least
@@ -249,7 +257,7 @@ function convert(entry) {
       meaning: first.meaning,
       meaning_bn: first.meaning_bn,
     } : { word: entry.character, reading: entry.kun_reading || entry.on_reading || "", meaning: entry.meaning_en || "" },
-    examples: (entry.examples || []).map((ex) => ({
+    examples: (entry.examples || []).map((ex, idx) => ({
       japanese: ex.japanese || "",
       reading: ex.reading || "",
       romaji: ex.romaji || "",
@@ -258,6 +266,9 @@ function convert(entry) {
       ruby: ex.japanese_ruby || "",
       tts: ex.tts || ex.reading || ex.japanese || "",
       situationBn: ex.situation_bn || "",
+      ...(lifeDomains.exampleDomainMap[`${entry.id}::${idx}`]
+        ? { lifeDomains: lifeDomains.exampleDomainMap[`${entry.id}::${idx}`] }
+        : {}),
     })),
     strokeOrder: entry.stroke_order?.paths?.length ? {
       types: entry.stroke_order.types || [],
@@ -306,6 +317,21 @@ const taxonomy = {
   situations: n5.taxonomy?.situations || {},
   partsOfSpeech: n5.taxonomy?.part_of_speech || {},
   wordType: n5.taxonomy?.word_type || {},
+  lifeTrackMeta: {
+    uniqueWords: Object.keys(lifeDomains.wordDomainMap).length,
+    uniqueSentences: Object.keys(lifeDomains.exampleDomainMap).length,
+    totalWords: lifeDomains.domains.reduce((s, d) => s + d.wordIds.length, 0),
+    totalSentences: lifeDomains.domains.reduce((s, d) => s + d.exampleIds.length, 0),
+  },
+  lifeDomains: lifeDomains.domains.map((d) => ({
+    id: d.id,
+    bn: d.bn,
+    hintBn: d.hintBn,
+    wordCount: d.wordIds.length,
+    sentenceCount: d.exampleIds.length,
+    kanjiCount: d.kanji.length,
+    kanji: d.kanji,
+  })),
 };
 
 /* RADICAL FAMILIES: the source radicals.json carries no `kanji` lists, so compute each

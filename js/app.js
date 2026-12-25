@@ -404,6 +404,9 @@ let wordsTopic = "all";
 let wordsPos = "all";
 let wordsLevel = "all";
 let wordsLimit = 60;
+let lifeDomain = "shop";
+let lifeWordsLimit = 60;
+let lifeExamplesLimit = 20;
 let quizLevel = "N5";
 let quizMode = "meaning";
 let quizCategory = "all";
@@ -935,9 +938,11 @@ function render(animate = false) {
       ? "profile"
       : currentView === "more"
         ? "profile"
-        : ["words", "radicals", "grammar", "reader", "printable", "confusable", "kana"].includes(currentView)
-          ? "browse"
-          : currentView;
+        : currentView === "life"
+          ? "home"
+          : ["words", "radicals", "grammar", "reader", "printable", "confusable", "kana"].includes(currentView)
+            ? "browse"
+            : currentView;
     const active = btn.dataset.nav === navView;
     btn.classList.toggle("active", active);
     if (active) btn.setAttribute("aria-current", "page");
@@ -949,6 +954,7 @@ function render(animate = false) {
   else if (currentView === "browse") html = renderBrowse();
   else if (currentView === "radicals") html = renderRadicals();
   else if (currentView === "words") html = renderWords();
+  else if (currentView === "life") html = renderLife();
   else if (currentView === "grammar") html = renderGrammar();
   else if (currentView === "reader") html = renderReader();
   else if (currentView === "printable") html = renderPrintable();
@@ -1094,6 +1100,7 @@ function setView(name, fromHistory = false) {
   render(true);
   // প্রথম ব্যবহারে প্রয়োজনীয় chunk on-demand লোড করি (step 9b)
   const neededChunks = name === "words" ? ["vocab"]
+    : name === "life" ? ["vocab", "kanji"]
     : name === "grammar" ? ["grammar"]
     : name === "reader" ? ["vocab"]
     : name === "printable" ? ["kanji", "vocab"]
@@ -2191,6 +2198,20 @@ function startSrsReview() {
   const pool = srsDueKanji().sort((a, b) => (state.srs[a.char]?.nextReview || 0) - (state.srs[b.char]?.nextReview || 0));
   if (!pool.length) {
     snackbar("কোনো রিভিশন বাকি নেই! সব আপ-টু-ডেট।", "check");
+    return;
+  }
+  startQuiz("all", "flashcard", "all", pool, { gradeSrs: true });
+}
+
+/* Step 14 (ক): Life track due review — filters the SAME due pool by domain kanji.
+   No FSRS weights/formulas or state.srs schema changes; grading still goes
+   exclusively through the existing due-review path. */
+function startLifeSrsReview() {
+  const pool = (typeof lifeDueKanji === "function")
+    ? lifeDueKanji(typeof lifeDomain !== "undefined" ? lifeDomain : "shop")
+    : [];
+  if (!pool.length) {
+    snackbar("এই ক্ষেত্রের কোনো রিভিশন বাকি নেই!", "check");
     return;
   }
   startQuiz("all", "flashcard", "all", pool, { gradeSrs: true });
@@ -4164,6 +4185,30 @@ function handleAction(event) {
     case "open-search":
       setView("browse");
       focusSearch();
+      break;
+    case "open-home":
+      setView("home");
+      break;
+    case "open-life":
+      setView("life");
+      break;
+    case "life-domain": {
+      lifeDomain = target.dataset.domain || "shop";
+      lifeWordsLimit = 60;
+      lifeExamplesLimit = 20;
+      render();
+      break;
+    }
+    case "life-words-more":
+      lifeWordsLimit += 60;
+      render();
+      break;
+    case "life-examples-more":
+      lifeExamplesLimit += 20;
+      render();
+      break;
+    case "start-life-srs-review":
+      startLifeSrsReview();
       break;
     case "open-browse":
       setView("browse");

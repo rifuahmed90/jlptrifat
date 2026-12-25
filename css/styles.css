@@ -9564,6 +9564,126 @@ body.kanji-size-normal .sentence-jp {
   transition: box-shadow 0.3s ease, outline 0.3s ease;
 }
 
+/* Step 14 (ক): Life track — daily-life domain cards, SRS filter, word & sentence lists */
+.life-card {
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(56, 189, 248, 0.10), rgba(143, 231, 198, 0.07));
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  margin: 14px 0 16px;
+  box-sizing: border-box;
+}
+
+.life-card-head,
+.life-srs-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.life-card-head .srs-badge,
+.life-srs-head .srs-badge {
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--info);
+}
+
+.life-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 4px;
+}
+
+.life-card p,
+.life-srs-box p {
+  font-size: 12px;
+  color: var(--text-2);
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.life-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.life-card-foot .btn {
+  flex: none;
+}
+
+.life-srs-box {
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  margin: 14px 0 18px;
+  box-sizing: border-box;
+}
+
+.life-srs-box.is-due {
+  border-color: rgba(143, 231, 198, 0.4);
+}
+
+.life-srs-box .srs-chips {
+  margin-bottom: 12px;
+}
+
+button.srs-chip {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  font-family: var(--font-jp);
+}
+
+button.srs-chip:hover {
+  border-color: var(--primary);
+  background: rgba(143, 231, 198, 0.14);
+}
+
+.life-section {
+  margin: 18px 0;
+  min-width: 0;
+}
+
+.life-section .section-head {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.life-sentence-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.life-sentence-kanji {
+  appearance: none;
+  position: absolute;
+  top: 12px;
+  right: 10px;
+  z-index: 1;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--info);
+  font-family: var(--font-jp);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.life-sentence-wrap .sentence {
+  padding-right: 46px;
+}
+
 
 
 
