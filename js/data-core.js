@@ -26,8 +26,8 @@ var DATA_META = globalThis.DATA_META = {
   "radicals": {
     "count": 214
   },
-  "words": 8325,
-  "generated": "2026-12-25T02:32:36.553Z"
+  "words": 8324,
+  "generated": "2026-12-25T02:42:08.329Z"
 };
 
 var TAXONOMY = globalThis.TAXONOMY = {

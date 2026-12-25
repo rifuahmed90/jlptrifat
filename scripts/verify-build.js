@@ -78,7 +78,7 @@ console.log("0. Core-only (no chunks):", {
   sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
   wordsLoadingState: coreWordsHtml.includes("sheet-data-loading") && coreWordsHtml.includes("লোড হচ্ছে"),
   grammarLoadingState: coreGrammarHtml.includes("sheet-data-loading") && coreGrammarHtml.includes("লোড হচ্ছে"),
-  browseWordCountFromMeta: coreBrowseHtml.includes("8,325"),
+  browseWordCountFromMeta: coreBrowseHtml.includes("8,324"),
   noCrash: true,
 });
 
@@ -309,11 +309,11 @@ const expectedKanji = {
   tree: "木幹梢道向並植角松継街樹",
 };
 const expectedWords = {
-  tokyo: "東京,下り,上京,上京,関東,上り,帰京,銀座,東京行き",
-  "tōkyō": "東京,東京行き,下り,上京,上京,関東,上り,帰京,銀座",
+  tokyo: "東京,下り,上京,関東,上り,帰京,銀座,東京行き",
+  "tōkyō": "東京,東京行き,下り,上京,関東,上り,帰京,銀座",
   "とうきょう": "東京,東京行き", "東京": "東京,東京行き",
-  "Tōkyō": "東京,東京行き,下り,上京,上京,関東,上り,帰京,銀座",
-  "টোকিও": "東京,上京,上京,帰京,東京行き,下り,銀座",
+  "Tōkyō": "東京,東京行き,下り,上京,関東,上り,帰京,銀座",
+  "টোকিও": "東京,上京,帰京,東京行き,下り,銀座",
   "পানি": "水,水道,水筒,断水,水田,水田,排水,会社,戸,社長,畳,湯",
   water: "水,水道,水準,井戸,水蒸気,水平,滝,断水,噴水,湯,船,あわてる",
   book: "本,書籍,著書,編,本棚,書物,図書,回数券,書店,書店,書評,本屋",
@@ -346,6 +346,40 @@ console.log("19. Step 9b Search Parity Check:", {
 });
 if (searchCheck.badKanji.length || searchCheck.badWords.length) {
   throw new Error("Step 9b search parity failed");
+}
+
+// 20. Step 10: 上京 dedupe with full info preservation + UI fix markers
+const step10Check = vm.runInContext(`(() => {
+  const u = Object.values(VOCAB).filter((v) => v.word === "上京");
+  const w = u[0] || {};
+  wordsQuery = ""; wordsLevel = "all"; wordsTopic = "all"; wordsPos = "noun";
+  const nounFilterOk = filteredWords().some((x) => x.word === "上京");
+  wordsPos = "all";
+  return {
+    ujoukyouCount: u.length,
+    keptId: w.id,
+    droppedIdGone: typeof VOCAB["w_n3_0739"] === "undefined",
+    bnMerged: (w.meaning_bn || "").includes("টোকিওতে যাওয়া") && (w.meaning_bn || "").includes("টোকিও যাওয়া (রাজধানীতে যাওয়া)"),
+    enMerged: (w.meaningEn || "").includes("Going To Tokyo") && (w.meaningEn || "").includes("proceeding to the capital (Tokyo)"),
+    posMerged: (w.pos || "").includes("noun") && (w.pos || "").includes("n, vs, vi"),
+    nounFilterOk,
+    wordsHintClass: renderWords().includes("results-meta-hint"),
+    wordsScrollHintClass: renderWords().includes("scroll-hint-chips"),
+    vocabTotal: Object.keys(VOCAB).length,
+  };
+})()`, ctx);
+const styles = fs.readFileSync("css/styles.css", "utf8");
+const cssChecks = {
+  resultsMetaWrap: /\.results-meta\s*\{[^}]*flex-wrap:\s*wrap/s.test(styles),
+  scrollHintFade: styles.includes(".chips.scroll-hint-chips"),
+  bushuNoEllipsis: /\.bushu-tag-text strong\s*\{[^}]*white-space:\s*normal/s.test(styles),
+  bottomNavVisibleOnSearch: !styles.includes("body.search-focus-active .bottom-nav"),
+};
+console.log("20. Step 10 UI & 上京 Merge Check:", { ...step10Check, ...cssChecks });
+if (step10Check.ujoukyouCount !== 1 || !step10Check.bnMerged || !step10Check.enMerged
+  || !step10Check.posMerged || !step10Check.droppedIdGone || !step10Check.nounFilterOk
+  || !Object.values(cssChecks).every(Boolean)) {
+  throw new Error("Step 10 check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");

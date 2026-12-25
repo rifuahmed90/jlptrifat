@@ -1590,7 +1590,7 @@ function filteredWords() {
       }
     }
     if (wordsTopic !== "all" && !(w.topics || []).includes(wordsTopic)) continue;
-    if (wordsPos !== "all" && w.pos !== wordsPos) continue;
+    if (wordsPos !== "all" && !String(w.pos || "").split(";").map((s) => s.trim()).includes(wordsPos)) continue;
     if (!q) { scored.push({ w, tier: 0 }); continue; }
     const tier = wordMatchTier(w, q, qHira);
     if (tier >= 0) scored.push({ w, tier });
@@ -1603,6 +1603,7 @@ function filteredWords() {
 function wordListMarkup(list) {
   return list.map((w) => {
     const en = w.meaning_bn ? (w.meaningEn || w.meaning) : w.meaningEn;
+    const pos = w.pos ? String(w.pos).split(";")[0].trim() : "";
     return `
       <article class="word-card">
         <span class="word-jp">
@@ -1616,7 +1617,7 @@ function wordListMarkup(list) {
         </span>
         <span class="word-tags">
           ${w.jlpt ? `<span class="tag-pill ${w.jlpt}">${w.jlpt}</span>` : ""}
-          ${w.pos ? `<span class="tag-pill">${escapeHtml(posLabel(w.pos))}</span>` : ""}
+          ${pos ? `<span class="tag-pill">${escapeHtml(posLabel(pos))}</span>` : ""}
           ${(w.topics || []).slice(0, 2).map((t) => `<span class="tag-pill soft">${escapeHtml(topicLabel(t))}</span>`).join("")}
         </span>
         ${w.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(w.tts)}" aria-label="Speak ${escapeHtml(w.word)}">${icon("volume", 16)}</button>` : ""}
@@ -1666,7 +1667,7 @@ function renderWords() {
         <span class="eyebrow">Topic</span>
         <span class="small muted">${topicCount} word${topicCount === 1 ? "" : "s"}</span>
       </div>
-      <div class="chips soft-chips" role="group" aria-label="Filter words by topic">
+      <div class="chips soft-chips scroll-hint-chips" role="group" aria-label="Filter words by topic">
         <button class="chip ${wordsTopic === "all" ? "active" : ""}" data-action="word-topic" data-topic="all" aria-pressed="${wordsTopic === "all"}">All topics</button>
         ${WORD_TOPICS.map((t) => `
           <button class="chip ${wordsTopic === t.id ? "active" : ""}" data-action="word-topic" data-topic="${t.id}" aria-pressed="${wordsTopic === t.id}">${escapeHtml(t.bn)}</button>`).join("")}
@@ -1687,7 +1688,7 @@ function renderWords() {
 
     <div class="results-meta">
       <span id="word-count">${all.length} word${all.length === 1 ? "" : "s"}${wordsQuery.trim() ? " found" : ""}</span>
-      <span>Tap ${icon("volume", 11)} to listen</span>
+      <span class="results-meta-hint">Tap ${icon("volume", 11)} to listen</span>
     </div>
 
     <div class="word-list" id="word-list">${wordListMarkup(shown)}</div>

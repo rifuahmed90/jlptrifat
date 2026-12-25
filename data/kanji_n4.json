@@ -28817,13 +28817,13 @@
       "word": "上京",
       "reading": "じょうきょう",
       "romaji": "joukyou",
-      "meaning_bn": "টোকিওতে যাওয়া",
-      "meaning_en": "Going To Tokyo",
-      "type": "On",
+      "meaning_bn": "টোকিওতে যাওয়া; টোকিও যাওয়া (রাজধানীতে যাওয়া)",
+      "meaning_en": "Going To Tokyo; proceeding to the capital (Tokyo)",
+      "type": "On; n",
       "topics": [
         "places"
       ],
-      "part_of_speech": "noun",
+      "part_of_speech": "noun; n, vs, vi",
       "word_ruby": "<ruby>上京<rt>じょうきょう</rt></ruby>",
       "tts": "じょうきょう",
       "jlpt": "N3"
