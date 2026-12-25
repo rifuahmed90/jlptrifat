@@ -570,8 +570,8 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache126 = indexHtml.includes("?v=126") && swJs.includes("kanji-dark-v126")
-  && !indexHtml.includes("?v=125") && !swJs.includes("kanji-dark-v125");
+step14Check.cache127 = indexHtml.includes("?v=127") && swJs.includes("kanji-dark-v127")
+  && !indexHtml.includes("?v=126") && !swJs.includes("kanji-dark-v126");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache126 || !step14Check.lifeCss) {
+  || !step14Check.cache127 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,8 +635,8 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache126 = indexHtml.includes("?v=126") && swJs.includes("kanji-dark-v126")
-  && !indexHtml.includes("?v=125") && !swJs.includes("kanji-dark-v125");
+step15Check.cache127 = indexHtml.includes("?v=127") && swJs.includes("kanji-dark-v127")
+  && !indexHtml.includes("?v=126") && !swJs.includes("kanji-dark-v126");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
   shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
@@ -651,7 +651,7 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache126) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache127) {
   throw new Error("Step 15 check failed");
 }
 
@@ -715,13 +715,13 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache126 = indexHtml.includes("?v=126") && swJs.includes("kanji-dark-v126")
-  && !indexHtml.includes("?v=125") && !swJs.includes("kanji-dark-v125");
+step19Check.cache127 = indexHtml.includes("?v=127") && swJs.includes("kanji-dark-v127")
+  && !indexHtml.includes("?v=126") && !swJs.includes("kanji-dark-v126");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
 if (step19Check.kanjiN54 !== 247 || step19Check.compiledNewNoteCount !== 247 || step19Check.compiledNoteWithLatin !== 0
   || step19Check.srcN5Exact !== 80 || step19Check.srcN4Exact !== 167
-  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache126) {
+  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache127) {
   throw new Error("Step 19 story_note_bn check failed");
 }
 
@@ -762,6 +762,39 @@ console.log("28. Step 19(2) Sound Hints Check:", step19bCheck);
 if (step19bCheck.expectedCount !== 16 || step19bCheck.matchedSourceEndings !== 16
   || step19bCheck.matchedCompiledEndings !== 16 || step19bCheck.hintsWithLatin !== 0) {
   throw new Error("Step 19(2) sound hints check failed");
+}
+
+// 29. Step 20: 6 approved N1 sound-hint lines appended verbatim to story_bn
+const s20Expected = {
+  k_n1_0215: "ডানপাশের অংশ (甫) 'হো' (ホ) ধ্বনি দেয়।",
+  k_n1_0223: "ডানপাশের অংশ (分) 'ফুন' (フン) ধ্বনি দেয়।",
+  k_n1_0299: "ভিতরে (正) 'শোউ' (ショウ) ধ্বনি দেয়।",
+  k_n1_0301: "উপরে (中) 'চুউ' (チュウ) ধ্বনি দেয়।",
+  k_n1_0311: "ডানপাশের অংশ (成) 'সেই' (セイ) ধ্বনি দেয়।",
+  k_n1_0337: "ডানপাশের অংশ (交) 'কোউ' (コウ) ধ্বনি দেয়।",
+};
+const s20N1 = JSON.parse(fs.readFileSync("data/kanji_n1.json", "utf8")).kanji;
+const s20SrcMap = Object.fromEntries(s20N1.map((k) => [k.id, k.story_bn]));
+const s20CompiledStory = vm.runInContext(`(() => {
+  const map = {};
+  for (const id of ${JSON.stringify(Object.keys(s20Expected))}) {
+    map[id] = (KANJI.find((k) => k.id === id) || {}).storyBn || "";
+  }
+  return map;
+})()`, ctx);
+const step20Check = {
+  expectedCount: Object.keys(s20Expected).length,
+  matchedSourceEndings: Object.entries(s20Expected).filter(([id, hint]) => (s20SrcMap[id] || "").endsWith(" " + hint)).length,
+  matchedCompiledEndings: Object.entries(s20Expected).filter(([id, hint]) => (s20CompiledStory[id] || "").endsWith(" " + hint)).length,
+  hintsWithLatin: Object.values(s20Expected).filter((h) => /[A-Za-z]/.test(h)).length,
+  n1StoryWithDhoni: s20N1.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length,
+  n1StoryWithDhoniHint: s20N1.filter((k) => (k.story_bn || "").includes("ধ্বনি দেয়")).length,
+};
+console.log("29. Step 20 N1 Sound Hints Check:", step20Check);
+if (step20Check.expectedCount !== 6 || step20Check.matchedSourceEndings !== 6
+  || step20Check.matchedCompiledEndings !== 6 || step20Check.hintsWithLatin !== 0
+  || step20Check.n1StoryWithDhoni !== 8 || step20Check.n1StoryWithDhoniHint !== 6) {
+  throw new Error("Step 20 N1 sound hints check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
