@@ -570,8 +570,8 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache124 = indexHtml.includes("?v=124") && swJs.includes("kanji-dark-v124")
-  && !indexHtml.includes("?v=123") && !swJs.includes("kanji-dark-v123");
+step14Check.cache125 = indexHtml.includes("?v=125") && swJs.includes("kanji-dark-v125")
+  && !indexHtml.includes("?v=124") && !swJs.includes("kanji-dark-v124");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache124 || !step14Check.lifeCss) {
+  || !step14Check.cache125 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,8 +635,8 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache124 = indexHtml.includes("?v=124") && swJs.includes("kanji-dark-v124")
-  && !indexHtml.includes("?v=123") && !swJs.includes("kanji-dark-v123");
+step15Check.cache125 = indexHtml.includes("?v=125") && swJs.includes("kanji-dark-v125")
+  && !indexHtml.includes("?v=124") && !swJs.includes("kanji-dark-v124");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
   shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
@@ -651,7 +651,7 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache124) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache125) {
   throw new Error("Step 15 check failed");
 }
 
@@ -697,6 +697,31 @@ if (step18Check.vocabTotal !== 8136 || step18Check.vocabWithRubyTag !== 6990
   || step18Check.strictOkN1 !== 2721 || step18Check.strictOkN2 !== 1399 || step18Check.strictOkLife !== 110
   || step18Check.compiledVsSourceMismatch !== 0) {
   throw new Error("Step 18 check failed");
+}
+
+// 27. Step 19 (১): N5/N4 story_note_bn simple Bangla (no English words), story_bn untouched
+const s19NewNote = "এটি মনে রাখার কৌশল, কাঞ্জির আসল ইতিহাস নয়।";
+const s19N5 = JSON.parse(fs.readFileSync("data/kanji_n5.json", "utf8")).kanji;
+const s19N4 = JSON.parse(fs.readFileSync("data/kanji_n4.json", "utf8")).kanji;
+const step19Check = vm.runInContext(`(() => {
+  const n54 = KANJI.filter((k) => (k.id || "").startsWith("k_n5_") || (k.id || "").startsWith("k_n4_"));
+  return {
+    kanjiN54: n54.length,
+    compiledNewNoteCount: n54.filter((k) => k.storyNoteBn === ${JSON.stringify(s19NewNote)}).length,
+    compiledNoteWithLatin: n54.filter((k) => /[A-Za-z]/.test(k.storyNoteBn || "")).length,
+  };
+})()`, ctx);
+step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).length;
+step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
+step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
+step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
+step19Check.cache125 = indexHtml.includes("?v=125") && swJs.includes("kanji-dark-v125")
+  && !indexHtml.includes("?v=124") && !swJs.includes("kanji-dark-v124");
+console.log("27. Step 19 story_note_bn Check:", step19Check);
+if (step19Check.kanjiN54 !== 247 || step19Check.compiledNewNoteCount !== 247 || step19Check.compiledNoteWithLatin !== 0
+  || step19Check.srcN5Exact !== 80 || step19Check.srcN4Exact !== 167
+  || step19Check.srcStoryWithDhoniN5 !== 0 || step19Check.srcStoryWithDhoniN4 !== 1 || !step19Check.cache125) {
+  throw new Error("Step 19 story_note_bn check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
