@@ -6,6 +6,9 @@ const loaderJs = fs.readFileSync("js/kanji-extra-loader.js", "utf8");
 const viewsJs = fs.readFileSync("js/views.js", "utf8");
 const appJs = fs.readFileSync("js/app.js", "utf8");
 const extraJs = fs.readFileSync("js/data-kanji-extra.js", "utf8");
+const vocabJs = fs.readFileSync("js/data-vocab.js", "utf8");
+const grammarJs = fs.readFileSync("js/data-grammar.js", "utf8");
+const createdScripts = [];
 
 const ctx = {
   console,
@@ -15,6 +18,12 @@ const ctx = {
   clearInterval: () => {},
   window: { scrollTo: () => {}, print: () => {}, focus: () => {}, addEventListener: () => {} },
   document: {
+    createElement: () => {
+      const s = {};
+      createdScripts.push(s);
+      return s;
+    },
+    head: { appendChild: () => {} },
     getElementById: () => ({
       dataset: {},
       classList: { toggle: () => {}, remove: () => {}, add: () => {} },
@@ -57,30 +66,57 @@ vm.runInContext(loaderJs, ctx);
 vm.runInContext(viewsJs, ctx);
 vm.runInContext(appJs, ctx);
 
-// Before extra chunk merges: core-only app must still render home without crashing.
+// Before chunk merges: core-only app must still render home without crashing.
 const coreHomeHtml = vm.runInContext("renderHome()", ctx);
 const loadingSheetHtml = vm.runInContext("sheetMarkup(KANJI[0])", ctx);
+const coreWordsHtml = vm.runInContext("renderWords()", ctx);
+const coreGrammarHtml = vm.runInContext("renderGrammar()", ctx);
+const coreBrowseHtml = vm.runInContext("renderBrowse()", ctx);
 console.log("=== VERIFYING KANJITOMO BUILD INTEGRITY ===");
-console.log("0. Core-only (no extra chunk):", {
+console.log("0. Core-only (no chunks):", {
   homeOk: coreHomeHtml.includes("hero-card"),
   sheetLoadingState: loadingSheetHtml.includes("sheet-data-loading") && loadingSheetHtml.includes("লোড হচ্ছে"),
+  wordsLoadingState: coreWordsHtml.includes("sheet-data-loading") && coreWordsHtml.includes("লোড হচ্ছে"),
+  grammarLoadingState: coreGrammarHtml.includes("sheet-data-loading") && coreGrammarHtml.includes("লোড হচ্ছে"),
+  browseWordCountFromMeta: coreBrowseHtml.includes("8,325"),
   noCrash: true,
 });
 
-// Merge the real extra chunk through the exact same loader function used in the browser.
+// Failure path: script.onerror must set status=error and show retry (no crash).
+vm.runInContext("[VocabDataLoader.retry(), GrammarDataLoader.retry(), KanjiDataLoader.retry()]", ctx);
+createdScripts.splice(-3).forEach((s) => s.onerror());
+console.log("0b. Chunk load failure:", vm.runInContext(`({
+  kanji: KanjiDataLoader.getStatus(),
+  vocab: VocabDataLoader.getStatus(),
+  grammar: GrammarDataLoader.getStatus(),
+  sheetRetry: sheetMarkup(KANJI[0]).includes("retry-data-load"),
+  wordsRetry: renderWords().includes("retry-data-load"),
+  grammarRetry: renderGrammar().includes("retry-data-load"),
+  homeStillRenders: renderHome().includes("hero-card")
+})`, ctx));
+
+// Merge the real chunks through the exact same loader functions used in the browser.
 vm.runInContext(extraJs, ctx);
 vm.runInContext("KanjiDataLoader.mergeExtra(KANJI_EXTRA)", ctx);
+vm.runInContext(vocabJs, ctx);
+vm.runInContext("VocabDataLoader.mergeChunk(VOCAB_CHUNK)", ctx);
+vm.runInContext(grammarJs, ctx);
+vm.runInContext("GrammarDataLoader.mergeChunk(GRAMMAR_CHUNK)", ctx);
 const mergedStats = vm.runInContext(`({
   kanji: KANJI.length,
   examples: KANJI.reduce((s, k) => s + (k.examples || []).length, 0),
   strokeOrder: KANJI.filter((k) => k.strokeOrder).length,
   storyBn: KANJI.filter((k) => k.storyBn).length,
   words: Object.keys(VOCAB).length,
+  wordList: WORD_LIST.length,
+  grammar: GRAMMAR.length,
   radicals: RADICALS.length,
-  ready: KanjiDataLoader.isReady()
+  ready: KanjiDataLoader.isReady() && VocabDataLoader.isReady() && GrammarDataLoader.isReady()
 })`, ctx);
 console.log("   Merged data:", JSON.stringify(mergedStats),
-  "| Sheet after load:", !vm.runInContext("sheetMarkup(KANJI[0])", ctx).includes("sheet-data-loading"));
+  "| Banners cleared:", !vm.runInContext("sheetMarkup(KANJI[0])", ctx).includes("sheet-data-loading")
+    && !vm.runInContext("renderWords()", ctx).includes("sheet-data-loading")
+    && !vm.runInContext("renderGrammar()", ctx).includes("sheet-data-loading"));
 
 // 1. Dataset Sentences
 const n3 = vm.runInContext("KANJI.filter(k => k.level === 'N3')", ctx);
@@ -263,6 +299,54 @@ console.log("18. Limit Expansion, Resume & Popup-Closed Guard Check:", {
   hasResumeButton: browseResumeHtml.includes("jump-resume-kanji") && browseResumeHtml.includes("যেখান থেকে বাকি"),
   popupClosedHandledCleanly: fbSyncCode.includes("auth/popup-closed-by-user") && fbSyncCode.includes("cancelled: true"),
 });
+
+// 19. Step 9b: on-demand chunk search parity (Kanji vocab matches + Words search)
+const expectedKanji = {
+  tokyo: "東京行銀", "tōkyō": "東京行銀", "とうきょう": "東京行", "東京": "東京行",
+  "Tōkyō": "東京行銀", "টোকিও": "東京行銀", "পানি": "水泉人円国長語田会社室道",
+  water: "水滝澪道飲船戸河清薄浴湯", book: "本籍巻栞読書店紙教屋開科",
+  I: "私予我俺麿", i: "私予我俺麿", "গাছ": "木樹槙槻梓梢梧椋草並植枯",
+  tree: "木幹梢道向並植角松継街樹",
+};
+const expectedWords = {
+  tokyo: "東京,下り,上京,上京,関東,上り,帰京,銀座,東京行き",
+  "tōkyō": "東京,東京行き,下り,上京,上京,関東,上り,帰京,銀座",
+  "とうきょう": "東京,東京行き", "東京": "東京,東京行き",
+  "Tōkyō": "東京,東京行き,下り,上京,上京,関東,上り,帰京,銀座",
+  "টোকিও": "東京,上京,上京,帰京,東京行き,下り,銀座",
+  "পানি": "水,水道,水筒,断水,水田,水田,排水,会社,戸,社長,畳,湯",
+  water: "水,水道,水準,井戸,水蒸気,水平,滝,断水,噴水,湯,船,あわてる",
+  book: "本,書籍,著書,編,本棚,書物,図書,回数券,書店,書店,書評,本屋",
+  I: "私", i: "私",
+  "গাছ": "木,樹木,梢,木陰,稲,桜,松,植物,枯れる,植木,杉,大木",
+  tree: "木,樹木,梢,道,街,株,向かい,桜,松,端,通り,梅",
+};
+const searchCheck = vm.runInContext(`(() => {
+  const badKanji = [], badWords = [];
+  for (const [q, want] of Object.entries(${JSON.stringify(expectedKanji)})) {
+    searchQuery = q; browseFilter = "all"; browseCategory = "all";
+    const got = filteredKanji().slice(0, 12).map((k) => k.char).join("");
+    if (got !== want) badKanji.push(q + ": " + got + " != " + want);
+  }
+  for (const [q, want] of Object.entries(${JSON.stringify(expectedWords)})) {
+    wordsQuery = q; wordsLevel = "all"; wordsTopic = "all"; wordsPos = "all";
+    const got = filteredWords().slice(0, 12).map((w) => w.word).join(",");
+    if (got !== want) badWords.push(q + ": " + got + " != " + want);
+  }
+  searchQuery = ""; wordsQuery = "";
+  invalidateVocabCaches();
+  return { badKanji, badWords, vocabReadingMapSize: getVocabReadingMap().size };
+})()`, ctx);
+console.log("19. Step 9b Search Parity Check:", {
+  kanjiQueries: Object.keys(expectedKanji).length,
+  wordsQueries: Object.keys(expectedWords).length,
+  badKanji: searchCheck.badKanji,
+  badWords: searchCheck.badWords,
+  vocabReadingMapSize: searchCheck.vocabReadingMapSize,
+});
+if (searchCheck.badKanji.length || searchCheck.badWords.length) {
+  throw new Error("Step 9b search parity failed");
+}
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 

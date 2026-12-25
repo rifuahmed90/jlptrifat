@@ -1088,6 +1088,13 @@ function setView(name, fromHistory = false) {
 
   currentView = name;
   render(true);
+  // প্রথম ব্যবহারে প্রয়োজনীয় chunk on-demand লোড করি (step 9b)
+  const neededChunks = name === "words" ? ["vocab"]
+    : name === "grammar" ? ["grammar"]
+    : name === "reader" ? ["vocab"]
+    : name === "printable" ? ["kanji", "vocab"]
+    : null;
+  if (neededChunks && typeof ensureDataChunks === "function") ensureDataChunks(...neededChunks);
   if (!fromHistory && typeof window !== "undefined" && typeof window.scrollTo === "function") {
     window.scrollTo(0, 0);
   }
@@ -1174,6 +1181,8 @@ function openKanji(char, fromHistory = false) {
   if (focusTarget && !wasOpen) {
     focusTarget.focus({ preventScroll: true });
   }
+  // শিটে কাঞ্জির বিস্তারিত ও শব্দ দেখাতে প্রয়োজনীয় chunk এসে গেলে রিফ্রেশ হবে
+  if (typeof ensureDataChunks === "function") ensureDataChunks("kanji", "vocab");
 }
 
 function sheetBack() {
@@ -2595,6 +2604,28 @@ function getReadingVariants(base) {
 let cachedVocabReadingMap = null;
 let cachedVocabMeaningMap = null;
 let cachedConjugatedReadingMap = null;
+function invalidateVocabCaches() {
+  cachedVocabReadingMap = null;
+  cachedVocabMeaningMap = null;
+  cachedConjugatedReadingMap = null;
+}
+
+/* Step 9b: load VOCAB / GRAMMAR chunks on first use, never at startup. */
+const DATA_LOADERS = {
+  kanji: () => (typeof KanjiDataLoader !== "undefined" ? {
+    isReady: KanjiDataLoader.isReady,
+    getStatus: KanjiDataLoader.getStatus,
+    ensure: KanjiDataLoader.ensureExtra,
+  } : null),
+  vocab: () => (typeof VocabDataLoader !== "undefined" ? VocabDataLoader : null),
+  grammar: () => (typeof GrammarDataLoader !== "undefined" ? GrammarDataLoader : null),
+};
+function ensureDataChunks(...keys) {
+  const targets = keys.map((key) => DATA_LOADERS[key] && DATA_LOADERS[key]()).filter(Boolean);
+  const need = targets.filter((l) => !l.isReady() && l.getStatus() !== "error");
+  if (!need.length) return Promise.resolve(true);
+  return Promise.all(need.map((l) => l.ensure())).then(() => need.every((l) => l.isReady()));
+}
 function getVocabReadingMap() {
   if (cachedVocabReadingMap) return cachedVocabReadingMap;
   cachedVocabReadingMap = new Map();
@@ -3244,9 +3275,11 @@ function restoreQuizSnapshot() {
 }
 
 function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, customPool = null, opts = {}) {
-  // প্রশ্নের বাক্য-প্রম্পট ও JLPT কনটেক্সটের জন্য ডিটেইল chunk প্রস্তুত না হলে আগে লোড করি
-  if (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error") {
-    KanjiDataLoader.ensureExtra().then(() => startQuiz(level, mode, category, customPool, opts));
+  // প্রশ্নের বাক্য-প্রম্পট, JLPT কনটেক্সট ও শব্দ-রিডিংয়ের জন্য chunk প্রস্তুত না হলে আগে লোড করি
+  const needsQuizData = (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error")
+    || (typeof VocabDataLoader !== "undefined" && !VocabDataLoader.isReady() && VocabDataLoader.getStatus() !== "error");
+  if (needsQuizData) {
+    ensureDataChunks("kanji", "vocab").then(() => startQuiz(level, mode, category, customPool, opts));
     return;
   }
   clearTimeout(quizTimer);
@@ -4595,13 +4628,18 @@ function handleAction(event) {
     case "quit-quiz":
       quitQuiz();
       break;
-    case "retry-data-load":
-      if (typeof KanjiDataLoader !== "undefined") {
-        KanjiDataLoader.retry().then(() => {
+    case "retry-data-load": {
+      const loaders = [KanjiDataLoader, VocabDataLoader, GrammarDataLoader].filter(Boolean);
+      const failed = loaders.filter((l) => l.getStatus() === "error");
+      const targets = failed.length ? failed : loaders.filter((l) => !l.isReady() && l.getStatus() !== "loading");
+      if (targets.length) {
+        Promise.all(targets.map((l) => l.retry())).then(() => {
           if (sheetChar) refreshSheet();
+          render(false);
         });
       }
       break;
+    }
     case "quiz-again":
       startQuiz(
         quiz ? quiz.level : quizLevel,
@@ -4796,6 +4834,13 @@ function analyzeReaderText() {
     readerAnalyzedTokens = null;
     return;
   }
+  // রিডারের ফুরিগানা ও রূপান্তর বিশ্লেষণের জন্য VOCAB প্রস্তুত কিনা নিশ্চিত করি
+  if (typeof VocabDataLoader !== "undefined" && !VocabDataLoader.isReady() && VocabDataLoader.getStatus() !== "error") {
+    VocabDataLoader.ensure().then(() => {
+      if (readerInputText && readerInputText.trim()) analyzeReaderText();
+    });
+    return;
+  }
   const vocabByWord = getVocabReadingMap();
   const conjByWord = buildConjugatedReadingMap();
   const isKanjiChar = (ch) => ch && ch.charCodeAt(0) >= 0x4e00 && ch.charCodeAt(0) <= 0x9faf;
@@ -4930,6 +4975,18 @@ function handleInput(event) {
   if (event.target.id === "word-search") {
     wordsQuery = event.target.value;
     wordsLimit = 60;
+    const clear = viewEl.querySelector(".search-clear");
+    if (clear) clear.classList.toggle("hidden", !wordsQuery);
+    // Words search-এর আগে VOCAB প্রস্তুত কিনা নিশ্চিত করি; না হলে লোড হয়ে এলে আবার ফিল্টার
+    if (typeof VocabDataLoader !== "undefined" && !VocabDataLoader.isReady() && VocabDataLoader.getStatus() !== "error") {
+      const list = viewEl.querySelector("#word-list");
+      if (list) list.innerHTML = `<div class="empty-state"><strong>লোড হচ্ছে…</strong><p>শব্দের তথ্য আসছে</p></div>`;
+      const q = wordsQuery;
+      VocabDataLoader.ensure().then(() => {
+        if (wordsQuery === q) filterWords();
+      });
+      return;
+    }
     filterWords();
     return;
   }
@@ -4940,11 +4997,13 @@ function handleInput(event) {
   const clear = viewEl.querySelector(".search-clear");
   if (clear) clear.classList.toggle("hidden", !searchQuery);
   syncBrowseSearchCollapse();
-  // ধাপ-৭-এর search-এর জন্য ডিটেইল chunk প্রস্তুত কিনা নিশ্চিত করি; না হলে লোড হয়ে এলে আবার রেন্ডার
-  if (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error") {
+  // ধাপ-৭-এর Kanji search-এ vocab মিলের জন্য VOCAB + ডিটেইল chunk প্রস্তুত কিনা নিশ্চিত করি
+  const needsKanji = typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error";
+  const needsVocab = typeof VocabDataLoader !== "undefined" && !VocabDataLoader.isReady() && VocabDataLoader.getStatus() !== "error";
+  if (needsKanji || needsVocab) {
     const grid = viewEl.querySelector("#kanji-grid");
     if (grid) grid.innerHTML = `<div class="empty-state"><strong>লোড হচ্ছে…</strong><p>অর্থ ও উদাহরণের তথ্য আসছে</p></div>`;
-    KanjiDataLoader.ensureExtra().then(() => {
+    ensureDataChunks("kanji", "vocab").then(() => {
       if (searchQuery === q) renderKanjiGrid({ showSkeleton: false });
     });
     return;
@@ -5797,11 +5856,15 @@ function init() {
   }
   render(true);
 
-  // প্রথম পেইন্ট শেষে ভারী কাঞ্জি-ডিটেইল chunk পেছনে লোড করি; শিট খোলা থাকলে এসে গেলে রিফ্রেশ করি
+  // প্রথম পেইন্ট শেষে শুধু কাঞ্জি-ডিটেইল chunk পেছনে লোড করি; VOCAB/GRAMMAR আসে প্রথম ব্যবহারে
+  const refreshAfterChunkLoad = () => {
+    if (sheetChar) refreshSheet();
+    if (["words", "grammar", "browse", "printable", "reader"].includes(currentView)) render(false);
+  };
+  for (const loader of [KanjiDataLoader, VocabDataLoader, GrammarDataLoader]) {
+    if (loader && typeof loader.onReady === "function") loader.onReady(refreshAfterChunkLoad);
+  }
   if (typeof KanjiDataLoader !== "undefined") {
-    KanjiDataLoader.onReady(() => {
-      if (sheetChar) refreshSheet();
-    });
     KanjiDataLoader.startBackgroundLoad();
   }
 

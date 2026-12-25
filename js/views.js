@@ -98,10 +98,28 @@ const SITUATION_EXTRA = {
 };
 const WORD_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const WORD_LEVEL_RANK = { N5: 0, N4: 1, N3: 2, N2: 3, N1: 4 };
-const WORD_LIST = Object.values(VOCAB).sort((a, b) => {
-  const rank = (w) => (w.jlpt in WORD_LEVEL_RANK ? WORD_LEVEL_RANK[w.jlpt] : 9);
-  return rank(a) - rank(b) || a.word.localeCompare(b.word, "ja");
-});
+/* WORD_LIST is derived from VOCAB (step 9b on-demand chunk) and rebuilt on merge. */
+let WORD_LIST = [];
+function buildWordList() {
+  return Object.values(VOCAB).sort((a, b) => {
+    const rank = (w) => (w.jlpt in WORD_LEVEL_RANK ? WORD_LEVEL_RANK[w.jlpt] : 9);
+    return rank(a) - rank(b) || a.word.localeCompare(b.word, "ja");
+  });
+}
+function rebuildWordList() {
+  WORD_LIST = buildWordList();
+}
+rebuildWordList();
+
+/* Shared "লোড হচ্ছে" / retry banner for on-demand data chunks (steps 9a + 9b). */
+function dataLoadingBanner(loaders, label = "তথ্য") {
+  const pending = loaders.filter((l) => l && !l.isReady());
+  if (!pending.length) return "";
+  const failed = pending.some((l) => l.getStatus() === "error");
+  return `<div class="sheet-data-loading" role="status">${failed
+    ? `⚠️ ${label} লোড করা যায়নি — <button type="button" class="sheet-data-retry" data-action="retry-data-load">আবার চেষ্টা করুন</button>`
+    : `⏳ ${label} লোড হচ্ছে… একটু অপেক্ষা করুন`}</div>`;
+}
 
 const QUIZ_MODES = [
   { id: "meaning", label: "Meaning", icon: "eye", eyebrow: "What does this kanji mean?", hint: "কাঞ্জি দেখে সঠিক বাংলা অর্থ বাছাই করুন।" },
@@ -1349,6 +1367,7 @@ function renderBrowse() {
   const remaining = Math.max(0, list.length - shownCount);
   const nextBatch = Math.min(72, remaining);
   const categoryCount = KANJI.filter((k) => browseCategory === "all" || (k.categories || []).includes(browseCategory)).length;
+  const vocabCount = ((typeof DATA_META !== "undefined" && DATA_META.words) || WORD_LIST.length).toLocaleString();
   const useInitialSkeleton = list.length > 0 && typeof requestAnimationFrame === "function";
   if (useInitialSkeleton) {
     scheduleKanjiHydration(160);
@@ -1452,9 +1471,9 @@ function renderBrowse() {
           <span class="ref-entry-copy">
             <span class="ref-entry-title-row">
               <strong>Words</strong>
-              <span class="ref-entry-pill" lang="ja">単語 · ${WORD_LIST.length.toLocaleString()}</span>
+              <span class="ref-entry-pill" lang="ja">単語 · ${vocabCount}</span>
             </span>
-            <span class="ref-entry-sub">${WORD_LIST.length.toLocaleString()} vocabulary words &amp; audio</span>
+            <span class="ref-entry-sub">${vocabCount} vocabulary words &amp; audio</span>
           </span>
           <span class="ref-entry-arrow" aria-hidden="true">${icon("arrowRight", 16)}</span>
         </button>
@@ -1609,6 +1628,8 @@ function renderWords() {
   const all = filteredWords();
   const shown = all.slice(0, wordsLimit);
   const remaining = all.length - shown.length;
+  const loadingBanner = (typeof dataLoadingBanner === "function" && typeof VocabDataLoader !== "undefined")
+    ? dataLoadingBanner([VocabDataLoader], "শব্দের তথ্য") : "";
   const topicCount = WORD_LIST.filter((w) => wordsTopic === "all" || (w.topics || []).includes(wordsTopic)).length;
   const posCount = WORD_LIST.filter((w) => wordsPos === "all" || w.pos === wordsPos).length;
 
@@ -1620,6 +1641,8 @@ function renderWords() {
       <h2>Words</h2>
       <p>Every vocabulary word behind the deck — search, filter by topic, level or part of speech, and tap the speaker to hear it.</p>
     </div>
+
+    ${loadingBanner}
 
     <div class="search-field">
       ${icon("search", 20)}
@@ -1669,7 +1692,7 @@ function renderWords() {
 
     <div class="word-list" id="word-list">${wordListMarkup(shown)}</div>
 
-    <div class="empty ${all.length ? "hidden" : ""}" id="word-empty">
+    <div class="empty ${all.length || loadingBanner ? "hidden" : ""}" id="word-empty">
       <strong>No word found</strong>
       <p>Try another topic, grammar type or search word.</p>
     </div>
@@ -2722,6 +2745,8 @@ function renderGrammarTraps() {
 
 function renderGrammar() {
   const all = (typeof GRAMMAR !== "undefined" ? GRAMMAR : []);
+  const loadingBanner = (typeof dataLoadingBanner === "function" && typeof GrammarDataLoader !== "undefined")
+    ? dataLoadingBanner([GrammarDataLoader], "ব্যাকরণের তথ্য") : "";
   const filtered = all.filter((g) => {
     if (grammarLevel !== "all" && g.level !== grammarLevel) return false;
     if (grammarQuery.trim()) {
@@ -2749,7 +2774,7 @@ function renderGrammar() {
     <!-- Navigation Tabs -->
     <div class="chips soft-chips grammar-nav-tabs" role="tablist" style="margin-bottom:18px;display:flex;gap:8px;flex-wrap:wrap">
       <button class="chip ${grammarTab === "list" ? "active" : ""}" data-action="grammar-tab" data-tab="list">
-        ${icon("book", 15)} ব্যাকরণ প্যাটার্ন তালিকা (${all.length})
+        ${icon("book", 15)} ব্যাকরণ প্যাটার্ন তালিকা (${all.length || (loadingBanner ? "…" : "0")})
       </button>
       <button class="chip ${grammarTab === "guide" ? "active" : ""}" data-action="grammar-tab" data-tab="guide">
         ${icon("refresh", 15)} রূপান্তর সহায়িকা ও গল্প
@@ -2763,6 +2788,7 @@ function renderGrammar() {
       grammarTab === "traps" ? renderGrammarTraps() : `
       
       <!-- Pattern List Mode -->
+      ${loadingBanner}
       <div class="search-field">
         ${icon("search", 20)}
         <input id="grammar-search" type="search" value="${escapeHtml(grammarQuery)}" placeholder="প্যাটার্ন বা অর্থ দিয়ে খুঁজুন (যেমন: tara, হতে পারে, কারণ)…" autocomplete="off" spellcheck="false" aria-label="Search grammar" />
@@ -5770,18 +5796,13 @@ function sheetMarkup(k) {
     : (typeof globalThis !== "undefined" && globalThis.sheetOriginView ? globalThis.sheetOriginView : "home");
   const originNameBn = (typeof viewDisplayName === "function") ? viewDisplayName(originView) : "তালিকায়";
 
-  const dataLoading = (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady());
-  const dataLoadFailed = dataLoading && KanjiDataLoader.getStatus() === "error";
+  const sheetLoadingBanner = (typeof dataLoadingBanner === "function")
+    ? dataLoadingBanner([KanjiDataLoader, VocabDataLoader], "বিস্তারিত তথ্য ও শব্দ")
+    : "";
 
   return `
     <div class="sheet-handle" aria-hidden="true"></div>
-    ${dataLoading ? `
-      <div class="sheet-data-loading" role="status">
-        ${dataLoadFailed
-          ? `⚠️ বিস্তারিত তথ্য লোড করা যায়নি — <button type="button" class="sheet-data-retry" data-action="retry-data-load">আবার চেষ্টা করুন</button>`
-          : `⏳ বিস্তারিত তথ্য লোড হচ্ছে… একটু অপেক্ষা করুন`}
-      </div>
-    ` : ""}
+    ${sheetLoadingBanner}
     <div class="sheet-top">
       ${prevHistoryChar ? `
         <div class="sheet-top-nav-group">
