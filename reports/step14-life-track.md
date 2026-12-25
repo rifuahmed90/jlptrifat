@@ -44,7 +44,7 @@
 - `node scripts/build-data.js` ✓
 - `node scripts/verify-ruby.js` ✓ — ৩,৭০৩ পরীক্ষিত, ০ mismatch
 - `node scripts/verify-build.js` ✓ — **২৪টি চেক**, ১৩+১৩ search parity, ০ mismatch; চেক ২৪-এ `refCountsMatch: true`, `unknownWordTags: 0`, `fsrsWeights: 21`, `fsrsWeightsExact: true`, `srsShapeUntouched: true`, `cache119: true`
-- **Commit:** `5ee229d` (কোড/ডেটা/রিপোর্ট) — **push করা হয়নি**
+- **Commit:** `5ee229d` (কোড/ডেটা) + `b4dca2d` (রিপোর্ট) — **push করা হয়নি**
 
 ## মানব যাচাই বাকি
 - লাইভ মোবাইলে হোমের Life কার্ড, ৭ ক্ষেত্রের chip স্ক্রল, শব্দ/বাক্য তালিকা, «এই ক্ষেত্রের কাঞ্জি রিভিউ» প্রবাহ ও কোনো horizontal overflow না হওয়া (অডিটর যাচাই করবেন)।
