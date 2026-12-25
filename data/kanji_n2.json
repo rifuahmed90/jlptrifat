@@ -19867,17 +19867,17 @@
       "components": [
         {
           "component": "冎",
-          "meaning_bn": "দুই পায়ে দাঁড়ানো চিহ্ন",
-          "role_bn": "দাঁড়ানো চিহ্ন"
+          "meaning_bn": "কঙ্কালের খাঁচা",
+          "role_bn": "উপরের অংশ — পাঁজর"
         },
         {
           "component": "月",
-          "meaning_bn": "হাড় / চাঁদ",
-          "role_bn": "হাড়"
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "নিচের অংশ — হাড়ের গঠন"
         }
       ],
       "vocabulary": [],
-      "story_bn": "দাঁড়ানো চিহ্ন (冎) হাড়ের (月) মতো — 'হাড়' (骨)।",
+      "story_bn": "পাঁজরের (冎) খাঁচার ভেতরে দেহের (月) শক্ত কাঠামো টিকে আছে — মাংস খসে গেলেও যা বাকি থাকে সেই 'হাড়'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -19952,19 +19952,14 @@
       },
       "components": [
         {
-          "component": "人",
+          "component": "亻",
           "meaning_bn": "মানুষ",
-          "role_bn": "দাঁড়ানো মানুষ"
+          "role_bn": "বামের অংশ — দাঁড়ানো"
         },
         {
           "component": "頁",
-          "meaning_bn": "মাথা / পাতা",
-          "role_bn": "মাথা"
-        },
-        {
-          "component": "止",
-          "meaning_bn": "থামা",
-          "role_bn": "থামার দিক"
+          "meaning_bn": "মাথা",
+          "role_bn": "ডানপাশের অংশ — নুইয়ে পড়া"
         }
       ],
       "vocabulary": [
@@ -19974,7 +19969,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাথা (頁) নিচে থামা (止) মানুষ — 'ঢেলে পড়া' (傾)।",
+      "story_bn": "মানুষের (亻) মাথা (頁) এক পাশে নুইয়ে ভারের দিকে ঝুঁকে পড়ে — সেই একদিকে ঝোঁকাই 'হেলানো, ঢলে পড়া'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20069,22 +20064,17 @@
       "components": [
         {
           "component": "尸",
-          "meaning_bn": "মৃতদেহ",
-          "role_bn": "শোওয়ার দিক"
+          "meaning_bn": "শোওয়া, ছায়া",
+          "role_bn": "বাইরের অংশ — ঘর"
         },
         {
-          "component": "急",
-          "meaning_bn": "জরুরি / দ্রুত",
-          "role_bn": "জরুরি"
-        },
-        {
-          "component": "木",
-          "meaning_bn": "কাঠ",
-          "role_bn": "কাঠের চিহ্ন"
+          "component": "由",
+          "meaning_bn": "উৎস",
+          "role_bn": "ভেতরের অংশ — পাঠানোর জায়গা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "শোয়ার (尸) জরুরি (急) দিক — 'পৌঁছান' (届)।",
+      "story_bn": "এক জায়গা থেকে (由) বান্ডিল নিয়ে ঘরের (尸) ভেতরে পৌঁছে দেওয়া — গন্তব্যে এসে পড়াই 'পৌঁছান'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20158,18 +20148,13 @@
       "components": [
         {
           "component": "龹",
-          "meaning_bn": "স্ক্রলের উপর",
-          "role_bn": "স্ক্রল"
-        },
-        {
-          "component": "八",
           "meaning_bn": "দুই ভাগ",
-          "role_bn": "ভাগ"
+          "role_bn": "উপরের অংশ — খোলা কাগজ"
         },
         {
           "component": "己",
-          "meaning_bn": "নিজ",
-          "role_bn": "স্ক্রল নিজের"
+          "meaning_bn": "নিজের চিহ্ন",
+          "role_bn": "নিচের অংশ — পাক দেওয়া"
         }
       ],
       "vocabulary": [
@@ -20184,7 +20169,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "স্ক্রলের (龹) দুই ভাগ (八) নিজ (己) — 'মোটা' (巻)।",
+      "story_bn": "দুই পাশের কাগজ (龹) নিচের দিক থেকে পাক (己) দিয়ে গোল করে বাঁধা — সেই পাকানো কাগজের ভাগই 'মোটা, খণ্ড'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20269,14 +20254,14 @@
       },
       "components": [
         {
-          "component": "林",
-          "meaning_bn": "বন",
-          "role_bn": "বন"
-        },
-        {
           "component": "火",
           "meaning_bn": "আগুন",
-          "role_bn": "আগুন"
+          "role_bn": "বামের অংশ — জ্বালা"
+        },
+        {
+          "component": "然",
+          "meaning_bn": "এমনিই",
+          "role_bn": "ডানপাশের অংশ — কাঠ"
         }
       ],
       "vocabulary": [
@@ -20286,7 +20271,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বনের (林) আগুন (火) — 'জ্বলন' (燃)।",
+      "story_bn": "আগুন (火) কাঠে (然) লেগে সুন্দরভাবে জ্বলে ওঠে, ধোঁয়া ওঠে — সেই জ্বলেই 'জ্বলন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20386,17 +20371,12 @@
         {
           "component": "辶",
           "meaning_bn": "হাঁটা",
-          "role_bn": "চিহ্নের হাঁটা"
+          "role_bn": "বাইরের অংশ — পদচারণা"
         },
         {
           "component": "亦",
-          "meaning_bn": "সেই",
-          "role_bn": "চিহ্ন"
-        },
-        {
-          "component": "木",
-          "meaning_bn": "কাঠ",
-          "role_bn": "কাঠের চিহ্ন"
+          "meaning_bn": "পড়ে থাকা ছাপ",
+          "role_bn": "ভেতরের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -20406,7 +20386,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "হাঁটার (辶) সেই কাঠের (亦+木) চিহ্ন — 'চিহ্ন' (跡)।",
+      "story_bn": "পায়ে (辶) হেঁটে যাওয়ার পর মাটিতে পড়ে থাকা ছাপ (亦) দেখে পথ চেনা — সেই পড়ে থাকা ছাপই 'চিহ্ন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20497,13 +20477,13 @@
       "components": [
         {
           "component": "勹",
-          "meaning_bn": "জড়িয়ে রাখা",
-          "role_bn": "জড়ানো"
+          "meaning_bn": "চারপাশে বাঁকা আবরণ",
+          "role_bn": "বাইরের অংশ — মুড়ি"
         },
         {
           "component": "巳",
-          "meaning_bn": "নোং",
-          "role_bn": "জড়ানোর চিহ্ন"
+          "meaning_bn": "ভেতরের বস্তু",
+          "role_bn": "ভেতরের অংশ — আটকে থাকা"
         }
       ],
       "vocabulary": [
@@ -20518,7 +20498,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "জড়িয়ে (勹) রাখলে — 'ব্যাক' (包)।",
+      "story_bn": "কাপড়ের আবরণ (勹) দিয়ে ভেতরের জিনিস (巳) চারপাশ থেকে মুড়ে বেঁধে রাখা — সেই মুড়ে বাঁধা বান্ডিলই 'ব্যাগ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20595,16 +20575,16 @@
         {
           "component": "馬",
           "meaning_bn": "ঘোড়া",
-          "role_bn": "ঘোড়া"
+          "role_bn": "বামের অংশ — বাহন"
         },
         {
           "component": "主",
-          "meaning_bn": "প্রভু",
-          "role_bn": "প্রভু"
+          "meaning_bn": "মালিক",
+          "role_bn": "ডানপাশের অংশ — নির্দিষ্ট জায়গা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ঘোড়া (馬) প্রভুর (主) হাতে — 'নিয়োগ' (駐)।",
+      "story_bn": "মালিকের (主) নির্দিষ্ট জায়গায় ঘোড়া (馬) বেঁধে রাখা হয় — সেই এক জায়গায় থাকা বা মালিকের অধীনে রাখাই 'নিয়োগ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20689,12 +20669,12 @@
         {
           "component": "弓",
           "meaning_bn": "ধনুক",
-          "role_bn": "ধনুক"
+          "role_bn": "দুই পাশে — দুই নমনীয় ধনুক"
         },
         {
-          "component": "尰",
-          "meaning_bn": "দুর্বল",
-          "role_bn": "দুর্বল ভঙ্গি"
+          "component": "冫",
+          "meaning_bn": "বরফের ঠান্ডা",
+          "role_bn": "ভেতরের দাগ — বল কমে যাওয়া"
         }
       ],
       "vocabulary": [
@@ -20704,7 +20684,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "ধনুকে (弓) দুর্বলতা — 'দুর্বল' (弱)।",
+      "story_bn": "দুটো ধনুক (弓+弓) শক্তির বদলে নরম হয়ে নুইয়ে পড়েছে, ভেতরে ঠান্ডার (冫) দাগ — সেই বল কমে যাওয়াই 'দুর্বল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20792,22 +20772,17 @@
       "components": [
         {
           "component": "糸",
-          "meaning_bn": "সুতা",
-          "role_bn": "সুতা"
+          "meaning_bn": "সুতো",
+          "role_bn": "বামের অংশ — বাঁধন"
         },
         {
           "component": "召",
-          "meaning_bn": "বলানো / আহ্বান",
-          "role_bn": "আহ্বান"
-        },
-        {
-          "component": "口",
-          "meaning_bn": "মুখ",
-          "role_bn": "মুখ"
+          "meaning_bn": "ডাকা",
+          "role_bn": "ডানপাশের অংশ — পরিচয়"
         }
       ],
       "vocabulary": [],
-      "story_bn": "সুতো (糸) দিয়ে আহ্বান (召) — 'উপস্থাপন' (紹)।",
+      "story_bn": "সুতোর (糸) মতো বাঁধন দিয়ে একজনকে (召) অন্যের সামনে হাত ধরিয়ে ডেকে নিয়ে যাওয়া — সেই পরিচয় করিয়ে দেওয়াই 'উপস্থাপন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20884,16 +20859,16 @@
         {
           "component": "戶",
           "meaning_bn": "দরজা",
-          "role_bn": "দরজা"
+          "role_bn": "উপরের অংশ — ঘর"
         },
         {
           "component": "隹",
           "meaning_bn": "পাখি",
-          "role_bn": "পাখি"
+          "role_bn": "নিচের অংশ — কাজের লোক"
         }
       ],
       "vocabulary": [],
-      "story_bn": "দরজায় (戶) পাখি — 'নিয়োগ' (雇)।",
+      "story_bn": "ঘরের (戶) দরজায় এসে পাখির (隹) মতো একটা ছোট্ট প্রাণী আশ্রয় নিয়েছে — তাকে ঘরের কাজে রেখে দেওয়াই 'নিয়োগ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -20972,24 +20947,19 @@
       },
       "components": [
         {
+          "component": "夫",
+          "meaning_bn": "ফসল, মানুষ",
+          "role_bn": "উপরের অংশ — আগের কাজ"
+        },
+        {
           "component": "日",
           "meaning_bn": "দিন",
-          "role_bn": "দিন"
+          "role_bn": "মাঝের অংশ — পরের দিন"
         },
         {
-          "component": "一",
-          "meaning_bn": "সারি",
-          "role_bn": "সারি"
-        },
-        {
-          "component": "口",
-          "meaning_bn": "মুখ",
-          "role_bn": "মুখ"
-        },
-        {
-          "component": "廾",
-          "meaning_bn": "দুই হাত",
-          "role_bn": "দুই হাত"
+          "component": "皿",
+          "meaning_bn": "ভাঁড়",
+          "role_bn": "নিচের অংশ — নতুন ভার"
         }
       ],
       "vocabulary": [
@@ -21009,7 +20979,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দিন (日) মুখ (口) দুই হাত (廾) — 'প্রতিস্থাপন' (替)।",
+      "story_bn": "আগের দিনের (日) কাজ শেষ করে পরের দিন নতুন ভাঁড় (皿) তুলে নেওয়া — একজনের বদলে আরেকজন বা একটার বদলে একটা দেওয়াই 'প্রতিস্থাপন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21100,13 +21070,13 @@
       "components": [
         {
           "component": "予",
-          "meaning_bn": "দিয়া / দেওয়া",
-          "role_bn": "দেওয়া"
+          "meaning_bn": "আগে দেওয়া",
+          "role_bn": "বামের অংশ — আগাম"
         },
         {
           "component": "頁",
-          "meaning_bn": "মাথা / পাতা",
-          "role_bn": "মাথা"
+          "meaning_bn": "মাথা, দায়িত্ব",
+          "role_bn": "ডানপাশের অংশ — গ্রহণ"
         }
       ],
       "vocabulary": [
@@ -21116,7 +21086,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাথা দিয়ে (頁) আগে দিলে (予) — 'অগ্রিম' (預)।",
+      "story_bn": "কাজ শুরুর আগেই (予) টাকা বা জিনিস কারো হাতে (頁) তুলে দেওয়া — আগে থেকে রেখে দেওয়াই 'অগ্রিম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21209,16 +21179,16 @@
         {
           "component": "火",
           "meaning_bn": "আগুন",
-          "role_bn": "আগুন"
+          "role_bn": "বামের অংশ — তাপ"
         },
         {
-          "component": "尞",
-          "meaning_bn": "ঝলকানো / দৃষ্টি",
-          "role_bn": "ঝলকানো"
+          "component": "堯",
+          "meaning_bn": "উঁচু চূড়া",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "আগুন (火) ঝলকানো — 'পোড়া' (焼)।",
+      "story_bn": "আগুনের (火) তাপে কাঠ বা খাবার শক্ত হয়ে রঙ বদলায় — সেই আগুনে পাক করাই 'পোড়া'। ডানপাশের অংশ 'শোউ' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21302,17 +21272,17 @@
       "components": [
         {
           "component": "竹",
-          "meaning_bn": "বাঁশ",
-          "role_bn": "বাঁশ"
+          "meaning_bn": "বাঁশের ফলক",
+          "role_bn": "উপরের অংশ — লেখার পাতা"
         },
         {
           "component": "間",
-          "meaning_bn": "মাঝের জায়গা",
-          "role_bn": "মাঝের জায়গা"
+          "meaning_bn": "মাঝের ফাঁক",
+          "role_bn": "ভেতরের অংশ — ঝটপট"
         }
       ],
       "vocabulary": [],
-      "story_bn": "বাঁশের (竹) মাঝের (間) জায়গা — 'সরল' (簡)।",
+      "story_bn": "বাঁশের পাতায় (竹) মাঝের ফাঁক (間) রেখে শুধু দরকারি কথাটাই লেখা — বাড়তি বাদ দেওয়াই 'সরল, সংক্ষিপ্ত'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21405,18 +21375,18 @@
       },
       "components": [
         {
-          "component": "音",
-          "meaning_bn": "ধ্বনি",
-          "role_bn": "ধ্বনি"
+          "component": "立",
+          "meaning_bn": "দাঁড়ানো",
+          "role_bn": "উপরের অংশ — শীর্ষভাগ"
         },
         {
-          "component": "十",
-          "meaning_bn": "দশ",
-          "role_bn": "দশটি"
+          "component": "早",
+          "meaning_bn": "সকাল",
+          "role_bn": "নিচের অংশ — সময়"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ধ্বনি (音) দশটি — 'অধ্যায়' (章)।",
+      "story_bn": "সকালে (早) দাঁড়িয়ে (立) ছোট ছোট ভাগে লেখা কবিতা বা অধ্যায় সাজানো — সেই সাজানো লেখার ভাগই 'অধ্যায়'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21492,17 +21462,17 @@
       "components": [
         {
           "component": "月",
-          "meaning_bn": "মাংস",
-          "role_bn": "মাংস"
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "বামের অংশ — শরীর"
         },
         {
-          "component": "藏",
-          "meaning_bn": "ভাণ্ডার / চিহ্ন",
-          "role_bn": "অঙ্গের চিহ্ন"
+          "component": "蔵",
+          "meaning_bn": "ভাণ্ডার",
+          "role_bn": "ডানপাশের অংশ — ভেতরের অংশ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মাংস (月) ভাণ্ডার — 'অঙ্গ' (臓)।",
+      "story_bn": "শরীরের (月) ভেতরে ভাণ্ডারের (蔵) মতো এক একটা থলি বা ভাগ যত্নে কাজ করছে — সেই ভেতরের অংশই 'অঙ্গ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21596,13 +21566,13 @@
       "components": [
         {
           "component": "彳",
-          "meaning_bn": "পথ / ছোট পদক্ষেপ",
-          "role_bn": "পথ চলার চিহ্ন"
+          "meaning_bn": "হাঁটা",
+          "role_bn": "বামের অংশ — আচরণ"
         },
         {
           "component": "聿",
-          "meaning_bn": "কান / শুনান",
-          "role_bn": "শুনানোর চিহ্ন"
+          "meaning_bn": "কলম",
+          "role_bn": "ডানপাশের অংশ — লিখিত নিয়ম"
         }
       ],
       "vocabulary": [
@@ -21612,7 +21582,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পথে (彳) শুনানি — 'নিয়ম' (律)।",
+      "story_bn": "কলমে (聿) লিখিত নিয়ম মেনে পায়ে (彳) সমান ছন্দে চলা — সেই একই ছন্দ আর লিখিত বিধানই 'নিয়ম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21695,22 +21665,17 @@
       "components": [
         {
           "component": "貝",
-          "meaning_bn": "কড়ি / টাকা",
-          "role_bn": "কড়ি"
+          "meaning_bn": "মুদ্রা, উপহার",
+          "role_bn": "বামের অংশ — দান"
         },
         {
           "component": "曽",
-          "meaning_bn": "মুদ্র / পুনরায়",
-          "role_bn": "মুদ্রা"
-        },
-        {
-          "component": "寸",
-          "meaning_bn": "পরিমাপ",
-          "role_bn": "পরিমাপ"
+          "meaning_bn": "পরপর",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "কড়ি (貝) মুদ্রা (曽) দিয়ে — 'উপহার' (贈)।",
+      "story_bn": "পরপর (曽) যত্ন সহকারে মুদ্রা বা জিনিস (貝) অন্যের হাতে তুলে দেওয়া — সেই দানই 'উপহার'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21803,13 +21768,13 @@
       "components": [
         {
           "component": "昭",
-          "meaning_bn": "জ্যোতি / দৃষ্টি",
-          "role_bn": "জ্যোতি"
+          "meaning_bn": "উজ্জ্বল",
+          "role_bn": "উপরের অংশ — আলো"
         },
         {
-          "component": "火",
+          "component": "灬",
           "meaning_bn": "আগুন",
-          "role_bn": "আগুন"
+          "role_bn": "নিচের অংশ — জ্যোতি"
         }
       ],
       "vocabulary": [
@@ -21829,7 +21794,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "জ্যোতি (昭) আগুন — 'আলো' (照)।",
+      "story_bn": "নিচে আগুনের (灬) মতো উজ্জ্বল (昭) আলো পড়ে চারপাশ উঠে যায় — সেই আলো ছড়ানোই 'আলো'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -21922,13 +21887,13 @@
       "components": [
         {
           "component": "艹",
-          "meaning_bn": "ঘাস",
-          "role_bn": "ঘাস"
+          "meaning_bn": "ঘাস-পাতা",
+          "role_bn": "উপরের অংশ — পাতলা"
         },
         {
-          "component": "甫",
-          "meaning_bn": "পুরুষ / কাজ",
-          "role_bn": "কাজ"
+          "component": "溥",
+          "meaning_bn": "পাতলা প্রসার",
+          "role_bn": "নিচের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -21943,7 +21908,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "ঘাস (艹) পুরুষ — 'পাতলা' (薄)।",
+      "story_bn": "ঘাসের (艹) পাতার মতো পাতলা করে চা বা কাগজ ছড়িয়ে দেওয়া — সেই পাতলা ভাবই 'পাতলা, কম ঘন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22048,13 +22013,13 @@
       "components": [
         {
           "component": "君",
-          "meaning_bn": "প্রভু / রাজা",
-          "role_bn": "প্রভু"
+          "meaning_bn": "প্রভু",
+          "role_bn": "বামের অংশ — নেতা"
         },
         {
           "component": "羊",
           "meaning_bn": "ভেড়া",
-          "role_bn": "ভেড়া"
+          "role_bn": "ডানপাশের অংশ — পাল"
         }
       ],
       "vocabulary": [
@@ -22064,7 +22029,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "প্রভুর (君) ভেড়া — 'দল' (群)।",
+      "story_bn": "প্রভুর (君) পেছনে ভেড়ার (羊) পাল একসাথে দাঁড়িয়ে আছে — সেই একসাথে থাকা প্রাণীদেরই 'দল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22159,16 +22124,16 @@
         {
           "component": "禾",
           "meaning_bn": "ধানগাছ",
-          "role_bn": "ধানগাছ"
+          "role_bn": "বামের অংশ — সরু দাগ"
         },
         {
-          "component": "尗",
-          "meaning_bn": "মাথা",
-          "role_bn": "মাথা"
+          "component": "少",
+          "meaning_bn": "কম",
+          "role_bn": "ডানপাশের অংশ — অতি ক্ষুদ্র"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ধানগাছের (禾) মাথা — 'সেকেন্ড' (秒)।",
+      "story_bn": "ধানের (禾) খুব ছোট (少) একটা দানা সময়ের মাপে ছোট্ট ভাগ — সেই ক্ষুদ্রতম সময়ই 'সেকেন্ড'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22239,23 +22204,23 @@
       },
       "components": [
         {
-          "component": "亠",
-          "meaning_bn": "মাথার চিহ্ন",
-          "role_bn": "ওপরে"
+          "component": "冫",
+          "meaning_bn": "উপরের দিক",
+          "role_bn": "উপরের অংশ — ভেতরের কোণ"
         },
         {
-          "component": "曲",
-          "meaning_bn": "বাঁকা",
-          "role_bn": "বাঁকানো"
+          "component": "米",
+          "meaning_bn": "চাল",
+          "role_bn": "মাঝের অংশ — ভাণ্ডার"
         },
         {
           "component": "大",
           "meaning_bn": "বড়",
-          "role_bn": "গভীর"
+          "role_bn": "নিচের অংশ — বড় ঘর"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মাথার (亠) ওপরে বাঁকানো (曲) বড় ঘর (大) — 'গভীর' (奥)।",
+      "story_bn": "বড় (大) ঘরের ভেতরে ভাণ্ডার (米) আরও ভেতরের কোণে (冫) সাজানো — সামনে থেকে না দেখা সেই ভেতরের গভীরতাই 'গভীর'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22338,12 +22303,12 @@
         {
           "component": "言",
           "meaning_bn": "কথা",
-          "role_bn": "কথা"
+          "role_bn": "বামের অংশ — প্রশ্ন"
         },
         {
-          "component": "責",
-          "meaning_bn": "দায়িত্ব",
-          "role_bn": "দায়িত্ব"
+          "component": "吉",
+          "meaning_bn": "জবাব",
+          "role_bn": "ডানপাশের অংশ — চাপ"
         }
       ],
       "vocabulary": [
@@ -22363,7 +22328,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কথা (言) দায়িত্ব — 'চাপ' (詰)।",
+      "story_bn": "একের পর এক কথা (言) দিয়ে জবাব (吉) আটকে দেওয়া, আর জিনিসও ভরে ভরে বন্ধ করা — সেই ভরে চাপা অবস্থাই 'চাপ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22459,12 +22424,17 @@
       "components": [
         {
           "component": "又",
-          "meaning_bn": "আবার",
-          "role_bn": "আবার / দুইটি"
+          "meaning_bn": "হাত",
+          "role_bn": "বামের অংশ — প্রথম হাত"
+        },
+        {
+          "component": "又",
+          "meaning_bn": "হাত",
+          "role_bn": "ডানপাশের অংশ — দ্বিতীয় হাত"
         }
       ],
       "vocabulary": [],
-      "story_bn": "আবার (又) আর আবার (又) — 'জোড়া' (双)।",
+      "story_bn": "দুই হাত (又+又) একসাথে জোড়া লাগিয়ে একটা জিনিস ধরে রাখা — দুটো মিলে এক জোড়া, সেটাই 'জোড়া'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22531,13 +22501,13 @@
       "components": [
         {
           "component": "耂",
-          "meaning_bn": "বৃদ্ধের দণ্ড",
-          "role_bn": "বৃদ্ধের দণ্ড"
+          "meaning_bn": "বৃদ্ধ",
+          "role_bn": "উপরের অংশ — বাবা-মা"
         },
         {
           "component": "子",
           "meaning_bn": "শিশু",
-          "role_bn": "শিশু"
+          "role_bn": "নিচের অংশ — সন্তান"
         }
       ],
       "vocabulary": [
@@ -22547,7 +22517,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বৃদ্ধের (耂) শিশু — 'শ্রদ্ধা' (孝)।",
+      "story_bn": "বৃদ্ধ বাবা-মাকে (耂) কাঁধে বা কোলে (子) নিয়ে যত্নে বহন করা সন্তান — সেই যত্ন ও শ্রদ্ধাই 'শ্রদ্ধা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22615,13 +22585,13 @@
       "components": [
         {
           "component": "朿",
-          "meaning_bn": "কটা / গাছ",
-          "role_bn": "গাছ"
+          "meaning_bn": "কাঁটা",
+          "role_bn": "বামের অংশ — ফুটো করা"
         },
         {
-          "component": "刀",
+          "component": "刂",
           "meaning_bn": "ছুরি",
-          "role_bn": "ছুরি"
+          "role_bn": "ডানপাশের অংশ — ধার"
         }
       ],
       "vocabulary": [
@@ -22646,7 +22616,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "গাছের (朿) ছুরি — 'ছুরি' (刺)।",
+      "story_bn": "ছুরির (刂) ধারের মতো কাঁটা (朿) গায়ে ফুঁড়ে ঢুকে যায় — সেই ফুঁড়ে আঘাত দেওয়াই 'ছুরি, কাঁটা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22731,13 +22701,13 @@
       "components": [
         {
           "component": "糸",
-          "meaning_bn": "সুতা",
-          "role_bn": "সুতা"
+          "meaning_bn": "সুতো",
+          "role_bn": "বামের অংশ — একটানা"
         },
         {
           "component": "屯",
-          "meaning_bn": "জড়ানো / থামানো",
-          "role_bn": "জড়ানো"
+          "meaning_bn": "আদি, মিশ্রণহীন",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -22752,7 +22722,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "সুতো (糸) জড়ানো — 'খাঁটি' (純)।",
+      "story_bn": "সুতো (糸) থেকে অন্য কোনো রঙ বা তন্তু না মেশিয়ে একটানা রাখা — সেই মিশ্রণহীনতাই 'খাঁটি'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22836,16 +22806,16 @@
         {
           "component": "羽",
           "meaning_bn": "পালক",
-          "role_bn": "পালকের মতো"
+          "role_bn": "উপরের অংশ — পরের উড়ান"
         },
         {
           "component": "立",
           "meaning_bn": "দাঁড়ানো",
-          "role_bn": "পরদিন দাঁড়িয়ে"
+          "role_bn": "নিচের অংশ — পরের দিন"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পালক (羽) দিয়ে পরদিন (立) — 'পরদিন' (翌)।",
+      "story_bn": "আজকের পালক (羽) ঝরে পড়ে, কালকে আবার নতুন করে (立) উড়ার দিন আসে — সেই আগামী দিনই 'পরের'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -22922,12 +22892,12 @@
         {
           "component": "忄",
           "meaning_bn": "মন",
-          "role_bn": "মন"
+          "role_bn": "বামের অংশ — হালকা"
         },
         {
           "component": "夬",
-          "meaning_bn": "ফল / প্রকাশ",
-          "role_bn": "ফল"
+          "meaning_bn": "খোলা",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -22937,7 +22907,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মনের (忄) ফল — 'দ্রুত' (快)।",
+      "story_bn": "মনের (忄) বাঁধন খুলে (夬) গেলে মন হালকা হয়, কাজও তাড়াতাড়ি এগিয়ে যায় — 'দ্রুত, মনপ্রফুল্ল'। ডানপাশের অংশ 'কাই' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23016,8 +22986,8 @@
       "components": [
         {
           "component": "片",
-          "meaning_bn": "অর্ধেক টুকরা",
-          "role_bn": "টুকরা"
+          "meaning_bn": "ভাঙা পাতলা টুকরো",
+          "role_bn": "পুরো ছবি — কাঠের এক পাশ"
         }
       ],
       "vocabulary": [
@@ -23047,7 +23017,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "অর্ধেক টুকরার মতোই 'খণ্ড' (片)।",
+      "story_bn": "গোটা কাঠ ভেঙে এক পাশের পাতলা চিরকোণা টুকরো আলাদা হয়ে গেছে — একটাই ছবি: 'খণ্ড, পাতা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23121,18 +23091,13 @@
       "components": [
         {
           "component": "苟",
-          "meaning_bn": "সতর্ক / যত্ন",
-          "role_bn": "যত্ন"
+          "meaning_bn": "যত্ন",
+          "role_bn": "বামের অংশ — নম্রতা"
         },
         {
           "component": "攵",
-          "meaning_bn": "চাবুক / লাঠি",
-          "role_bn": "চাবুক"
-        },
-        {
-          "component": "日",
-          "meaning_bn": "দিন",
-          "role_bn": "দিন"
+          "meaning_bn": "হাতের আদেশ",
+          "role_bn": "ডানপাশের অংশ — সেবা"
         }
       ],
       "vocabulary": [
@@ -23147,7 +23112,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "যত্নে (苟) চাবুক — 'সম্মান' (敬)।",
+      "story_bn": "যত্নে (苟) মাথা নুইয়ে হাত (攵) জোড়া করে সেবা করা — সেই নম্র আচরণই 'সম্মান'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23238,16 +23203,16 @@
         {
           "component": "忄",
           "meaning_bn": "মন",
-          "role_bn": "মন"
+          "role_bn": "বামের অংশ — চিন্তা"
         },
         {
-          "component": "農",
-          "meaning_bn": "কৃষি",
-          "role_bn": "কৃষি"
+          "component": "脳",
+          "meaning_bn": "মস্তিষ্ক",
+          "role_bn": "ডানপাশের অংশ — ঘুরপাক"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মন (忄) কৃষি — 'দুশ্চিন্তা' (悩)।",
+      "story_bn": "মস্তিষ্কে (脳) একই ভাবনা বারবার ঘুরে মনে (忄) আঘাত দেয় — সেই মথা-মথানি আর চিন্তাই 'দুশ্চিন্তা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23326,13 +23291,13 @@
       "components": [
         {
           "component": "白",
-          "meaning_bn": "সাদা",
-          "role_bn": "সাদা"
+          "meaning_bn": "সাদা ফেনা",
+          "role_bn": "উপরের অংশ — স্বচ্ছ জল"
         },
         {
           "component": "水",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "নিচের অংশ — উৎস"
         }
       ],
       "vocabulary": [
@@ -23342,7 +23307,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "সাদা (白) পানি — 'পানিস্রোত' (泉)।",
+      "story_bn": "মাটির নিচ থেকে সাদা ফেনা (白) তুলে স্বচ্ছ পানি (水) বেরিয়ে আসছে — সেই উৎসই 'পানিস্রোত'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23426,7 +23391,7 @@
         {
           "component": "皮",
           "meaning_bn": "চামড়া",
-          "role_bn": "চামড়া"
+          "role_bn": "পুরো ছবি — টেনে শুকানো পশুর চামড়া"
         }
       ],
       "vocabulary": [
@@ -23446,7 +23411,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "চামড়ার মতোই 'ত্বক' (皮)।",
+      "story_bn": "হাত দিয়ে পশুর গায় থেকে চামড়া টেনে খোসা ছাড়িয়ে সমতল করে শুকানো — সেই খোসাই 'চামড়া, ত্বক'। এটি একটাই ছবি, আলাদা ধ্বনি-অংশ নেই।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23522,12 +23487,12 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — সমুদ্র"
         },
         {
           "component": "魚",
           "meaning_bn": "মাছ",
-          "role_bn": "মাছ"
+          "role_bn": "ডানপাশের অংশ — শিকার"
         }
       ],
       "vocabulary": [
@@ -23542,7 +23507,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানিতে (氵) মাছ — 'মাছ ধরা' (漁)।",
+      "story_bn": "পানিতে (氵) জাল নামিয়ে মাছ (魚) ধরা — সেই মাছ ধরার কাজই 'মাছ ধরা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23636,13 +23601,13 @@
       "components": [
         {
           "component": "艹",
-          "meaning_bn": "ঘাস",
-          "role_bn": "নির্জন ঘাস"
+          "meaning_bn": "ঘাস-পাতা",
+          "role_bn": "উপরের অংশ — জন্মানো"
         },
         {
-          "component": "黄",
-          "meaning_bn": "হলুদ",
-          "role_bn": "শুকানো হলুদ"
+          "component": "巟",
+          "meaning_bn": "খালি নিচু জমি",
+          "role_bn": "নিচের অংশ — জনশূন্য"
         }
       ],
       "vocabulary": [
@@ -23652,7 +23617,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "ঘাসের (艹) হলুদ শুকানো চারণ (黄) — 'নির্জন' (荒)।",
+      "story_bn": "জমিতে কোনো চাষ না হওয়ায় ঘাস-পাতা (艹) যতমতো বেড়ে খালি (巟) জমি ঢেকেছে — সেই রুক্ষ, কেউ না থাকা ভাবই 'রুক্ষ, জনশূন্য'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23740,8 +23705,13 @@
       "components": [
         {
           "component": "貝",
-          "meaning_bn": "কড়ি / টাকা",
-          "role_bn": "জমার টাকার চিহ্ন"
+          "meaning_bn": "মুদ্রা",
+          "role_bn": "বামের অংশ — সঞ্চয়"
+        },
+        {
+          "component": "宁",
+          "meaning_bn": "নিরাপদ ঘর",
+          "role_bn": "ডানপাশের অংশ — রেখে দেওয়া"
         }
       ],
       "vocabulary": [
@@ -23751,7 +23721,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কড়ি (貝) জমা রাখলে — 'জমা' (貯)।",
+      "story_bn": "মুদ্রা (貝) নিরাপদ ঘরে (宁) গুছিয়ে রেখে দেওয়া — ভবিষ্যতের জন্য রাখাই 'জমা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23833,16 +23803,16 @@
         {
           "component": "石",
           "meaning_bn": "পাথর",
-          "role_bn": "পাথর"
+          "role_bn": "বামের অংশ — শক্তি"
         },
         {
           "component": "更",
-          "meaning_bn": "আরও / পরিবর্তন",
-          "role_bn": "আরও মজবুত"
+          "meaning_bn": "আরও",
+          "role_bn": "ডানপাশের অংশ — আরও শক্ত"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পাথর (石) আরও মজবুত — 'কঠিন' (硬)।",
+      "story_bn": "পাথরের (石) ওপর আরও (更) চাপ দিয়ে শক্ত করে বানানো — সেই নমানো কঠিন ভাবই 'কঠিন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -23923,12 +23893,12 @@
         {
           "component": "土",
           "meaning_bn": "মাটি",
-          "role_bn": "মাটি"
+          "role_bn": "বামের অংশ — ঢেকা"
         },
         {
           "component": "里",
-          "meaning_bn": "গ্রাম / দূরত্ব",
-          "role_bn": "দূরত্ব"
+          "meaning_bn": "ভেতরের জায়গা",
+          "role_bn": "ডানপাশের অংশ — গভীরে"
         }
       ],
       "vocabulary": [
@@ -23938,7 +23908,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাটির (土) নিচে গ্রাম — 'পুঁত' (埋)।",
+      "story_bn": "জিনিসটাকে মাটির (土) ভেতরের (里) গভীরে রেখে ওপর ঢেলে দেওয়া — সেই ঢেকে রাখাই 'পুঁত'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24029,12 +23999,12 @@
         {
           "component": "木",
           "meaning_bn": "কাঠ",
-          "role_bn": "কাঠ"
+          "role_bn": "বামের অংশ — দণ্ড"
         },
         {
           "component": "主",
-          "meaning_bn": "প্রভু",
-          "role_bn": "প্রভু"
+          "meaning_bn": "প্রধান",
+          "role_bn": "ডানপাশের অংশ — ভার ধরা"
         }
       ],
       "vocabulary": [
@@ -24044,7 +24014,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কাঠের (木) প্রভু — 'স্তম্ভ' (柱)।",
+      "story_bn": "বড় কাঠের (木) সোজা দণ্ড মাটিতে পুঁতে ছাদের প্রধান (主) ভার ধরে রাখে — সেই ভার-ধারী দণ্ডই 'স্তম্ভ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24126,14 +24096,19 @@
       },
       "components": [
         {
-          "component": "示",
-          "meaning_bn": "দেখানো",
-          "role_bn": "দেবতার নির্দেশ"
+          "component": "月",
+          "meaning_bn": "মাংস, উপহার",
+          "role_bn": "উপরের অংশ — নৈবেদ্য"
         },
         {
-          "component": "肉",
-          "meaning_bn": "মাংস",
-          "role_bn": "মাংস"
+          "component": "又",
+          "meaning_bn": "হাত",
+          "role_bn": "মাঝের অংশ — তুলে দেওয়া"
+        },
+        {
+          "component": "示",
+          "meaning_bn": "দেবতা",
+          "role_bn": "নিচের অংশ — পূজা"
         }
       ],
       "vocabulary": [
@@ -24148,7 +24123,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দেবতার (示) মাংস — 'উৎসব' (祭)।",
+      "story_bn": "দেবতার (示) সামনে হাতে (又) উপহার (月) তুলে নিবেদন করা — সেই পূজা ও আনন্দের দিনই 'উৎসব'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24236,14 +24211,14 @@
       },
       "components": [
         {
-          "component": "衣",
-          "meaning_bn": "পোশাক",
-          "role_bn": "পোশাক"
+          "component": "代",
+          "meaning_bn": "বদলে রাখা",
+          "role_bn": "উপরের অংশ — ধ্বনি"
         },
         {
-          "component": "代",
-          "meaning_bn": "পরিবর্তন",
-          "role_bn": "পরিবর্তন"
+          "component": "衣",
+          "meaning_bn": "পোশাক",
+          "role_bn": "নিচের অংশ — কাপড়ের থলি"
         }
       ],
       "vocabulary": [
@@ -24253,7 +24228,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পোশাক (衣) পরিবর্তন — 'ব্যাগ' (袋)।",
+      "story_bn": "কাপড়ের (衣) থলি বানিয়ে জিনিস বদলে (代) ভেতরে তুলে রাখা — সেই বাঁধা কাপড়ের থলিই 'ব্যাগ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24331,13 +24306,13 @@
       "components": [
         {
           "component": "竹",
-          "meaning_bn": "বাঁশ",
-          "role_bn": "কলমের কাঠ"
+          "meaning_bn": "বাঁশের দণ্ড",
+          "role_bn": "উপরের অংশ — কলমের গা"
         },
         {
           "component": "聿",
-          "meaning_bn": "লেখা",
-          "role_bn": "লেখার ধ্বনি"
+          "meaning_bn": "লেখার হাত",
+          "role_bn": "নিচের অংশ — কালি লাগানো"
         }
       ],
       "vocabulary": [
@@ -24362,7 +24337,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বাঁশের (竹) কাঠে লেখার (聿) — 'কলম' (筆)।",
+      "story_bn": "বাঁশের (竹) দণ্ডের আগায় কালি লাগিয়ে হাতে (聿) ধরে লেখা — সেই লেখার হাতিয়ারই 'কলম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24452,16 +24427,16 @@
         {
           "component": "言",
           "meaning_bn": "কথা",
-          "role_bn": "কথা"
+          "role_bn": "বামের অংশ — ব্যাখ্যা"
         },
         {
           "component": "川",
           "meaning_bn": "নদী",
-          "role_bn": "নদী"
+          "role_bn": "ডানপাশের অংশ — ধারাবাহিক"
         }
       ],
       "vocabulary": [],
-      "story_bn": "কথা (言) নদীর (川) মতো — 'পাঠ' (訓)।",
+      "story_bn": "নদীর (川) প্রবাহের মতো একের পর এক কথা (言) দিয়ে অর্থ বুঝিয়ে দেওয়া — সেই ব্যাখ্যাই 'পাঠ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24541,17 +24516,12 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — স্নান"
         },
         {
-          "component": "木",
-          "meaning_bn": "কাঠ",
-          "role_bn": "কাঠ"
-        },
-        {
-          "component": "乍",
-          "meaning_bn": "চাচা / দাদা",
-          "role_bn": "দাদার চিহ্ন"
+          "component": "谷",
+          "meaning_bn": "উপত্যকা",
+          "role_bn": "ডানপাশের অংশ — ঢালা"
         }
       ],
       "vocabulary": [
@@ -24566,7 +24536,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানি (氵) কাঠ (木) দাদার — 'স্নান' (浴)।",
+      "story_bn": "পাহাড়ি ঝর্ণার মতো পানি (氵) উপত্যকায় (谷) ঢেলে দেহ ধোয়া — সেই ধোয়াই 'স্নান'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24653,12 +24623,12 @@
         {
           "component": "立",
           "meaning_bn": "দাঁড়ানো",
-          "role_bn": "দাঁড়ানো"
+          "role_bn": "উপরের অংশ — ছোট দেহ"
         },
         {
           "component": "里",
-          "meaning_bn": "গ্রাম",
-          "role_bn": "গ্রামের শিশু"
+          "meaning_bn": "গ্রাম, ভেতর",
+          "role_bn": "নিচের অংশ — অল্প বয়স"
         }
       ],
       "vocabulary": [
@@ -24673,7 +24643,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দাঁড়ানো (立) গ্রামের (里) শিশু — 'শিশু' (童)।",
+      "story_bn": "গ্রামের (里) মাঝে ছোট্ট দেহ নিয়ে দাঁড়িয়ে (立) আছে এক শিশু — সেই ছোট্ট মানুষই 'শিশু'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24763,16 +24733,16 @@
         {
           "component": "宀",
           "meaning_bn": "ছাদ",
-          "role_bn": "ছাদ"
+          "role_bn": "উপরের অংশ — তোশাখানা"
         },
         {
-          "component": "王",
-          "meaning_bn": "রাজা",
-          "role_bn": "রাজা"
+          "component": "玉",
+          "meaning_bn": "রত্ন",
+          "role_bn": "নিচের অংশ — মূল্যবান"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ছাদের (宀) রাজা — 'সম্পদ' (宝)।",
+      "story_bn": "ছাদের (宀) নিচে সুন্দর রত্ন (玉) যত্নে তালাবদ্ধ করে রাখা — সেই মূল্যবান জিনিসই 'সম্পদ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24844,17 +24814,17 @@
       "components": [
         {
           "component": "圭",
-          "meaning_bn": "রত্ন দুটি",
-          "role_bn": "রত্ন দুটি"
+          "meaning_bn": "দুই রত্ন",
+          "role_bn": "বামের অংশ — ভেতরের মাল"
         },
         {
           "component": "寸",
-          "meaning_bn": "পরিমাপ",
-          "role_bn": "পরিমাপ"
+          "meaning_bn": "হাতের মাপ",
+          "role_bn": "ডানপাশের অংশ — চাপ দেওয়া"
         }
       ],
       "vocabulary": [],
-      "story_bn": "রত্ন দুটি (圭) পরিমাপ — 'সিল' (封)।",
+      "story_bn": "দুই রত্নের (圭) বান্ডিলে হাত (寸) দিয়ে মোহর চেপে বন্ধ করা — সেই বন্ধ করার চিহ্নই 'সিল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -24927,17 +24897,17 @@
       "components": [
         {
           "component": "月",
-          "meaning_bn": "মাংস",
-          "role_bn": "মাংস"
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "বামের অংশ — বুক"
         },
         {
-          "component": "凶",
-          "meaning_bn": "অশুভ",
-          "role_bn": "অশুভ চিহ্ন"
+          "component": "匃",
+          "meaning_bn": "ভেতরের আবরণ",
+          "role_bn": "ডানপাশের অংশ — মন"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মাংস (月) অশুভ — 'বক্ষ' (胸)।",
+      "story_bn": "দেহের (月) সামনের ভেতরে অনুভূতি আর ভাবনা (匃) লুকিয়ে থাকে — সেই বুকের ভেতরই 'বক্ষ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25015,16 +24985,16 @@
         {
           "component": "石",
           "meaning_bn": "পাথর",
-          "role_bn": "পাথর"
+          "role_bn": "বামের অংশ — কণা"
         },
         {
           "component": "少",
-          "meaning_bn": "অল্প",
-          "role_bn": "অল্প"
+          "meaning_bn": "ছোট, অল্প",
+          "role_bn": "ডানপাশের অংশ — ছোট ভাগ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পাথর (石) অল্প — 'বালি' (砂)।",
+      "story_bn": "পাথর (石) ভেঙে ছোট ছোট (少) অসংখ্য কণায় পরিণত হয়েছে — সেই ছোট্ট কণাই 'বালি'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25100,7 +25070,17 @@
         {
           "component": "土",
           "meaning_bn": "মাটি",
-          "role_bn": "মাটির লবণ"
+          "role_bn": "বামের অংশ — সাদা দানা"
+        },
+        {
+          "component": "卜",
+          "meaning_bn": "চিহ্ন",
+          "role_bn": "মাঝের অংশ — আলাদা দাগ"
+        },
+        {
+          "component": "皿",
+          "meaning_bn": "থালা",
+          "role_bn": "নিচের অংশ — রাখার পাত্র"
         }
       ],
       "vocabulary": [
@@ -25115,7 +25095,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাটির (土) লবণ — 'লবণ' (塩)।",
+      "story_bn": "মাটির (土) সাদা দানা থালায় (皿) তুলে রেখে খাবারে ছিটিয়ে দেওয়া — সেই দানাই 'লবণ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25205,13 +25185,23 @@
       },
       "components": [
         {
+          "component": "臣",
+          "meaning_bn": "মন্ত্রী",
+          "role_bn": "উপরের বামে — বিচক্ষণতা"
+        },
+        {
+          "component": "又",
+          "meaning_bn": "হাত",
+          "role_bn": "উপরের ডানে — কাজ"
+        },
+        {
           "component": "貝",
-          "meaning_bn": "কড়ি / মূল্য",
-          "role_bn": "জ্ঞানের মূল্য"
+          "meaning_bn": "মুদ্রা",
+          "role_bn": "নিচের অংশ — মূল্য"
         }
       ],
       "vocabulary": [],
-      "story_bn": "কড়ির (貝) মতো মূল্যবান জ্ঞান — 'জ্ঞানী' (賢)।",
+      "story_bn": "মন্ত্রীর (臣) মতো বিচক্ষণ হাতে (又) মুদ্রার (貝) চেয়ে মূল্যবান জ্ঞান সাজিয়ে রাখা — সেই জ্ঞানী মানুষই 'জ্ঞানী'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25299,17 +25289,17 @@
       "components": [
         {
           "component": "月",
-          "meaning_bn": "মাংস",
-          "role_bn": "মাংস"
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "বামের অংশ — হাত"
         },
         {
           "component": "宛",
-          "meaning_bn": "পূর্ণ / মরম",
-          "role_bn": "পূর্ণ"
+          "meaning_bn": "নমনীয়",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মাংস (月) পূর্ণ — 'বাহু' (腕)।",
+      "story_bn": "দেহের (月) নমনীয় (宛) অংশ কাঁধ থেকে কোণি পর্যন্ত নামে, হাতে কাজ করার শক্তি আছে — সেই অংশই 'বাহু'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25388,18 +25378,13 @@
       },
       "components": [
         {
-          "component": "儿",
-          "meaning_bn": "পা",
-          "role_bn": "পা"
-        },
-        {
-          "component": "凵",
-          "meaning_bn": "গর্ত",
-          "role_bn": "গর্ত"
+          "component": "兆",
+          "meaning_bn": "ফাটা দাগ",
+          "role_bn": "পুরো ছবি — কবচে ফাটল"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পায়ের (儿) গর্ত — 'লক্ষণ' (兆)।",
+      "story_bn": "কবচের ওপর আগে থেকেই ফাটার দাগ পড়ে আছে, যা ভবিষ্যতের ইশারা দেয় — একটাই ছবি: 'লক্ষণ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25468,13 +25453,13 @@
       "components": [
         {
           "component": "广",
-          "meaning_bn": "আশ্রয়",
-          "role_bn": "আশ্রয়"
+          "meaning_bn": "ছাউনি",
+          "role_bn": "বাইরের অংশ — ঘর"
         },
         {
           "component": "木",
           "meaning_bn": "কাঠ",
-          "role_bn": "কাঠ"
+          "role_bn": "ভেতরের অংশ — বিছানার চৌকাঠ"
         }
       ],
       "vocabulary": [
@@ -25489,7 +25474,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "আশ্রয়ের (广) কাঠ — 'বিছানা' (床)।",
+      "story_bn": "ঘরের (广) ভেতরে কাঠের (木) চৌকাঠ পেতে সেখানে শুয়ে ঘুমানো — সেই কাঠের শয্যাই 'বিছানা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25569,8 +25554,8 @@
       "components": [
         {
           "component": "毛",
-          "meaning_bn": "চুল / লোম",
-          "role_bn": "লোমের চিহ্ন"
+          "meaning_bn": "চুল, লোম",
+          "role_bn": "পুরো ছবি — চামড়া থেকে উঠা লোম"
         }
       ],
       "vocabulary": [
@@ -25590,7 +25575,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "লম্বা লোম (毛) — 'চুল' (毛)।",
+      "story_bn": "চামড়ার ওপর থেকে সোজা সোজা সরু লোম বেরিয়ে আছে — একটাই ছবি: 'চুল, লোম, পালক'। আলাদা ধ্বনি-অংশ নেই।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25663,17 +25648,17 @@
       "components": [
         {
           "component": "糸",
-          "meaning_bn": "সুতা",
-          "role_bn": "সুতা"
+          "meaning_bn": "সুতো",
+          "role_bn": "বামের অংশ — বোনা কাপড়"
         },
         {
-          "component": "录",
-          "meaning_bn": "সবুজ / সবুজ",
-          "role_bn": "সবুজ"
+          "component": "彔",
+          "meaning_bn": "গাছের রঙ",
+          "role_bn": "ডানপাশের অংশ — সবুজ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "সুতো (糸) সবুজ — 'সবুজ' (緑)।",
+      "story_bn": "গাছের পাতার রঙে (彔) সুতো (糸) রঞ্জিত করে কাপড় বোনা — সেই সবুজ রঙই 'সবুজ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25757,13 +25742,18 @@
       },
       "components": [
         {
+          "component": "酋",
+          "meaning_bn": "উঁচু পাত্র",
+          "role_bn": "উপরের অংশ — সুন্দর ভাণ্ডার"
+        },
+        {
           "component": "寸",
-          "meaning_bn": "মাপ",
-          "role_bn": "উঁচু মাপ"
+          "meaning_bn": "হাত",
+          "role_bn": "নিচের অংশ — দুই হাতে তোলা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "উঁচু পাত্রের (寸) মাপ — 'মূল্যবান' (尊)।",
+      "story_bn": "দুই হাতে (寸) উঁচু সুন্দর পাত্র (酋) যত্নে তুলে সামনে রাখা — সেই সম্মানে তোলা জিনিসই 'মূল্যবান'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25845,14 +25835,14 @@
       },
       "components": [
         {
-          "component": "示",
-          "meaning_bn": "দেখানো",
-          "role_bn": "দেবতার নির্দেশ"
+          "component": "礻",
+          "meaning_bn": "বেদি",
+          "role_bn": "বামের অংশ — পূজা"
         },
         {
           "component": "兄",
           "meaning_bn": "ভাই",
-          "role_bn": "ভাই"
+          "role_bn": "ডানপাশের অংশ — শুভেচ্ছা"
         }
       ],
       "vocabulary": [
@@ -25862,7 +25852,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দেবতার (示) ভাই — 'অভিনন্দন' (祝)।",
+      "story_bn": "বেদির (礻) সামনে ভাইয়ের (兄) মঙ্গল কামনা করে শুভেচ্ছা জানানো — সেই মঙ্গল-কামনাই 'অভিনন্দন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -25946,17 +25936,17 @@
       "components": [
         {
           "component": "矛",
-          "meaning_bn": "খড়গ",
-          "role_bn": "খড়গ"
+          "meaning_bn": "বর্শা",
+          "role_bn": "উপরের অংশ — দণ্ড"
         },
         {
           "component": "木",
           "meaning_bn": "কাঠ",
-          "role_bn": "কাঠ"
+          "role_bn": "নিচের অংশ — নমনীয়"
         }
       ],
       "vocabulary": [],
-      "story_bn": "খড়গ (矛) কাঠ — 'নরম' (柔)।",
+      "story_bn": "বর্শার (矛) দণ্ডে বাঁধা কাঠ (木) হাতে চাপ দিলেই বাঁকে — সেই নমনীয়তাই 'নরম, কোমল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26033,13 +26023,18 @@
       },
       "components": [
         {
+          "component": "展",
+          "meaning_bn": "প্রসারিত",
+          "role_bn": "বামের অংশ — বড় হল"
+        },
+        {
           "component": "殳",
-          "meaning_bn": "অস্ত্র",
-          "role_bn": "মহলের চিহ্ন"
+          "meaning_bn": "হাতে দণ্ড",
+          "role_bn": "ডানপাশের অংশ — পাহারা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "অস্ত্রের (殳) মহল — 'মহাশয় / মহল' (殿)।",
+      "story_bn": "প্রসারিত (展) বড় হলের সামনে হাতে দণ্ড (殳) নিয়ে পাহারা দেওয়া — সেই বড় প্রাসাদ ও তার অধিপতিই 'মহাশয়, মহল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26124,12 +26119,12 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — তরল"
         },
         {
           "component": "農",
           "meaning_bn": "কৃষি",
-          "role_bn": "কৃষি"
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -26139,7 +26134,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানি (氵) কৃষি — 'ঘন' (濃)।",
+      "story_bn": "কৃষির (農) জমিতে পানি (氵) যত বেশি ঢেলে দেওয়া হয়, কাদা ও রস তত গাঢ় হয় — 'ঘন, গাঢ়'। ডানপাশের অংশ 'নোউ' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26227,12 +26222,12 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — তরল"
         },
         {
           "component": "夜",
           "meaning_bn": "রাত",
-          "role_bn": "রাত"
+          "role_bn": "ডানপাশের অংশ — সময়"
         }
       ],
       "vocabulary": [
@@ -26247,7 +26242,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানি (氵) রাত — 'তরল' (液)।",
+      "story_bn": "রাতে (夜) পাত্রে পানি (氵) ঢেলে দিলে তা ধরে না, বয়ে যায় — সেই বয়ে যাওয়া রসই 'তরল, পানীয় রস'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26333,7 +26328,7 @@
         {
           "component": "衣",
           "meaning_bn": "পোশাক",
-          "role_bn": "কাপড়"
+          "role_bn": "পুরো ছবি — কলার, হাতা আর লম্বা আঁচল"
         }
       ],
       "vocabulary": [
@@ -26348,7 +26343,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাথার ওপর কাপড় (衣) — 'পোশাক' (衣)।",
+      "story_bn": "ওপরে কলার, দুই পাশে হাতা, নিচে লম্বা আঁচল ছড়িয়ে আছে — একটাই ছবি: 'পোশাক'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26427,18 +26422,18 @@
       },
       "components": [
         {
-          "component": "肉",
-          "meaning_bn": "মাংস",
-          "role_bn": "মাংস"
+          "component": "戶",
+          "meaning_bn": "দরজার কপাট",
+          "role_bn": "উপরের অংশ — কাঁধের গঠন"
         },
         {
-          "component": "䧹",
-          "meaning_bn": "কাঁধের চিহ্ন",
-          "role_bn": "কাঁধের চিহ্ন"
+          "component": "月",
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "নিচের অংশ — বাহুর জোড়া"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মাংস (肉) কাঁধের চিহ্ন — 'কাঁধ' (肩)।",
+      "story_bn": "দেহের (月) ওপর দরজার কপাটের (戶) মতো চওড়া ভারী অংশ বসে বাহুর ভার ধরে — সেই জায়গাই 'কাঁধ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26511,12 +26506,12 @@
         {
           "component": "雨",
           "meaning_bn": "বৃষ্টি",
-          "role_bn": "শূন্যতা"
+          "role_bn": "উপরের অংশ — ছোট ফোঁটা"
         },
         {
           "component": "令",
-          "meaning_bn": "আদেশ",
-          "role_bn": "মাঝের ভাগ"
+          "meaning_bn": "আদেশ, সংখ্যা",
+          "role_bn": "নিচের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -26526,7 +26521,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বৃষ্টি (雨) আদেশ (令) — 'শূন্য' (零)।",
+      "story_bn": "বৃষ্টির (雨) ফোঁটা ঝরে শেষে আকাশে কিছুই বাকি থাকে না — সেই 'কিছু না'র সংখ্যাই 'শূন্য'। ডানপাশের অংশ 'রেই' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26619,13 +26614,13 @@
       "components": [
         {
           "component": "幺",
-          "meaning_bn": "ক্ষুদ্র",
-          "role_bn": "ছোট"
+          "meaning_bn": "ছোট সূতা",
+          "role_bn": "বামের অংশ — ছোট্ট"
         },
         {
-          "component": "小",
-          "meaning_bn": "ছোট",
-          "role_bn": "দুই ছোট"
+          "component": "力",
+          "meaning_bn": "শক্তি",
+          "role_bn": "ডানপাশের অংশ — এখনও কম"
         }
       ],
       "vocabulary": [
@@ -26645,7 +26640,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দুই ছোট (小) ব্যাঘাত (幺) — 'অল্পবয়সী' (幼)।",
+      "story_bn": "ছোট্ট সূতার (幺) মতো নাজুক দেহে শক্তি (力) এখনও কম — সেই ছোট্ট বয়সই 'অল্পবয়সী'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26720,17 +26715,17 @@
       "components": [
         {
           "component": "艹",
-          "meaning_bn": "ঘাস",
-          "role_bn": "ঘাস"
+          "meaning_bn": "ঘাস-বোঝা",
+          "role_bn": "উপরের অংশ — কাঁধের ভার"
         },
         {
           "component": "何",
-          "meaning_bn": "কী",
-          "role_bn": "কী"
+          "meaning_bn": "কী বহন",
+          "role_bn": "নিচের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ঘাসের (艹) উপর চাপ — 'চাপ' (荷)।",
+      "story_bn": "কাঁধে ঘাস-পাতার (艹) বড় বোঝা তুলে পথ চলা — সেই বহন করতে হওয়া ভারই 'চাপ, বোঝা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26807,12 +26802,12 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — নোঙর"
         },
         {
           "component": "白",
-          "meaning_bn": "সাদা",
-          "role_bn": "সাদা"
+          "meaning_bn": "সাদা, শান্ত",
+          "role_bn": "ডানপাশের অংশ — বিশ্রাম"
         }
       ],
       "vocabulary": [
@@ -26822,7 +26817,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পানি (氵) সাদা — 'অবস্থান' (泊)।",
+      "story_bn": "নৌকা পানিতে (氵) নোঙর ফেলে সাদা শান্ত (白) জায়গায় রাত কাটায় — সেই রাত্রিযাপনই 'অবস্থান'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26904,17 +26899,22 @@
       "components": [
         {
           "component": "艹",
-          "meaning_bn": "ঘাস",
-          "role_bn": "হলুদ ধান"
+          "meaning_bn": "ঘাস-পাতা",
+          "role_bn": "উপরের অংশ — পাকা ফসল"
         },
         {
-          "component": "黄",
-          "meaning_bn": "হলুদ",
-          "role_bn": "হলুদ রং"
+          "component": "由",
+          "meaning_bn": "মাঝের রঙ",
+          "role_bn": "মাঝের অংশ — হলুদ"
+        },
+        {
+          "component": "八",
+          "meaning_bn": "দুই পাশ",
+          "role_bn": "নিচের অংশ — ছড়ানো"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ঘাসের (艹) হলুদ (黄) রং — 'হলুদ' (黄)।",
+      "story_bn": "রোদে পাকা ঘাস-পাতার (艹) রঙ মাঝখানে (由) হলুদ হয়ে দুই পাশে (八) ছড়িয়ে পড়ে — সেই পাকা রঙই 'হলুদ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -26993,14 +26993,14 @@
       },
       "components": [
         {
-          "component": "耆",
-          "meaning_bn": "বয়স",
-          "role_bn": "বয়স"
+          "component": "士",
+          "meaning_bn": "বৃদ্ধ, শ্রদ্ধেয়",
+          "role_bn": "উপরের অংশ — দীর্ঘ জীবন"
         },
         {
           "component": "寸",
-          "meaning_bn": "পরিমাপ",
-          "role_bn": "পরিমাপ"
+          "meaning_bn": "হাতের মাপ",
+          "role_bn": "নিচের অংশ — মাপা সময়"
         }
       ],
       "vocabulary": [
@@ -27010,7 +27010,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বয়স (耆) পরিমাপ — 'দীর্ঘজীবন' (寿)।",
+      "story_bn": "শ্রদ্ধেয় বৃদ্ধের (士) জীবনের মাপ (寸) বাড়তে বাড়তে অনেক দিন হয়ে যায় — সেই দীর্ঘ আয়ুই 'দীর্ঘজীবন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27092,9 +27092,14 @@
       },
       "components": [
         {
-          "component": "甘",
-          "meaning_bn": "মিষ্টি",
-          "role_bn": "মিষ্টি"
+          "component": "口",
+          "meaning_bn": "মুখ",
+          "role_bn": "নিচের অংশ — চাখা"
+        },
+        {
+          "component": "一",
+          "meaning_bn": "এক টুকরো",
+          "role_bn": "মুখের ভেতরের রেখা — মিষ্টি খাবার"
         }
       ],
       "vocabulary": [
@@ -27104,7 +27109,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মিষ্টির মতোই 'মিষ্টি' (甘)।",
+      "story_bn": "মুখের (口) ভেতরে একটা মিষ্টি টুকরো (一) রেখে চেখে দেখা — সেই স্বাদই 'মিষ্টি'। আলাদা ধ্বনি-অংশ নেই।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27183,7 +27188,7 @@
         {
           "component": "臣",
           "meaning_bn": "রাজার চাকর",
-          "role_bn": "বশীনের চিহ্ন"
+          "role_bn": "পুরো ছবি — নত হয়ে দাঁড়ানো চাকর"
         }
       ],
       "vocabulary": [
@@ -27193,7 +27198,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "রাজার চাকর (臣) — 'বশীন' (臣)।",
+      "story_bn": "রাজার সামনে মাথা নুইয়ে দুই হাত বেঁধে দাঁড়িয়ে আছেন এক চাকর — সেই অধীনতাই 'বশীন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27272,16 +27277,16 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — জল"
         },
         {
-          "component": "尖",
-          "meaning_bn": "তীক্ষ্ণ / ধারালো",
-          "role_bn": "তীক্ষ্ণ"
+          "component": "戔",
+          "meaning_bn": "ছোট ভাগ",
+          "role_bn": "ডানপাশের অংশ — অগভীর"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পানি (氵) তীক্ষ্ণ — 'পাতলা' (浅)।",
+      "story_bn": "পানির (氵) ওপরের ছোট্ট (戔) ভাগেই পা পৌঁছায়, নিচে এখনও গভীর বাকি — সেই কম গভীরতাই 'পাতলা, অগভীর'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27356,7 +27361,12 @@
         {
           "component": "扌",
           "meaning_bn": "হাত",
-          "role_bn": "মোচার হাত"
+          "role_bn": "বামের অংশ — ঝাড়ু চালানো"
+        },
+        {
+          "component": "帚",
+          "meaning_bn": "ঝাড়ু",
+          "role_bn": "ডানপাশের অংশ — ধুলো সরানো"
         }
       ],
       "vocabulary": [
@@ -27371,7 +27381,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "হাতের (扌) ব্রাশ — 'মোছা' (掃)।",
+      "story_bn": "হাতে (扌) ঝাড়ু (帚) নিয়ে মেঝের ধুলো এক দিকে ঠেলে সাফ করা — সেই ঝাড়া কাজই 'মোছা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27460,16 +27470,11 @@
         {
           "component": "雨",
           "meaning_bn": "বৃষ্টি",
-          "role_bn": "বৃষ্টি"
-        },
-        {
-          "component": "云",
-          "meaning_bn": "মেঘ",
-          "role_bn": "মেঘ"
+          "role_bn": "উপরের অংশ — আকাশ"
         }
       ],
       "vocabulary": [],
-      "story_bn": "বৃষ্টি (雨) মেঘ — 'মেঘ' (雲)।",
+      "story_bn": "বৃষ্টির (雨) মতো আকাশে ভেসে থাকা সাদা ভাঁজ সূর্যকে আড়াল করে — সেই ভেসে বেড়ানো ভাঁজই 'মেঘ'। নিচের অংশ 'উন' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27551,7 +27556,12 @@
         {
           "component": "扌",
           "meaning_bn": "হাত",
-          "role_bn": "খননের হাত"
+          "role_bn": "বামের অংশ — খোঁড়া"
+        },
+        {
+          "component": "屈",
+          "meaning_bn": "নিচে নামা",
+          "role_bn": "ডানপাশের অংশ — গভীরে"
         }
       ],
       "vocabulary": [
@@ -27561,7 +27571,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "হাত দিয়ে খনন (掘) — 'খনন' (掘)।",
+      "story_bn": "হাতে (扌) কোদাল নিয়ে মাটি ভেতরে (屈) নামিয়ে খুঁড়ে গর্ত করা — সেই মাটি খোঁড়াই 'খনন'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27649,7 +27659,12 @@
         {
           "component": "扌",
           "meaning_bn": "হাত",
-          "role_bn": "ত্যাগের হাত"
+          "role_bn": "বামের অংশ — ছেড়ে দেওয়া"
+        },
+        {
+          "component": "舍",
+          "meaning_bn": "ঘর, পরিত্যাগ",
+          "role_bn": "ডানপাশের অংশ — ফেলে রাখা"
         }
       ],
       "vocabulary": [
@@ -27659,7 +27674,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "হাত ছাড়লে ত্যাগ (捨) — 'ত্যাগ' (捨)।",
+      "story_bn": "হাত (扌) থেকে জিনিস খসে পুরোনো ঘরের (舍) মতো পেছনে ফেলে রাখা — আর না রাখাই 'ত্যাগ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27747,7 +27762,12 @@
         {
           "component": "車",
           "meaning_bn": "গাড়ি",
-          "role_bn": "নরম চিহ্ন"
+          "role_bn": "বামের অংশ — কাঠামো"
+        },
+        {
+          "component": "欠",
+          "meaning_bn": "নমনীয়তা",
+          "role_bn": "ডানপাশের অংশ — নরম"
         }
       ],
       "vocabulary": [
@@ -27757,7 +27777,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "গাড়ির (車) নরম (軟) অংশ — 'নরম' (軟)।",
+      "story_bn": "গাড়ির (車) শক্ত কাঠামোর বদলে নরম (欠) ভাঁজযুক্ত আসন বসানো — সেই চাপে নুইয়ে যাওয়া ভাবই 'নরম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27846,16 +27866,16 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "পানি"
+          "role_bn": "বামের অংশ — জল"
         },
         {
-          "component": "冗",
-          "meaning_bn": "অপ্রয়োজনীয় / নিচ",
-          "role_bn": "নিচ"
+          "component": "冘",
+          "meaning_bn": "নিচে নামা",
+          "role_bn": "ডানপাশের অংশ — ডুব"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পানি (氵) নিচে — 'নিমজ্জিত' (沈)।",
+      "story_bn": "পানির (氵) ভেতরে ভারী জিনিস (冘) সোজা নেমে তলায় চলে যায় — সেই তলায় নামাই 'নিমজ্জিত'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -27928,12 +27948,12 @@
         {
           "component": "冫",
           "meaning_bn": "বরফ",
-          "role_bn": "বরফ"
+          "role_bn": "বামের অংশ — ঠান্ডা"
         },
         {
           "component": "東",
-          "meaning_bn": "পূর্ব / মাঝ",
-          "role_bn": "মাঝ"
+          "meaning_bn": "পূর্ব",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -27948,7 +27968,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "বরফ (冫) মাঝে — 'বরফ' (凍)।",
+      "story_bn": "শীতের বরফের (冫) ঠান্ডা পূর্বের (東) জমিতে নামলেই পানি জমে শক্ত হয়ে যায় — 'জমে যাওয়া, বরফ'। ডানপাশের অংশ 'তোউ' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28036,13 +28056,18 @@
       },
       "components": [
         {
-          "component": "乳",
-          "meaning_bn": "দুধ",
-          "role_bn": "দুধের চিহ্ন"
+          "component": "孚",
+          "meaning_bn": "বুকে ধরা",
+          "role_bn": "বামের অংশ — সন্তান"
+        },
+        {
+          "component": "乚",
+          "meaning_bn": "নিচের বাঁকা দাগ",
+          "role_bn": "ডানপাশের অংশ — ফোঁটা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "দুধের (乳) টোপা — 'দুধ' (乳)।",
+      "story_bn": "মা সন্তানকে (孚) বুকে আগলে ধরে রাখে, সেখান থেকে সাদা ফোঁটা (乚) ঝরে পড়ে — সেই সাদা ফোঁটাই 'দুধ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28114,9 +28139,14 @@
       },
       "components": [
         {
+          "component": "亦",
+          "meaning_bn": "আরেকজন",
+          "role_bn": "উপরের অংশ — প্রিয় মানুষ"
+        },
+        {
           "component": "心",
-          "meaning_bn": "মন",
-          "role_bn": "প্রেমের মন"
+          "meaning_bn": "হৃদয়",
+          "role_bn": "নিচের অংশ — টান"
         }
       ],
       "vocabulary": [
@@ -28131,7 +28161,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মনের (心) আকর্ষণ — 'প্রেম' (恋)।",
+      "story_bn": "অন্যের (亦) দিকে হৃদয়ের (心) টানে মন বারবার ছুটে যায় — সেই অনুরাগই 'প্রেম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28219,12 +28249,12 @@
         {
           "component": "糸",
           "meaning_bn": "সুতা",
-          "role_bn": "সুতা"
+          "role_bn": "বামের অংশ — বোনা"
         },
         {
           "component": "工",
           "meaning_bn": "কাজ",
-          "role_bn": "কাজ"
+          "role_bn": "ডানপাশের অংশ — রঞ্জন"
         }
       ],
       "vocabulary": [
@@ -28239,7 +28269,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "সুতো (糸) কাজ — 'লাল' (紅)।",
+      "story_bn": "কারিগরের কাজে (工) সুতো (糸) গাঢ় লাল রঙে ডুবিয়ে রঞ্জিত করা — সেই রঙই 'লাল, গাঢ় লাল'। ডানপাশের অংশ 'কোউ' ধ্বনি দেয়।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28324,18 +28354,18 @@
       },
       "components": [
         {
-          "component": "阝",
-          "meaning_bn": "পাহাড়ের ঢাল",
-          "role_bn": "গ্রামের ঢাল"
+          "component": "交",
+          "meaning_bn": "মিলিত হওয়া",
+          "role_bn": "বামের অংশ — রাস্তা"
         },
         {
-          "component": "交",
-          "meaning_bn": "মিলন",
-          "role_bn": "সড়ক মিলিত"
+          "component": "阝",
+          "meaning_bn": "পাহাড়ি ঢাল",
+          "role_bn": "ডানপাশের অংশ — শহরের বাইরে"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ঢালু পাহাড়ে (阝) সড়ক (交) মিলিত — 'গ্রামীণ' (郊)।",
+      "story_bn": "শহরের পাহাড়ি সীমানা (阝) পেরিয়ে রাস্তা (交) মাঠে মিলিত হয়েছে — শহরের বাইরের সেই এলাকাই 'গ্রামীণ'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28406,9 +28436,14 @@
       },
       "components": [
         {
-          "component": "肉",
-          "meaning_bn": "মাংস",
-          "role_bn": "কোমরের মাংস"
+          "component": "月",
+          "meaning_bn": "মাংস, দেহ",
+          "role_bn": "বামের অংশ — রুটির নিচ"
+        },
+        {
+          "component": "要",
+          "meaning_bn": "মূল ভার",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [
@@ -28423,7 +28458,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "মাংসের (肉) কোমর (腰) — 'মেরুক' (腰)।",
+      "story_bn": "দেহের (月) মাঝখানে ভারী কোমর (要) বাঁকা হয়ে ওপরের ভার ধরে আছে — সেই মাঝের ভাগই 'কোমর'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28515,12 +28550,12 @@
         {
           "component": "山",
           "meaning_bn": "পাহাড়",
-          "role_bn": "পাহাড়"
+          "role_bn": "উপরের অংশ — মাটির চাপ"
         },
         {
           "component": "灰",
-          "meaning_bn": "ভস্ম",
-          "role_bn": "ভস্ম"
+          "meaning_bn": "ছাই",
+          "role_bn": "নিচের অংশ — পোড়া কাঠ"
         }
       ],
       "vocabulary": [
@@ -28530,7 +28565,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "পাহাড়ের (山) ভস্ম — 'কয়লা' (炭)।",
+      "story_bn": "পাহাড়ের (山) নিচে চাপা পড়ে কাঠ পুড়ে ছাই-কালো (灰) হয়ে পড়ে আছে — সেই কালো জ্বালানিই 'কয়লা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28604,11 +28639,16 @@
         {
           "component": "足",
           "meaning_bn": "পা",
-          "role_bn": "নৃত্যের পা"
+          "role_bn": "বামের অংশ — লাফ"
+        },
+        {
+          "component": "甬",
+          "meaning_bn": "ছন্দে ওঠা",
+          "role_bn": "ডানপাশের অংশ — ধ্বনি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পায়ে (足) নাচ (踊) — 'নৃত্য' (踊)।",
+      "story_bn": "ছন্দে (甬) পা (足) উঠিয়ে লাফ দিয়ে নাচছে ভিড়ের মাঝে — সেই ছন্দময় লাফই 'নৃত্য'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28691,18 +28731,13 @@
       },
       "components": [
         {
-          "component": "冂",
-          "meaning_bn": "উল্টো খোলা বাক্স",
-          "role_bn": "উল্টো খোলা বাক্স"
-        },
-        {
-          "component": "二",
-          "meaning_bn": "দুই",
-          "role_bn": "দুই"
+          "component": "冊",
+          "meaning_bn": "সুতোয় বাঁধা পাতা",
+          "role_bn": "পুরো ছবি — সাজানো পাতার মোটা বই"
         }
       ],
       "vocabulary": [],
-      "story_bn": "উল্টো খোলা বাক্স (冂) দুই — 'খণ্ড' (冊)।",
+      "story_bn": "কয়েকটা সমতল পাতা এক লাইনে সাজিয়ে মাঝখানে সুতো বেঁধে একটা বই বানানো — একটাই ছবি: 'খণ্ড, বই'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28768,9 +28803,14 @@
       },
       "components": [
         {
+          "component": "甬",
+          "meaning_bn": "সামনে এগোনো",
+          "role_bn": "উপরের অংশ — ধ্বনি"
+        },
+        {
           "component": "力",
           "meaning_bn": "শক্তি",
-          "role_bn": "সাহসের শক্তি"
+          "role_bn": "নিচের অংশ — সাহস"
         }
       ],
       "vocabulary": [
@@ -28780,7 +28820,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "শক্তি (力) দিয়ে সাহস — 'সাহস' (勇)।",
+      "story_bn": "ভয় থাকলেও সামনে এগিয়ে (甬) পুরো শক্তি (力) দিয়ে কাজে লাফিয়ে পড়া — সেই নির্ভীকতাই 'সাহস'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28864,7 +28904,12 @@
         {
           "component": "木",
           "meaning_bn": "কাঠ",
-          "role_bn": "যন্ত্রের কাঠ"
+          "role_bn": "বামের অংশ — হাতিয়ার"
+        },
+        {
+          "component": "戒",
+          "meaning_bn": "সতর্কতা",
+          "role_bn": "ডানপাশের অংশ — ব্যবহার"
         }
       ],
       "vocabulary": [
@@ -28874,7 +28919,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "কাঠের (木) যন্ত্র (械) — 'যন্ত্র' (械)।",
+      "story_bn": "কাঠ বা ধাতুর (木) তৈরি সতর্কতার (戒) সাথে ব্যবহৃত হাতিয়ার — সেই সাজানো হাতিয়ারই 'যন্ত্র'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -28961,12 +29006,17 @@
       "components": [
         {
           "component": "艹",
-          "meaning_bn": "ঘাস",
-          "role_bn": "সবজির ঘাস"
+          "meaning_bn": "ঘাস-পাতা",
+          "role_bn": "উপরের অংশ — সবুজ"
+        },
+        {
+          "component": "采",
+          "meaning_bn": "বাছাই করা",
+          "role_bn": "নিচের অংশ — তোলা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ঘাসের (艹) সবজি (菜) — 'সবজি' (菜)।",
+      "story_bn": "বাগান থেকে সবুজ পাতা (艹) বাছাই (采) করে তুলে রান্না করা — সেই বাছাই করা পাতাই 'সবজি'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29045,11 +29095,16 @@
         {
           "component": "王",
           "meaning_bn": "রত্ন",
-          "role_bn": "বিরল রত্ন"
+          "role_bn": "বামের অংশ — মূল্য"
+        },
+        {
+          "component": "㐱",
+          "meaning_bn": "অদ্ভুত, কম পাওয়া",
+          "role_bn": "ডানপাশের অংশ — বিরল"
         }
       ],
       "vocabulary": [],
-      "story_bn": "রত্নের (王) বিরল দানা (珍) — 'বিরল' (珍)।",
+      "story_bn": "রত্নের (王) মতো খুব কমই পাওয়া যায় এমন অদ্ভুত (㐱) জিনিস যত্নে রাখা — সেই দুর্লভতাই 'বিরল'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29125,11 +29180,11 @@
         {
           "component": "卵",
           "meaning_bn": "ডিম",
-          "role_bn": "ডিমের চিহ্ন"
+          "role_bn": "পুরো ছবি — গোল আবরণে ভেতরের কণা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "ডিমের (卵) আকৃতি — 'ডিম' (卵)।",
+      "story_bn": "গোল মসৃণ খোলসের ভেতরে একটা ছোট্ট কণা টিকে আছে — একটাই ছবি: 'ডিম'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29200,11 +29255,16 @@
         {
           "component": "氵",
           "meaning_bn": "পানি",
-          "role_bn": "সরোবরের পানি"
+          "role_bn": "বামের অংশ — বড় জলাশয়"
+        },
+        {
+          "component": "胡",
+          "meaning_bn": "বিস্তৃত",
+          "role_bn": "ডানপাশের অংশ — চারপাশের জমি"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পানির (氵) সরোবর (湖) — 'সরোবর' (湖)।",
+      "story_bn": "চারপাশে জমি (胡) দিয়ে ঘেরা বিশাল শান্ত পানি (氵) — সেই বড় বেষ্টিত জলাশয়ই 'সরোবর'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29285,11 +29345,16 @@
         {
           "component": "口",
           "meaning_bn": "মুখ",
-          "role_bn": "খাওয়ার মুখ"
+          "role_bn": "বামের অংশ — খাওয়া"
+        },
+        {
+          "component": "契",
+          "meaning_bn": "আঘাত, গ্রহণ",
+          "role_bn": "ডানপাশের অংশ — ভেতরে নেওয়া"
         }
       ],
       "vocabulary": [],
-      "story_bn": "মুখে (口) খাওয়া (喫) — 'খাওয়া' (喫)।",
+      "story_bn": "মুখে (口) খাবার বা পানীয় তুলে ভেতরে (契) গ্রহণ করা — সেই গ্রহণই 'খাওয়া'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29368,14 +29433,9 @@
       },
       "components": [
         {
-          "component": "十",
-          "meaning_bn": "দশ",
-          "role_bn": "দশ"
-        },
-        {
-          "component": "一",
-          "meaning_bn": "সারি",
-          "role_bn": "সারি"
+          "component": "干",
+          "meaning_bn": "শুকনো কাঠি",
+          "role_bn": "পুরো ছবি — রোদে শুকানো"
         }
       ],
       "vocabulary": [
@@ -29385,7 +29445,7 @@
           "situation_bn": ""
         }
       ],
-      "story_bn": "দশ (十) সারি — 'নির্যাস' (干)।",
+      "story_bn": "রোদে শুকিয়ে পানি শেষ হয়ে গেছে, কাঠি আর নরম নেই — একটাই ছবি: 'শুকনো, শুকানো'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
@@ -29460,11 +29520,11 @@
         {
           "component": "虫",
           "meaning_bn": "পোকা",
-          "role_bn": "পোকের চিহ্ন"
+          "role_bn": "পুরো ছবি — বাঁকা দেহ ও ছোট মাথা"
         }
       ],
       "vocabulary": [],
-      "story_bn": "পোকার (虫) চিহ্ন — 'পোকা' (虫)।",
+      "story_bn": "মাথা ছোট্ট, দেহ বাঁকা বাঁকা, নিচে পা ছড়ানো — সামনাসামনি দেখা ছোট্ট প্রাণী: 'পোকা'।",
       "usage_note_bn": "",
       "list_source": "openjlpt",
       "categories": [
