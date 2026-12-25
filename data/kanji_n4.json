@@ -24821,7 +24821,7 @@
           "situation_bn": "নতুন খবর শুনলে"
         }
       ],
-      "story_bn": "কানের ছবি হুবহু এঁকে দিলেই 耳 — বাইরের বাঁকানো কান আর ভিতরের দাগগুলো চোখে দেখাই যাচ্ছে।",
+      "story_bn": "মাথার দুই পাশে বাঁকানো পর্দা, ভেতরে ঢোকে সব শব্দ — একটাই ছবি: \"কান\"। এই কাঞ্জি \"ji\" ধ্বনি দেয়।",
       "story_note_bn": "এটি মনে রাখার কৌশল (memory trick), Kanji র আসল ইতিহাস নয়।",
       "bridge": true,
       "level_note_bn": "এই Kanji কিছু list এ N5 তে, কিছু list এ N4 তে আছে — এটি একটি bridge Kanji (N5 ও N4 এর মাঝের ধাপ)।",
@@ -24855,6 +24855,20 @@
           ],
           "japanese_ruby": "<ruby>耳<rt>みみ</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
           "tts": "みみがいたいです।"
+        },
+        {
+          "japanese": "耳を澄まして音楽を聴きました。",
+          "reading": "みみ を すまして おんがく を ききました。",
+          "romaji": "Mimi o sumashite ongaku o kikimashita.",
+          "meaning_bn": "মনোযোগ দিয়ে গান শুনলাম।",
+          "meaningEn": "I listened carefully to the music.",
+          "ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
+          "tts": "みみをすましておんがくをききました",
+          "situationBn": "শ্রবণ ও গান",
+          "id": "k_n3_0358_s1",
+          "meaning_en": "I listened carefully to the music.",
+          "japanese_ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
+          "situation_bn": "শ্রবণ ও গান"
         }
       ],
       "stroke_order": {

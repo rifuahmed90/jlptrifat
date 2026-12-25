@@ -1912,7 +1912,7 @@
           "romaji": "",
           "meaning_bn": "শিল্পকলার প্রতি আমার গভীর আগ্রহ আছে।",
           "meaning_en": "I am deeply interested in art.",
-          "japanese_ruby": "私は<ruby>美術<rt>びじゅつ</rt></ruby>に<ruby>非常<rt>ひじょう</rt></ruby>な<ruby>関心<rt>かんしん</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いています。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>美術<rt>びじゅつ</rt></ruby>に<ruby>非常<rt>ひじょう</rt></ruby>な<ruby>関心<rt>かんしん</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いています。",
           "tts": "私は美術に非常な関心を抱いています。"
         },
         {
@@ -3272,7 +3272,7 @@
           "romaji": "",
           "meaning_bn": "আমি ধারণা করেছিলাম তার বয়স ৪০ হবে।",
           "meaning_en": "I guessed her to be 40.",
-          "japanese_ruby": "私は<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>を４０<ruby>歳<rt>さい</rt></ruby>と<ruby>見当<rt>けんとう</rt></ruby>をつけた。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>を４０<ruby>歳<rt>さい</rt></ruby>と<ruby>見当<rt>けんとう</rt></ruby>をつけた。",
           "tts": "私は彼女の年を４０歳と見当をつけた。"
         }
       ],
@@ -7154,7 +7154,7 @@
           "romaji": "",
           "meaning_bn": "যে মাঠে আমরা বল খেলে খেলতাম, সেখানে এখন সব জায়গায় ঘরবাড়ি হয়ে গেছে।",
           "meaning_en": "The field where we used to play ball is now all built up.",
-          "japanese_ruby": "私達がよく<ruby>野球<rt>やきゅう</rt></ruby>をして<ruby>遊<rt>あそ</rt></ruby>んだ<ruby>原<rt>はら</rt></ruby>は今すっかり<ruby>家<rt>いえ</rt></ruby>が建て込んでしまった。",
+          "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>がよく<ruby>野球<rt>やきゅう</rt></ruby>をして<ruby>遊<rt>あそ</rt></ruby>んだ<ruby>原<rt>はら</rt></ruby>は<ruby>今<rt>いま</rt></ruby>すっかり<ruby>家<rt>いえ</rt></ruby>が<ruby>建<rt>た</rt></ruby>て<ruby>込<rt>こ</rt></ruby>んでしまった。",
           "tts": "私達がよく野球をして遊んだ原は今すっかり家が建て込んでしまった。"
         }
       ],
@@ -8493,7 +8493,7 @@
           "romaji": "",
           "meaning_bn": "আমার সতর্কবাণীতে সে কোনো কান দেয়নি।",
           "meaning_en": "He paid no attention to my warning.",
-          "japanese_ruby": "彼は<ruby>私<rt>わたし</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>全<rt>まった</rt></ruby>く<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなかった。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>全<rt>まった</rt></ruby>く<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなかった。",
           "tts": "彼は私の警告に全く注意を払わなかった。"
         },
         {
@@ -10755,7 +10755,7 @@
           "romaji": "",
           "meaning_bn": "এখনই একজন কর্মীকে পাঠাচ্ছি।",
           "meaning_en": "I'll send someone up to help you now.",
-          "japanese_ruby": "今、誰か<ruby>係<rt>かか</rt></ruby>りの<ruby>者<rt>もの</rt></ruby>を差し向けます。",
+          "japanese_ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>誰<rt>だれ</rt></ruby>か<ruby>係<rt>かか</rt></ruby>りの<ruby>者<rt>もの</rt></ruby>を<ruby>差<rt>さ</rt></ruby>し<ruby>向<rt>む</rt></ruby>けます。",
           "tts": "今、誰か係りの者を差し向けます。"
         },
         {
@@ -12855,7 +12855,7 @@
           "romaji": "",
           "meaning_bn": "নো জাপানের একটি ঐতিহ্যবাহী শিল্পকলা।",
           "meaning_en": "Noh is a traditional Japanese art.",
-          "japanese_ruby": "<ruby>能<rt>のう</rt></ruby>は<ruby>伝統<rt>でんとう</rt></ruby>的な<ruby>日本<rt>にほん</rt></ruby>の<ruby>芸術<rt>げいじゅつ</rt></ruby>である。",
+          "japanese_ruby": "<ruby>能<rt>のう</rt></ruby>は<ruby>伝統<rt>でんとう</rt></ruby><ruby>的<rt>てき</rt></ruby>な<ruby>日本<rt>にほん</rt></ruby>の<ruby>芸術<rt>げいじゅつ</rt></ruby>である。",
           "tts": "能は伝統的な日本の芸術である。"
         }
       ],
@@ -14172,7 +14172,7 @@
           "romaji": "",
           "meaning_bn": "বলটা ছোট্ট নদীতে গড়িয়ে পড়ল।",
           "meaning_en": "The ball rolled into the stream.",
-          "japanese_ruby": "<ruby>球<rt>たま</rt></ruby>は<ruby>小川<rt>おがわ</rt></ruby>の中に<ruby>転<rt>ころ</rt></ruby>がり<ruby>込<rt>こ</rt></ruby>んだ。",
+          "japanese_ruby": "<ruby>球<rt>たま</rt></ruby>は<ruby>小川<rt>おがわ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>転<rt>ころ</rt></ruby>がり<ruby>込<rt>こ</rt></ruby>んだ。",
           "tts": "球は小川の中に転がり込んだ。"
         }
       ],
@@ -15534,7 +15534,7 @@
           "romaji": "",
           "meaning_bn": "তুমি যা-ই বলো, আমি তবুও মনে করি মতবাদটাই সঠিক।",
           "meaning_en": "For all you say, I still believe in the truth of the theory.",
-          "japanese_ruby": "あなたがなんと<ruby>言<rt>い</rt></ruby>おうと、私はやはりその<ruby>説<rt>せつ</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいと<ruby>思<rt>おも</rt></ruby>う。",
+          "japanese_ruby": "あなたがなんと<ruby>言<rt>い</rt></ruby>おうと、<ruby>私<rt>わたし</rt></ruby>はやはりその<ruby>説<rt>せつ</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいと<ruby>思<rt>おも</rt></ruby>う。",
           "tts": "あなたがなんと言おうと、私はやはりその説が正しいと思う。"
         }
       ],
@@ -17485,7 +17485,7 @@
           "romaji": "",
           "meaning_bn": "আমার সতর্কবাণীর দিকে সে কোনো খেয়ালই করেনি।",
           "meaning_en": "He paid no attention to my warning.",
-          "japanese_ruby": "彼は<ruby>私<rt>わたし</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>全<rt>まった</rt></ruby>く<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなかった。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>全<rt>まった</rt></ruby>く<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなかった。",
           "tts": "彼は私の警告に全く注意を払わなかった。"
         },
         {
@@ -18069,7 +18069,7 @@
           "romaji": "",
           "meaning_bn": "আমরা তার জন্য কেকের এক টুকরো রেখে দিয়েছিলাম।",
           "meaning_en": "We left him some cake.",
-          "japanese_ruby": "私達は<ruby>彼<rt>かれ</rt></ruby>に<ruby>少<rt>すこ</rt></ruby>しケーキを<ruby>残<rt>のこ</rt></ruby>してあげた。",
+          "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>は<ruby>彼<rt>かれ</rt></ruby>に<ruby>少<rt>すこ</rt></ruby>しケーキを<ruby>残<rt>のこ</rt></ruby>してあげた。",
           "tts": "私達は彼に少しケーキを残してあげた。"
         }
       ],
@@ -22019,7 +22019,7 @@
           "romaji": "",
           "meaning_bn": "তিনি একবারে তিন ধাপ করে সিঁড়ি ভাঙলেন।",
           "meaning_en": "He jumped up the steps three at a time.",
-          "japanese_ruby": "彼は<ruby>階段<rt>かいだん</rt></ruby>を<ruby>一度<rt>いちど</rt></ruby>に<ruby>三<rt>さん</rt></ruby><ruby>段<rt>だん</rt></ruby>ずつかけあがった。",
+          "japanese_ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>階段<rt>かいだん</rt></ruby>を<ruby>一度<rt>いちど</rt></ruby>に<ruby>三<rt>さん</rt></ruby><ruby>段<rt>だん</rt></ruby>ずつかけあがった。",
           "tts": "彼は階段を一度に三段ずつかけあがった。"
         },
         {
@@ -22029,7 +22029,7 @@
           "romaji": "",
           "meaning_bn": "আমি একবারে দুই ধাপ করে উপরে উঠে গেলাম।",
           "meaning_en": "I ran upstairs two steps at a time.",
-          "japanese_ruby": "私は<ruby>一度<rt>いちど</rt></ruby>に<ruby>２段<rt>にだん</rt></ruby><ruby>駆<rt>か</rt></ruby>け<ruby>上<rt>あ</rt></ruby>がった。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>一度<rt>いちど</rt></ruby>に<ruby>２段<rt>にだん</rt></ruby><ruby>駆<rt>か</rt></ruby>け<ruby>上<rt>あ</rt></ruby>がった。",
           "tts": "私は一度に２段駆け上がった。"
         }
       ],
@@ -29197,7 +29197,7 @@
           "romaji": "",
           "meaning_bn": "আমাদের আরও ১০ ডলার লাগবে।",
           "meaning_en": "We'll need an extra ten dollars.",
-          "japanese_ruby": "私たちは<ruby>余分<rt>よぶん</rt></ruby>に１０ドル<ruby>必要<rt>ひつよう</rt></ruby>だ。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>余分<rt>よぶん</rt></ruby>に１０ドル<ruby>必要<rt>ひつよう</rt></ruby>だ。",
           "tts": "私たちは余分に１０ドル必要だ。"
         },
         {
@@ -30052,7 +30052,7 @@
           "romaji": "",
           "meaning_bn": "ঝুঁকি না নিলে লাভও নেই।",
           "meaning_en": "Nothing ventured, nothing gained.",
-          "japanese_ruby": "<ruby>何<rt>なに</rt></ruby>の<ruby>冒険<rt>ぼうけん</rt></ruby>もしないなら、何も<ruby>得<rt>え</rt></ruby>られない。",
+          "japanese_ruby": "<ruby>何<rt>なに</rt></ruby>の<ruby>冒険<rt>ぼうけん</rt></ruby>もしないなら、<ruby>何<rt>なに</rt></ruby>も<ruby>得<rt>え</rt></ruby>られない。",
           "tts": "何の冒険もしないなら、何も得られない。"
         },
         {
@@ -34836,7 +34836,7 @@
           "romaji": "",
           "meaning_bn": "মেয়র আমাদের আবেদন কবুল করলেন।",
           "meaning_en": "The mayor granted our request.",
-          "japanese_ruby": "<ruby>市長<rt>しちょう</rt></ruby>は私達の<ruby>願<rt>ねが</rt></ruby>いを聞き入れてくれた。",
+          "japanese_ruby": "<ruby>市長<rt>しちょう</rt></ruby>は<ruby>私達<rt>わたしたち</rt></ruby>の<ruby>願<rt>ねが</rt></ruby>いを<ruby>聞<rt>き</rt></ruby>き<ruby>入<rt>い</rt></ruby>れてくれた。",
           "tts": "市長は私達の願いを聞き入れてくれた。"
         },
         {
@@ -34846,7 +34846,7 @@
           "romaji": "",
           "meaning_bn": "আমার স্বপ্ন প্যারিসে গিয়ে ছবি আঁকা শেখা।",
           "meaning_en": "My wish is to study painting in Paris.",
-          "japanese_ruby": "私の<ruby>願<rt>ねが</rt></ruby>いはパリで<ruby>絵<rt>え</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>をすることです。",
+          "japanese_ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>願<rt>ねが</rt></ruby>いはパリで<ruby>絵<rt>え</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>をすることです。",
           "tts": "私の願いはパリで絵の勉強をすることです。"
         }
       ],
@@ -39001,7 +39001,7 @@
           "situationBn": "পরিচ্ছন্নতা",
           "id": "k_n3_0340_s1",
           "meaning_en": "Let's wash our hands before eating.",
-          "japanese_ruby": "ご飯を<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いましょう。",
+          "japanese_ruby": "ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いましょう。",
           "situation_bn": "পরিচ্ছন্নতা"
         }
       ],
@@ -39315,7 +39315,7 @@
           "romaji": "",
           "meaning_bn": "তিনি তার সহায়তার জন্য তাকে ধন্যবাদ জানালেন।",
           "meaning_en": "He thanked her for her kind help.",
-          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>親切<rt>しんせつ</rt></ruby>な<ruby>助言<rt>じょげん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して彼は<ruby>礼<rt>れい</rt></ruby>を<ruby>述<rt>の</rt></ruby>べた。",
+          "japanese_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>親切<rt>しんせつ</rt></ruby>な<ruby>助言<rt>じょげん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>彼<rt>かれ</rt></ruby>は<ruby>礼<rt>れい</rt></ruby>を<ruby>述<rt>の</rt></ruby>べた。",
           "tts": "彼女の親切な助言に対して彼は礼を述べた。"
         },
         {
@@ -40827,98 +40827,6 @@
       "modified": true
     },
     {
-      "id": "k_n3_0358",
-      "character": "耳",
-      "strokes": 6,
-      "meaning_bn": "কান",
-      "meaning_en": "ear",
-      "meaning_display": "কান (ear)",
-      "on_reading": "ジ",
-      "on_romaji": "ji",
-      "kun_reading": "みみ",
-      "kun_romaji": "mimi",
-      "jlpt_level": "N3",
-      "radicals": "耳",
-      "radical_info": {
-        "radical_number": 128,
-        "radical_character": "耳",
-        "radical_name_en": "",
-        "radical_name_bn": "কান",
-        "explanation_bn": "এই কাঞ্জির মূল Radical হলো '耳' (কান)।"
-      },
-      "components": [
-        {
-          "component": "耳",
-          "meaning_bn": "কান",
-          "role_bn": "পুরো ছবি — শোনার অঙ্গ"
-        }
-      ],
-      "vocabulary": [
-        {
-          "id": "w_n5_0818",
-          "situation_tags": [
-            "daily_life"
-          ],
-          "situation_bn": "দৈনন্দিন কাজে"
-        },
-        {
-          "id": "w_n4_0495",
-          "situation_tags": [
-            "daily_life"
-          ],
-          "situation_bn": "দৈনন্দিন কাজে"
-        }
-      ],
-      "story_bn": "মাথার দুই পাশে বাঁকানো পর্দা, ভেতরে ঢোকে সব শব্দ — একটাই ছবি: \"কান\"। এই কাঞ্জি \"ji\" ধ্বনি দেয়।",
-      "usage_note_bn": "",
-      "list_source": "openjlpt",
-      "categories": [
-        "general"
-      ],
-      "reading_type": "both",
-      "on_tts": [
-        "ジ"
-      ],
-      "kun_tts": [
-        "みみ"
-      ],
-      "examples": [
-        {
-          "japanese": "耳を澄まして音楽を聴きました。",
-          "reading": "みみ を すまして おんがく を ききました。",
-          "romaji": "Mimi o sumashite ongaku o kikimashita.",
-          "meaning_bn": "মনোযোগ দিয়ে গান শুনলাম।",
-          "meaningEn": "I listened carefully to the music.",
-          "ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
-          "tts": "みみをすましておんがくをききました",
-          "situationBn": "শ্রবণ ও গান",
-          "id": "k_n3_0358_s1",
-          "meaning_en": "I listened carefully to the music.",
-          "japanese_ruby": "<ruby>耳<rt>みみ</rt></ruby>を<ruby>澄<rt>す</rt></ruby>まして<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>きました。",
-          "situation_bn": "শ্রবণ ও গান"
-        }
-      ],
-      "stroke_order": {
-        "types": [
-          "㇐",
-          "㇑a",
-          "㇐a",
-          "㇐a",
-          "㇀",
-          "㇑"
-        ],
-        "paths": [
-          "M20.25,20c3.03,0.85,6.17,0.58,9.24,0.21c14.62-1.76,31.45-3.95,48.12-5.06c3.33-0.22,6.59-0.2,9.89,0.35",
-          "M36.68,22.5c1.1,1.1,1.64,2.71,1.64,4.73c0,1.6-0.33,40.02-0.33,41.52",
-          "M39.5,35.5c6.75-0.88,24-2.75,32.25-3.25",
-          "M39.25,51.25c7-0.5,24.62-2.75,32.25-3",
-          "M17.25,71c0.75,1.12,2.01,1.81,3.75,1.5c7-1.25,48-8.75,58.75-10.75",
-          "M71,18.5c1,1,1.75,2.5,1.75,4.25c0,1.05,0.18,44.73,0.23,64.75c0.01,3.74,0.02,6.64,0.02,8.25"
-        ]
-      },
-      "modified": false
-    },
-    {
       "id": "k_n3_0359",
       "character": "頂",
       "strokes": 11,
@@ -40981,7 +40889,7 @@
           "romaji": "",
           "meaning_bn": "অবশেষে আমরা চূড়ায় পৌঁছালাম।",
           "meaning_en": "At last, we reached the summit.",
-          "japanese_ruby": "私達はついに<ruby>頂上<rt>ちょうじょう</rt></ruby>へたどり<ruby>着<rt>つ</rt></ruby>いた。",
+          "japanese_ruby": "<ruby>私達<rt>わたしたち</rt></ruby>はついに<ruby>頂上<rt>ちょうじょう</rt></ruby>へたどり<ruby>着<rt>つ</rt></ruby>いた。",
           "tts": "私達はついに頂上へたどり着いた。"
         },
         {

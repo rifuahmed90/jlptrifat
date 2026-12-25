@@ -76893,11 +76893,11 @@
         {
           "id": "k_n1_0752_s3",
           "japanese": "餓死者が出ないよう支援を。",
-          "reading": "がし者がでないようしえんを。",
+          "reading": "がししゃがでないようしえんを。",
           "romaji": "Gashisha ga denai yō shien o.",
           "meaning_bn": "যাতে কেউ ক্ষুধায় মরে না, সেজন্য সহায়তা দিন।",
           "meaning_en": "Provide aid so no one starves to death.",
-          "japanese_ruby": "<ruby>餓死<rt>がし</rt></ruby>者が<ruby>出<rt>で</rt></ruby>ないよう<ruby>支援<rt>しえん</rt></ruby>を。",
+          "japanese_ruby": "<ruby>餓死<rt>がし</rt></ruby><ruby>者<rt>しゃ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ないよう<ruby>支援<rt>しえん</rt></ruby>を。",
           "tts": "餓死者が出ないよう支援を。"
         }
       ],
@@ -93660,11 +93660,11 @@
         {
           "id": "k_n1_0933_s3",
           "japanese": "巌の上にも三年。",
-          "reading": "いわのうえにもさん年。",
+          "reading": "いわのうえにもさんねん。",
           "romaji": "Iwa no ue ni mo sannen.",
           "meaning_bn": "পাথরের ওপর তিন বছর ধৈর্য ধরে বসে থাকা।",
           "meaning_en": "Three years on a rock (perseverance).",
-          "japanese_ruby": "<ruby>巌<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にも<ruby>三<rt>さん</rt></ruby>年。",
+          "japanese_ruby": "<ruby>巌<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にも<ruby>三<rt>さん</rt></ruby><ruby>年<rt>ねん</rt></ruby>。",
           "tts": "巌の上にも三年。"
         }
       ],
@@ -106095,11 +106095,11 @@
         {
           "id": "k_n1_1067_s3",
           "japanese": "綜合的な判断が必要だ。",
-          "reading": "そうごう的なはんだんがひつようだ。",
+          "reading": "そうごうてきなはんだんがひつようだ。",
           "romaji": "Sōgō-teki na handan ga hitsuyō da.",
           "meaning_bn": "সমগ্র পরিস্থিতি বিবেচনা করে সিদ্ধান্ত প্রয়োজন।",
           "meaning_en": "Comprehensive judgment is needed.",
-          "japanese_ruby": "<ruby>綜合<rt>そうごう</rt></ruby>的な<ruby>判断<rt>はんだん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
+          "japanese_ruby": "<ruby>綜合<rt>そうごう</rt></ruby><ruby>的<rt>てき</rt></ruby>な<ruby>判断<rt>はんだん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
           "tts": "綜合的な判断が必要だ。"
         }
       ],
