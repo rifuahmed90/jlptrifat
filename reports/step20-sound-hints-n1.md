@@ -75,5 +75,5 @@ SRS/FSRS-6 ২১টি ওজন ও সূত্র, `state.srs` স্কি�
 
 ## ৬. Commit ও Push
 
-- প্রধান কমিট (কোড/ডেটা/বিল্ড/cache v127/চেক + রিপোর্ট): _পরবর্তী docs কমিটে হ্যাশ যোগ করা হবে_
+- প্রধান কমিট (কোড/ডেটা/বিল্ড/cache v127/চেক + রিপোর্ট): **`3affa9a`** (`3affa9a34240ad4a04e89849a9dae84f434c7972`) — `feat(step20): add verified sound-hint lines to 6 N1 kanji stories (v127)`
 - `git push origin master:main` দিয়ে push করা হয়েছে (ফলাফল চূড়ান্ত রিপ্লাইতে উল্লেখিত)।
