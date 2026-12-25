@@ -676,3 +676,13 @@
   }
 }
 
+
+@media (max-width: 430px) {
+  .flashcard-rate-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .flashcard-rate-row .btn {
+    height: 46px;
+    font-size: 12px;
+  }
+}

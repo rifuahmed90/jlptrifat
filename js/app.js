@@ -24,7 +24,6 @@ const FSRS_W = [
   1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014,
   1.8729, 0.5425, 0.0912, 0.0658, 0.1542,
 ];
-const FSRS_DEFAULT_W8 = FSRS_W[8]; // শুধু reference — ডিফল্ট ২১ ওজন অপরিবর্তিত
 const FSRS_REQUEST_RETENTION = 0.9;  // desired recall probability at review time
 const FSRS_DECAY = -FSRS_W[20];      // forgetting curve exponent (w20)
 const FSRS_FACTOR = Math.pow(FSRS_REQUEST_RETENTION, 1 / FSRS_DECAY) - 1;
@@ -140,14 +139,6 @@ function startOfTomorrowLocal(nowMs = Date.now()) {
   d.setHours(0, 0, 0, 0);
   d.setDate(d.getDate() + 1);
   return d.getTime();
-}
-
-/* শেখা FSRS ওজন (w8) ব্যবহারকারীর state.fsrsTuned থেকে বসানো/ডিফল্টে ফেরানো */
-function applyTunedFsrsWeights(fsrsTuned) {
-  const minW8 = Math.log(0.5);
-  const maxW8 = Math.log(6);
-  const w8 = Number(fsrsTuned && fsrsTuned.w8);
-  FSRS_W[8] = (fsrsTuned && Number.isFinite(w8) && w8 >= minW8 && w8 <= maxW8) ? w8 : FSRS_DEFAULT_W8;
 }
 
 /* রিভিউ বোতামের জন্য read-only interval preview (state বদলায় না) */
@@ -303,7 +294,6 @@ function freshState() {
     notes: {},
     practicedCounts: {},
     reviewLog: [],
-    fsrsTuned: null,
     userName: "",
   };
 }
@@ -312,7 +302,7 @@ function loadState() {
   const base = freshState();
   try {
     const raw = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    if (!raw || typeof raw !== "object") { applyTunedFsrsWeights(null); return base; }
+    if (!raw || typeof raw !== "object") return base;
     const unique = (arr) => [...new Set(Array.isArray(arr) ? arr : [])].filter((c) => byChar[c]);
     const pref = (value, fallback) => (typeof value === "boolean" ? value : fallback);
     const learned = unique(raw.learned);
@@ -347,9 +337,7 @@ function loadState() {
       }
     }
     const reviewLog = Array.isArray(raw.reviewLog) ? raw.reviewLog.slice(-400) : [];
-    const fsrsTuned = (raw.fsrsTuned && typeof raw.fsrsTuned === "object") ? raw.fsrsTuned : null;
-    // ব্যবহারকারীর শেখা ওজন (w8) localStorage-এর অগ্রগতির সাথেই ফিরিয়ে আনা হয়
-    applyTunedFsrsWeights(fsrsTuned);
+    /* পুরনো saved state-এ fsrsTuned থাকলে নিরাপদভাবে উপেক্ষা করা হয়; FSRS_W অপরিবর্তিত */
     return {
       learned,
       favorites: unique(raw.favorites),
@@ -377,11 +365,9 @@ function loadState() {
       notes,
       practicedCounts,
       reviewLog,
-      fsrsTuned,
       userName: typeof raw.userName === "string" ? raw.userName.trim().slice(0, 60) : "",
     };
   } catch {
-    applyTunedFsrsWeights(null);
     return base;
   }
 }
@@ -497,41 +483,6 @@ function recordSrsAnswer(char, isCorrect, grade) {
   if (state.reviewLog.length > 400) state.reviewLog = state.reviewLog.slice(-400);
 }
 
-/* আসল FSRS-এর মতো ইউজারের রিভিউ হিস্ট্রি থেকে প্যারামিটার টিউনিং।
-   Desired retention (৯০%) এর চেয়ে কম মনে থাকলে ইন্টারভাল বৃদ্ধি ধীর হয়,
-   বেশি মনে থাকলে দ্রুত হয় — প্রতি রানে সর্বোচ্চ ±১০% নিরাপদ পরিবর্তন। */
-
-function optimizeFsrsFromHistory() {
-  const log = Array.isArray(state.reviewLog) ? state.reviewLog : [];
-  const recent = log.slice(-200);
-  if (recent.length < 40) return false;
-  const recalls = recent.filter((e) => Number(e.g) >= 2).length;
-  const observed = recalls / recent.length;
-  const factor = observed / FSRS_REQUEST_RETENTION;
-  const step = Math.min(0.1, Math.max(-0.1, (factor - 1) / 2));
-  // success-path growth weight w8 scales the stability increment; +-10% per run,
-  // bounded to keep tuning safe (FSRS-6 w8 default 1.8722).
-  FSRS_W[8] = Math.min(Math.log(6), Math.max(Math.log(0.5), FSRS_W[8] * (1 + step)));
-  state.fsrsTuned = {
-    at: Date.now(),
-    reviews: log.length,
-    observed: Math.round(observed * 100) / 100,
-    step: Math.round(step * 1000) / 1000,
-    w8: Math.round(FSRS_W[8] * 1e6) / 1e6,
-  };
-  return true;
-}
-
-function maybeOptimizeFsrs() {
-  const log = Array.isArray(state.reviewLog) ? state.reviewLog : [];
-  const tuned = state.fsrsTuned;
-  const sinceLast = tuned ? log.length - (Number(tuned.reviews) || 0) : log.length;
-  if (log.length >= 40 && sinceLast >= 100) {
-    return optimizeFsrsFromHistory();
-  }
-  return false;
-}
-
 function mergeStates(local, remote) {
   if (!remote) return local;
   if (!local) return remote;
@@ -589,11 +540,6 @@ function mergeStates(local, remote) {
     .sort((a, b) => (Number(a.t) || 0) - (Number(b.t) || 0))
     .slice(-400);
 
-  const lTuned = local.fsrsTuned;
-  const rTuned = remote.fsrsTuned;
-  const fsrsTuned = ((Number(rTuned && rTuned.at) || 0) >= (Number(lTuned && lTuned.at) || 0)) ? (rTuned || lTuned || null) : (lTuned || rTuned || null);
-  applyTunedFsrsWeights(fsrsTuned);
-
   return {
     ...local,
     learned,
@@ -606,7 +552,6 @@ function mergeStates(local, remote) {
     notes,
     practicedCounts,
     reviewLog,
-    fsrsTuned,
     userName: (remote && typeof remote.userName === "string" && remote.userName.trim())
       ? remote.userName.trim()
       : (local.userName || ""),
@@ -658,8 +603,6 @@ function updateTopAvatar() {
 }
 
 function saveState() {
-  // পর্যাপ্ত নতুন রিভিউ জমা হলে FSRS প্যারামিটার অটো-টিউন হয় (রেট-লিমিটেড)
-  try { maybeOptimizeFsrs(); } catch {}
   window.state = state;
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -934,15 +877,13 @@ function render(animate = false) {
   document.body.classList.toggle("quiz-focus", isQuizActive);
 
   document.querySelectorAll(".nav-item").forEach((btn) => {
-    const navView = currentView === "settings"
-      ? "profile"
-      : currentView === "more"
-        ? "profile"
-        : currentView === "life"
-          ? "home"
-          : ["words", "radicals", "grammar", "reader", "printable", "confusable", "kana"].includes(currentView)
-            ? "browse"
-            : currentView;
+    const navView = (currentView === "settings" || currentView === "profile")
+      ? "more"
+      : currentView === "life"
+        ? "home"
+        : ["words", "radicals", "grammar", "printable", "confusable", "kana"].includes(currentView)
+          ? "browse"
+          : currentView;
     const active = btn.dataset.nav === navView;
     btn.classList.toggle("active", active);
     if (active) btn.setAttribute("aria-current", "page");
@@ -3833,7 +3774,6 @@ function resetProgress() {
   quiz = null;
   closeSheet();
   state = freshState();
-  applyTunedFsrsWeights(null);
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch {

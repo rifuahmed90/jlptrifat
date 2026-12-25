@@ -368,11 +368,16 @@ svg {
 
 .nav-item.active {
   color: var(--primary);
+  font-weight: 700;
+  background: rgba(124, 92, 255, 0.10);
+  box-shadow: inset 0 0 0 1px rgba(124, 92, 255, 0.26);
 }
 
 .nav-item.active .nav-icon {
   background: var(--primary-container);
   color: var(--primary);
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 2px rgba(124, 92, 255, 0.22);
 }
 
 .nav-item:active .nav-icon {
@@ -5085,7 +5090,7 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 
 .flashcard-rate-row {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
   margin-top: 16px;
   width: 100%;
@@ -5166,11 +5171,30 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 
 .flashcard-rate-row .btn {
   height: 48px;
-  font-size: 11.5px;
+  min-width: 0;
+  font-size: 11px;
   font-weight: 700;
   flex-direction: column;
-  gap: 2px;
-  padding: 0 2px;
+  gap: 1px;
+  padding: 4px 2px;
+  white-space: normal;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.flashcard-rate-row .btn span,
+.flashcard-rate-row .btn small {
+  display: block;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.flashcard-rate-row .btn small {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.85;
 }
 
 /* ============================================================
@@ -5635,8 +5659,34 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
-  .topbar, .bottom-nav, .no-print, .sheet-scrim, .sheet, .snackbar {
+  .topbar, .bottom-nav, .no-print, .sheet-scrim, .snackbar,
+  .sheet-handle, .sheet-top-nav-group, .sheet-close-btn, .sheet .icon-btn {
     display: none !important;
+  }
+  body.sheet-open .view {
+    display: none !important;
+  }
+  .sheet, .sheet.open {
+    position: static !important;
+    display: block !important;
+    transform: none !important;
+    visibility: visible !important;
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .sheet * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
   .app-shell, .view, .school-sheet-scroll-wrap {
     padding: 0 !important;

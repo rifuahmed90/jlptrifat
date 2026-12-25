@@ -1158,10 +1158,7 @@ function renderHome() {
     <section class="srs-card ${dueList.length ? "is-due" : ""}">
       <div class="srs-head">
         <span class="srs-badge">${icon(dueList.length ? "refresh" : "check", 13)} Spaced Repetition (FSRS)</span>
-        <span class="small muted">${dueList.length} due${(() => {
-          const tuned = state.fsrsTuned;
-          return tuned ? ` · অ্যাডাপটিভ টিউনড ✓` : "";
-        })()}</span>
+        <span class="small muted">${dueList.length} due</span>
       </div>
       <h3>${dueList.length ? "আজকের রিভিশন প্রস্তুত" : "সব রিভিশন সম্পন্ন!"}</h3>
       <p>${dueList.length ? "ভুলে যাওয়ার আগেই এই কাঞ্জিগুলো রিভিশন দিয়ে স্মৃতিতে স্থায়ী করুন।" : "দারুন! আজকের মতো সব রিভিশন শেষ। নতুন কাঞ্জি শিখুন অথবা কুইজ খেলুন।"}</p>
@@ -5316,24 +5313,20 @@ function renderQuizActive() {
         ${revealed ? `
           <div class="flashcard-rate-row">
             <button class="btn danger" data-action="flashcard-rate" data-rating="again">
-              ${icon("x", 16)}
-              <span>Again · ভুলে গেছি (1)</span>
-              <small style="font-size:9px;opacity:0.8">${previews.again} · সেশনে আবার আসবে</small>
+              <span>ভুল (1)</span>
+              <small>${previews.again}</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="hard">
-              ${icon("alert", 16)}
-              <span>Hard · কষ্টে মনে পড়েছে (2)</span>
-              <small style="font-size:9px;opacity:0.8">${previews.hard}</small>
+              <span>কষ্ট (2)</span>
+              <small>${previews.hard}</small>
             </button>
             <button class="btn primary" data-action="flashcard-rate" data-rating="good">
-              ${icon("check", 16)}
-              <span>Good · মনে আছে (3)</span>
-              <small style="font-size:9px;opacity:0.8">${previews.good}</small>
+              <span>মনে আছে (3)</span>
+              <small>${previews.good}</small>
             </button>
             <button class="btn tonal" data-action="flashcard-rate" data-rating="easy">
-              ${icon("sparkles", 16)}
-              <span>Easy · খুব সহজ (4)</span>
-              <small style="font-size:9px;opacity:0.8">${previews.easy}</small>
+              <span>সহজ (4)</span>
+              <small>${previews.easy}</small>
             </button>
             <button type="button" class="srs-info-btn" data-action="toggle-srs-info" aria-label="রিভিশন অ্যালগরিদম সম্পর্কে জানুন" title="রিভিশন অ্যালগরিদম">ℹ️</button>
           </div>

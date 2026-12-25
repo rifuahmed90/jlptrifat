@@ -75,7 +75,6 @@
       prefs: localState.prefs || { ruby: true, reading: true, translation: true },
       srs: localState.srs || {},
       reviewLog: Array.isArray(localState.reviewLog) ? localState.reviewLog.slice(-400) : [],
-      fsrsTuned: localState.fsrsTuned || null,
       userEmail: String((currentUser && currentUser.email) || "").slice(0, 200),
       userName: String((currentUser && currentUser.displayName) || "").slice(0, 100),
     };
@@ -93,7 +92,6 @@
         prefs: data.prefs || {},
         srs: data.srs || {},
         reviewLog: data.reviewLog || [],
-        fsrsTuned: data.fsrsTuned || null,
       });
     } catch {
       return "";
