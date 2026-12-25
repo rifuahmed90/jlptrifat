@@ -27,7 +27,7 @@ var DATA_META = globalThis.DATA_META = {
     "count": 214
   },
   "words": 8030,
-  "generated": "2026-12-25T05:32:50.974Z"
+  "generated": "2026-12-25T05:33:42.901Z"
 };
 
 var TAXONOMY = globalThis.TAXONOMY = {
