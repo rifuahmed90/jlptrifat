@@ -480,7 +480,7 @@ function recordSrsAnswer(char, isCorrect, grade) {
 
   // রিভিউ লগ — ভবিষ্যতে FSRS ওয়েট অপটিমাইজেশনের জন্য (সর্বশেষ ৪০০টি)
   if (!Array.isArray(state.reviewLog)) state.reviewLog = [];
-  state.reviewLog.push({ t: now, g, d: Math.round(next.d * 100) / 100, s: Math.round(next.s * 100) / 100 });
+  state.reviewLog.push({ t: now, c: char, g, d: Math.round(next.d * 100) / 100, s: Math.round(next.s * 100) / 100 });
   if (state.reviewLog.length > 400) state.reviewLog = state.reviewLog.slice(-400);
 }
 
@@ -2170,6 +2170,35 @@ function startKanaQuiz() {
   window.scrollTo(0, 0);
 }
 
+/* ---------- Weak-spot helpers ( kevala state.reviewLog thiene derived; kono state format badal na ) ---------- */
+function weakSpotCounts(days = 7) {
+  const cutoff = Date.now() - days * 24 * 3600 * 1000;
+  const counts = new Map();
+  for (const e of (Array.isArray(state.reviewLog) ? state.reviewLog : [])) {
+    if (Number(e.g) !== 1 || Number(e.t) < cutoff) continue;
+    const ch = e.c || "";
+    if (ch && byChar[ch]) counts.set(ch, (counts.get(ch) || 0) + 1);
+  }
+  return counts;
+}
+
+function weeklyWeakSpotChars() {
+  return [...weakSpotCounts(7).entries()]
+    .sort((a, b) => b[1] - a[1])
+    .map(([ch]) => ch);
+}
+
+function startWeakSpotReview() {
+  const chars = weeklyWeakSpotChars();
+  let pool = chars.map((c) => byChar[c]).filter(Boolean).slice(0, 20);
+  if (!pool.length) pool = srsDueKanji();
+  if (!pool.length) {
+    snackbar("দুর্বল বিন্দু বা রিভিশন বাকি নেই!", "check");
+    return;
+  }
+  startQuiz("all", "flashcard", "all", pool, { gradeSrs: true, weakSpot: true });
+}
+
 function startConfusableQuiz(charsStr) {
   let poolChars = [];
   if (charsStr) {
@@ -2183,7 +2212,12 @@ function startConfusableQuiz(charsStr) {
       }
     }
   }
-  const uniqueChars = [...new Set(poolChars)];
+  /* ভুল হয়েছে এমন যমজ কাঞ্জি আগে আসবে (সাপ্তাহিক weak-spot থেকে) */
+  let uniqueChars = [...new Set(poolChars)];
+  if (!charsStr) {
+    const weakSet = new Set(weeklyWeakSpotChars());
+    uniqueChars.sort((a, b) => (weakSet.has(b) ? 1 : 0) - (weakSet.has(a) ? 1 : 0));
+  }
   const pool = uniqueChars.map((c) => byChar[c]).filter(Boolean);
   if (!pool.length) {
     snackbar("কোনো যমজ কাঞ্জি পাওয়া যায়নি!", "info");
@@ -3364,7 +3398,9 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
   pool = gradeSrs ? pool.slice(0, questionCount) : shuffle(pool).slice(0, questionCount);
   if (!pool.length) return;
 
+  const REVIEW_KINDS = ["meaning", "reading", "writing", "sentence"];
   const questions = pool.map((k, idx) => {
+    const reviewKind = (gradeSrs && mode === "flashcard") ? REVIEW_KINDS[idx % REVIEW_KINDS.length] : null;
     let answer = "";
     let promptText = "";
     let promptEn = "";
@@ -3599,6 +3635,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
       strokes: k.strokes,
       twinTipBn: confusableQuiz ? ((twinTipMap && twinTipMap[k.char]) || "") : "",
       twinChars: (confusableQuiz && twinPartnerMap && twinPartnerMap[k.char]) ? [...twinPartnerMap[k.char], k.char] : null,
+      reviewKind,
       options: shuffle([answer, ...finalDistractors]),
     };
   });
@@ -3656,6 +3693,30 @@ function answerQuestion(selected) {
     selected,
     mondaiType: q.mondaiType || "",
   });
+
+  /* Weak-spot loop: graded review-এ ভুল হলে একই session-এ কার্ডটি আবার আসবে */
+  if (quiz.gradeSrs && !isRight) {
+    if (!quiz.lapsedChars || typeof quiz.lapsedChars !== "object") quiz.lapsedChars = {};
+    if (!quiz.lapsedChars[q.char] && quiz.questions.length < (quiz.poolChars.length || 10) + 12) {
+      quiz.lapsedChars[q.char] = true;
+      quiz.questions.push(q);
+    }
+  }
+  /* Confusable: ঠিক যে কাঞ্জিতে ভুল হয়েছে সেটাই লক্ষ্য; ভুল বিকল্পটিও পরিচয়ের জন্য ফিরবে */
+  if (quiz.confusableQuiz && !isRight) {
+    if (!quiz.confusableMisses || typeof quiz.confusableMisses !== "object") quiz.confusableMisses = {};
+    quiz.confusableMisses[q.char] = (quiz.confusableMisses[q.char] || 0) + 1;
+    if (!quiz.lapsedChars || typeof quiz.lapsedChars !== "object") quiz.lapsedChars = {};
+    if (!quiz.lapsedChars[q.char] && quiz.questions.length < (quiz.poolChars.length || 10) + 12) {
+      quiz.lapsedChars[q.char] = true;
+      const wrongKanji = typeof selected === "string" && byChar[selected] ? byChar[selected] : null;
+      quiz.questions.push(q);
+      if (wrongKanji && wrongKanji.char !== q.char && !quiz.questions.some((x) => x.char === wrongKanji.char)) {
+        const twinQ = { ...q, char: wrongKanji.char, answer: wrongKanji.char, meaning: primaryMeaning(wrongKanji), meaningEn: secondaryMeaning(wrongKanji) };
+        quiz.questions.push(twinQ);
+      }
+    }
+  }
 
   saveState();
   persistActiveQuiz();
@@ -4597,6 +4658,9 @@ function handleAction(event) {
       snackbar("নোট মুছে ফেলা হয়েছে", "trash");
       break;
     }
+    case "start-weak-spot-review":
+      startWeakSpotReview();
+      break;
     case "start-srs-review":
       startSrsReview();
       break;

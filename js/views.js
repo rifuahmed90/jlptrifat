@@ -1162,6 +1162,26 @@ function renderHome() {
       <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">Quiz accuracy</span></div>
     </div>
 
+    ${(() => {
+      const weakChars = (typeof weeklyWeakSpotChars === "function") ? weeklyWeakSpotChars() : [];
+      if (!weakChars.length) return "";
+      return `
+        <section class="weak-spot-card">
+          <div class="srs-head">
+            <span class="srs-badge">🎯 সাপ্তাহিক দুর্বল বিন্দু (${weakChars.length})</span>
+            <span class="small muted">ভুল উত্তর আগামীকাল আবার আসবে</span>
+          </div>
+          <div class="srs-chips">
+            ${weakChars.slice(0, 10).map((ch) => `<button type="button" class="srs-chip" data-action="open-kanji" data-char="${ch}" lang="ja">${ch}</button>`).join("")}
+            ${weakChars.length > 10 ? `<span class="small muted">+${weakChars.length - 10}</span>` : ""}
+          </div>
+          <button type="button" class="btn tonal wide" data-action="start-weak-spot-review">
+            ${icon("refresh", 15)} দুর্বল বিন্দু অনুশীলন (${weakChars.length})
+          </button>
+        </section>
+      `;
+    })()}
+
     <section class="srs-card ${dueList.length ? "is-due" : ""}">
       <div class="srs-head">
         <span class="srs-badge">${icon(dueList.length ? "refresh" : "check", 13)} Spaced Repetition (FSRS)</span>
@@ -5203,7 +5223,14 @@ function renderQuizActive() {
 
   if (quiz.mode === "flashcard") {
     const revealed = !!quiz.revealed;
+    const kind = q.reviewKind || "meaning";
+    const kindLabel = kind === "reading" ? "পাঠ" : kind === "writing" ? "লেখা" : kind === "sentence" ? "বাক্য" : "অর্থ";
     const k = byChar[q.char] || q;
+    const ex0 = (k.examples || [])[0] || null;
+    const readingPrompt = (getEffectiveKunList && getEffectiveKunList(k)[0]) || (k.kun && k.kun[0]) || (k.on && k.on[0]) || "";
+    const sentenceFront = ex0 && ex0.japanese && ex0.japanese.includes(k.char)
+      ? ex0.japanese.replace(k.char, "＿＿")
+      : "";
     const previews = (typeof srsPreviewForChar === "function")
       ? srsPreviewForChar(q.char)
       : { again: "—", hard: "—", good: "—", easy: "—" };
@@ -5223,6 +5250,7 @@ function renderQuizActive() {
         <div class="flashcard-box ${revealed ? "revealed" : ""}">
           <div class="flashcard-top-bar">
             <span class="level-badge ${q.level}">JLPT ${q.level}${q.strokes ? ` · ${strokesText(q.strokes)}` : ""}</span>
+            ${q.reviewKind ? `<span class="chip-pill">${kindLabel}</span>` : ""}
             ${revealed ? `
               <button type="button" class="stage-pill-btn" data-action="speak" data-text="${escapeHtml(cardTts)}" title="উচ্চারণ শুনুন (S)">
                 ${icon("volume", 13)} শুনুন
@@ -5230,11 +5258,24 @@ function renderQuizActive() {
             ` : ""}
           </div>
 
-          <div class="flashcard-char" lang="ja">${q.char}</div>
+          ${kind === "writing" ? `
+            <div class="flashcard-meaning-front">
+              <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
+              ${readingPrompt ? `<div class="flashcard-meaning-en" lang="ja">${escapeHtml(kataToHiraStr(cleanReading(readingPrompt.split(".")[0])))}</div>` : ""}
+              <div class="flashcard-hint" style="margin-top:6px">এই অর্থ ও পাঠের কাঞ্জিটি মনে করে লিখুন</div>
+            </div>
+          ` : kind === "sentence" && sentenceFront ? `
+            <div class="flashcard-meaning-front" lang="ja">
+              <div class="flashcard-meaning" style="font-size:20px">${escapeHtml(sentenceFront)}</div>
+              <div class="flashcard-hint" style="margin-top:6px">ফাঁকা জায়গায় কোন কাঞ্জি বসবে?</div>
+            </div>
+          ` : `
+            <div class="flashcard-char" lang="ja">${q.char}</div>
+          `}
 
           ${!revealed ? `
             <div class="flashcard-hint">
-              ${icon("sparkles", 15)} প্রথমে অর্থ ও পাঠ নিজে মনে করুন, তারপর উত্তর দেখুন
+              ${icon("sparkles", 15)} প্রথমে নিজে মনে করুন (${kindLabel}), তারপর উত্তর দেখুন
             </div>
             <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:10px">
               ${icon("eye", 16)} মনে করে উত্তর দেখাও

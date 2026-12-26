@@ -9830,3 +9830,5 @@ button.srs-chip:hover {
 .recall-story-box { margin-top: 8px; padding: 10px 12px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); font-size: 13px; line-height: 1.6; color: var(--text-2); text-align: left; display: flex; flex-direction: column; gap: 8px; }
 .recall-own-note { color: var(--text); }
 .recall-own-note strong, .recall-app-story strong { color: var(--primary); }
+
+.weak-spot-card { margin-bottom: 14px; padding: 14px 16px; border-radius: 20px; background: rgba(244, 67, 54, 0.06); border: 1px solid rgba(244, 67, 54, 0.24); }
