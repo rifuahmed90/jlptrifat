@@ -24,7 +24,19 @@ const splitReadings = (value) => String(value || "")
 
 /* One shared vocabulary registry: N5 through N1. */
 const vocab = new Map();
+/* Duplicate vocab guard: id ও natural key (word+reading) দুটোতেই ডুপ্লিকেট নিষিদ্ধ */
 const allVocabList = allLevels.flatMap((lvl) => lvl.vocabulary || []);
+{
+  const seenIds = new Set();
+  const seenWordReading = new Map();
+  for (const item of allVocabList) {
+    if (seenIds.has(item.id)) throw new Error(`Duplicate vocab id: ${item.id}`);
+    seenIds.add(item.id);
+    const key = `${item.word}|${item.reading || ""}`;
+    if (seenWordReading.has(key)) throw new Error(`Duplicate vocab (word+reading): ${key} (${seenWordReading.get(key)} / ${item.id})`);
+    seenWordReading.set(key, item.id);
+  }
+}
 for (const item of allVocabList) {
   vocab.set(item.id, {
     id: item.id,

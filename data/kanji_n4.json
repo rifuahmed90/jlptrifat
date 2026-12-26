@@ -4,7 +4,7 @@
     "version": "1.3",
     "updated": "2026-11-01",
     "kanji_count": 167,
-    "unique_word_count": 1180,
+    "unique_word_count": 1111,
     "example_sentence_count": 333,
     "notes_bn": [
       "N4-এর কোনো সরকারি Kanji তালিকা নেই; এখানে 166টি সাধারণ তালিকার Kanji + ১টি অতিরিক্ত (耳) আছে; 23টি Kanji \"bridge\" চিহ্নিত — N5 পড়া শেষ করে এগুলো শেখা সুবিধাজনক বা N5 শব্দভাণ্ডারে আগে থেকেই আছে।",
@@ -24927,7 +24927,7 @@
       "word": "口",
       "reading": "くち",
       "romaji": "kuchi",
-      "meaning_bn": "মুখ",
+      "meaning_bn": "মুখ; খোলা অংশ, প্রবেশমুখ",
       "meaning_en": "Mouth",
       "type": "Kun",
       "topics": [],
@@ -24941,11 +24941,13 @@
       "word": "入口",
       "reading": "いりぐち",
       "romaji": "iriguchi",
-      "meaning_bn": "প্রবেশদ্বার",
+      "meaning_bn": "প্রবেশপথ",
       "meaning_en": "Entrance",
       "type": "Kun",
       "topics": [
-        "transport"
+        "transport",
+        "direction_position",
+        "places"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>入口<rt>いりぐち</rt></ruby>",
@@ -24961,7 +24963,9 @@
       "meaning_en": "Exit",
       "type": "Kun",
       "topics": [
-        "transport"
+        "transport",
+        "direction_position",
+        "places"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>出口<rt>でぐち</rt></ruby>",
@@ -25051,7 +25055,7 @@
       "word": "夕方",
       "reading": "ゆうがた",
       "romaji": "yuugata",
-      "meaning_bn": "সন্ধ্যা",
+      "meaning_bn": "বিকেল, সন্ধ্যা ঘনিয়ে আসা",
       "meaning_en": "Evening",
       "type": "Kun",
       "topics": [],
@@ -25190,7 +25194,9 @@
       "meaning_bn": "দক্ষ / পটু",
       "meaning_en": "Skillful",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "adjectives"
+      ],
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>上手<rt>じょうず</rt></ruby>",
       "tts": "じょうず",
@@ -25231,7 +25237,7 @@
       "word": "文章",
       "reading": "ぶんしょう",
       "romaji": "bunshou",
-      "meaning_bn": "বাক্য / লেখা",
+      "meaning_bn": "বাক্য, রচনা / লেখা",
       "meaning_en": "Sentence, text",
       "type": "On",
       "topics": [
@@ -25367,10 +25373,12 @@
       "word": "正午",
       "reading": "しょうご",
       "romaji": "shougo",
-      "meaning_bn": "ঠিক দুপুর; দুপুর (১২টা)",
+      "meaning_bn": "ঠিক দুপুর",
       "meaning_en": "Midday, noon; noon, mid-day",
       "type": "On; n",
-      "topics": [],
+      "topics": [
+        "time"
+      ],
       "part_of_speech": "noun; n, adv",
       "word_ruby": "<ruby>正午<rt>しょうご</rt></ruby>",
       "tts": "しょうご",
@@ -25615,7 +25623,10 @@
       "meaning_bn": "সুস্থ / ভালো",
       "meaning_en": "Healthy, well",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "health_feelings",
+        "adjectives"
+      ],
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>元気<rt>げんき</rt></ruby>",
       "tts": "げんき",
@@ -25670,7 +25681,7 @@
       "word": "公園",
       "reading": "こうえん",
       "romaji": "kouen",
-      "meaning_bn": "পার্ক",
+      "meaning_bn": "পার্ক, উদ্যান",
       "meaning_en": "Park",
       "type": "On",
       "topics": [],
@@ -25760,7 +25771,7 @@
       "word": "少し",
       "reading": "すこし",
       "romaji": "sukoshi",
-      "meaning_bn": "অল্প একটু",
+      "meaning_bn": "অল্প, কিছুটা",
       "meaning_en": "A little, a few",
       "type": "Kun",
       "topics": [],
@@ -25774,7 +25785,7 @@
       "word": "少ない",
       "reading": "すくない",
       "romaji": "sukunai",
-      "meaning_bn": "কম",
+      "meaning_bn": "কম, অল্প কয়েকটি",
       "meaning_en": "Few, scarce",
       "type": "Kun",
       "topics": [],
@@ -25904,11 +25915,12 @@
       "word": "読み方",
       "reading": "よみかた",
       "romaji": "yomikata",
-      "meaning_bn": "পড়ার নিয়ম",
+      "meaning_bn": "পড়ার নিয়ম / উচ্চারণ",
       "meaning_en": "Way of reading",
       "type": "Kun",
       "topics": [
-        "school_study"
+        "school_study",
+        "language"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>読み方<rt>よみかた</rt></ruby>",
@@ -25984,7 +25996,7 @@
       "word": "止まる",
       "reading": "とまる",
       "romaji": "tomaru",
-      "meaning_bn": "থামা",
+      "meaning_bn": "থামা; থেমে যাওয়া",
       "meaning_en": "To stop, come to a halt",
       "type": "Kun",
       "topics": [
@@ -26108,7 +26120,7 @@
       "word": "古い",
       "reading": "ふるい",
       "romaji": "furui",
-      "meaning_bn": "পুরনো",
+      "meaning_bn": "পুরনো (মানুষের ক্ষেত্রে নয়)",
       "meaning_en": "Old (for things)",
       "type": "Kun",
       "topics": [],
@@ -26230,7 +26242,7 @@
       "word": "広い",
       "reading": "ひろい",
       "romaji": "hiroi",
-      "meaning_bn": "প্রশস্ত / চওড়া",
+      "meaning_bn": "প্রশস্ত; বিস্তৃত",
       "meaning_en": "Wide, spacious",
       "type": "Kun",
       "topics": [],
@@ -26260,7 +26272,7 @@
       "word": "背広",
       "reading": "せびろ",
       "romaji": "sebiro",
-      "meaning_bn": "স্যুট",
+      "meaning_bn": "স্যুট (ব্যবসায়িক পোশাক)",
       "meaning_en": "Business suit",
       "type": "Kun",
       "topics": [
@@ -26522,7 +26534,7 @@
       "word": "写真",
       "reading": "しゃしん",
       "romaji": "shashin",
-      "meaning_bn": "ছবি / ফটো",
+      "meaning_bn": "ছবি, ফটোগ্রাফ",
       "meaning_en": "Photograph",
       "type": "On",
       "topics": [
@@ -26572,7 +26584,8 @@
       "meaning_en": "last year",
       "type": "On",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>去年<rt>きょねん</rt></ruby>",
@@ -26612,7 +26625,7 @@
       "word": "漢字",
       "reading": "かんじ",
       "romaji": "kanji",
-      "meaning_bn": "কানজি / চীনা অক্ষর",
+      "meaning_bn": "কাঞ্জি, চীনা অক্ষর",
       "meaning_en": "kanji character",
       "type": "On",
       "topics": [
@@ -26749,7 +26762,7 @@
       "word": "町",
       "reading": "まち",
       "romaji": "machi",
-      "meaning_bn": "শহর / এলাকা",
+      "meaning_bn": "শহর, নগর",
       "meaning_en": "town / city",
       "type": "Kun",
       "topics": [],
@@ -26825,7 +26838,7 @@
       "word": "花見",
       "reading": "はなみ",
       "romaji": "hanami",
-      "meaning_bn": "চেরি ফুল দেখা",
+      "meaning_bn": "চেরি ফুল দেখা উৎসব",
       "meaning_en": "cherry-blossom viewing",
       "type": "Kun",
       "topics": [
@@ -26844,7 +26857,9 @@
       "meaning_bn": "আতশবাজি",
       "meaning_en": "fireworks",
       "type": "Kun; n",
-      "topics": [],
+      "topics": [
+        "nature_weather"
+      ],
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>花火<rt>はなび</rt></ruby>",
       "tts": "はなび",
@@ -26869,7 +26884,7 @@
       "word": "赤",
       "reading": "あか",
       "romaji": "aka",
-      "meaning_bn": "লাল (রং)",
+      "meaning_bn": "লাল",
       "meaning_en": "red (colour)",
       "type": "Kun",
       "topics": [],
@@ -27051,7 +27066,7 @@
       "word": "仕事",
       "reading": "しごと",
       "romaji": "shigoto",
-      "meaning_bn": "কাজ / চাকরি",
+      "meaning_bn": "চাকরি, কাজ",
       "meaning_en": "job / work",
       "type": "On",
       "topics": [
@@ -27113,7 +27128,7 @@
       "word": "兄",
       "reading": "あに",
       "romaji": "ani",
-      "meaning_bn": "(নিজের) বড় ভাই",
+      "meaning_bn": "বড় ভাই (বিনীত)",
       "meaning_en": "(my) older brother",
       "type": "Kun",
       "topics": [
@@ -27227,7 +27242,8 @@
       "meaning_en": "conversation",
       "type": "On",
       "topics": [
-        "school_study"
+        "school_study",
+        "language"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>会話<rt>かいわ</rt></ruby>",
@@ -27239,7 +27255,7 @@
       "word": "同じ",
       "reading": "おなじ",
       "romaji": "onaji",
-      "meaning_bn": "একই",
+      "meaning_bn": "একই, সমান",
       "meaning_en": "same",
       "type": "Kun",
       "topics": [],
@@ -27500,7 +27516,9 @@
       "meaning_bn": "সাইকেল",
       "meaning_en": "bicycle",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "transport"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>",
       "tts": "じてんしゃ",
@@ -27514,7 +27532,9 @@
       "meaning_bn": "মোটরগাড়ি",
       "meaning_en": "automobile / car",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "transport"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>自動車<rt>じどうしゃ</rt></ruby>",
       "tts": "じどうしゃ",
@@ -27567,7 +27587,7 @@
       "word": "茶色",
       "reading": "ちゃいろ",
       "romaji": "chairo",
-      "meaning_bn": "বাদামি",
+      "meaning_bn": "বাদামি রঙ",
       "meaning_en": "brown",
       "type": "Kun",
       "topics": [],
@@ -27613,7 +27633,7 @@
       "word": "体",
       "reading": "からだ",
       "romaji": "karada",
-      "meaning_bn": "শরীর",
+      "meaning_bn": "শরীর, দেহ",
       "meaning_en": "body",
       "type": "Kun",
       "topics": [],
@@ -27725,7 +27745,8 @@
       "meaning_en": "library",
       "type": "On",
       "topics": [
-        "school_study"
+        "school_study",
+        "places"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>図書館<rt>としょかん</rt></ruby>",
@@ -27817,7 +27838,8 @@
       "meaning_en": "company president",
       "type": "On",
       "topics": [
-        "work"
+        "work",
+        "people_family"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>",
@@ -27863,7 +27885,8 @@
       "meaning_en": "word / language",
       "type": "Kun",
       "topics": [
-        "school_study"
+        "school_study",
+        "language"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>言葉<rt>ことば</rt></ruby>",
@@ -27982,7 +28005,7 @@
       "word": "近い",
       "reading": "ちかい",
       "romaji": "chikai",
-      "meaning_bn": "কাছে",
+      "meaning_bn": "কাছে, নিকটে",
       "meaning_en": "near / close",
       "type": "Kun",
       "topics": [],
@@ -27996,7 +28019,7 @@
       "word": "近く",
       "reading": "ちかく",
       "romaji": "chikaku",
-      "meaning_bn": "কাছাকাছি / কাছে",
+      "meaning_bn": "কাছে, নিকটে",
       "meaning_en": "near / nearby",
       "type": "Kun",
       "topics": [],
@@ -28100,7 +28123,7 @@
       "word": "青",
       "reading": "あお",
       "romaji": "ao",
-      "meaning_bn": "নীল (রং)",
+      "meaning_bn": "নীল",
       "meaning_en": "blue (colour)",
       "type": "Kun",
       "topics": [],
@@ -28186,7 +28209,7 @@
       "word": "音楽",
       "reading": "おんがく",
       "romaji": "ongaku",
-      "meaning_bn": "গান / সংগীত",
+      "meaning_bn": "সংগীত, গান-বাজনা",
       "meaning_en": "music",
       "type": "On",
       "topics": [],
@@ -28232,7 +28255,7 @@
       "word": "地下鉄",
       "reading": "ちかてつ",
       "romaji": "chikatetsu",
-      "meaning_bn": "পাতাল রেল",
+      "meaning_bn": "পাতাল রেল / মেট্রো",
       "meaning_en": "Subway",
       "type": "On",
       "topics": [
@@ -28313,7 +28336,9 @@
       "meaning_bn": "বিখ্যাত",
       "meaning_en": "Famous",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "adjectives"
+      ],
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>有名<rt>ゆうめい</rt></ruby>",
       "tts": "ゆうめい",
@@ -28546,7 +28571,7 @@
       "word": "妹",
       "reading": "いもうと",
       "romaji": "imouto",
-      "meaning_bn": "ছোট বোন",
+      "meaning_bn": "ছোট বোন (নিজের, বিনয়ী)",
       "meaning_en": "Younger Sister",
       "type": "Kun",
       "topics": [
@@ -28610,7 +28635,7 @@
       "word": "姉",
       "reading": "あね",
       "romaji": "ane",
-      "meaning_bn": "বড় বোন",
+      "meaning_bn": "বড় বোন (নিজের, বিনীত রূপ)",
       "meaning_en": "Older Sister",
       "type": "Kun",
       "topics": [
@@ -28658,7 +28683,7 @@
       "word": "喫茶店",
       "reading": "きっさてん",
       "romaji": "kissaten",
-      "meaning_bn": "কফি শপ / চায়ের দোকান",
+      "meaning_bn": "কফিশপ, চায়ের দোকান",
       "meaning_en": "Coffee Shop, Café",
       "type": "On",
       "topics": [
@@ -28726,7 +28751,8 @@
       "meaning_en": "Tomorrow",
       "type": "Special",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>明日<rt>あした</rt></ruby>",
@@ -28768,7 +28794,7 @@
       "word": "歩く",
       "reading": "あるく",
       "romaji": "aruku",
-      "meaning_bn": "হাঁটা / হেঁটে যাওয়া",
+      "meaning_bn": "হাঁটা",
       "meaning_en": "To Walk",
       "type": "Kun",
       "topics": [],
@@ -28782,7 +28808,7 @@
       "word": "散歩",
       "reading": "さんぽ",
       "romaji": "sanpo",
-      "meaning_bn": "হাঁটাহাঁটি / বেড়ানো",
+      "meaning_bn": "হাঁটাহাঁটি করা, বেড়ানো",
       "meaning_en": "A Stroll, A Walk",
       "type": "On",
       "topics": [],
@@ -28828,7 +28854,7 @@
       "word": "映画",
       "reading": "えいが",
       "romaji": "eiga",
-      "meaning_bn": "সিনেমা",
+      "meaning_bn": "সিনেমা, চলচ্চিত্র",
       "meaning_en": "Movie, Film",
       "type": "On",
       "topics": [],
@@ -28946,7 +28972,7 @@
       "word": "教室",
       "reading": "きょうしつ",
       "romaji": "kyoushitsu",
-      "meaning_bn": "শ্রেণিকক্ষ / ক্লাসরুম",
+      "meaning_bn": "শ্রেণিকক্ষ",
       "meaning_en": "Classroom",
       "type": "On",
       "topics": [
@@ -29069,7 +29095,7 @@
       "word": "海",
       "reading": "うみ",
       "romaji": "umi",
-      "meaning_bn": "সমুদ্র",
+      "meaning_bn": "সমুদ্র, সাগর",
       "meaning_en": "Sea",
       "type": "Kun",
       "topics": [
@@ -29307,7 +29333,8 @@
       "meaning_en": "Summer Vacation",
       "type": "Kun",
       "topics": [
-        "school_study"
+        "school_study",
+        "calendar"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>夏休<rt>なつやす</rt></ruby>み",
@@ -29667,7 +29694,8 @@
       "meaning_en": "Textbook; text book",
       "type": "On; n",
       "topics": [
-        "school_study"
+        "school_study",
+        "language"
       ],
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
@@ -29679,7 +29707,7 @@
       "word": "料理",
       "reading": "りょうり",
       "romaji": "ryouri",
-      "meaning_bn": "রান্না / খাবার",
+      "meaning_bn": "রান্না, খাবার-দাবার",
       "meaning_en": "Cooking, Cuisine",
       "type": "On",
       "topics": [
@@ -29729,7 +29757,8 @@
       "meaning_en": "This Week",
       "type": "On",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>",
@@ -29745,7 +29774,8 @@
       "meaning_en": "Last Week",
       "type": "On",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>先週<rt>せんしゅう</rt></ruby>",
@@ -29757,11 +29787,12 @@
       "word": "毎週",
       "reading": "まいしゅう",
       "romaji": "maishuu",
-      "meaning_bn": "প্রতি সপ্তাহ",
+      "meaning_bn": "প্রতি সপ্তাহে",
       "meaning_en": "Every Week",
       "type": "On",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>毎週<rt>まいしゅう</rt></ruby>",
@@ -29777,7 +29808,8 @@
       "meaning_en": "Next Week",
       "type": "On",
       "topics": [
-        "calendar"
+        "calendar",
+        "time"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>",
@@ -29805,10 +29837,12 @@
       "word": "金魚",
       "reading": "きんぎょ",
       "romaji": "kingyo",
-      "meaning_bn": "গোল্ডফিশ / রঙিন মাছ; সোনালি মাছ",
+      "meaning_bn": "রঙিন মাছ, সোনালি মাছ",
       "meaning_en": "Goldfish; goldfish",
       "type": "On; n",
-      "topics": [],
+      "topics": [
+        "nature_weather"
+      ],
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>金魚<rt>きんぎょ</rt></ruby>",
       "tts": "きんぎょ",
@@ -29932,7 +29966,7 @@
       "word": "黒",
       "reading": "くろ",
       "romaji": "kuro",
-      "meaning_bn": "কালো (রং)",
+      "meaning_bn": "কালো",
       "meaning_en": "black (colour)",
       "type": "Kun",
       "topics": [],
@@ -30006,7 +30040,7 @@
       "word": "風邪",
       "reading": "かぜ",
       "romaji": "kaze",
-      "meaning_bn": "সর্দি-কাশি / ঠান্ডা লাগা",
+      "meaning_bn": "সর্দি, ঠান্ডা লাগা",
       "meaning_en": "a cold",
       "type": "Kun",
       "topics": [
@@ -30022,7 +30056,7 @@
       "word": "お風呂",
       "reading": "おふろ",
       "romaji": "ofuro",
-      "meaning_bn": "গোসল / বাথটাব",
+      "meaning_bn": "গোসল / স্নান",
       "meaning_en": "bath",
       "type": "On",
       "topics": [],
@@ -30036,7 +30070,7 @@
       "word": "住む",
       "reading": "すむ",
       "romaji": "sumu",
-      "meaning_bn": "থাকা / বাস করা",
+      "meaning_bn": "বসবাস করা, থাকা",
       "meaning_en": "to live in",
       "type": "Kun",
       "topics": [],
@@ -30108,7 +30142,7 @@
       "word": "医者",
       "reading": "いしゃ",
       "romaji": "isha",
-      "meaning_bn": "ডাক্তার",
+      "meaning_bn": "ডাক্তার, চিকিৎসক",
       "meaning_en": "doctor",
       "type": "On",
       "topics": [
@@ -30376,7 +30410,9 @@
       "meaning_bn": "আজ সকাল",
       "meaning_en": "this morning",
       "type": "Special",
-      "topics": [],
+      "topics": [
+        "time"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>今朝<rt>けさ</rt></ruby>",
       "tts": "けさ",
@@ -30390,7 +30426,9 @@
       "meaning_bn": "প্রতিদিন সকালে",
       "meaning_en": "every morning",
       "type": "Kun",
-      "topics": [],
+      "topics": [
+        "time"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>",
       "tts": "まいあさ",
@@ -30561,7 +30599,7 @@
       "word": "道",
       "reading": "みち",
       "romaji": "michi",
-      "meaning_bn": "রাস্তা",
+      "meaning_bn": "রাস্তা, পথ",
       "meaning_en": "road / street",
       "type": "Kun",
       "topics": [
@@ -30580,7 +30618,10 @@
       "meaning_bn": "পানির লাইন / সরবরাহ",
       "meaning_en": "water supply",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "things_clothes",
+        "expressions"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>水道<rt>すいどう</rt></ruby>",
       "tts": "すいどう",
@@ -30639,7 +30680,7 @@
       "word": "楽しい",
       "reading": "たのしい",
       "romaji": "tanoshii",
-      "meaning_bn": "মজার / আনন্দের",
+      "meaning_bn": "মজার, আনন্দদায়ক",
       "meaning_en": "fun / enjoyable",
       "type": "Kun",
       "topics": [],
@@ -30761,10 +30802,12 @@
       "word": "火事",
       "reading": "かじ",
       "romaji": "kaji",
-      "meaning_bn": "আগুন লাগা",
+      "meaning_bn": "অগ্নিকাণ্ড",
       "meaning_en": "fire (disaster)",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "nature_weather"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>火事<rt>かじ</rt></ruby>",
       "tts": "かじ",
@@ -30838,7 +30881,7 @@
       "word": "服",
       "reading": "ふく",
       "romaji": "fuku",
-      "meaning_bn": "পোশাক / কাপড়",
+      "meaning_bn": "পোশাক, জামাকাপড়",
       "meaning_en": "clothes",
       "type": "On",
       "topics": [
@@ -30854,7 +30897,7 @@
       "word": "洋服",
       "reading": "ようふく",
       "romaji": "youfuku",
-      "meaning_bn": "পশ্চিমা পোশাক",
+      "meaning_bn": "পশ্চিমা ধাঁচের পোশাক",
       "meaning_en": "Western-style clothes",
       "type": "On",
       "topics": [
@@ -30901,7 +30944,7 @@
       "word": "物",
       "reading": "もの",
       "romaji": "mono",
-      "meaning_bn": "জিনিস",
+      "meaning_bn": "জিনিস, বস্তু",
       "meaning_en": "thing",
       "type": "Kun",
       "topics": [],
@@ -30949,7 +30992,7 @@
       "word": "動物",
       "reading": "どうぶつ",
       "romaji": "doubutsu",
-      "meaning_bn": "প্রাণী / পশুপাখি",
+      "meaning_bn": "প্রাণী / পশু",
       "meaning_en": "animal",
       "type": "On",
       "topics": [
@@ -30966,7 +31009,7 @@
       "word": "荷物",
       "reading": "にもつ",
       "romaji": "nimotsu",
-      "meaning_bn": "মালপত্র বা লাগেজ",
+      "meaning_bn": "মালপত্র, লাগেজ",
       "meaning_en": "Luggage, baggage",
       "type": "On",
       "topics": [
@@ -30983,7 +31026,7 @@
       "word": "部屋",
       "reading": "へや",
       "romaji": "heya",
-      "meaning_bn": "ঘর / রুম",
+      "meaning_bn": "ঘর, কামরা",
       "meaning_en": "room",
       "type": "Special",
       "topics": [],
@@ -31001,7 +31044,9 @@
       "meaning_en": "bookstore",
       "type": "Kun",
       "topics": [
-        "money_shopping"
+        "money_shopping",
+        "places",
+        "school_study"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>本屋<rt>ほんや</rt></ruby>",
@@ -31017,7 +31062,9 @@
       "meaning_en": "greengrocer",
       "type": "Kun",
       "topics": [
-        "money_shopping"
+        "money_shopping",
+        "places",
+        "food_drink"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>八百屋<rt>やおや</rt></ruby>",
@@ -31105,7 +31152,7 @@
       "word": "もう一度",
       "reading": "もういちど",
       "romaji": "mouichido",
-      "meaning_bn": "আরও একবার",
+      "meaning_bn": "আবার একবার",
       "meaning_en": "Once more, again",
       "type": "On",
       "topics": [
@@ -31138,7 +31185,9 @@
       "meaning_bn": "অনুভূতি / মনের ভাব",
       "meaning_en": "feeling",
       "type": "Kun",
-      "topics": [],
+      "topics": [
+        "health_feelings"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>気持<rt>きも</rt></ruby>ち",
       "tts": "きもち",
@@ -31186,7 +31235,8 @@
       "meaning_en": "Rich person",
       "type": "Kun",
       "topics": [
-        "money_shopping"
+        "money_shopping",
+        "people_family"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>お金持<rt>おかねも</rt></ruby>ち",
@@ -31420,7 +31470,10 @@
       "meaning_bn": "খবরের কাগজ",
       "meaning_en": "newspaper",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "language",
+        "things_clothes"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>新聞<rt>しんぶん</rt></ruby>",
       "tts": "しんぶん",
@@ -31944,7 +31997,7 @@
       "word": "開く",
       "reading": "あく",
       "romaji": "aku",
-      "meaning_bn": "খুলে যাওয়া",
+      "meaning_bn": "খোলা; খুলে যাওয়া",
       "meaning_en": "To Open (By Itself)",
       "type": "Kun",
       "topics": [
@@ -32115,7 +32168,7 @@
       "word": "授業",
       "reading": "じゅぎょう",
       "romaji": "jugyou",
-      "meaning_bn": "ক্লাস / পাঠ",
+      "meaning_bn": "পাঠ; ক্লাসের কাজ",
       "meaning_en": "Lesson, Class",
       "type": "On",
       "topics": [
@@ -32299,7 +32352,7 @@
       "word": "両親",
       "reading": "りょうしん",
       "romaji": "ryoushin",
-      "meaning_bn": "বাবা-মা (দুজনেই)",
+      "meaning_bn": "বাবা-মা দুজনেই",
       "meaning_en": "Both Parents",
       "type": "On",
       "topics": [
@@ -32348,7 +32401,9 @@
       "meaning_bn": "ঘনিষ্ঠ বন্ধু; ঘনিষ্ঠ বন্ধু, পরম বন্ধু",
       "meaning_en": "Close Friend; close friend, buddy",
       "type": "On; n",
-      "topics": [],
+      "topics": [
+        "people_family"
+      ],
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>親友<rt>しんゆう</rt></ruby>",
       "tts": "しんゆう",
@@ -32544,7 +32599,10 @@
       "meaning_bn": "পাশ্চাত্য দেশগুলো",
       "meaning_en": "The West",
       "type": "On",
-      "topics": [],
+      "topics": [
+        "direction_position",
+        "places"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>西洋<rt>せいよう</rt></ruby>",
       "tts": "せいよう",
@@ -32631,7 +32689,7 @@
       "word": "意味",
       "reading": "いみ",
       "romaji": "imi",
-      "meaning_bn": "অর্থ",
+      "meaning_bn": "অর্থ, মানে",
       "meaning_en": "Meaning",
       "type": "On",
       "topics": [
@@ -32651,7 +32709,8 @@
       "meaning_en": "Opinion",
       "type": "On",
       "topics": [
-        "work"
+        "work",
+        "expressions"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>意見<rt>いけん</rt></ruby>",
@@ -32807,7 +32866,9 @@
       "meaning_en": "Travel, Trip",
       "type": "On",
       "topics": [
-        "places"
+        "places",
+        "transport",
+        "expressions"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>旅行<rt>りょこう</rt></ruby>",
@@ -33232,7 +33293,7 @@
       "word": "問題",
       "reading": "もんだい",
       "romaji": "mondai",
-      "meaning_bn": "সমস্যা / প্রশ্ন",
+      "meaning_bn": "সমস্যা",
       "meaning_en": "problem, question",
       "type": "On",
       "topics": [
@@ -33284,7 +33345,8 @@
       "meaning_en": "bank",
       "type": "On",
       "topics": [
-        "money_shopping"
+        "money_shopping",
+        "places"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>",
@@ -33359,7 +33421,7 @@
       "word": "宿題",
       "reading": "しゅくだい",
       "romaji": "shukudai",
-      "meaning_bn": "বাড়ির কাজ",
+      "meaning_bn": "বাড়ির কাজ, হোমওয়ার্ক",
       "meaning_en": "homework",
       "type": "On",
       "topics": [
@@ -33457,7 +33519,9 @@
       "meaning_en": "in front of the station",
       "type": "On",
       "topics": [
-        "transport"
+        "transport",
+        "direction_position",
+        "places"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>駅前<rt>えきまえ</rt></ruby>",
@@ -33486,7 +33550,7 @@
       "word": "料金",
       "reading": "りょうきん",
       "romaji": "ryoukin",
-      "meaning_bn": "ভাড়া / চার্জ; ফি, মাশুল",
+      "meaning_bn": "ভাড়া, ফি, মাশুল",
       "meaning_en": "fee, charge; fee, charge, fare",
       "type": "On; n",
       "topics": [
@@ -33562,7 +33626,7 @@
       "word": "帰る",
       "reading": "かえる",
       "romaji": "kaeru",
-      "meaning_bn": "বাড়ি ফেরা",
+      "meaning_bn": "ফিরে যাওয়া, বাড়ি ফেরা",
       "meaning_en": "to go home, to return",
       "type": "Kun",
       "topics": [],
@@ -33763,7 +33827,7 @@
       "word": "秋",
       "reading": "あき",
       "romaji": "aki",
-      "meaning_bn": "শরৎ",
+      "meaning_bn": "শরৎকাল",
       "meaning_en": "autumn, fall",
       "type": "Kun",
       "topics": [
@@ -33830,7 +33894,11 @@
       "meaning_bn": "ঘড়ি",
       "meaning_en": "clock, watch",
       "type": "Special",
-      "topics": [],
+      "topics": [
+        "time",
+        "money_shopping",
+        "things_clothes"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>時計<rt>とけい</rt></ruby>",
       "tts": "とけい",
@@ -33857,7 +33925,7 @@
       "word": "建物",
       "reading": "たてもの",
       "romaji": "tatemono",
-      "meaning_bn": "ভবন / দালান",
+      "meaning_bn": "ভবন, দালান",
       "meaning_en": "building",
       "type": "Kun",
       "topics": [],
@@ -33938,7 +34006,8 @@
       "meaning_en": "English language",
       "type": "On",
       "topics": [
-        "school_study"
+        "school_study",
+        "language"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>英語<rt>えいご</rt></ruby>",
@@ -33994,7 +34063,7 @@
       "word": "御飯",
       "reading": "ごはん",
       "romaji": "gohan",
-      "meaning_bn": "ভাত / খাবার",
+      "meaning_bn": "রান্না করা ভাত; খাবার",
       "meaning_en": "cooked rice, meal",
       "type": "On",
       "topics": [
@@ -34118,11 +34187,12 @@
       "word": "何曜日",
       "reading": "なんようび",
       "romaji": "nanyoubi",
-      "meaning_bn": "কোন বার / কী বার",
+      "meaning_bn": "কী বার?",
       "meaning_en": "what day of the week",
       "type": "On",
       "topics": [
-        "school_study"
+        "school_study",
+        "calendar"
       ],
       "part_of_speech": "phrase",
       "word_ruby": "<ruby>何曜日<rt>なんようび</rt></ruby>",
@@ -34292,7 +34362,8 @@
       "meaning_en": "Pure white; pure white",
       "type": "Kun; adj-na",
       "topics": [
-        "nature_weather"
+        "nature_weather",
+        "adjectives"
       ],
       "part_of_speech": "na_adjective; adj-na, adj-no, n",
       "word_ruby": "<ruby>真っ白<rt>まっしろ</rt></ruby>",
@@ -34304,11 +34375,13 @@
       "word": "食堂",
       "reading": "しょくどう",
       "romaji": "shokudou",
-      "meaning_bn": "ক্যান্টিন / খাবার হল",
+      "meaning_bn": "ক্যান্টিন / খাওয়ার হল",
       "meaning_en": "dining hall, cafeteria",
       "type": "On",
       "topics": [
-        "school_study"
+        "school_study",
+        "places",
+        "food_drink"
       ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>食堂<rt>しょくどう</rt></ruby>",
@@ -34639,8 +34712,11 @@
       "romaji": "aida",
       "meaning_bn": "মাঝখানের জায়গা, ফাঁক",
       "meaning_en": "a space",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "time",
+        "direction_position"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>間<rt>あいだ</rt></ruby>",
       "tts": "あいだ",
@@ -34682,8 +34758,11 @@
       "romaji": "agaru",
       "meaning_bn": "ওঠা, বৃদ্ধি পাওয়া",
       "meaning_en": "to rise",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "direction_position",
+        "action_verbs"
+      ],
       "part_of_speech": "verb",
       "word_ruby": "<ruby>上<rt>あ</rt></ruby>がる",
       "tts": "あがる",
@@ -35612,10 +35691,13 @@
       "word": "お土産",
       "reading": "おみやげ",
       "romaji": "omiyage",
-      "meaning_bn": "স্মারক উপহার (ভ্রমণের উপহার)",
+      "meaning_bn": "স্মারক উপহার (ভ্রমণের)",
       "meaning_en": "souvenir",
-      "type": null,
-      "topics": [],
+      "type": "Special",
+      "topics": [
+        "money_shopping",
+        "things_clothes"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>お土産<rt>おみやげ</rt></ruby>",
       "tts": "おみやげ",
@@ -35671,8 +35753,12 @@
       "romaji": "oriru",
       "meaning_bn": "নামা (যানবাহন থেকে)",
       "meaning_en": "to get off",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "direction_position",
+        "transport",
+        "action_verbs"
+      ],
       "part_of_speech": "verb",
       "word_ruby": "<ruby>下<rt>お</rt></ruby>りる",
       "tts": "おりる",
@@ -35966,8 +36052,10 @@
       "romaji": "kanojo",
       "meaning_bn": "সে (মেয়ে); প্রেমিকা",
       "meaning_en": "she; girlfriend",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "people_family"
+      ],
       "part_of_speech": "pronoun",
       "word_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>",
       "tts": "かのじょ",
@@ -36191,8 +36279,11 @@
       "romaji": "kikoeru",
       "meaning_bn": "শোনা যাওয়া",
       "meaning_en": "to be heard",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "language",
+        "action_verbs"
+      ],
       "part_of_speech": "verb",
       "word_ruby": "<ruby>聞<rt>き</rt></ruby>こえる",
       "tts": "きこえる",
@@ -36655,8 +36746,10 @@
       "romaji": "ko",
       "meaning_bn": "শিশু, বাচ্চা",
       "meaning_en": "child",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "people_family"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>子<rt>こ</rt></ruby>",
       "tts": "こ",
@@ -36711,8 +36804,11 @@
       "romaji": "koukou",
       "meaning_bn": "উচ্চ বিদ্যালয়, হাই স্কুল",
       "meaning_en": "high school",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "places",
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>高校<rt>こうこう</rt></ruby>",
       "tts": "こうこう",
@@ -36725,8 +36821,11 @@
       "romaji": "koukousei",
       "meaning_bn": "উচ্চ বিদ্যালয়ের ছাত্র",
       "meaning_en": "high school student",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "people_family",
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>高校生<rt>こうこうせい</rt></ruby>",
       "tts": "こうこうせい",
@@ -36739,8 +36838,10 @@
       "romaji": "kouchou",
       "meaning_bn": "প্রধান শিক্ষক",
       "meaning_en": "headmaster",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>校長<rt>こうちょう</rt></ruby>",
       "tts": "こうちょう",
@@ -36767,8 +36868,10 @@
       "romaji": "kokusai",
       "meaning_bn": "আন্তর্জাতিক",
       "meaning_en": "international",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "places"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>国際<rt>こくさい</rt></ruby>",
       "tts": "こくさい",
@@ -37037,8 +37140,11 @@
       "romaji": "saigo",
       "meaning_bn": "শেষ; সমাপ্তি",
       "meaning_en": "last; end",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "time",
+        "expressions"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>最後<rt>さいご</rt></ruby>",
       "tts": "さいご",
@@ -37545,8 +37651,11 @@
       "romaji": "shougakkou",
       "meaning_bn": "প্রাথমিক বিদ্যালয়",
       "meaning_en": "elementary school",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "places",
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>小学校<rt>しょうがっこう</rt></ruby>",
       "tts": "しょうがっこう",
@@ -37585,10 +37694,13 @@
       "word": "将来",
       "reading": "しょうらい",
       "romaji": "shourai",
-      "meaning_bn": "ভবিষ্যৎ; সম্ভাবনা",
+      "meaning_bn": "ভবিষ্যৎ",
       "meaning_en": "future; prospects",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "time",
+        "expressions"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>将来<rt>しょうらい</rt></ruby>",
       "tts": "しょうらい",
@@ -37601,8 +37713,10 @@
       "romaji": "josei",
       "meaning_bn": "মহিলা",
       "meaning_en": "woman",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "people_family"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>女性<rt>じょせい</rt></ruby>",
       "tts": "じょせい",
@@ -37643,8 +37757,11 @@
       "romaji": "suiei",
       "meaning_bn": "সাঁতার",
       "meaning_en": "swimming",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "nature_weather",
+        "things_clothes"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>水泳<rt>すいえい</rt></ruby>",
       "tts": "すいえい",
@@ -38519,8 +38636,10 @@
       "romaji": "dansei",
       "meaning_bn": "পুরুষ",
       "meaning_en": "male",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "people_family"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>男性<rt>だんせい</rt></ruby>",
       "tts": "だんせい",
@@ -38589,8 +38708,11 @@
       "romaji": "chuugakkou",
       "meaning_bn": "জুনিয়র হাই স্কুল; মাধ্যমিক বিদ্যালয় (নিম্ন)",
       "meaning_en": "junior high school; middle school",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "places",
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>中学校<rt>ちゅうがっこう</rt></ruby>",
       "tts": "ちゅうがっこう",
@@ -38900,8 +39022,10 @@
       "romaji": "tenkiyohou",
       "meaning_bn": "আবহাওয়ার পূর্বাভাস",
       "meaning_en": "weather forecast",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "nature_weather"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>天気予報<rt>てんきよほう</rt></ruby>",
       "tts": "てんきよほう",
@@ -39351,8 +39475,10 @@
       "romaji": "nyuugaku",
       "meaning_bn": "স্কুল বা বিশ্ববিদ্যালয়ে ভর্তি হওয়া",
       "meaning_en": "to enter school or university",
-      "type": null,
-      "topics": [],
+      "type": "On",
+      "topics": [
+        "school_study"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>入学<rt>にゅうがく</rt></ruby>",
       "tts": "にゅうがく",
@@ -39760,8 +39886,10 @@
       "romaji": "hi",
       "meaning_bn": "আগুন",
       "meaning_en": "fire",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "nature_weather"
+      ],
       "part_of_speech": "noun",
       "word_ruby": "<ruby>火<rt>ひ</rt></ruby>",
       "tts": "ひ",
@@ -40440,8 +40568,11 @@
       "romaji": "maniau",
       "meaning_bn": "সময়ে পৌঁছাতে পারা, সময়মতো হওয়া",
       "meaning_en": "to be in time for",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "time",
+        "action_verbs"
+      ],
       "part_of_speech": "verb",
       "word_ruby": "<ruby>間に合<rt>まにあ</rt></ruby>う",
       "tts": "まにあう",
@@ -40482,8 +40613,10 @@
       "romaji": "mieru",
       "meaning_bn": "দেখা যাওয়া",
       "meaning_en": "to be in sight",
-      "type": null,
-      "topics": [],
+      "type": "Kun",
+      "topics": [
+        "action_verbs"
+      ],
       "part_of_speech": "verb",
       "word_ruby": "<ruby>見<rt>み</rt></ruby>える",
       "tts": "みえる",

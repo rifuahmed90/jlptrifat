@@ -4,7 +4,7 @@
     "version": "1.3",
     "updated": "2026-11-01",
     "kanji_count": 80,
-    "unique_word_count": 868,
+    "unique_word_count": 634,
     "example_sentence_count": 161,
     "notes_bn": [
       "N5-এর কোনো সরকারি Kanji তালিকা নেই; এখানে ৭৯টি সাধারণ তালিকার Kanji + ১টি অতিরিক্ত (分) আছে।",
@@ -12222,55 +12222,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0028",
-      "word": "入口",
-      "reading": "いりぐち",
-      "romaji": "iriguchi",
-      "meaning_bn": "প্রবেশপথ",
-      "meaning_en": "entrance",
-      "type": "Kun",
-      "topics": [
-        "direction_position",
-        "places"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>入口<rt>いりぐち</rt></ruby>",
-      "tts": "いりぐち",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0029",
-      "word": "入院",
-      "reading": "にゅういん",
-      "romaji": "nyuuin",
-      "meaning_bn": "হাসপাতালে ভর্তি",
-      "meaning_en": "hospital admission",
-      "type": "On",
-      "topics": [
-        "health_feelings"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>入院<rt>にゅういん</rt></ruby>",
-      "tts": "にゅういん",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0030",
-      "word": "入学",
-      "reading": "にゅうがく",
-      "romaji": "nyuugaku",
-      "meaning_bn": "স্কুল/কলেজে ভর্তি",
-      "meaning_en": "school admission",
-      "type": "On",
-      "topics": [
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>入学<rt>にゅうがく</rt></ruby>",
-      "tts": "にゅうがく",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0031",
       "word": "八つ",
       "reading": "やっつ",
@@ -12348,24 +12299,6 @@
       "part_of_speech": "counter",
       "word_ruby": "<ruby>八日<rt>ようか</rt></ruby>",
       "tts": "ようか",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0036",
-      "word": "八百屋",
-      "reading": "やおや",
-      "romaji": "yaoya",
-      "meaning_bn": "সবজির দোকান",
-      "meaning_en": "greengrocer",
-      "type": "Special",
-      "topics": [
-        "places",
-        "money_shopping",
-        "food_drink"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>八百屋<rt>やおや</rt></ruby>",
-      "tts": "やおや",
       "jlpt": "N5"
     },
     {
@@ -12536,22 +12469,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0047",
-      "word": "上手",
-      "reading": "じょうず",
-      "romaji": "jouzu",
-      "meaning_bn": "ভালো / দক্ষ",
-      "meaning_en": "good at / skillful",
-      "type": "On",
-      "topics": [
-        "adjectives"
-      ],
-      "part_of_speech": "na_adjective",
-      "word_ruby": "<ruby>上手<rt>じょうず</rt></ruby>",
-      "tts": "じょうず",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0048",
       "word": "上着",
       "reading": "うわぎ",
@@ -12587,23 +12504,6 @@
       "jlpt": "N2"
     },
     {
-      "id": "w_n5_0050",
-      "word": "上がる",
-      "reading": "あがる",
-      "romaji": "agaru",
-      "meaning_bn": "উপরে ওঠা / বাড়া",
-      "meaning_en": "to rise / go up",
-      "type": "Kun",
-      "topics": [
-        "direction_position",
-        "action_verbs"
-      ],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>上<rt>あ</rt></ruby>がる",
-      "tts": "あがる",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0051",
       "word": "下",
       "reading": "した",
@@ -12634,40 +12534,6 @@
       "word_ruby": "<ruby>下手<rt>へた</rt></ruby>",
       "tts": "へた",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0053",
-      "word": "地下鉄",
-      "reading": "ちかてつ",
-      "romaji": "chikatetsu",
-      "meaning_bn": "পাতাল রেল / মেট্রো",
-      "meaning_en": "subway",
-      "type": "On",
-      "topics": [
-        "transport"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>地下鉄<rt>ちかてつ</rt></ruby>",
-      "tts": "ちかてつ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0054",
-      "word": "下りる",
-      "reading": "おりる",
-      "romaji": "oriru",
-      "meaning_bn": "নামা",
-      "meaning_en": "to get off / go down",
-      "type": "Kun",
-      "topics": [
-        "direction_position",
-        "transport",
-        "action_verbs"
-      ],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>下<rt>お</rt></ruby>りる",
-      "tts": "おりる",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0055",
@@ -12815,38 +12681,6 @@
       "word_ruby": "<ruby>女子<rt>じょし</rt></ruby>",
       "tts": "じょし",
       "jlpt": "N3"
-    },
-    {
-      "id": "w_n5_0064",
-      "word": "女性",
-      "reading": "じょせい",
-      "romaji": "josei",
-      "meaning_bn": "নারী (ভদ্র ভাষায়)",
-      "meaning_en": "female / Woman",
-      "type": "On",
-      "topics": [
-        "people_family"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>女性<rt>じょせい</rt></ruby>",
-      "tts": "じょせい",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0065",
-      "word": "彼女",
-      "reading": "かのじょ",
-      "romaji": "kanojo",
-      "meaning_bn": "সে (মহিলা) / বান্ধবী",
-      "meaning_en": "she / Girlfriend",
-      "type": "On",
-      "topics": [
-        "people_family"
-      ],
-      "part_of_speech": "pronoun",
-      "word_ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>",
-      "tts": "かのじょ",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0066",
@@ -13028,23 +12862,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0078",
-      "word": "お土産",
-      "reading": "おみやげ",
-      "romaji": "omiyage",
-      "meaning_bn": "স্যুভেনির / উপহার (ভ্রমণের)",
-      "meaning_en": "souvenir",
-      "type": "Special",
-      "topics": [
-        "money_shopping",
-        "things_clothes"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "お<ruby>土産<rt>みやげ</rt></ruby>",
-      "tts": "おみやげ",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0079",
       "word": "土地",
       "reading": "とち",
@@ -13145,22 +12962,6 @@
       "jlpt": null
     },
     {
-      "id": "w_n5_0085",
-      "word": "子",
-      "reading": "こ",
-      "romaji": "ko",
-      "meaning_bn": "বাচ্চা",
-      "meaning_en": "child",
-      "type": "Kun",
-      "topics": [
-        "people_family"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>子<rt>こ</rt></ruby>",
-      "tts": "こ",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0086",
       "word": "子供",
       "reading": "こども",
@@ -13242,23 +13043,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0091",
-      "word": "小学校",
-      "reading": "しょうがっこう",
-      "romaji": "shougakkou",
-      "meaning_bn": "প্রাথমিক স্কুল",
-      "meaning_en": "elementary school",
-      "type": "On",
-      "topics": [
-        "places",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>小学校<rt>しょうがっこう</rt></ruby>",
-      "tts": "しょうがっこう",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0092",
       "word": "小学生",
       "reading": "しょうがくせい",
@@ -13322,23 +13106,6 @@
       "word_ruby": "<ruby>中国<rt>ちゅうごく</rt></ruby>",
       "tts": "ちゅうごく",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0096",
-      "word": "中学校",
-      "reading": "ちゅうがっこう",
-      "romaji": "chuugakkou",
-      "meaning_bn": "মাধ্যমিক স্কুল",
-      "meaning_en": "junior high school",
-      "type": "On",
-      "topics": [
-        "places",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>中学校<rt>ちゅうがっこう</rt></ruby>",
-      "tts": "ちゅうがっこう",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0097",
@@ -13663,22 +13430,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0117",
-      "word": "天気予報",
-      "reading": "てんきよほう",
-      "romaji": "tenkiyohou",
-      "meaning_bn": "আবহাওয়ার পূর্বাভাস",
-      "meaning_en": "weather forecast",
-      "type": "On",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>天気予報<rt>てんきよほう</rt></ruby>",
-      "tts": "てんきよほう",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0118",
       "word": "天井",
       "reading": "てんじょう",
@@ -13743,22 +13494,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0122",
-      "word": "日曜日",
-      "reading": "にちようび",
-      "romaji": "nichiyoubi",
-      "meaning_bn": "রবিবার",
-      "meaning_en": "Sunday",
-      "type": "On",
-      "topics": [
-        "calendar"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>",
-      "tts": "にちようび",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0123",
       "word": "日本",
       "reading": "にほん",
@@ -13779,22 +13514,6 @@
         "nippon"
       ],
       "jlpt": "N3"
-    },
-    {
-      "id": "w_n5_0124",
-      "word": "明日",
-      "reading": "あした",
-      "romaji": "ashita",
-      "meaning_bn": "আগামীকাল",
-      "meaning_en": "tomorrow",
-      "type": "Special",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>明日<rt>あした</rt></ruby>",
-      "tts": "あした",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0125",
@@ -13828,22 +13547,6 @@
       "word_ruby": "<ruby>月<rt>つき</rt></ruby>",
       "tts": "つき",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0127",
-      "word": "月曜日",
-      "reading": "げつようび",
-      "romaji": "getsuyoubi",
-      "meaning_bn": "সোমবার",
-      "meaning_en": "Monday",
-      "type": "On",
-      "topics": [
-        "calendar"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>月曜日<rt>げつようび</rt></ruby>",
-      "tts": "げつようび",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0128",
@@ -13976,23 +13679,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0136",
-      "word": "水道",
-      "reading": "すいどう",
-      "romaji": "suidou",
-      "meaning_bn": "পানির লাইন / কল",
-      "meaning_en": "waterworks / tap water",
-      "type": "On",
-      "topics": [
-        "things_clothes",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>水道<rt>すいどう</rt></ruby>",
-      "tts": "すいどう",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0137",
       "word": "水着",
       "reading": "みずぎ",
@@ -14010,39 +13696,6 @@
       "jlpt": null
     },
     {
-      "id": "w_n5_0138",
-      "word": "水泳",
-      "reading": "すいえい",
-      "romaji": "suiei",
-      "meaning_bn": "সাঁতার",
-      "meaning_en": "swimming",
-      "type": "On",
-      "topics": [
-        "nature_weather",
-        "things_clothes"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>水泳<rt>すいえい</rt></ruby>",
-      "tts": "すいえい",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0139",
-      "word": "火",
-      "reading": "ひ",
-      "romaji": "hi",
-      "meaning_bn": "আগুন",
-      "meaning_en": "fire",
-      "type": "Kun",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>火<rt>ひ</rt></ruby>",
-      "tts": "ひ",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0140",
       "word": "火曜日",
       "reading": "かようび",
@@ -14057,38 +13710,6 @@
       "word_ruby": "<ruby>火曜日<rt>かようび</rt></ruby>",
       "tts": "かようび",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0141",
-      "word": "花火",
-      "reading": "はなび",
-      "romaji": "hanabi",
-      "meaning_bn": "আতশবাজি",
-      "meaning_en": "fireworks",
-      "type": "Kun",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>花火<rt>はなび</rt></ruby>",
-      "tts": "はなび",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n5_0142",
-      "word": "火事",
-      "reading": "かじ",
-      "romaji": "kaji",
-      "meaning_bn": "অগ্নিকাণ্ড",
-      "meaning_en": "conflagration / Fire",
-      "type": "On",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>火事<rt>かじ</rt></ruby>",
-      "tts": "かじ",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0143",
@@ -14121,23 +13742,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>出<rt>だ</rt></ruby>す",
       "tts": "だす",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0145",
-      "word": "出口",
-      "reading": "でぐち",
-      "romaji": "deguchi",
-      "meaning_bn": "বের হওয়ার পথ",
-      "meaning_en": "exit",
-      "type": "Kun",
-      "topics": [
-        "direction_position",
-        "places"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>出口<rt>でぐち</rt></ruby>",
-      "tts": "でぐち",
       "jlpt": "N5"
     },
     {
@@ -14382,24 +13986,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0161",
-      "word": "本屋",
-      "reading": "ほんや",
-      "romaji": "honya",
-      "meaning_bn": "বইয়ের দোকান",
-      "meaning_en": "bookstore",
-      "type": "On",
-      "topics": [
-        "places",
-        "money_shopping",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>本屋<rt>ほんや</rt></ruby>",
-      "tts": "ほんや",
-      "jlpt": null
-    },
-    {
       "id": "w_n5_0162",
       "word": "本棚",
       "reading": "ほんだな",
@@ -14498,22 +14084,6 @@
       "word_ruby": "<ruby>白紙<rt>はくし</rt></ruby>",
       "tts": "はくし",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0168",
-      "word": "真っ白",
-      "reading": "まっしろ",
-      "romaji": "masshiro",
-      "meaning_bn": "একদম সাদা",
-      "meaning_en": "pure white",
-      "type": "Kun",
-      "topics": [
-        "adjectives"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>真<rt>ま</rt></ruby>っ<ruby>白<rt>しろ</rt></ruby>",
-      "tts": "まっしろ",
-      "jlpt": "N2"
     },
     {
       "id": "w_n5_0169",
@@ -14615,22 +14185,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0175",
-      "word": "今朝",
-      "reading": "けさ",
-      "romaji": "kesa",
-      "meaning_bn": "আজ সকাল",
-      "meaning_en": "this morning",
-      "type": "Special",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>今朝<rt>けさ</rt></ruby>",
-      "tts": "けさ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0176",
       "word": "今晩",
       "reading": "こんばん",
@@ -14660,22 +14214,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>今年<rt>ことし</rt></ruby>",
       "tts": "ことし",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0178",
-      "word": "今週",
-      "reading": "こんしゅう",
-      "romaji": "konshuu",
-      "meaning_bn": "এই সপ্তাহ",
-      "meaning_en": "this week",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>",
-      "tts": "こんしゅう",
       "jlpt": "N5"
     },
     {
@@ -14727,22 +14265,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0182",
-      "word": "正午",
-      "reading": "しょうご",
-      "romaji": "shougo",
-      "meaning_bn": "ঠিক দুপুর",
-      "meaning_en": "midday / noon",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>正午<rt>しょうご</rt></ruby>",
-      "tts": "しょうご",
-      "jlpt": "N3"
-    },
-    {
       "id": "w_n5_0183",
       "word": "友達",
       "reading": "ともだち",
@@ -14772,22 +14294,6 @@
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>友人<rt>ゆうじん</rt></ruby>",
       "tts": "ゆうじん",
-      "jlpt": "N3"
-    },
-    {
-      "id": "w_n5_0185",
-      "word": "親友",
-      "reading": "しんゆう",
-      "romaji": "shinyuu",
-      "meaning_bn": "সবচেয়ে কাছের বন্ধু",
-      "meaning_en": "best friend",
-      "type": "On",
-      "topics": [
-        "people_family"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>親友<rt>しんゆう</rt></ruby>",
-      "tts": "しんゆう",
       "jlpt": "N3"
     },
     {
@@ -15317,22 +14823,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0218",
-      "word": "夏休み",
-      "reading": "なつやすみ",
-      "romaji": "natsuyasumi",
-      "meaning_bn": "গ্রীষ্মের ছুটি",
-      "meaning_en": "summer vacation",
-      "type": "Kun",
-      "topics": [
-        "calendar"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>夏休<rt>なつやす</rt></ruby>み",
-      "tts": "なつやすみ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0219",
       "word": "先",
       "reading": "さき",
@@ -15362,22 +14852,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>先月<rt>せんげつ</rt></ruby>",
       "tts": "せんげつ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0221",
-      "word": "先週",
-      "reading": "せんしゅう",
-      "romaji": "senshuu",
-      "meaning_bn": "গত সপ্তাহ",
-      "meaning_en": "last week",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>先週<rt>せんしゅう</rt></ruby>",
-      "tts": "せんしゅう",
       "jlpt": "N5"
     },
     {
@@ -15411,22 +14885,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>名前<rt>なまえ</rt></ruby>",
       "tts": "なまえ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0224",
-      "word": "有名",
-      "reading": "ゆうめい",
-      "romaji": "yuumei",
-      "meaning_bn": "বিখ্যাত",
-      "meaning_en": "famous",
-      "type": "On",
-      "topics": [
-        "adjectives"
-      ],
-      "part_of_speech": "na_adjective",
-      "word_ruby": "<ruby>有名<rt>ゆうめい</rt></ruby>",
-      "tts": "ゆうめい",
       "jlpt": "N5"
     },
     {
@@ -15495,22 +14953,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0229",
-      "word": "去年",
-      "reading": "きょねん",
-      "romaji": "kyonen",
-      "meaning_bn": "গত বছর",
-      "meaning_en": "last year",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>去年<rt>きょねん</rt></ruby>",
-      "tts": "きょねん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0230",
       "word": "来年",
       "reading": "らいねん",
@@ -15541,55 +14983,6 @@
       "word_ruby": "<ruby>毎年<rt>まいとし</rt></ruby>",
       "tts": "まいとし",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0232",
-      "word": "元気",
-      "reading": "げんき",
-      "romaji": "genki",
-      "meaning_bn": "সুস্থ / ভালো",
-      "meaning_en": "healthy / well",
-      "type": "On",
-      "topics": [
-        "health_feelings",
-        "adjectives"
-      ],
-      "part_of_speech": "na_adjective",
-      "word_ruby": "<ruby>元気<rt>げんき</rt></ruby>",
-      "tts": "げんき",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0233",
-      "word": "病気",
-      "reading": "びょうき",
-      "romaji": "byouki",
-      "meaning_bn": "অসুখ",
-      "meaning_en": "illness",
-      "type": "On",
-      "topics": [
-        "health_feelings"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>病気<rt>びょうき</rt></ruby>",
-      "tts": "びょうき",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0234",
-      "word": "気持ち",
-      "reading": "きもち",
-      "romaji": "kimochi",
-      "meaning_bn": "অনুভূতি / মনের ভাব",
-      "meaning_en": "feeling",
-      "type": "On",
-      "topics": [
-        "health_feelings"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>気持<rt>きも</rt></ruby>ち",
-      "tts": "きもち",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0235",
@@ -15740,22 +15133,6 @@
       "jlpt": "N3"
     },
     {
-      "id": "w_n5_0244",
-      "word": "男性",
-      "reading": "だんせい",
-      "romaji": "dansei",
-      "meaning_bn": "পুরুষ (ভদ্র ভাষায়)",
-      "meaning_en": "male / Man",
-      "type": "On",
-      "topics": [
-        "people_family"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>男性<rt>だんせい</rt></ruby>",
-      "tts": "だんせい",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0245",
       "word": "見る",
       "reading": "みる",
@@ -15786,55 +15163,6 @@
       "word_ruby": "<ruby>見<rt>み</rt></ruby>せる",
       "tts": "みせる",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0247",
-      "word": "見える",
-      "reading": "みえる",
-      "romaji": "mieru",
-      "meaning_bn": "দেখা যাওয়া",
-      "meaning_en": "to be visible",
-      "type": "Kun",
-      "topics": [
-        "action_verbs"
-      ],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>見<rt>み</rt></ruby>える",
-      "tts": "みえる",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0248",
-      "word": "意見",
-      "reading": "いけん",
-      "romaji": "iken",
-      "meaning_bn": "মতামত",
-      "meaning_en": "opinion",
-      "type": "On",
-      "topics": [
-        "work",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>意見<rt>いけん</rt></ruby>",
-      "tts": "いけん",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0249",
-      "word": "花見",
-      "reading": "はなみ",
-      "romaji": "hanami",
-      "meaning_bn": "চেরি ফুল দেখা উৎসব",
-      "meaning_en": "cherry blossom viewing",
-      "type": "Kun",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>花見<rt>はなみ</rt></ruby>",
-      "tts": "はなみ",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0250",
@@ -15869,54 +15197,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0252",
-      "word": "自転車",
-      "reading": "じてんしゃ",
-      "romaji": "jitensha",
-      "meaning_bn": "সাইকেল",
-      "meaning_en": "bicycle",
-      "type": "On",
-      "topics": [
-        "transport"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>",
-      "tts": "じてんしゃ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0253",
-      "word": "自動車",
-      "reading": "じどうしゃ",
-      "romaji": "jidousha",
-      "meaning_bn": "মোটরগাড়ি",
-      "meaning_en": "automobile",
-      "type": "On",
-      "topics": [
-        "transport"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>自動車<rt>じどうしゃ</rt></ruby>",
-      "tts": "じどうしゃ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0254",
-      "word": "毎朝",
-      "reading": "まいあさ",
-      "romaji": "maiasa",
-      "meaning_bn": "প্রতিদিন সকালে",
-      "meaning_en": "every morning",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>",
-      "tts": "まいあさ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0255",
       "word": "毎晩",
       "reading": "まいばん",
@@ -15933,22 +15213,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0256",
-      "word": "毎週",
-      "reading": "まいしゅう",
-      "romaji": "maishuu",
-      "meaning_bn": "প্রতি সপ্তাহে",
-      "meaning_en": "every week",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>毎週<rt>まいしゅう</rt></ruby>",
-      "tts": "まいしゅう",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0257",
       "word": "行く",
       "reading": "いく",
@@ -15962,40 +15226,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>行<rt>い</rt></ruby>く",
       "tts": "いく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0258",
-      "word": "銀行",
-      "reading": "ぎんこう",
-      "romaji": "ginkou",
-      "meaning_bn": "ব্যাংক",
-      "meaning_en": "bank",
-      "type": "On",
-      "topics": [
-        "places",
-        "money_shopping"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>銀行<rt>ぎんこう</rt></ruby>",
-      "tts": "ぎんこう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0259",
-      "word": "旅行",
-      "reading": "りょこう",
-      "romaji": "ryokou",
-      "meaning_bn": "ভ্রমণ",
-      "meaning_en": "travel / trip",
-      "type": "On",
-      "topics": [
-        "transport",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>旅行<rt>りょこう</rt></ruby>",
-      "tts": "りょこう",
       "jlpt": "N5"
     },
     {
@@ -16062,23 +15292,6 @@
       "word_ruby": "<ruby>西口<rt>にしぐち</rt></ruby>",
       "tts": "にしぐち",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0264",
-      "word": "西洋",
-      "reading": "せいよう",
-      "romaji": "seiyou",
-      "meaning_bn": "পাশ্চাত্য (পশ্চিমা জগৎ)",
-      "meaning_en": "the West / Western",
-      "type": "On",
-      "topics": [
-        "direction_position",
-        "places"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>西洋<rt>せいよう</rt></ruby>",
-      "tts": "せいよう",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0265",
@@ -16183,22 +15396,6 @@
       "jlpt": null
     },
     {
-      "id": "w_n5_0271",
-      "word": "何曜日",
-      "reading": "なんようび",
-      "romaji": "nanyoubi",
-      "meaning_bn": "কী বার?",
-      "meaning_en": "what day of the week",
-      "type": "Kun",
-      "topics": [
-        "calendar"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>何曜日<rt>なんようび</rt></ruby>",
-      "tts": "なんようび",
-      "jlpt": null
-    },
-    {
       "id": "w_n5_0272",
       "word": "来る",
       "reading": "くる",
@@ -16213,39 +15410,6 @@
       "word_ruby": "<ruby>来<rt>く</rt></ruby>る",
       "tts": "くる",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0273",
-      "word": "来週",
-      "reading": "らいしゅう",
-      "romaji": "raishuu",
-      "meaning_bn": "আগামী সপ্তাহ",
-      "meaning_en": "next week",
-      "type": "On",
-      "topics": [
-        "time"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>",
-      "tts": "らいしゅう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0274",
-      "word": "将来",
-      "reading": "しょうらい",
-      "romaji": "shourai",
-      "meaning_bn": "ভবিষ্যৎ",
-      "meaning_en": "future",
-      "type": "On",
-      "topics": [
-        "time",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>将来<rt>しょうらい</rt></ruby>",
-      "tts": "しょうらい",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0275",
@@ -16311,71 +15475,6 @@
       "part_of_speech": "noun; n",
       "word_ruby": "<ruby>金<rt>かね</rt></ruby>",
       "tts": "かね",
-      "jlpt": "N3"
-    },
-    {
-      "id": "w_n5_0280",
-      "word": "金曜日",
-      "reading": "きんようび",
-      "romaji": "kinyoubi",
-      "meaning_bn": "শুক্রবার",
-      "meaning_en": "Friday",
-      "type": "On",
-      "topics": [
-        "calendar"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>金曜日<rt>きんようび</rt></ruby>",
-      "tts": "きんようび",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0281",
-      "word": "金魚",
-      "reading": "きんぎょ",
-      "romaji": "kingyo",
-      "meaning_bn": "গোল্ডফিশ / রঙিন মাছ",
-      "meaning_en": "goldfish",
-      "type": "On",
-      "topics": [
-        "nature_weather"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>金魚<rt>きんぎょ</rt></ruby>",
-      "tts": "きんぎょ",
-      "jlpt": "N2"
-    },
-    {
-      "id": "w_n5_0282",
-      "word": "お金持ち",
-      "reading": "おかねもち",
-      "romaji": "okanemochi",
-      "meaning_bn": "ধনী ব্যক্তি",
-      "meaning_en": "rich person",
-      "type": "Kun",
-      "topics": [
-        "people_family",
-        "money_shopping"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "お<ruby>金持<rt>かねも</rt></ruby>ち",
-      "tts": "おかねもち",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0283",
-      "word": "料金",
-      "reading": "りょうきん",
-      "romaji": "ryoukin",
-      "meaning_bn": "ভাড়া / ফি / চার্জ",
-      "meaning_en": "fee / Charge",
-      "type": "On",
-      "topics": [
-        "money_shopping"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>料金<rt>りょうきん</rt></ruby>",
-      "tts": "りょうきん",
       "jlpt": "N3"
     },
     {
@@ -16460,22 +15559,6 @@
       "jlpt": "N3"
     },
     {
-      "id": "w_n5_0289",
-      "word": "国際",
-      "reading": "こくさい",
-      "romaji": "kokusai",
-      "meaning_bn": "আন্তর্জাতিক",
-      "meaning_en": "international",
-      "type": "On",
-      "topics": [
-        "places"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>国際<rt>こくさい</rt></ruby>",
-      "tts": "こくさい",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0290",
       "word": "東",
       "reading": "ひがし",
@@ -16490,22 +15573,6 @@
       "word_ruby": "<ruby>東<rt>ひがし</rt></ruby>",
       "tts": "ひがし",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0291",
-      "word": "東京",
-      "reading": "とうきょう",
-      "romaji": "toukyou",
-      "meaning_bn": "টোকিও",
-      "meaning_en": "Tokyo",
-      "type": "On",
-      "topics": [
-        "places"
-      ],
-      "part_of_speech": "proper_noun",
-      "word_ruby": "<ruby>東京<rt>とうきょう</rt></ruby>",
-      "tts": "とうきょう",
-      "jlpt": null
     },
     {
       "id": "w_n5_0292",
@@ -16558,39 +15625,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0295",
-      "word": "社長",
-      "reading": "しゃちょう",
-      "romaji": "shachou",
-      "meaning_bn": "কোম্পানির প্রধান / প্রেসিডেন্ট",
-      "meaning_en": "company president",
-      "type": "On",
-      "topics": [
-        "people_family",
-        "work"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>",
-      "tts": "しゃちょう",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0296",
-      "word": "校長",
-      "reading": "こうちょう",
-      "romaji": "kouchou",
-      "meaning_bn": "প্রধান শিক্ষক",
-      "meaning_en": "school principal",
-      "type": "On",
-      "topics": [
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>校長<rt>こうちょう</rt></ruby>",
-      "tts": "こうちょう",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0297",
       "word": "長さ",
       "reading": "ながさ",
@@ -16621,24 +15655,6 @@
       "word_ruby": "<ruby>前<rt>まえ</rt></ruby>",
       "tts": "まえ",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0299",
-      "word": "駅前",
-      "reading": "えきまえ",
-      "romaji": "ekimae",
-      "meaning_bn": "স্টেশনের সামনে",
-      "meaning_en": "in front of the station",
-      "type": "Kun",
-      "topics": [
-        "direction_position",
-        "places",
-        "transport"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>駅前<rt>えきまえ</rt></ruby>",
-      "tts": "えきまえ",
-      "jlpt": null
     },
     {
       "id": "w_n5_0300",
@@ -16773,23 +15789,6 @@
       "jlpt": null
     },
     {
-      "id": "w_n5_0308",
-      "word": "最後",
-      "reading": "さいご",
-      "romaji": "saigo",
-      "meaning_bn": "শেষ / সর্বশেষ",
-      "meaning_en": "last / end",
-      "type": "On",
-      "topics": [
-        "time",
-        "expressions"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>最後<rt>さいご</rt></ruby>",
-      "tts": "さいご",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0309",
       "word": "食べる",
       "reading": "たべる",
@@ -16805,72 +15804,6 @@
       "word_ruby": "<ruby>食<rt>た</rt></ruby>べる",
       "tts": "たべる",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0310",
-      "word": "食べ物",
-      "reading": "たべもの",
-      "romaji": "tabemono",
-      "meaning_bn": "খাবার",
-      "meaning_en": "food",
-      "type": "Kun",
-      "topics": [
-        "food_drink"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>",
-      "tts": "たべもの",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0311",
-      "word": "食堂",
-      "reading": "しょくどう",
-      "romaji": "shokudou",
-      "meaning_bn": "ক্যান্টিন / খাওয়ার হল",
-      "meaning_en": "cafeteria / dining hall",
-      "type": "On",
-      "topics": [
-        "places",
-        "food_drink"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>食堂<rt>しょくどう</rt></ruby>",
-      "tts": "しょくどう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0312",
-      "word": "食事",
-      "reading": "しょくじ",
-      "romaji": "shokuji",
-      "meaning_bn": "আহার / খাবার",
-      "meaning_en": "meal",
-      "type": "On",
-      "topics": [
-        "food_drink"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>食事<rt>しょくじ</rt></ruby>",
-      "tts": "しょくじ",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0313",
-      "word": "高校",
-      "reading": "こうこう",
-      "romaji": "koukou",
-      "meaning_bn": "উচ্চ মাধ্যমিক স্কুল (High School)",
-      "meaning_en": "high school",
-      "type": "On",
-      "topics": [
-        "places",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>高校<rt>こうこう</rt></ruby>",
-      "tts": "こうこう",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0314",
@@ -16902,24 +15835,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>時間<rt>じかん</rt></ruby>",
       "tts": "じかん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0316",
-      "word": "時計",
-      "reading": "とけい",
-      "romaji": "tokei",
-      "meaning_bn": "ঘড়ি",
-      "meaning_en": "clock / watch",
-      "type": "Special",
-      "topics": [
-        "time",
-        "money_shopping",
-        "things_clothes"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>時計<rt>とけい</rt></ruby>",
-      "tts": "とけい",
       "jlpt": "N5"
     },
     {
@@ -16972,23 +15887,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0320",
-      "word": "高校生",
-      "reading": "こうこうせい",
-      "romaji": "koukousei",
-      "meaning_bn": "উচ্চ বিদ্যালয়ের ছাত্র",
-      "meaning_en": "high school student",
-      "type": "On",
-      "topics": [
-        "people_family",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>高校生<rt>こうこうせい</rt></ruby>",
-      "tts": "こうこうせい",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0321",
       "word": "高さ",
       "reading": "たかさ",
@@ -17003,23 +15901,6 @@
       "word_ruby": "<ruby>高<rt>たか</rt></ruby>さ",
       "tts": "たかさ",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0322",
-      "word": "間",
-      "reading": "あいだ",
-      "romaji": "aida",
-      "meaning_bn": "মাঝে / ফাঁক",
-      "meaning_en": "between / interval",
-      "type": "Kun",
-      "topics": [
-        "time",
-        "direction_position"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>間<rt>あいだ</rt></ruby>",
-      "tts": "あいだ",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0324",
@@ -17053,23 +15934,6 @@
       "word_ruby": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>",
       "tts": "いっしゅうかん",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0326",
-      "word": "間に合う",
-      "reading": "まにあう",
-      "romaji": "maniau",
-      "meaning_bn": "সময়মতো পৌঁছানো",
-      "meaning_en": "to be in time",
-      "type": "Kun",
-      "topics": [
-        "time",
-        "action_verbs"
-      ],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
-      "tts": "まにあう",
-      "jlpt": "N4"
     },
     {
       "id": "w_n5_0327",
@@ -17121,23 +15985,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0330",
-      "word": "会話",
-      "reading": "かいわ",
-      "romaji": "kaiwa",
-      "meaning_bn": "কথোপকথন",
-      "meaning_en": "conversation",
-      "type": "On",
-      "topics": [
-        "school_study",
-        "language"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>会話<rt>かいわ</rt></ruby>",
-      "tts": "かいわ",
-      "jlpt": "N4"
-    },
-    {
       "id": "w_n5_0332",
       "word": "聞く",
       "reading": "きく",
@@ -17152,40 +15999,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>聞<rt>き</rt></ruby>く",
       "tts": "きく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0333",
-      "word": "聞こえる",
-      "reading": "きこえる",
-      "romaji": "kikoeru",
-      "meaning_bn": "শোনা যাওয়া",
-      "meaning_en": "to be audible",
-      "type": "Kun",
-      "topics": [
-        "language",
-        "action_verbs"
-      ],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>聞<rt>き</rt></ruby>こえる",
-      "tts": "きこえる",
-      "jlpt": "N4"
-    },
-    {
-      "id": "w_n5_0334",
-      "word": "新聞",
-      "reading": "しんぶん",
-      "romaji": "shinbun",
-      "meaning_bn": "খবরের কাগজ",
-      "meaning_en": "newspaper",
-      "type": "On",
-      "topics": [
-        "language",
-        "things_clothes"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>新聞<rt>しんぶん</rt></ruby>",
-      "tts": "しんぶん",
       "jlpt": "N5"
     },
     {
@@ -17220,39 +16033,6 @@
       "word_ruby": "<ruby>日本語<rt>にほんご</rt></ruby>",
       "tts": "にほんご",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0337",
-      "word": "英語",
-      "reading": "えいご",
-      "romaji": "eigo",
-      "meaning_bn": "ইংরেজি ভাষা",
-      "meaning_en": "English language",
-      "type": "On",
-      "topics": [
-        "school_study",
-        "language"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>英語<rt>えいご</rt></ruby>",
-      "tts": "えいご",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0338",
-      "word": "言葉",
-      "reading": "ことば",
-      "romaji": "kotoba",
-      "meaning_bn": "শব্দ / ভাষা",
-      "meaning_en": "word / language",
-      "type": "Special",
-      "topics": [
-        "language"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>言葉<rt>ことば</rt></ruby>",
-      "tts": "ことば",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0339",
@@ -17304,22 +16084,6 @@
       "word_ruby": "<ruby>読<rt>よ</rt></ruby>む",
       "tts": "よむ",
       "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0342",
-      "word": "読み方",
-      "reading": "よみかた",
-      "romaji": "yomikata",
-      "meaning_bn": "পড়ার নিয়ম / উচ্চারণ",
-      "meaning_en": "way of reading / pronunciation",
-      "type": "Kun",
-      "topics": [
-        "language"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>",
-      "tts": "よみかた",
-      "jlpt": null
     },
     {
       "id": "w_n5_0343",
@@ -17386,40 +16150,6 @@
       "word_ruby": "<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>",
       "tts": "かきかた",
       "jlpt": null
-    },
-    {
-      "id": "w_n5_0347",
-      "word": "図書館",
-      "reading": "としょかん",
-      "romaji": "toshokan",
-      "meaning_bn": "লাইব্রেরি",
-      "meaning_en": "library",
-      "type": "On",
-      "topics": [
-        "places",
-        "school_study"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>図書館<rt>としょかん</rt></ruby>",
-      "tts": "としょかん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0348",
-      "word": "教科書",
-      "reading": "きょうかしょ",
-      "romaji": "kyoukasho",
-      "meaning_bn": "পাঠ্যবই",
-      "meaning_en": "textbook",
-      "type": "On",
-      "topics": [
-        "school_study",
-        "language"
-      ],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
-      "tts": "きょうかしょ",
-      "jlpt": "N3"
     },
     {
       "id": "w_n5_0349",
@@ -17506,132 +16236,6 @@
       "jlpt": "N3"
     },
     {
-      "id": "w_n5_0354",
-      "word": "会う",
-      "reading": "あう",
-      "romaji": "au",
-      "meaning_bn": "দেখা করা",
-      "meaning_en": "to meet",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>会う<rt>あう</rt></ruby>",
-      "tts": "あう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0355",
-      "word": "青",
-      "reading": "あお",
-      "romaji": "ao",
-      "meaning_bn": "নীল",
-      "meaning_en": "blue",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>青<rt>あお</rt></ruby>",
-      "tts": "あお",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0356",
-      "word": "青い",
-      "reading": "あおい",
-      "romaji": "aoi",
-      "meaning_bn": "নীল",
-      "meaning_en": "blue",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>青い<rt>あおい</rt></ruby>",
-      "tts": "あおい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0357",
-      "word": "赤",
-      "reading": "あか",
-      "romaji": "aka",
-      "meaning_bn": "লাল",
-      "meaning_en": "red",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>赤<rt>あか</rt></ruby>",
-      "tts": "あか",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0358",
-      "word": "赤い",
-      "reading": "あかい",
-      "romaji": "akai",
-      "meaning_bn": "লাল",
-      "meaning_en": "red",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>赤い<rt>あかい</rt></ruby>",
-      "tts": "あかい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0359",
-      "word": "明るい",
-      "reading": "あかるい",
-      "romaji": "akarui",
-      "meaning_bn": "উজ্জ্বল, আলোকিত",
-      "meaning_en": "bright",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>明るい<rt>あかるい</rt></ruby>",
-      "tts": "あかるい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0360",
-      "word": "秋",
-      "reading": "あき",
-      "romaji": "aki",
-      "meaning_bn": "শরৎকাল",
-      "meaning_en": "autumn",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>秋<rt>あき</rt></ruby>",
-      "tts": "あき",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0361",
-      "word": "開く",
-      "reading": "あく",
-      "romaji": "aku",
-      "meaning_bn": "খোলা; খুলে যাওয়া",
-      "meaning_en": "to open; to become open",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>開く<rt>ひらく</rt></ruby>",
-      "tts": "あく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0362",
-      "word": "開ける",
-      "reading": "あける",
-      "romaji": "akeru",
-      "meaning_bn": "খোলা",
-      "meaning_en": "to open",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>開ける<rt>あける</rt></ruby>",
-      "tts": "あける",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0363",
       "word": "上げる",
       "reading": "あげる",
@@ -17643,34 +16247,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>上げる<rt>あげる</rt></ruby>",
       "tts": "あげる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0364",
-      "word": "朝",
-      "reading": "あさ",
-      "romaji": "asa",
-      "meaning_bn": "সকাল",
-      "meaning_en": "morning",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>朝<rt>あさ</rt></ruby>",
-      "tts": "あさ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0365",
-      "word": "朝ごはん",
-      "reading": "あさごはん",
-      "romaji": "asagohan",
-      "meaning_bn": "সকালের নাশতা",
-      "meaning_en": "breakfast",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>朝<rt>あさ</rt></ruby>ごはん",
-      "tts": "あさごはん",
       "jlpt": "N5"
     },
     {
@@ -17687,20 +16263,6 @@
       "tts": "あさって",
       "jlpt": "N5",
       "kanji_form": "明後日"
-    },
-    {
-      "id": "w_n5_0367",
-      "word": "足",
-      "reading": "あし",
-      "romaji": "ashi",
-      "meaning_bn": "পা",
-      "meaning_en": "foot; leg",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>足<rt>あし</rt></ruby>",
-      "tts": "あし",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0368",
@@ -17756,20 +16318,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>頭<rt>あたま</rt></ruby>",
       "tts": "あたま",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0372",
-      "word": "新しい",
-      "reading": "あたらしい",
-      "romaji": "atarashii",
-      "meaning_bn": "নতুন",
-      "meaning_en": "new",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>新しい<rt>あたらしい</rt></ruby>",
-      "tts": "あたらしい",
       "jlpt": "N5"
     },
     {
@@ -17870,34 +16418,6 @@
       "tts": "あなた",
       "jlpt": "N5",
       "kanji_form": "貴方"
-    },
-    {
-      "id": "w_n5_0380",
-      "word": "兄",
-      "reading": "あに",
-      "romaji": "ani",
-      "meaning_bn": "বড় ভাই (বিনীত)",
-      "meaning_en": "(humble) older brother",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>兄<rt>あに</rt></ruby>",
-      "tts": "あに",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0381",
-      "word": "姉",
-      "reading": "あね",
-      "romaji": "ane",
-      "meaning_bn": "বড় বোন (নিজের, বিনীত রূপ)",
-      "meaning_en": "(humble) older sister",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>姉<rt>あね</rt></ruby>",
-      "tts": "あね",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0382",
@@ -18044,20 +16564,6 @@
       "kanji_form": "有る"
     },
     {
-      "id": "w_n5_0392",
-      "word": "歩く",
-      "reading": "あるく",
-      "romaji": "aruku",
-      "meaning_bn": "হাঁটা",
-      "meaning_en": "to walk",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>歩く<rt>あるく</rt></ruby>",
-      "tts": "あるく",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0393",
       "word": "あれ",
       "reading": "あれ",
@@ -18097,34 +16603,6 @@
       "part_of_speech": "phrase",
       "word_ruby": "いいえ",
       "tts": "いいえ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0396",
-      "word": "言う",
-      "reading": "いう",
-      "romaji": "iu",
-      "meaning_bn": "বলা",
-      "meaning_en": "to say",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>言う<rt>いう</rt></ruby>",
-      "tts": "いう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0397",
-      "word": "家",
-      "reading": "いえ",
-      "romaji": "ie",
-      "meaning_bn": "বাড়ি, বাসা",
-      "meaning_en": "house",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>家<rt>いえ</rt></ruby>",
-      "tts": "いえ",
       "jlpt": "N5"
     },
     {
@@ -18184,20 +16662,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>池<rt>いけ</rt></ruby>",
       "tts": "いけ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0402",
-      "word": "医者",
-      "reading": "いしゃ",
-      "romaji": "isha",
-      "meaning_bn": "ডাক্তার, চিকিৎসক",
-      "meaning_en": "medical doctor",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>医者<rt>いしゃ</rt></ruby>",
-      "tts": "いしゃ",
       "jlpt": "N5"
     },
     {
@@ -18330,48 +16794,6 @@
       "kanji_form": "何時も"
     },
     {
-      "id": "w_n5_0412",
-      "word": "犬",
-      "reading": "いぬ",
-      "romaji": "inu",
-      "meaning_bn": "কুকুর",
-      "meaning_en": "dog",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>犬<rt>いぬ</rt></ruby>",
-      "tts": "いぬ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0413",
-      "word": "意味",
-      "reading": "いみ",
-      "romaji": "imi",
-      "meaning_bn": "অর্থ, মানে",
-      "meaning_en": "meaning",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>意味<rt>いみ</rt></ruby>",
-      "tts": "いみ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0414",
-      "word": "妹",
-      "reading": "いもうと",
-      "romaji": "imouto",
-      "meaning_bn": "ছোট বোন (নিজের, বিনয়ী)",
-      "meaning_en": "(humble) younger sister",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>妹<rt>いもうと</rt></ruby>",
-      "tts": "いもうと",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0415",
       "word": "嫌",
       "reading": "いや",
@@ -18414,20 +16836,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0418",
-      "word": "色",
-      "reading": "いろ",
-      "romaji": "iro",
-      "meaning_bn": "রং",
-      "meaning_en": "colour",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>色<rt>いろ</rt></ruby>",
-      "tts": "いろ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0419",
       "word": "いろいろ",
       "reading": "いろいろ",
@@ -18454,62 +16862,6 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "<ruby>薄い<rt>うすい</rt></ruby>",
       "tts": "うすい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0421",
-      "word": "歌",
-      "reading": "うた",
-      "romaji": "uta",
-      "meaning_bn": "গান",
-      "meaning_en": "song",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>歌<rt>うた</rt></ruby>",
-      "tts": "うた",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0422",
-      "word": "歌う",
-      "reading": "うたう",
-      "romaji": "utau",
-      "meaning_bn": "গান গাওয়া",
-      "meaning_en": "to sing",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>歌う<rt>うたう</rt></ruby>",
-      "tts": "うたう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0423",
-      "word": "海",
-      "reading": "うみ",
-      "romaji": "umi",
-      "meaning_bn": "সমুদ্র, সাগর",
-      "meaning_en": "sea",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>海<rt>うみ</rt></ruby>",
-      "tts": "うみ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0424",
-      "word": "売る",
-      "reading": "うる",
-      "romaji": "uru",
-      "meaning_bn": "বিক্রি করা",
-      "meaning_en": "to sell",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>売る<rt>うる</rt></ruby>",
-      "tts": "うる",
       "jlpt": "N5"
     },
     {
@@ -18541,34 +16893,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0427",
-      "word": "映画",
-      "reading": "えいが",
-      "romaji": "eiga",
-      "meaning_bn": "সিনেমা, চলচ্চিত্র",
-      "meaning_en": "movie",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>映画<rt>えいが</rt></ruby>",
-      "tts": "えいが",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0428",
-      "word": "映画館",
-      "reading": "えいがかん",
-      "romaji": "eigakan",
-      "meaning_bn": "সিনেমা হল",
-      "meaning_en": "cinema",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>映画<rt>えいが</rt></ruby><ruby>館<rt>かん</rt></ruby>",
-      "tts": "えいがかん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0429",
       "word": "ええ",
       "reading": "ええ",
@@ -18580,20 +16904,6 @@
       "part_of_speech": "phrase",
       "word_ruby": "ええ",
       "tts": "ええ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0430",
-      "word": "駅",
-      "reading": "えき",
-      "romaji": "eki",
-      "meaning_bn": "স্টেশন",
-      "meaning_en": "station",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>駅<rt>えき</rt></ruby>",
-      "tts": "えき",
       "jlpt": "N5"
     },
     {
@@ -18639,20 +16949,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0434",
-      "word": "多い",
-      "reading": "おおい",
-      "romaji": "ooi",
-      "meaning_bn": "অনেক",
-      "meaning_en": "many",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>多い<rt>おおい</rt></ruby>",
-      "tts": "おおい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0435",
       "word": "大きな",
       "reading": "おおきな",
@@ -18692,20 +16988,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>お菓子<rt>おかし</rt></ruby>",
       "tts": "おかし",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0438",
-      "word": "起きる",
-      "reading": "おきる",
-      "romaji": "okiru",
-      "meaning_bn": "ঘুম থেকে ওঠা",
-      "meaning_en": "to get up",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>起きる<rt>おきる</rt></ruby>",
-      "tts": "おきる",
       "jlpt": "N5"
     },
     {
@@ -18779,20 +17061,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0444",
-      "word": "教える",
-      "reading": "おしえる",
-      "romaji": "oshieru",
-      "meaning_bn": "শেখানো; বলা",
-      "meaning_en": "to teach; to tell",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>教える<rt>おしえる</rt></ruby>",
-      "tts": "おしえる",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0445",
       "word": "押す",
       "reading": "おす",
@@ -18821,20 +17089,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0447",
-      "word": "お茶",
-      "reading": "おちゃ",
-      "romaji": "ocha",
-      "meaning_bn": "চা (সবুজ চা)",
-      "meaning_en": "green tea",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>お茶<rt>おちゃ</rt></ruby>",
-      "tts": "おちゃ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0448",
       "word": "お手洗い",
       "reading": "おてあらい",
@@ -18846,20 +17100,6 @@
       "part_of_speech": "noun",
       "word_ruby": "お<ruby>手洗い<rt>てあらい</rt></ruby>",
       "tts": "おてあらい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0449",
-      "word": "弟",
-      "reading": "おとうと",
-      "romaji": "otouto",
-      "meaning_bn": "ছোট ভাই",
-      "meaning_en": "younger brother",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>弟<rt>おとうと</rt></ruby>",
-      "tts": "おとうと",
       "jlpt": "N5"
     },
     {
@@ -18904,48 +17144,6 @@
       "tts": "おなか",
       "jlpt": "N5",
       "kanji_form": "お腹"
-    },
-    {
-      "id": "w_n5_0453",
-      "word": "同じ",
-      "reading": "おなじ",
-      "romaji": "onaji",
-      "meaning_bn": "একই, সমান",
-      "meaning_en": "same",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "na_adjective",
-      "word_ruby": "<ruby>同じ<rt>おなじ</rt></ruby>",
-      "tts": "おなじ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0454",
-      "word": "お兄さん",
-      "reading": "おにいさん",
-      "romaji": "oniisan",
-      "meaning_bn": "বড় ভাই (সম্মানসূচক)",
-      "meaning_en": "(honorable) older brother",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "お<ruby>兄さん<rt>にいさん</rt></ruby>",
-      "tts": "おにいさん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0455",
-      "word": "お姉さん",
-      "reading": "おねえさん",
-      "romaji": "oneesan",
-      "meaning_bn": "বড় বোন (সম্মানসূচক)",
-      "meaning_en": "(honorable) older sister",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "お<ruby>姉さん<rt>ねえさん</rt></ruby>",
-      "tts": "おねえさん",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0456",
@@ -19006,20 +17204,6 @@
       "kanji_form": "お早う"
     },
     {
-      "id": "w_n5_0460",
-      "word": "お風呂",
-      "reading": "おふろ",
-      "romaji": "ofuro",
-      "meaning_bn": "গোসল / স্নান",
-      "meaning_en": "bath",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "お<ruby>風呂<rt>ふろ</rt></ruby>",
-      "tts": "おふろ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0461",
       "word": "お弁当",
       "reading": "おべんとう",
@@ -19061,20 +17245,6 @@
       "tts": "おまわりさん",
       "jlpt": "N5",
       "kanji_form": "お巡りさん"
-    },
-    {
-      "id": "w_n5_0464",
-      "word": "重い",
-      "reading": "おもい",
-      "romaji": "omoi",
-      "meaning_bn": "ভারী",
-      "meaning_en": "heavy",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>重い<rt>おもい</rt></ruby>",
-      "tts": "おもい",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0465",
@@ -19134,34 +17304,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0469",
-      "word": "音楽",
-      "reading": "おんがく",
-      "romaji": "ongaku",
-      "meaning_bn": "সংগীত, গান-বাজনা",
-      "meaning_en": "music",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>音楽<rt>おんがく</rt></ruby>",
-      "tts": "おんがく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0470",
-      "word": "会社",
-      "reading": "かいしゃ",
-      "romaji": "kaisha",
-      "meaning_bn": "কোম্পানি",
-      "meaning_en": "company",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>",
-      "tts": "かいしゃ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0471",
       "word": "階段",
       "reading": "かいだん",
@@ -19176,34 +17318,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0472",
-      "word": "買い物",
-      "reading": "かいもの",
-      "romaji": "kaimono",
-      "meaning_bn": "কেনাকাটা",
-      "meaning_en": "shopping",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>買い物<rt>かいもの</rt></ruby>",
-      "tts": "かいもの",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0473",
-      "word": "買う",
-      "reading": "かう",
-      "romaji": "kau",
-      "meaning_bn": "কেনা",
-      "meaning_en": "to buy",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>買う<rt>かう</rt></ruby>",
-      "tts": "かう",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0474",
       "word": "返す",
       "reading": "かえす",
@@ -19215,20 +17329,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>返す<rt>かえす</rt></ruby>",
       "tts": "かえす",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0475",
-      "word": "帰る",
-      "reading": "かえる",
-      "romaji": "kaeru",
-      "meaning_bn": "ফিরে যাওয়া, বাড়ি ফেরা",
-      "meaning_en": "to go back",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>帰る<rt>かえる</rt></ruby>",
-      "tts": "かえる",
       "jlpt": "N5"
     },
     {
@@ -19291,76 +17391,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0480",
-      "word": "貸す",
-      "reading": "かす",
-      "romaji": "kasu",
-      "meaning_bn": "ধার দেওয়া",
-      "meaning_en": "to lend",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>貸す<rt>かす</rt></ruby>",
-      "tts": "かす",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0481",
-      "word": "風",
-      "reading": "かぜ",
-      "romaji": "kaze",
-      "meaning_bn": "বাতাস",
-      "meaning_en": "wind",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>風<rt>かぜ</rt></ruby>",
-      "tts": "かぜ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0482",
-      "word": "風邪",
-      "reading": "かぜ",
-      "romaji": "kaze",
-      "meaning_bn": "সর্দি, ঠান্ডা লাগা",
-      "meaning_en": "a cold",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>風邪<rt>かぜ</rt></ruby>",
-      "tts": "かぜ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0483",
-      "word": "家族",
-      "reading": "かぞく",
-      "romaji": "kazoku",
-      "meaning_bn": "পরিবার",
-      "meaning_en": "family",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>家族<rt>かぞく</rt></ruby>",
-      "tts": "かぞく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0484",
-      "word": "方",
-      "reading": "かた",
-      "romaji": "kata",
-      "meaning_bn": "ব্যক্তি (সম্মানসূচক); করার উপায়",
-      "meaning_en": "person; way of doing",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>方<rt>ほう</rt></ruby>",
-      "tts": "かた",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0485",
       "word": "カップ",
       "reading": "カップ",
@@ -19372,20 +17402,6 @@
       "part_of_speech": "noun",
       "word_ruby": "カップ",
       "tts": "カップ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0486",
-      "word": "家庭",
-      "reading": "かてい",
-      "romaji": "katei",
-      "meaning_bn": "পরিবার / সংসার",
-      "meaning_en": "household",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>家庭<rt>かてい</rt></ruby>",
-      "tts": "かてい",
       "jlpt": "N5"
     },
     {
@@ -19417,34 +17433,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0489",
-      "word": "花瓶",
-      "reading": "かびん",
-      "romaji": "kabin",
-      "meaning_bn": "ফুলদানি",
-      "meaning_en": "a vase",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>花瓶<rt>かびん</rt></ruby>",
-      "tts": "かびん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0490",
-      "word": "紙",
-      "reading": "かみ",
-      "romaji": "kami",
-      "meaning_bn": "কাগজ",
-      "meaning_en": "paper",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>紙<rt>かみ</rt></ruby>",
-      "tts": "かみ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0491",
       "word": "カメラ",
       "reading": "カメラ",
@@ -19470,34 +17458,6 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "<ruby>辛い<rt>つらい</rt></ruby>",
       "tts": "からい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0493",
-      "word": "体",
-      "reading": "からだ",
-      "romaji": "karada",
-      "meaning_bn": "শরীর, দেহ",
-      "meaning_en": "body",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>体<rt>からだ</rt></ruby>",
-      "tts": "からだ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0494",
-      "word": "借りる",
-      "reading": "かりる",
-      "romaji": "kariru",
-      "meaning_bn": "ধার নেওয়া",
-      "meaning_en": "to borrow",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>借りる<rt>かりる</rt></ruby>",
-      "tts": "かりる",
       "jlpt": "N5"
     },
     {
@@ -19558,34 +17518,6 @@
       "kanji_form": "可愛い"
     },
     {
-      "id": "w_n5_0499",
-      "word": "漢字",
-      "reading": "かんじ",
-      "romaji": "kanji",
-      "meaning_bn": "কাঞ্জি, চীনা অক্ষর",
-      "meaning_en": "Chinese character",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>漢字<rt>かんじ</rt></ruby>",
-      "tts": "かんじ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0500",
-      "word": "黄色",
-      "reading": "きいろ",
-      "romaji": "kiiro",
-      "meaning_bn": "হলুদ",
-      "meaning_en": "yellow",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>黄色<rt>きいろ</rt></ruby>",
-      "tts": "きいろ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0501",
       "word": "黄色い",
       "reading": "きいろい",
@@ -19642,48 +17574,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0505",
-      "word": "喫茶店",
-      "reading": "きっさてん",
-      "romaji": "kissaten",
-      "meaning_bn": "কফিশপ, চায়ের দোকান",
-      "meaning_en": "coffee lounge",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>喫茶店<rt>きっさてん</rt></ruby>",
-      "tts": "きっさてん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0506",
-      "word": "切手",
-      "reading": "きって",
-      "romaji": "kitte",
-      "meaning_bn": "ডাকটিকিট",
-      "meaning_en": "postage stamp",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>切手<rt>きって</rt></ruby>",
-      "tts": "きって",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0507",
-      "word": "切符",
-      "reading": "きっぷ",
-      "romaji": "kippu",
-      "meaning_bn": "টিকিট",
-      "meaning_en": "ticket",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>切符<rt>きっぷ</rt></ruby>",
-      "tts": "きっぷ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0508",
       "word": "昨日",
       "reading": "きのう",
@@ -19712,62 +17602,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0510",
-      "word": "牛肉",
-      "reading": "ぎゅうにく",
-      "romaji": "gyuuniku",
-      "meaning_bn": "গরুর মাংস",
-      "meaning_en": "beef",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>牛肉<rt>ぎゅうにく</rt></ruby>",
-      "tts": "ぎゅうにく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0511",
-      "word": "牛乳",
-      "reading": "ぎゅうにゅう",
-      "romaji": "gyuunyuu",
-      "meaning_bn": "দুধ",
-      "meaning_en": "milk",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>",
-      "tts": "ぎゅうにゅう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0512",
-      "word": "教室",
-      "reading": "きょうしつ",
-      "romaji": "kyoushitsu",
-      "meaning_bn": "শ্রেণিকক্ষ",
-      "meaning_en": "classroom",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>教室<rt>きょうしつ</rt></ruby>",
-      "tts": "きょうしつ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0513",
-      "word": "兄弟",
-      "reading": "きょうだい",
-      "romaji": "kyoudai",
-      "meaning_bn": "ভাইবোন",
-      "meaning_en": "(humble) siblings",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>兄弟<rt>きょうだい</rt></ruby>",
-      "tts": "きょうだい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0514",
       "word": "嫌い",
       "reading": "きらい",
@@ -19779,34 +17613,6 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>嫌い<rt>きらい</rt></ruby>",
       "tts": "きらい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0515",
-      "word": "切る",
-      "reading": "きる",
-      "romaji": "kiru",
-      "meaning_bn": "কাটা",
-      "meaning_en": "to cut",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>切る<rt>きる</rt></ruby>",
-      "tts": "きる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0516",
-      "word": "着る",
-      "reading": "きる",
-      "romaji": "kiru",
-      "meaning_bn": "পরিধান করা (গায়ে পরা)",
-      "meaning_en": "to put on from the shoulders down",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>着る<rt>きる</rt></ruby>",
-      "tts": "きる",
       "jlpt": "N5"
     },
     {
@@ -19879,20 +17685,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>果物<rt>くだもの</rt></ruby>",
       "tts": "くだもの",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0522",
-      "word": "口",
-      "reading": "くち",
-      "romaji": "kuchi",
-      "meaning_bn": "মুখ; খোলা অংশ, প্রবেশমুখ",
-      "meaning_en": "mouth; opening",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>口<rt>くち</rt></ruby>",
-      "tts": "くち",
       "jlpt": "N5"
     },
     {
@@ -19980,34 +17772,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0529",
-      "word": "黒",
-      "reading": "くろ",
-      "romaji": "kuro",
-      "meaning_bn": "কালো",
-      "meaning_en": "black",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>黒<rt>くろ</rt></ruby>",
-      "tts": "くろ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0530",
-      "word": "黒い",
-      "reading": "くろい",
-      "romaji": "kuroi",
-      "meaning_bn": "কালো",
-      "meaning_en": "black",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>黒い<rt>くろい</rt></ruby>",
-      "tts": "くろい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0531",
       "word": "警官",
       "reading": "けいかん",
@@ -20092,20 +17856,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0537",
-      "word": "公園",
-      "reading": "こうえん",
-      "romaji": "kouen",
-      "meaning_bn": "পার্ক, উদ্যান",
-      "meaning_en": "park",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>公園<rt>こうえん</rt></ruby>",
-      "tts": "こうえん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0538",
       "word": "交差点",
       "reading": "こうさてん",
@@ -20117,20 +17867,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>交差点<rt>こうさてん</rt></ruby>",
       "tts": "こうさてん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0539",
-      "word": "紅茶",
-      "reading": "こうちゃ",
-      "romaji": "koucha",
-      "meaning_bn": "লাল চা",
-      "meaning_en": "black tea",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>紅茶<rt>こうちゃ</rt></ruby>",
-      "tts": "こうちゃ",
       "jlpt": "N5"
     },
     {
@@ -20204,20 +17940,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0545",
-      "word": "答える",
-      "reading": "こたえる",
-      "romaji": "kotaeru",
-      "meaning_bn": "উত্তর দেওয়া",
-      "meaning_en": "to answer",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>答える<rt>こたえる</rt></ruby>",
-      "tts": "こたえる",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0546",
       "word": "ごちそうさま",
       "reading": "ごちそうさま",
@@ -20286,20 +18008,6 @@
       "part_of_speech": "adj-pn",
       "word_ruby": "この",
       "tts": "この",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0551",
-      "word": "御飯",
-      "reading": "ごはん",
-      "romaji": "gohan",
-      "meaning_bn": "রান্না করা ভাত; খাবার",
-      "meaning_en": "cooked rice; meal",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>御飯<rt>ごはん</rt></ruby>",
-      "tts": "ごはん",
       "jlpt": "N5"
     },
     {
@@ -20418,20 +18126,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0560",
-      "word": "魚",
-      "reading": "さかな",
-      "romaji": "sakana",
-      "meaning_bn": "মাছ",
-      "meaning_en": "fish",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>魚<rt>さかな</rt></ruby>",
-      "tts": "さかな",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0561",
       "word": "咲く",
       "reading": "さく",
@@ -20443,20 +18137,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>咲く<rt>さく</rt></ruby>",
       "tts": "さく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0562",
-      "word": "作文",
-      "reading": "さくぶん",
-      "romaji": "sakubun",
-      "meaning_bn": "রচনা; লেখা",
-      "meaning_en": "composition; writing",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>作文<rt>さくぶん</rt></ruby>",
-      "tts": "さくぶん",
       "jlpt": "N5"
     },
     {
@@ -20558,20 +18238,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0570",
-      "word": "散歩",
-      "reading": "さんぽ",
-      "romaji": "sanpo",
-      "meaning_bn": "হাঁটাহাঁটি করা, বেড়ানো",
-      "meaning_en": "to stroll",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>",
-      "tts": "さんぽ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0571",
       "word": "四",
       "reading": "し",
@@ -20614,20 +18280,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0574",
-      "word": "仕事",
-      "reading": "しごと",
-      "romaji": "shigoto",
-      "meaning_bn": "চাকরি, কাজ",
-      "meaning_en": "job",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>仕事<rt>しごと</rt></ruby>",
-      "tts": "しごと",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0575",
       "word": "静か",
       "reading": "しずか",
@@ -20656,34 +18308,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0577",
-      "word": "質問",
-      "reading": "しつもん",
-      "romaji": "shitsumon",
-      "meaning_bn": "প্রশ্ন",
-      "meaning_en": "question",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>質問<rt>しつもん</rt></ruby>",
-      "tts": "しつもん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0578",
-      "word": "死ぬ",
-      "reading": "しぬ",
-      "romaji": "shinu",
-      "meaning_bn": "মারা যাওয়া",
-      "meaning_en": "to die",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>死ぬ<rt>しぬ</rt></ruby>",
-      "tts": "しぬ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0579",
       "word": "字引",
       "reading": "じびき",
@@ -20695,20 +18319,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>字引<rt>じびき</rt></ruby>",
       "tts": "じびき",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0580",
-      "word": "自分",
-      "reading": "じぶん",
-      "romaji": "jibun",
-      "meaning_bn": "নিজে / নিজেকে",
-      "meaning_en": "oneself",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "pronoun",
-      "word_ruby": "<ruby>自分<rt>じぶん</rt></ruby>",
-      "tts": "じぶん",
       "jlpt": "N5"
     },
     {
@@ -20768,20 +18378,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0585",
-      "word": "写真",
-      "reading": "しゃしん",
-      "romaji": "shashin",
-      "meaning_bn": "ছবি, ফটোগ্রাফ",
-      "meaning_en": "photograph",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>写真<rt>しゃしん</rt></ruby>",
-      "tts": "しゃしん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0586",
       "word": "シャツ",
       "reading": "シャツ",
@@ -20810,34 +18406,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0588",
-      "word": "授業",
-      "reading": "じゅぎょう",
-      "romaji": "jugyou",
-      "meaning_bn": "পাঠ; ক্লাসের কাজ",
-      "meaning_en": "lesson; class work",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>授業<rt>じゅぎょう</rt></ruby>",
-      "tts": "じゅぎょう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0589",
-      "word": "宿題",
-      "reading": "しゅくだい",
-      "romaji": "shukudai",
-      "meaning_bn": "বাড়ির কাজ, হোমওয়ার্ক",
-      "meaning_en": "homework",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>宿題<rt>しゅくだい</rt></ruby>",
-      "tts": "しゅくだい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0590",
       "word": "丈夫",
       "reading": "じょうぶ",
@@ -20863,20 +18431,6 @@
       "part_of_speech": "noun",
       "word_ruby": "しょうゆ",
       "tts": "しょうゆ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0592",
-      "word": "知る",
-      "reading": "しる",
-      "romaji": "shiru",
-      "meaning_bn": "জানা",
-      "meaning_en": "to know",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>知る<rt>しる</rt></ruby>",
-      "tts": "しる",
       "jlpt": "N5"
     },
     {
@@ -20937,20 +18491,6 @@
       "kanji_form": "直ぐ"
     },
     {
-      "id": "w_n5_0597",
-      "word": "少ない",
-      "reading": "すくない",
-      "romaji": "sukunai",
-      "meaning_bn": "কম, অল্প কয়েকটি",
-      "meaning_en": "a few",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>少ない<rt>すくない</rt></ruby>",
-      "tts": "すくない",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0598",
       "word": "すぐに",
       "reading": "すぐに",
@@ -20964,20 +18504,6 @@
       "tts": "すぐに",
       "jlpt": "N5",
       "kanji_form": "直ぐに"
-    },
-    {
-      "id": "w_n5_0599",
-      "word": "少し",
-      "reading": "すこし",
-      "romaji": "sukoshi",
-      "meaning_bn": "অল্প, কিছুটা",
-      "meaning_en": "few",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "adverb",
-      "word_ruby": "<ruby>少し<rt>すこし</rt></ruby>",
-      "tts": "すこし",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0600",
@@ -21065,20 +18591,6 @@
       "kanji_form": "済みません"
     },
     {
-      "id": "w_n5_0606",
-      "word": "住む",
-      "reading": "すむ",
-      "romaji": "sumu",
-      "meaning_bn": "বসবাস করা, থাকা",
-      "meaning_en": "to live in",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>住む<rt>すむ</rt></ruby>",
-      "tts": "すむ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0607",
       "word": "スリッパ",
       "reading": "スリッパ",
@@ -21162,20 +18674,6 @@
       "tts": "せっけん",
       "jlpt": "N5",
       "kanji_form": "石鹸"
-    },
-    {
-      "id": "w_n5_0613",
-      "word": "背広",
-      "reading": "せびろ",
-      "romaji": "sebiro",
-      "meaning_bn": "স্যুট (ব্যবসায়িক পোশাক)",
-      "meaning_en": "business suit",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>背広<rt>せびろ</rt></ruby>",
-      "tts": "せびろ",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0614",
@@ -21333,20 +18831,6 @@
       "kanji_form": "側"
     },
     {
-      "id": "w_n5_0625",
-      "word": "空",
-      "reading": "そら",
-      "romaji": "sora",
-      "meaning_bn": "আকাশ",
-      "meaning_en": "sky",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>空<rt>そら</rt></ruby>",
-      "tts": "そら",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0626",
       "word": "それ",
       "reading": "それ",
@@ -21389,20 +18873,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0629",
-      "word": "大使館",
-      "reading": "たいしかん",
-      "romaji": "taishikan",
-      "meaning_bn": "দূতাবাস",
-      "meaning_en": "embassy",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>大使館<rt>たいしかん</rt></ruby>",
-      "tts": "たいしかん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0630",
       "word": "大丈夫",
       "reading": "だいじょうぶ",
@@ -21414,34 +18884,6 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>",
       "tts": "だいじょうぶ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0631",
-      "word": "大切",
-      "reading": "たいせつ",
-      "romaji": "taisetsu",
-      "meaning_bn": "গুরুত্বপূর্ণ, দামি",
-      "meaning_en": "important",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "na_adjective",
-      "word_ruby": "<ruby>大切<rt>たいせつ</rt></ruby>",
-      "tts": "たいせつ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0632",
-      "word": "台所",
-      "reading": "だいどころ",
-      "romaji": "daidokoro",
-      "meaning_bn": "রান্নাঘর",
-      "meaning_en": "kitchen",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>台所<rt>だいどころ</rt></ruby>",
-      "tts": "だいどころ",
       "jlpt": "N5"
     },
     {
@@ -21489,20 +18931,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0636",
-      "word": "立つ",
-      "reading": "たつ",
-      "romaji": "tatsu",
-      "meaning_bn": "দাঁড়ানো",
-      "meaning_en": "to stand",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>立つ<rt>たつ</rt></ruby>",
-      "tts": "たつ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0637",
       "word": "たて",
       "reading": "たて",
@@ -21516,34 +18944,6 @@
       "tts": "たて",
       "jlpt": "N5",
       "kanji_form": "縦"
-    },
-    {
-      "id": "w_n5_0638",
-      "word": "建物",
-      "reading": "たてもの",
-      "romaji": "tatemono",
-      "meaning_bn": "ভবন, দালান",
-      "meaning_en": "building",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>建物<rt>たてもの</rt></ruby>",
-      "tts": "たてもの",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0639",
-      "word": "楽しい",
-      "reading": "たのしい",
-      "romaji": "tanoshii",
-      "meaning_bn": "মজার, আনন্দদায়ক",
-      "meaning_en": "enjoyable",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>楽しい<rt>たのしい</rt></ruby>",
-      "tts": "たのしい",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0640",
@@ -21647,20 +19047,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0647",
-      "word": "近い",
-      "reading": "ちかい",
-      "romaji": "chikai",
-      "meaning_bn": "কাছে, নিকটে",
-      "meaning_en": "near",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>近い<rt>ちかい</rt></ruby>",
-      "tts": "ちかい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0648",
       "word": "違う",
       "reading": "ちがう",
@@ -21672,48 +19058,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>違う<rt>ちがう</rt></ruby>",
       "tts": "ちがう",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0649",
-      "word": "近く",
-      "reading": "ちかく",
-      "romaji": "chikaku",
-      "meaning_bn": "কাছে, নিকটে",
-      "meaning_en": "near",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>近く<rt>ちかく</rt></ruby>",
-      "tts": "ちかく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0650",
-      "word": "地図",
-      "reading": "ちず",
-      "romaji": "chizu",
-      "meaning_bn": "মানচিত্র",
-      "meaning_en": "map",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>地図<rt>ちず</rt></ruby>",
-      "tts": "ちず",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0651",
-      "word": "茶色",
-      "reading": "ちゃいろ",
-      "romaji": "chairo",
-      "meaning_bn": "বাদামি রঙ",
-      "meaning_en": "brown",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>茶色<rt>ちゃいろ</rt></ruby>",
-      "tts": "ちゃいろ",
       "jlpt": "N5"
     },
     {
@@ -21761,20 +19105,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0655",
-      "word": "使う",
-      "reading": "つかう",
-      "romaji": "tsukau",
-      "meaning_bn": "ব্যবহার করা",
-      "meaning_en": "to use",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>使う<rt>つかう</rt></ruby>",
-      "tts": "つかう",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0656",
       "word": "疲れる",
       "reading": "つかれる",
@@ -21803,20 +19133,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0658",
-      "word": "着く",
-      "reading": "つく",
-      "romaji": "tsuku",
-      "meaning_bn": "পৌঁছানো",
-      "meaning_en": "to arrive at",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>着く<rt>つく</rt></ruby>",
-      "tts": "つく",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0659",
       "word": "机",
       "reading": "つくえ",
@@ -21828,20 +19144,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>机<rt>つくえ</rt></ruby>",
       "tts": "つくえ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0660",
-      "word": "作る",
-      "reading": "つくる",
-      "romaji": "tsukuru",
-      "meaning_bn": "তৈরি করা / বানানো",
-      "meaning_en": "to make",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>作る<rt>つくる</rt></ruby>",
-      "tts": "つくる",
       "jlpt": "N5"
     },
     {
@@ -21903,34 +19205,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0665",
-      "word": "強い",
-      "reading": "つよい",
-      "romaji": "tsuyoi",
-      "meaning_bn": "শক্তিশালী",
-      "meaning_en": "powerful",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>強い<rt>つよい</rt></ruby>",
-      "tts": "つよい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0666",
-      "word": "手",
-      "reading": "て",
-      "romaji": "te",
-      "meaning_bn": "হাত",
-      "meaning_en": "hand",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>手<rt>て</rt></ruby>",
-      "tts": "て",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0667",
       "word": "テープ",
       "reading": "テープ",
@@ -21970,20 +19244,6 @@
       "part_of_speech": "noun",
       "word_ruby": "テープレコーダー",
       "tts": "テープレコーダー",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0670",
-      "word": "手紙",
-      "reading": "てがみ",
-      "romaji": "tegami",
-      "meaning_bn": "চিঠি",
-      "meaning_en": "letter",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>手紙<rt>てがみ</rt></ruby>",
-      "tts": "てがみ",
       "jlpt": "N5"
     },
     {
@@ -22171,20 +19431,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0684",
-      "word": "動物",
-      "reading": "どうぶつ",
-      "romaji": "doubutsu",
-      "meaning_bn": "প্রাণী / পশু",
-      "meaning_en": "animal",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>",
-      "tts": "どうぶつ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0685",
       "word": "どうも",
       "reading": "どうも",
@@ -22341,48 +19587,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0696",
-      "word": "止まる",
-      "reading": "とまる",
-      "romaji": "tomaru",
-      "meaning_bn": "থামা; থেমে যাওয়া",
-      "meaning_en": "to come to a halt",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>止まる<rt>とまる</rt></ruby>",
-      "tts": "とまる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0697",
-      "word": "鳥",
-      "reading": "とり",
-      "romaji": "tori",
-      "meaning_bn": "পাখি",
-      "meaning_en": "bird",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>鳥<rt>とり</rt></ruby>",
-      "tts": "とり",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0698",
-      "word": "鶏肉",
-      "reading": "とりにく",
-      "romaji": "toriniku",
-      "meaning_bn": "মুরগির মাংস",
-      "meaning_en": "chicken meat",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>鶏肉<rt>けいにく</rt></ruby>",
-      "tts": "とりにく",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0699",
       "word": "撮る",
       "reading": "とる",
@@ -22482,20 +19686,6 @@
       "kanji_form": "何故"
     },
     {
-      "id": "w_n5_0706",
-      "word": "夏",
-      "reading": "なつ",
-      "romaji": "natsu",
-      "meaning_bn": "গ্রীষ্মকাল",
-      "meaning_en": "summer",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>夏<rt>なつ</rt></ruby>",
-      "tts": "なつ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0707",
       "word": "など",
       "reading": "など",
@@ -22509,20 +19699,6 @@
       "tts": "など",
       "jlpt": "N5",
       "kanji_form": "等"
-    },
-    {
-      "id": "w_n5_0708",
-      "word": "習う",
-      "reading": "ならう",
-      "romaji": "narau",
-      "meaning_bn": "শেখা",
-      "meaning_en": "to learn",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>習う<rt>ならう</rt></ruby>",
-      "tts": "ならう",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0709",
@@ -22593,34 +19769,6 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>賑やか<rt>にぎやか</rt></ruby>",
       "tts": "にぎやか",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0714",
-      "word": "肉",
-      "reading": "にく",
-      "romaji": "niku",
-      "meaning_bn": "মাংস",
-      "meaning_en": "meat",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>肉<rt>にく</rt></ruby>",
-      "tts": "にく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0715",
-      "word": "荷物",
-      "reading": "にもつ",
-      "romaji": "nimotsu",
-      "meaning_bn": "মালপত্র, লাগেজ",
-      "meaning_en": "luggage",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>荷物<rt>にもつ</rt></ruby>",
-      "tts": "にもつ",
       "jlpt": "N5"
     },
     {
@@ -22747,34 +19895,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>登る<rt>のぼる</rt></ruby>",
       "tts": "のぼる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0725",
-      "word": "飲み物",
-      "reading": "のみもの",
-      "romaji": "nomimono",
-      "meaning_bn": "পানীয়, পান করার জিনিস",
-      "meaning_en": "a drink",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>飲み物<rt>のみもの</rt></ruby>",
-      "tts": "のみもの",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0726",
-      "word": "飲む",
-      "reading": "のむ",
-      "romaji": "nomu",
-      "meaning_bn": "পান করা",
-      "meaning_en": "to drink",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>飲む<rt>のむ</rt></ruby>",
-      "tts": "のむ",
       "jlpt": "N5"
     },
     {
@@ -22920,20 +20040,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0737",
-      "word": "始まる",
-      "reading": "はじまる",
-      "romaji": "hajimaru",
-      "meaning_bn": "শুরু হওয়া",
-      "meaning_en": "to begin",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>始まる<rt>はじまる</rt></ruby>",
-      "tts": "はじまる",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0738",
       "word": "初め",
       "reading": "はじめ",
@@ -22975,20 +20081,6 @@
       "tts": "はじめまして",
       "jlpt": "N5",
       "kanji_form": "初めまして"
-    },
-    {
-      "id": "w_n5_0741",
-      "word": "走る",
-      "reading": "はしる",
-      "romaji": "hashiru",
-      "meaning_bn": "দৌড়ানো",
-      "meaning_en": "to run",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>走る<rt>はしる</rt></ruby>",
-      "tts": "はしる",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0742",
@@ -23075,20 +20167,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0748",
-      "word": "花",
-      "reading": "はな",
-      "romaji": "hana",
-      "meaning_bn": "ফুল",
-      "meaning_en": "flower",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>花<rt>はな</rt></ruby>",
-      "tts": "はな",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0749",
       "word": "鼻",
       "reading": "はな",
@@ -23103,20 +20181,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0750",
-      "word": "早い",
-      "reading": "はやい",
-      "romaji": "hayai",
-      "meaning_bn": "তাড়াতাড়ি, সকাল সকাল (আগে)",
-      "meaning_en": "early",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>早い<rt>はやい</rt></ruby>",
-      "tts": "はやい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0751",
       "word": "速い",
       "reading": "はやい",
@@ -23128,20 +20192,6 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "<ruby>速い<rt>はやい</rt></ruby>",
       "tts": "はやい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0752",
-      "word": "春",
-      "reading": "はる",
-      "romaji": "haru",
-      "meaning_bn": "বসন্ত",
-      "meaning_en": "spring",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>春<rt>はる</rt></ruby>",
-      "tts": "はる",
       "jlpt": "N5"
     },
     {
@@ -23243,20 +20293,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0760",
-      "word": "晩御飯",
-      "reading": "ばんごはん",
-      "romaji": "bangohan",
-      "meaning_bn": "রাতের খাবার",
-      "meaning_en": "evening meal",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>晩<rt>ばん</rt></ruby><ruby>御飯<rt>ごはん</rt></ruby>",
-      "tts": "ばんごはん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0761",
       "word": "引く",
       "reading": "ひく",
@@ -23324,62 +20360,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>暇<rt>ひま</rt></ruby>",
       "tts": "ひま",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0766",
-      "word": "病院",
-      "reading": "びょういん",
-      "romaji": "byouin",
-      "meaning_bn": "হাসপাতাল",
-      "meaning_en": "hospital",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>病院<rt>びょういん</rt></ruby>",
-      "tts": "びょういん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0767",
-      "word": "昼",
-      "reading": "ひる",
-      "romaji": "hiru",
-      "meaning_bn": "দুপুর; দিনের বেলা",
-      "meaning_en": "noon; daytime",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>昼<rt>ひる</rt></ruby>",
-      "tts": "ひる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0768",
-      "word": "昼御飯",
-      "reading": "ひるごはん",
-      "romaji": "hirugohan",
-      "meaning_bn": "দুপুরের খাবার",
-      "meaning_en": "midday meal",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>昼<rt>ひる</rt></ruby><ruby>御飯<rt>ごはん</rt></ruby>",
-      "tts": "ひるごはん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0769",
-      "word": "広い",
-      "reading": "ひろい",
-      "romaji": "hiroi",
-      "meaning_bn": "প্রশস্ত; বিস্তৃত",
-      "meaning_en": "spacious; wide",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>広い<rt>ひろい</rt></ruby>",
-      "tts": "ひろい",
       "jlpt": "N5"
     },
     {
@@ -23453,34 +20433,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0775",
-      "word": "服",
-      "reading": "ふく",
-      "romaji": "fuku",
-      "meaning_bn": "পোশাক, জামাকাপড়",
-      "meaning_en": "clothes",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>服<rt>ふく</rt></ruby>",
-      "tts": "ふく",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0776",
-      "word": "豚肉",
-      "reading": "ぶたにく",
-      "romaji": "butaniku",
-      "meaning_bn": "শুয়োরের মাংস",
-      "meaning_en": "pork",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>豚肉<rt>ぶたにく</rt></ruby>",
-      "tts": "ぶたにく",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0777",
       "word": "太い",
       "reading": "ふとい",
@@ -23492,20 +20444,6 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "<ruby>太い<rt>ふとい</rt></ruby>",
       "tts": "ふとい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0778",
-      "word": "冬",
-      "reading": "ふゆ",
-      "romaji": "fuyu",
-      "meaning_bn": "শীতকাল",
-      "meaning_en": "winter",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>冬<rt>ふゆ</rt></ruby>",
-      "tts": "ふゆ",
       "jlpt": "N5"
     },
     {
@@ -23523,20 +20461,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0780",
-      "word": "古い",
-      "reading": "ふるい",
-      "romaji": "furui",
-      "meaning_bn": "পুরনো (মানুষের ক্ষেত্রে নয়)",
-      "meaning_en": "old (not used for people)",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>古い<rt>ふるい</rt></ruby>",
-      "tts": "ふるい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0781",
       "word": "ふろ",
       "reading": "ふろ",
@@ -23550,20 +20474,6 @@
       "tts": "ふろ",
       "jlpt": "N5",
       "kanji_form": "風呂"
-    },
-    {
-      "id": "w_n5_0782",
-      "word": "文章",
-      "reading": "ぶんしょう",
-      "romaji": "bunshou",
-      "meaning_bn": "বাক্য, রচনা / লেখা",
-      "meaning_en": "sentence; text",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>文章<rt>ぶんしょう</rt></ruby>",
-      "tts": "ぶんしょう",
-      "jlpt": "N5"
     },
     {
       "id": "w_n5_0783",
@@ -23608,20 +20518,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0786",
-      "word": "部屋",
-      "reading": "へや",
-      "romaji": "heya",
-      "meaning_bn": "ঘর, কামরা",
-      "meaning_en": "room",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>部屋<rt>へや</rt></ruby>",
-      "tts": "へや",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0787",
       "word": "辺",
       "reading": "へん",
@@ -23647,20 +20543,6 @@
       "part_of_speech": "noun",
       "word_ruby": "ペン",
       "tts": "ペン",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0789",
-      "word": "勉強",
-      "reading": "べんきょう",
-      "romaji": "benkyou",
-      "meaning_bn": "পড়াশোনা করা",
-      "meaning_en": "to study",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>勉強<rt>べんきょう</rt></ruby>",
-      "tts": "べんきょう",
       "jlpt": "N5"
     },
     {
@@ -23893,34 +20775,6 @@
       "kanji_form": "未だ"
     },
     {
-      "id": "w_n5_0806",
-      "word": "町",
-      "reading": "まち",
-      "romaji": "machi",
-      "meaning_bn": "শহর, নগর",
-      "meaning_en": "town; city",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>町<rt>まち</rt></ruby>",
-      "tts": "まち",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0807",
-      "word": "待つ",
-      "reading": "まつ",
-      "romaji": "matsu",
-      "meaning_bn": "অপেক্ষা করা",
-      "meaning_en": "to wait",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>待つ<rt>まつ</rt></ruby>",
-      "tts": "まつ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0808",
       "word": "まっすぐ",
       "reading": "まっすぐ",
@@ -24006,34 +20860,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0814",
-      "word": "店",
-      "reading": "みせ",
-      "romaji": "mise",
-      "meaning_bn": "দোকান",
-      "meaning_en": "shop",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>店<rt>みせ</rt></ruby>",
-      "tts": "みせ",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0815",
-      "word": "道",
-      "reading": "みち",
-      "romaji": "michi",
-      "meaning_bn": "রাস্তা, পথ",
-      "meaning_en": "street",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>道<rt>みち</rt></ruby>",
-      "tts": "みち",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0816",
       "word": "緑",
       "reading": "みどり",
@@ -24059,20 +20885,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>皆さん<rt>みなさん</rt></ruby>",
       "tts": "みなさん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0818",
-      "word": "耳",
-      "reading": "みみ",
-      "romaji": "mimi",
-      "meaning_bn": "কান",
-      "meaning_en": "ear",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>耳<rt>みみ</rt></ruby>",
-      "tts": "みみ",
       "jlpt": "N5"
     },
     {
@@ -24133,20 +20945,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0823",
-      "word": "目",
-      "reading": "め",
-      "romaji": "me",
-      "meaning_bn": "চোখ",
-      "meaning_en": "eye",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>目<rt>め</rt></ruby>",
-      "tts": "め",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0824",
       "word": "メートル",
       "reading": "メートル",
@@ -24189,34 +20987,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0827",
-      "word": "もう一度",
-      "reading": "もういちど",
-      "romaji": "mouichido",
-      "meaning_bn": "আবার একবার",
-      "meaning_en": "again",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "phrase",
-      "word_ruby": "<ruby>もう一度<rt>もういちど</rt></ruby>",
-      "tts": "もういちど",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0828",
-      "word": "持つ",
-      "reading": "もつ",
-      "romaji": "motsu",
-      "meaning_bn": "ধরা / হাতে রাখা",
-      "meaning_en": "to hold",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "verb",
-      "word_ruby": "<ruby>持つ<rt>もつ</rt></ruby>",
-      "tts": "もつ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0829",
       "word": "もっと",
       "reading": "もっと",
@@ -24228,20 +20998,6 @@
       "part_of_speech": "adverb",
       "word_ruby": "もっと",
       "tts": "もっと",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0830",
-      "word": "物",
-      "reading": "もの",
-      "romaji": "mono",
-      "meaning_bn": "জিনিস, বস্তু",
-      "meaning_en": "thing",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>物<rt>もの</rt></ruby>",
-      "tts": "もの",
       "jlpt": "N5"
     },
     {
@@ -24259,34 +21015,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0832",
-      "word": "問題",
-      "reading": "もんだい",
-      "romaji": "mondai",
-      "meaning_bn": "সমস্যা",
-      "meaning_en": "problem",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>問題<rt>もんだい</rt></ruby>",
-      "tts": "もんだい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0833",
-      "word": "野菜",
-      "reading": "やさい",
-      "romaji": "yasai",
-      "meaning_bn": "সবজি",
-      "meaning_en": "vegetable",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>野菜<rt>やさい</rt></ruby>",
-      "tts": "やさい",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0834",
       "word": "易しい",
       "reading": "やさしい",
@@ -24298,20 +21026,6 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "<ruby>易しい<rt>やさしい</rt></ruby>",
       "tts": "やさしい",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0835",
-      "word": "安い",
-      "reading": "やすい",
-      "romaji": "yasui",
-      "meaning_bn": "সস্তা",
-      "meaning_en": "cheap",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>安い<rt>やすい</rt></ruby>",
-      "tts": "やすい",
       "jlpt": "N5"
     },
     {
@@ -24329,34 +21043,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0837",
-      "word": "夕方",
-      "reading": "ゆうがた",
-      "romaji": "yuugata",
-      "meaning_bn": "বিকেল, সন্ধ্যা ঘনিয়ে আসার সময়",
-      "meaning_en": "evening",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>夕方<rt>ゆうがた</rt></ruby>",
-      "tts": "ゆうがた",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0838",
-      "word": "夕飯",
-      "reading": "ゆうはん",
-      "romaji": "yuuhan",
-      "meaning_bn": "রাতের খাবার",
-      "meaning_en": "dinner",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>夕飯<rt>ゆうはん</rt></ruby>",
-      "tts": "ゆうはん",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0839",
       "word": "郵便局",
       "reading": "ゆうびんきょく",
@@ -24371,20 +21057,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0840",
-      "word": "昨夜",
-      "reading": "ゆうべ",
-      "romaji": "yuube",
-      "meaning_bn": "গত রাত",
-      "meaning_en": "last night",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>昨夜<rt>さくや</rt></ruby>",
-      "tts": "ゆうべ",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0841",
       "word": "雪",
       "reading": "ゆき",
@@ -24396,20 +21068,6 @@
       "part_of_speech": "noun",
       "word_ruby": "<ruby>雪<rt>ゆき</rt></ruby>",
       "tts": "ゆき",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0842",
-      "word": "洋服",
-      "reading": "ようふく",
-      "romaji": "youfuku",
-      "meaning_bn": "পশ্চিমা ধাঁচের পোশাক",
-      "meaning_en": "western-style clothes",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>洋服<rt>ようふく</rt></ruby>",
-      "tts": "ようふく",
       "jlpt": "N5"
     },
     {
@@ -24467,20 +21125,6 @@
       "part_of_speech": "prt",
       "word_ruby": "より",
       "tts": "より",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0847",
-      "word": "夜",
-      "reading": "よる",
-      "romaji": "yoru",
-      "meaning_bn": "সন্ধ্যা; রাত",
-      "meaning_en": "evening; night",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>夜<rt>よる</rt></ruby>",
-      "tts": "よる",
       "jlpt": "N5"
     },
     {
@@ -24555,34 +21199,6 @@
       "jlpt": "N5"
     },
     {
-      "id": "w_n5_0853",
-      "word": "両親",
-      "reading": "りょうしん",
-      "romaji": "ryoushin",
-      "meaning_bn": "বাবা-মা দুজনেই",
-      "meaning_en": "both parents",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>両親<rt>りょうしん</rt></ruby>",
-      "tts": "りょうしん",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0854",
-      "word": "料理",
-      "reading": "りょうり",
-      "romaji": "ryouri",
-      "meaning_bn": "রান্না, খাবার-দাবার",
-      "meaning_en": "cuisine",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>料理<rt>りょうり</rt></ruby>",
-      "tts": "りょうり",
-      "jlpt": "N5"
-    },
-    {
       "id": "w_n5_0855",
       "word": "零",
       "reading": "れい",
@@ -24636,20 +21252,6 @@
       "part_of_speech": "noun",
       "word_ruby": "レストラン",
       "tts": "レストラン",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0859",
-      "word": "練習",
-      "reading": "れんしゅう",
-      "romaji": "renshuu",
-      "meaning_bn": "অনুশীলন করা",
-      "meaning_en": "to practice",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "noun",
-      "word_ruby": "<ruby>練習<rt>れんしゅう</rt></ruby>",
-      "tts": "れんしゅう",
       "jlpt": "N5"
     },
     {
@@ -24762,20 +21364,6 @@
       "part_of_speech": "verb",
       "word_ruby": "<ruby>渡る<rt>わたる</rt></ruby>",
       "tts": "わたる",
-      "jlpt": "N5"
-    },
-    {
-      "id": "w_n5_0868",
-      "word": "悪い",
-      "reading": "わるい",
-      "romaji": "warui",
-      "meaning_bn": "খারাপ",
-      "meaning_en": "bad",
-      "type": null,
-      "topics": [],
-      "part_of_speech": "i_adjective",
-      "word_ruby": "<ruby>悪い<rt>わるい</rt></ruby>",
-      "tts": "わるい",
       "jlpt": "N5"
     }
   ]
