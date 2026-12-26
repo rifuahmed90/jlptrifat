@@ -5629,6 +5629,13 @@ function renderProfile() {
       </div>
 
       <div class="profile-actions-row">
+        <button class="btn tonal profile-action-btn" data-action="export-progress" title="সব অগ্রগতি JSON ফাইলে ডাউনলোড করুন">
+          ${icon("download", 15)} ব্যাকআপ ডাউনলোড
+        </button>
+        <button class="btn tonal profile-action-btn" data-action="import-progress" title="JSON ব্যাকআপ ফাইল থেকে অগ্রগতি ফিরিয়ে আনুন">
+          ${icon("upload", 15)} ব্যাকআপ ইমপোর্ট
+        </button>
+        <input type="file" id="import-progress-file" accept=".json,application/json" hidden />
         ${user ? `
           <button class="btn tonal profile-action-btn" data-action="manual-sync" title="এখনই ক্লাউডের সাথে রিফ্রেশ করুন">
             ${icon("refresh", 15)} সিঙ্ক রিফ্রেশ

@@ -245,6 +245,7 @@ const ICONS = {
   cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
   cloudCheck: '<path d="m8.5 13.5 2.5 2.5 4.5-5"/><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
   download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
+  upload: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>',
   logOut: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>',
   clock: '<circle cx="12" cy="12" r="8.7"/><path d="M12 7.5V12l3.2 2"/>',
   google: '<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>',
@@ -557,6 +558,82 @@ function mergeStates(local, remote) {
       : (local.userName || ""),
     updatedAt: Math.max(Number(local.updatedAt) || 0, Number(remote.updatedAt) || 0, Date.now()),
   };
+}
+
+/* ---------- Progress JSON Backup (Export / Import) ---------- */
+
+let pendingImportState = null;
+
+function exportProgressJson() {
+  const payload = {
+    format: "KanjiTomo Progress Backup",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    learned: Array.isArray(state.learned) ? state.learned : [],
+    favorites: Array.isArray(state.favorites) ? state.favorites : [],
+    srs: state.srs || {},
+    notes: state.notes || {},
+    practicedCounts: state.practicedCounts || {},
+    reviewLog: Array.isArray(state.reviewLog) ? state.reviewLog : [],
+    prefs: state.prefs || {},
+    quiz: state.quiz || { correct: 0, total: 0 },
+    best: Number(state.best) || 0,
+    days: Array.isArray(state.days) ? state.days : [],
+    userName: state.userName || "",
+  };
+  const json = JSON.stringify(payload, null, 2);
+  try {
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    const date = new Date().toISOString().slice(0, 10);
+    link.href = url;
+    link.download = `kanjitomo-progress-${date}.json`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch (_) {
+    /* non-browser context: JSON string is still returned for verification */
+  }
+  return json;
+}
+
+function parseProgressBackup(text) {
+  let data;
+  try { data = JSON.parse(text); } catch { throw new Error("JSON ফাইলটি পড়া যায়নি"); }
+  if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("ব্যাকআপ ফরম্যাট সঠিক নয়");
+  if (data.format && data.format !== "KanjiTomo Progress Backup") throw new Error("এটি KanjiTomo ব্যাকআপ ফাইল নয়");
+  const hasAny = ["srs", "learned", "favorites", "notes", "reviewLog", "prefs"]
+    .some((k) => data[k] && typeof data[k] === "object");
+  if (!hasAny) throw new Error("ফাইলে কোনো অগ্রগতি ডেটা পাওয়া যায়নি");
+  const base = freshState();
+  return {
+    ...base,
+    learned: Array.isArray(data.learned) ? data.learned : [],
+    favorites: Array.isArray(data.favorites) ? data.favorites : [],
+    srs: (data.srs && typeof data.srs === "object" && !Array.isArray(data.srs)) ? data.srs : {},
+    notes: (data.notes && typeof data.notes === "object" && !Array.isArray(data.notes)) ? data.notes : {},
+    practicedCounts: (data.practicedCounts && typeof data.practicedCounts === "object") ? data.practicedCounts : {},
+    reviewLog: Array.isArray(data.reviewLog) ? data.reviewLog.slice(-400) : [],
+    prefs: (data.prefs && typeof data.prefs === "object") ? data.prefs : base.prefs,
+    quiz: data.quiz && typeof data.quiz === "object" ? data.quiz : base.quiz,
+    best: Number(data.best) || 0,
+    days: Array.isArray(data.days) ? data.days : [],
+    userName: typeof data.userName === "string" ? data.userName.slice(0, 60) : "",
+  };
+}
+
+function confirmProgressImport() {
+  if (!pendingImportState) return;
+  const beforeLearned = (state.learned || []).length;
+  state = mergeStates(state, pendingImportState);
+  pendingImportState = null;
+  saveState();
+  const dialog = document.getElementById("progress-import-dialog");
+  if (dialog && dialog.open) dialog.close();
+  render(false);
+  snackbar(`✓ ইমপোর্ট সম্পন্ন: ${beforeLearned} → ${(state.learned || []).length}টি কাঞ্জি শেখা`, "check");
 }
 
 function updateTopAvatar() {
@@ -4688,6 +4765,25 @@ function handleAction(event) {
       if (dialog) dialog.showModal();
       break;
     }
+    case "export-progress": {
+      exportProgressJson();
+      snackbar("✓ ব্যাকআপ JSON ফাইল ডাউনলোড সম্পন্ন", "check");
+      break;
+    }
+    case "import-progress": {
+      const fileInput = document.getElementById("import-progress-file");
+      if (fileInput) fileInput.click();
+      break;
+    }
+    case "cancel-progress-import": {
+      pendingImportState = null;
+      const dlg = document.getElementById("progress-import-dialog");
+      if (dlg && dlg.open) dlg.close();
+      break;
+    }
+    case "confirm-progress-import":
+      confirmProgressImport();
+      break;
     case "close-dialog": {
       const dialog = document.getElementById("confirm-dialog");
       if (dialog && dialog.open) dialog.close();
@@ -5735,6 +5831,34 @@ function init() {
   document.querySelectorAll(".nav-item").forEach((btn) => {
     btn.addEventListener("click", () => setView(btn.dataset.nav));
   });
+  const importInput = document.getElementById("import-progress-file");
+  if (importInput) {
+    importInput.addEventListener("change", async () => {
+      const file = importInput.files && importInput.files[0];
+      importInput.value = "";
+      if (!file) return;
+      try {
+        const text = typeof file.text === "function" ? await file.text() : await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result || ""));
+          reader.onerror = () => reject(new Error("ফাইল পড়া যায়নি"));
+          reader.readAsText(file);
+        });
+        pendingImportState = parseProgressBackup(text);
+        const summary = document.getElementById("progress-import-summary");
+        if (summary) {
+          summary.textContent = `ফাইলে ${(pendingImportState.learned || []).length}টি শেখা কাঞ্জি, ${Object.keys(pendingImportState.srs || {}).length}টি SRS রেকর্ড, ${(pendingImportState.reviewLog || []).length}টি রিভিউ ও ${Object.keys(pendingImportState.notes || {}).length}টি নোট আছে।`;
+        }
+        const dlg = document.getElementById("progress-import-dialog");
+        if (dlg) dlg.showModal();
+      } catch (err) {
+        pendingImportState = null;
+        snackbar(err && err.message ? err.message : "ব্যাকআপ ইমপোর্ট করা যায়নি", "alert");
+      }
+    });
+  }
+
+  document.addEventListener("click", handleAction);
   document.addEventListener("click", handleAction);
   document.addEventListener("input", handleInput);
   document.addEventListener("pointerdown", handleRipple);
