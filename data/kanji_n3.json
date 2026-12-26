@@ -10390,10 +10390,8 @@
         },
         {
           "id": "w_n3_1645",
-          "situation_tags": [
-            "hospital"
-          ],
-          "situation_bn": "হাসপাতালে / স্বাস্থ্যে"
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
           "id": "w_n3_1643",
@@ -17224,10 +17222,8 @@
       "vocabulary": [
         {
           "id": "w_n3_0216",
-          "situation_tags": [
-            "hospital"
-          ],
-          "situation_bn": "হাসপাতালে / স্বাস্থ্যে"
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
           "id": "w_n3_0736",
@@ -17238,10 +17234,8 @@
         },
         {
           "id": "w_n3_0924",
-          "situation_tags": [
-            "hospital"
-          ],
-          "situation_bn": "হাসপাতালে / স্বাস্থ্যে"
+          "situation_tags": [],
+          "situation_bn": ""
         },
         {
           "id": "w_n3_1323",
@@ -24465,10 +24459,8 @@
       "vocabulary": [
         {
           "id": "w_n3_0780",
-          "situation_tags": [
-            "hospital"
-          ],
-          "situation_bn": "হাসপাতালে / স্বাস্থ্যে"
+          "situation_tags": [],
+          "situation_bn": ""
         }
       ],
       "story_bn": "কোনো কাজ করার জন্য নির্দিষ্ট নির্ধারিত জায়গা বা ব্যবস্থা নেওয়া — \"ব্যবস্থা নেওয়া, স্থান\"। এই কাঞ্জি \"sho\" ধ্বনি দেয়।",

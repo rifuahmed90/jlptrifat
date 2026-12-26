@@ -570,19 +570,19 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache138 = indexHtml.includes("?v=138") && swJs.includes("kanji-dark-v138")
-  && !indexHtml.includes("?v=137") && !swJs.includes("kanji-dark-v137");
+step14Check.cache139 = indexHtml.includes("?v=139") && swJs.includes("kanji-dark-v139")
+  && !indexHtml.includes("?v=138") && !swJs.includes("kanji-dark-v138");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
 if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCountsMatch
   || step14Check.refDomains !== 7 || step14Check.unknownWordTags !== 0
-  || step14Check.taggedWordsTotal !== 613 || step14Check.uniqueSentences !== 638
-  || step14Check.lifeTrackMeta.uniqueWords !== 613 || step14Check.lifeTrackMeta.uniqueSentences !== 638
+  || step14Check.taggedWordsTotal !== 605 || step14Check.uniqueSentences !== 638
+  || step14Check.lifeTrackMeta.uniqueWords !== 605 || step14Check.lifeTrackMeta.uniqueSentences !== 638
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache138 || !step14Check.lifeCss) {
+  || !step14Check.cache139 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,11 +635,11 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache138 = indexHtml.includes("?v=138") && swJs.includes("kanji-dark-v138")
-  && !indexHtml.includes("?v=137") && !swJs.includes("kanji-dark-v137");
+step15Check.cache139 = indexHtml.includes("?v=139") && swJs.includes("kanji-dark-v139")
+  && !indexHtml.includes("?v=138") && !swJs.includes("kanji-dark-v138");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
-  shop: [148, 99], hospital: [58, 79], bank_post: [36, 40], work: [133, 130],
+  shop: [148, 99], hospital: [50, 79], bank_post: [36, 40], work: [133, 130],
   transport: [116, 118], housing: [83, 132], government: [58, 58],
 };
 const perDomainOk = Object.entries(expectedPerDomain)
@@ -648,10 +648,10 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || step15Check.badJlpt || step15Check.badDomainTag || step15Check.badSource || step15Check.badMeaning
   || step15Check.badPitch || step15Check.sentences !== 110 || step15Check.badRuby
   || !step15Check.furikomiSentenceFixed || !step15Check.lifeViewHasNewWord
-  || !perDomainOk || step15Check.meta.uniqueWords !== 613 || step15Check.meta.uniqueSentences !== 638
-  || step15Check.meta.totalWords !== 632 || step15Check.meta.totalSentences !== 656
+  || !perDomainOk || step15Check.meta.uniqueWords !== 605 || step15Check.meta.uniqueSentences !== 638
+  || step15Check.meta.totalWords !== 624 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache138) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache139) {
   throw new Error("Step 15 check failed");
 }
 
@@ -715,13 +715,13 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache138 = indexHtml.includes("?v=138") && swJs.includes("kanji-dark-v138")
-  && !indexHtml.includes("?v=137") && !swJs.includes("kanji-dark-v137");
+step19Check.cache139 = indexHtml.includes("?v=139") && swJs.includes("kanji-dark-v139")
+  && !indexHtml.includes("?v=138") && !swJs.includes("kanji-dark-v138");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
 if (step19Check.kanjiN54 !== 247 || step19Check.compiledNewNoteCount !== 247 || step19Check.compiledNoteWithLatin !== 0
   || step19Check.srcN5Exact !== 80 || step19Check.srcN4Exact !== 167
-  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache138) {
+  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache139) {
   throw new Error("Step 19 story_note_bn check failed");
 }
 
@@ -795,6 +795,27 @@ if (step20Check.expectedCount !== 6 || step20Check.matchedSourceEndings !== 6
   || step20Check.matchedCompiledEndings !== 6 || step20Check.hintsWithLatin !== 0
   || step20Check.n1StoryWithDhoni !== 8 || step20Check.n1StoryWithDhoniHint !== 6) {
   throw new Error("Step 20 N1 sound hints check failed");
+}
+
+// Step 31: Radicals #086 灬 position, zero-kanji families, Life wrong tags, Kana small yoon & stroke
+const step31Radicals = vm.runInContext("RADICALS", ctx);
+const step31Src = fs.readFileSync(__dirname + "/../js/views.js", "utf8");
+const step31Life = JSON.parse(fs.readFileSync(__dirname + "/../reference/life-domains.json", "utf8"));
+const step31Check = {
+  radical086Ashi: step31Radicals.find((r) => r.number === 86).position === "ashi",
+  radicalVariantOverride: step31Src.includes('r.variant === "灬"') && step31Src.includes("BUSHU_POSITIONS.ashi"),
+  zeroKanjiRadicals: step31Radicals.filter((r) => !(r.kanji || []).length).length,
+  lifeWrongHospitalTags: ["w_n5_0059", "w_n5_0169", "w_n3_1645", "w_n3_0780", "w_n3_0216", "w_n3_0924", "w_n4_0112", "w_n4_0177"]
+    .filter((id) => (step31Life.wordDomainMap[id] || []).includes("hospital")).length,
+  kanaNoFakeStrokes: !vm.runInContext("startKanaQuiz", ctx).toString().includes("strokes: 2"),
+  kanaYoonSmall: ![...step31Src.matchAll(/\{ hira: "([^"]+)", kata: "([^"]+)", [^}]*group: "yoon" \}/g)]
+    .some(([, h, k]) => !/[ぁぃぅぇぉゃゅょゎ]/.test(h.slice(-1)) || !/[ァィゥェォャュョヮ]/.test(k.slice(-1))),
+};
+console.log("28. Step 31 Radicals / Life / Kana Check:", step31Check);
+if (!step31Check.radical086Ashi || !step31Check.radicalVariantOverride
+  || step31Check.zeroKanjiRadicals !== 9 || step31Check.lifeWrongHospitalTags !== 0
+  || !step31Check.kanaNoFakeStrokes || !step31Check.kanaYoonSmall) {
+  throw new Error("Step 31 check failed");
 }
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");

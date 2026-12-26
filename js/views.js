@@ -463,7 +463,7 @@ const BUSHU_POSITIONS = {
     labelBn: "বামপাশে (偏 · Hen)",
     shortBn: "বামপাশে (偏)",
     descBn: "কাঞ্জির বামপাশে বসে মূল অর্থ বা শ্রেণি নির্দেশ করে",
-    radicals: [9, 15, 21, 30, 32, 38, 41, 46, 50, 57, 60, 61, 64, 69, 70, 72, 74, 75, 78, 85, 86, 90, 91, 93, 94, 96, 107, 109, 111, 112, 113, 115, 119, 120, 121, 123, 128, 130, 134, 137, 142, 145, 147, 149, 151, 154, 157, 158, 159, 164, 167, 170, 172, 180, 184, 187, 195]
+    radicals: [9, 15, 21, 30, 32, 38, 41, 46, 50, 57, 60, 61, 64, 69, 70, 72, 74, 75, 78, 85, 90, 91, 93, 94, 96, 107, 109, 111, 112, 113, 115, 119, 120, 121, 123, 128, 130, 134, 137, 142, 145, 147, 149, 151, 154, 157, 158, 159, 164, 167, 170, 172, 180, 184, 187, 195]
   },
   tsukuri: {
     id: "tsukuri",
@@ -493,7 +493,7 @@ const BUSHU_POSITIONS = {
     labelBn: "নিচে বা পায়ে (脚 · Ashi)",
     shortBn: "নিচে পায়ে (脚)",
     descBn: "কাঞ্জির নিচে বা পায়ের দিকে অবস্থান নেয়",
-    radicals: [10, 12, 17, 55, 108, 126]
+    radicals: [10, 12, 17, 55, 86, 108, 126]
   },
   kamae: {
     id: "kamae",
@@ -549,6 +549,8 @@ const RADICAL_VARIANT_NAMES = {
 
 function getRadicalPosition(r) {
   if (!r) return null;
+  /* 灬 (রেনগা / নিচের আগুন) সবসময় নিচে বসে */
+  if (typeof r === "object" && r.variant === "灬") return BUSHU_POSITIONS.ashi;
   if (typeof r === "object" && typeof r.position === "string") {
     const key = r.position.trim();
     if (!key || key === "single") return null;
@@ -5220,7 +5222,7 @@ function renderQuizActive() {
       <div class="quiz-body">
         <div class="flashcard-box ${revealed ? "revealed" : ""}" data-action="flashcard-reveal">
           <div class="flashcard-top-bar">
-            <span class="level-badge ${q.level}">JLPT ${q.level} · ${strokesText(q.strokes)}</span>
+            <span class="level-badge ${q.level}">JLPT ${q.level}${q.strokes ? ` · ${strokesText(q.strokes)}` : ""}</span>
             <button type="button" class="stage-pill-btn" data-action="speak" data-text="${escapeHtml(cardTts)}" title="উচ্চারণ শুনুন (S)">
               ${icon("volume", 13)} শুনুন
             </button>
@@ -5348,7 +5350,7 @@ function renderQuizActive() {
             </button>
           </div>
         ` : ""}
-        <div class="quiz-meta">JLPT ${q.level} · ${strokesText(q.strokes)} · সঠিক কাঞ্জি রূপ বাছাই করুন</div>
+        <div class="quiz-meta">JLPT ${q.level}${q.strokes ? ` · ${strokesText(q.strokes)}` : ""} · সঠিক কাঞ্জি রূপ বাছাই করুন</div>
       `}`;
   } else if (isReading || (isMock && q.mondaiType && q.mondaiType.includes("漢字読み"))) {
     questionHtml = `

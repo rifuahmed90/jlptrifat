@@ -433,6 +433,23 @@ srcRadicals.forEach((row, index) => {
   }
 });
 
+/* COMPONENT GLYPH PASS: ৩টি র‍্যাডিক্যাল (#90 爿, #97 瓜, #193 鬲)-এর নিজস্ব গ্লাইফ
+   ডেকের কাঞ্জির components-এ আছে, কিন্তু তাদের radical_info অন্য নম্বরে — সেই প্রমাণিত
+   কাঞ্জিগুলো ওই র‍্যাডিক্যালের পরিবারে যোগ করা হয় (কোনো তথ্য উদ্ভাবন নয়)। */
+for (const num of [90, 97, 193]) {
+  const row = srcRadicals.find((r) => (r.number || 0) === num);
+  if (!row) continue;
+  const glyphs = [row.char, row.variant].filter(Boolean);
+  const list = radicalFamilies.get(num) || [];
+  for (const entry of allRichKanji) {
+    const hasGlyph = (entry.components || []).some((c) => glyphs.includes(c.component));
+    if (hasGlyph && !list.some((k) => k.char === entry.character)) {
+      list.push({ char: entry.character, level: entry.jlpt_level || "" });
+    }
+  }
+  radicalFamilies.set(num, list);
+}
+
 /* RADICALS: source is an array of objects {number, char, variant, strokes, reading, romaji, meaning_bn}.
    Tolerate legacy array-of-arrays rows [char, variant, strokes, reading, romaji, meaning_bn, [kanji refs]] too. */
 const radicalsArr = Array.isArray(radicalsRaw) ? radicalsRaw : radicalsRaw.radicals || [];

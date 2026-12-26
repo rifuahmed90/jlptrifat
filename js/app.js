@@ -2071,7 +2071,6 @@ function startKanaQuiz() {
       mondaiType: isKata ? "カタカナ · Katakana Quiz" : "ひらがな · Hiragana Quiz",
       tts: item.hira,
       level: "N5",
-      strokes: 2,
       options: shuffle([answer, ...distractors]),
     };
   });
