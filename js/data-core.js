@@ -27,7 +27,7 @@ var DATA_META = globalThis.DATA_META = {
     "count": 214
   },
   "words": 8136,
-  "generated": "2026-12-26T10:55:50.621Z"
+  "generated": "2026-12-26T11:34:57.477Z"
 };
 
 var TAXONOMY = globalThis.TAXONOMY = {
@@ -95,7 +95,12 @@ var TAXONOMY = globalThis.TAXONOMY = {
     "counter": "গোনার/তারিখ/সময়ের শব্দ",
     "proper_noun": "নামবাচক",
     "pronoun": "সর্বনাম",
-    "phrase": "বাক্যাংশ"
+    "phrase": "বাক্যাংশ",
+    "adj-pn": "নির্দেশক (বিশেষ্যের আগে)",
+    "conj": "সংযোজক",
+    "prt": "অব্যয় / পার্টিকেল",
+    "adj-na": "な-বিশেষণ",
+    "suffix": "প্রত্যয়"
   },
   "wordType": {
     "On": "On'yomi (চীনা উচ্চারণ)",

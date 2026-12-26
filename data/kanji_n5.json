@@ -108,7 +108,12 @@
       "counter": "গোনার/তারিখ/সময়ের শব্দ",
       "proper_noun": "নামবাচক",
       "pronoun": "সর্বনাম",
-      "phrase": "বাক্যাংশ"
+      "phrase": "বাক্যাংশ",
+      "adj-pn": "নির্দেশক (বিশেষ্যের আগে)",
+      "conj": "সংযোজক",
+      "prt": "অব্যয় / পার্টিকেল",
+      "adj-na": "な-বিশেষণ",
+      "suffix": "প্রত্যয়"
     },
     "word_type": {
       "On": "On'yomi (চীনা উচ্চারণ)",
@@ -17680,7 +17685,8 @@
       "part_of_speech": "noun",
       "word_ruby": "あさって",
       "tts": "あさって",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "明後日"
     },
     {
       "id": "w_n5_0367",
@@ -17862,7 +17868,8 @@
       "part_of_speech": "pronoun",
       "word_ruby": "あなた",
       "tts": "あなた",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "貴方"
     },
     {
       "id": "w_n5_0380",
@@ -17901,7 +17908,7 @@
       "meaning_en": "that over there",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "あの",
       "tts": "あの",
       "jlpt": "N5"
@@ -17932,7 +17939,8 @@
       "part_of_speech": "verb",
       "word_ruby": "あびる",
       "tts": "あびる",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "浴びる"
     },
     {
       "id": "w_n5_0385",
@@ -17974,7 +17982,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "あまり",
       "tts": "あまり",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "余り"
     },
     {
       "id": "w_n5_0388",
@@ -18016,7 +18025,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "ありがとう",
       "tts": "ありがとう",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "有難う"
     },
     {
       "id": "w_n5_0391",
@@ -18030,7 +18040,8 @@
       "part_of_speech": "verb",
       "word_ruby": "ある",
       "tts": "ある",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "有る"
     },
     {
       "id": "w_n5_0392",
@@ -18125,10 +18136,11 @@
       "meaning_en": "how",
       "type": null,
       "topics": [],
-      "part_of_speech": "adverb",
+      "part_of_speech": "adj-na",
       "word_ruby": "いかが",
       "tts": "いかが",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "如何"
     },
     {
       "id": "w_n5_0399",
@@ -18142,7 +18154,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "いくつ",
       "tts": "いくつ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "幾つ"
     },
     {
       "id": "w_n5_0400",
@@ -18156,7 +18169,8 @@
       "part_of_speech": "noun",
       "word_ruby": "いくら",
       "tts": "いくら",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "幾ら"
     },
     {
       "id": "w_n5_0401",
@@ -18198,7 +18212,8 @@
       "part_of_speech": "noun",
       "word_ruby": "いす",
       "tts": "いす",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "椅子"
     },
     {
       "id": "w_n5_0404",
@@ -18240,7 +18255,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "いただきます",
       "tts": "いただきます",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "頂きます"
     },
     {
       "id": "w_n5_0407",
@@ -18310,7 +18326,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "いつも",
       "tts": "いつも",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "何時も"
     },
     {
       "id": "w_n5_0412",
@@ -18422,7 +18439,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "いろいろ",
       "tts": "いろいろ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "色々"
     },
     {
       "id": "w_n5_0420",
@@ -18643,7 +18661,7 @@
       "meaning_en": "big",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "<ruby>大きな<rt>おおきな</rt></ruby>",
       "tts": "おおきな",
       "jlpt": "N5"
@@ -18884,7 +18902,8 @@
       "part_of_speech": "noun",
       "word_ruby": "おなか",
       "tts": "おなか",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "お腹"
     },
     {
       "id": "w_n5_0453",
@@ -18954,7 +18973,8 @@
       "part_of_speech": "noun",
       "word_ruby": "おばあさん",
       "tts": "おばあさん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "お祖母さん"
     },
     {
       "id": "w_n5_0458",
@@ -18982,7 +19002,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "おはよう",
       "tts": "おはよう",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "お早う"
     },
     {
       "id": "w_n5_0460",
@@ -19038,7 +19059,8 @@
       "part_of_speech": "noun",
       "word_ruby": "おまわりさん",
       "tts": "おまわりさん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "お巡りさん"
     },
     {
       "id": "w_n5_0464",
@@ -19066,7 +19088,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "おもしろい",
       "tts": "おもしろい",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "面白い"
     },
     {
       "id": "w_n5_0466",
@@ -19220,7 +19243,8 @@
       "part_of_speech": "verb",
       "word_ruby": "かかる",
       "tts": "かかる",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "掛かる"
     },
     {
       "id": "w_n5_0477",
@@ -19234,7 +19258,8 @@
       "part_of_speech": "noun",
       "word_ruby": "かぎ",
       "tts": "かぎ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "鍵"
     },
     {
       "id": "w_n5_0478",
@@ -19248,7 +19273,8 @@
       "part_of_speech": "verb",
       "word_ruby": "かける",
       "tts": "かける",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "掛ける"
     },
     {
       "id": "w_n5_0479",
@@ -19528,7 +19554,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "かわいい",
       "tts": "かわいい",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "可愛い"
     },
     {
       "id": "w_n5_0499",
@@ -19794,7 +19821,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "きれい",
       "tts": "きれい",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "綺麗"
     },
     {
       "id": "w_n5_0518",
@@ -19836,7 +19864,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "ください",
       "tts": "ください",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "下さい"
     },
     {
       "id": "w_n5_0521",
@@ -20200,7 +20229,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "ごちそうさま",
       "tts": "ごちそうさま",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "ご馳走様"
     },
     {
       "id": "w_n5_0547",
@@ -20253,7 +20283,7 @@
       "meaning_en": "this",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "この",
       "tts": "この",
       "jlpt": "N5"
@@ -20298,7 +20328,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "ごめんなさい",
       "tts": "ごめんなさい",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "御免なさい"
     },
     {
       "id": "w_n5_0554",
@@ -20323,7 +20354,7 @@
       "meaning_en": "such",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "こんな",
       "tts": "こんな",
       "jlpt": "N5"
@@ -20340,7 +20371,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "こんにちは",
       "tts": "こんにちは",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "今日は"
     },
     {
       "id": "w_n5_0557",
@@ -20354,7 +20386,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "こんばんは",
       "tts": "こんばんは",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "今晩は"
     },
     {
       "id": "w_n5_0558",
@@ -20575,7 +20608,7 @@
       "meaning_en": "however",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "conj",
       "word_ruby": "しかし",
       "tts": "しかし",
       "jlpt": "N5"
@@ -20729,7 +20762,7 @@
       "meaning_en": "well then…",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "conj",
       "word_ruby": "じゃ",
       "tts": "じゃ",
       "jlpt": "N5"
@@ -20900,7 +20933,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "すぐ",
       "tts": "すぐ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "直ぐ"
     },
     {
       "id": "w_n5_0597",
@@ -20928,7 +20962,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "すぐに",
       "tts": "すぐに",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "直ぐに"
     },
     {
       "id": "w_n5_0599",
@@ -21026,7 +21061,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "すみません",
       "tts": "すみません",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "済みません"
     },
     {
       "id": "w_n5_0606",
@@ -21117,14 +21153,15 @@
       "word": "せっけん",
       "reading": "せっけん",
       "romaji": "sekken",
-      "meaning_bn": "মিতব্যয়িতা / সাশ্রয়",
-      "meaning_en": "economy",
+      "meaning_bn": "সাবান",
+      "meaning_en": "soap",
       "type": null,
       "topics": [],
       "part_of_speech": "noun",
       "word_ruby": "せっけん",
       "tts": "せっけん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "石鹸"
     },
     {
       "id": "w_n5_0613",
@@ -21219,7 +21256,7 @@
       "meaning_en": "and",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "conj",
       "word_ruby": "そうして",
       "tts": "そうして",
       "jlpt": "N5"
@@ -21275,7 +21312,7 @@
       "meaning_en": "that",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "その",
       "tts": "その",
       "jlpt": "N5"
@@ -21292,7 +21329,8 @@
       "part_of_speech": "noun",
       "word_ruby": "そば",
       "tts": "そば",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "側"
     },
     {
       "id": "w_n5_0625",
@@ -21418,7 +21456,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "たいへん",
       "tts": "たいへん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "大変"
     },
     {
       "id": "w_n5_0634",
@@ -21432,7 +21471,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "たくさん",
       "tts": "たくさん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "沢山"
     },
     {
       "id": "w_n5_0635",
@@ -21474,7 +21514,8 @@
       "part_of_speech": "noun",
       "word_ruby": "たて",
       "tts": "たて",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "縦"
     },
     {
       "id": "w_n5_0638",
@@ -21530,7 +21571,8 @@
       "part_of_speech": "noun",
       "word_ruby": "たばこ",
       "tts": "たばこ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "煙草"
     },
     {
       "id": "w_n5_0642",
@@ -21544,7 +21586,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "たぶん",
       "tts": "たぶん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "多分"
     },
     {
       "id": "w_n5_0643",
@@ -21586,7 +21629,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "だんだん",
       "tts": "だんだん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "段々"
     },
     {
       "id": "w_n5_0646",
@@ -21597,7 +21641,7 @@
       "meaning_en": "little",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "<ruby>小さな<rt>ちいさな</rt></ruby>",
       "tts": "ちいさな",
       "jlpt": "N5"
@@ -21684,7 +21728,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ちゃわん",
       "tts": "ちゃわん",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "茶碗"
     },
     {
       "id": "w_n5_0653",
@@ -21698,7 +21743,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "ちょうど",
       "tts": "ちょうど",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "丁度"
     },
     {
       "id": "w_n5_0654",
@@ -21810,7 +21856,8 @@
       "part_of_speech": "verb",
       "word_ruby": "つける",
       "tts": "つける",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "付ける"
     },
     {
       "id": "w_n5_0662",
@@ -21838,7 +21885,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "つまらない",
       "tts": "つまらない",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "詰まらない"
     },
     {
       "id": "w_n5_0664",
@@ -21950,7 +21998,8 @@
       "part_of_speech": "verb",
       "word_ruby": "できる",
       "tts": "できる",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "出来る"
     },
     {
       "id": "w_n5_0672",
@@ -22003,7 +22052,7 @@
       "meaning_en": "but",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "conj",
       "word_ruby": "でも",
       "tts": "でも",
       "jlpt": "N5"
@@ -22076,7 +22125,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "どう",
       "tts": "どう",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "如何"
     },
     {
       "id": "w_n5_0681",
@@ -22174,7 +22224,8 @@
       "part_of_speech": "pronoun",
       "word_ruby": "どこ",
       "tts": "どこ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "何処"
     },
     {
       "id": "w_n5_0688",
@@ -22244,7 +22295,8 @@
       "part_of_speech": "pronoun",
       "word_ruby": "どなた",
       "tts": "どなた",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "何方"
     },
     {
       "id": "w_n5_0693",
@@ -22269,7 +22321,7 @@
       "meaning_en": "which",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "adj-pn",
       "word_ruby": "どの",
       "tts": "どの",
       "jlpt": "N5"
@@ -22426,7 +22478,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "なぜ",
       "tts": "なぜ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "何故"
     },
     {
       "id": "w_n5_0706",
@@ -22451,10 +22504,11 @@
       "meaning_en": "et cetera",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "prt",
       "word_ruby": "など",
       "tts": "など",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "等"
     },
     {
       "id": "w_n5_0708",
@@ -22510,7 +22564,8 @@
       "part_of_speech": "verb",
       "word_ruby": "なる",
       "tts": "なる",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "成る"
     },
     {
       "id": "w_n5_0712",
@@ -22818,7 +22873,8 @@
       "part_of_speech": "verb",
       "word_ruby": "はく",
       "tts": "はく",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "履く"
     },
     {
       "id": "w_n5_0734",
@@ -22846,7 +22902,8 @@
       "part_of_speech": "noun",
       "word_ruby": "はし",
       "tts": "はし",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "箸"
     },
     {
       "id": "w_n5_0736",
@@ -22916,7 +22973,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "はじめまして",
       "tts": "はじめまして",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "初めまして"
     },
     {
       "id": "w_n5_0741",
@@ -23490,7 +23548,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ふろ",
       "tts": "ふろ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "風呂"
     },
     {
       "id": "w_n5_0782",
@@ -23644,7 +23703,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ほか",
       "tts": "ほか",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "他"
     },
     {
       "id": "w_n5_0793",
@@ -23742,7 +23802,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ほんとう",
       "tts": "ほんとう",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "本当"
     },
     {
       "id": "w_n5_0800",
@@ -23798,7 +23859,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "まずい",
       "tts": "まずい",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "不味い"
     },
     {
       "id": "w_n5_0804",
@@ -23812,7 +23874,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "また",
       "tts": "また",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "又"
     },
     {
       "id": "w_n5_0805",
@@ -23826,7 +23889,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "まだ",
       "tts": "まだ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "未だ"
     },
     {
       "id": "w_n5_0806",
@@ -23868,7 +23932,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "まっすぐ",
       "tts": "まっすぐ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "真っ直ぐ"
     },
     {
       "id": "w_n5_0809",
@@ -24022,7 +24087,8 @@
       "part_of_speech": "noun",
       "word_ruby": "みんな",
       "tts": "みんな",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "皆"
     },
     {
       "id": "w_n5_0820",
@@ -24358,7 +24424,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "よく",
       "tts": "よく",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "良く"
     },
     {
       "id": "w_n5_0844",
@@ -24397,7 +24464,7 @@
       "meaning_en": "than; (used for comparison)",
       "type": null,
       "topics": [],
-      "part_of_speech": "noun",
+      "part_of_speech": "prt",
       "word_ruby": "より",
       "tts": "より",
       "jlpt": "N5"
@@ -24470,7 +24537,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "りっぱ",
       "tts": "りっぱ",
-      "jlpt": "N5"
+      "jlpt": "N5",
+      "kanji_form": "立派"
     },
     {
       "id": "w_n5_0852",

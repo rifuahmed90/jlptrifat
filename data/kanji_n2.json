@@ -39127,7 +39127,8 @@
       "part_of_speech": "adv, adj-no",
       "word_ruby": "あいかわらず",
       "tts": "あいかわらず",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "相変わらず"
     },
     {
       "id": "w_n2_0002",
@@ -39153,7 +39154,8 @@
       "part_of_speech": "adj-na, n",
       "word_ruby": "あいまい",
       "tts": "あいまい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "曖昧"
     },
     {
       "id": "w_n2_0004",
@@ -39244,7 +39246,8 @@
       "part_of_speech": "n, vs, vi",
       "word_ruby": "あくび",
       "tts": "あくび",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "欠伸"
     },
     {
       "id": "w_n2_0011",
@@ -39387,7 +39390,8 @@
       "part_of_speech": "adj-no, adj-na, n",
       "word_ruby": "あたりまえ",
       "tts": "あたりまえ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "当たり前"
     },
     {
       "id": "w_n2_0022",
@@ -39452,7 +39456,8 @@
       "part_of_speech": "v5r, vi",
       "word_ruby": "あてはまる",
       "tts": "あてはまる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "当てはまる"
     },
     {
       "id": "w_n2_0027",
@@ -39465,7 +39470,8 @@
       "part_of_speech": "v1, vt",
       "word_ruby": "あてはめる",
       "tts": "あてはめる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "当てはめる"
     },
     {
       "id": "w_n2_0028",
@@ -39647,7 +39653,8 @@
       "part_of_speech": "n",
       "word_ruby": "あらすじ",
       "tts": "あらすじ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "粗筋"
     },
     {
       "id": "w_n2_0042",
@@ -39725,7 +39732,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "あわただしい",
       "tts": "あわただしい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "慌ただしい"
     },
     {
       "id": "w_n2_0049",
@@ -39738,7 +39746,8 @@
       "part_of_speech": "v1, vi",
       "word_ruby": "あわてる",
       "tts": "あわてる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "慌てる"
     },
     {
       "id": "w_n2_0050",
@@ -39959,7 +39968,8 @@
       "part_of_speech": "n, adv",
       "word_ruby": "いちいち",
       "tts": "いちいち",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "一々"
     },
     {
       "id": "w_n2_0068",
@@ -39982,7 +39992,7 @@
       "meaning_bn": "আরও বেশি, দৃঢ়ভাবে",
       "meaning_en": "greater, more, further, still more",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>一段<rt>いちだん</rt></ruby>と",
       "tts": "いちだんと",
       "jlpt": "N2"
@@ -40073,7 +40083,7 @@
       "meaning_bn": "শুভবিদায় (বাসা থেকে বের হওয়া কাউকে বলা হয়)",
       "meaning_en": "see you later, take care (said to someone leaving home)",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "phrase",
       "word_ruby": "いっていらっしゃい",
       "tts": "いっていらっしゃい",
       "jlpt": "N2"
@@ -40102,7 +40112,8 @@
       "part_of_speech": "int",
       "word_ruby": "いってらっしゃい",
       "tts": "いってらっしゃい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "行ってらっしゃい"
     },
     {
       "id": "w_n2_0079",
@@ -40115,7 +40126,8 @@
       "part_of_speech": "adv",
       "word_ruby": "いつのまにか",
       "tts": "いつのまにか",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "いつの間にか"
     },
     {
       "id": "w_n2_0080",
@@ -41103,7 +41115,8 @@
       "part_of_speech": "adj-na",
       "word_ruby": "おおざっぱ",
       "tts": "おおざっぱ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "大雑把"
     },
     {
       "id": "w_n2_0159",
@@ -41194,7 +41207,8 @@
       "part_of_speech": "exp",
       "word_ruby": "おかげさまで",
       "tts": "おかげさまで",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お陰様で"
     },
     {
       "id": "w_n2_0166",
@@ -41295,7 +41309,7 @@
       "meaning_bn": "ভালো থাকবেন (বিদায়ের সময় বলা হয়)",
       "meaning_en": "take care, stay well (said when parting)",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "phrase",
       "word_ruby": "おげんきで",
       "tts": "おげんきで",
       "jlpt": "N2"
@@ -41337,7 +41351,8 @@
       "part_of_speech": "adv",
       "word_ruby": "おさきに",
       "tts": "おさきに",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お先に"
     },
     {
       "id": "w_n2_0177",
@@ -41441,7 +41456,8 @@
       "part_of_speech": "exp",
       "word_ruby": "おじゃまします",
       "tts": "おじゃまします",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お邪魔します"
     },
     {
       "id": "w_n2_0185",
@@ -41480,7 +41496,8 @@
       "part_of_speech": "exp",
       "word_ruby": "おだいじに",
       "tts": "おだいじに",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お大事に"
     },
     {
       "id": "w_n2_0188",
@@ -41532,7 +41549,8 @@
       "part_of_speech": "v5s, vt",
       "word_ruby": "おどかす",
       "tts": "おどかす",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "脅かす"
     },
     {
       "id": "w_n2_0192",
@@ -41558,7 +41576,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "おとなしい",
       "tts": "おとなしい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "大人しい"
     },
     {
       "id": "w_n2_0194",
@@ -41623,7 +41642,8 @@
       "part_of_speech": "exp",
       "word_ruby": "おまたせしました",
       "tts": "おまたせしました",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お待たせしました"
     },
     {
       "id": "w_n2_0199",
@@ -41633,7 +41653,7 @@
       "meaning_bn": "এক মুহূর্ত অপেক্ষা করুন",
       "meaning_en": "Please wait a moment",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "phrase",
       "word_ruby": "おまちください",
       "tts": "おまちください",
       "jlpt": "N2"
@@ -41740,7 +41760,8 @@
       "part_of_speech": "n",
       "word_ruby": "おやすみ",
       "tts": "おやすみ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "お休み"
     },
     {
       "id": "w_n2_0208",
@@ -42333,7 +42354,7 @@
       "reading": "かくちょう",
       "romaji": "kakuchou",
       "meaning_bn": "সম্প্রসারণ, বৃদ্ধি",
-      "meaning_en": "expansion, extension, enlargement, escape (ESC)",
+      "meaning_en": "expansion, extension, enlargement",
       "type": "n",
       "part_of_speech": "n, vs, vt",
       "word_ruby": "<ruby>拡張<rt>かくちょう</rt></ruby>",
@@ -42520,7 +42541,8 @@
       "part_of_speech": "exp",
       "word_ruby": "かしこまりました",
       "tts": "かしこまりました",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "畏まりました"
     },
     {
       "id": "w_n2_0273",
@@ -43222,7 +43244,8 @@
       "part_of_speech": "v5r, vt",
       "word_ruby": "かわいがる",
       "tts": "かわいがる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "可愛がる"
     },
     {
       "id": "w_n2_0329",
@@ -44327,7 +44350,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "くだらない",
       "tts": "くだらない",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "下らない"
     },
     {
       "id": "w_n2_0417",
@@ -44379,7 +44403,8 @@
       "part_of_speech": "v5k, vi",
       "word_ruby": "くっつく",
       "tts": "くっつく",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "くっ付く"
     },
     {
       "id": "w_n2_0421",
@@ -45796,7 +45821,8 @@
       "part_of_speech": "exp, adj-na",
       "word_ruby": "ごくろうさま",
       "tts": "ごくろうさま",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "ご苦労様"
     },
     {
       "id": "w_n2_0534",
@@ -45949,7 +45975,7 @@
       "meaning_bn": "আপনি কি জানেন? (সম্মানসূচক)",
       "meaning_en": "do you know? (honorific)",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "phrase",
       "word_ruby": "ごぞんじですか",
       "tts": "ごぞんじですか",
       "jlpt": "N2"
@@ -46108,7 +46134,8 @@
       "part_of_speech": "v1, vi",
       "word_ruby": "こぼれる",
       "tts": "こぼれる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "零れる"
     },
     {
       "id": "w_n2_0559",
@@ -46207,7 +46234,7 @@
       "reading": "コレクション",
       "romaji": "korekushon",
       "meaning_bn": "সংগ্রহ, কালেকশন",
-      "meaning_en": "collection, correction",
+      "meaning_en": "collection",
       "type": "n",
       "part_of_speech": "n, vs, vt",
       "word_ruby": "コレクション",
@@ -46940,7 +46967,8 @@
       "part_of_speech": "adj-na",
       "word_ruby": "さわやか",
       "tts": "さわやか",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "爽やか"
     },
     {
       "id": "w_n2_0624",
@@ -47044,7 +47072,8 @@
       "part_of_speech": "n, adv",
       "word_ruby": "しあさって",
       "tts": "しあさって",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "明々後日"
     },
     {
       "id": "w_n2_0632",
@@ -47512,7 +47541,8 @@
       "part_of_speech": "n",
       "word_ruby": "しっぽ",
       "tts": "しっぽ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "尻尾"
     },
     {
       "id": "w_n2_0670",
@@ -47671,7 +47701,8 @@
       "part_of_speech": "v5m, vi",
       "word_ruby": "しぼむ",
       "tts": "しぼむ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "萎む"
     },
     {
       "id": "w_n2_0682",
@@ -49309,7 +49340,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "ずうずうしい",
       "tts": "ずうずうしい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "図々しい"
     },
     {
       "id": "w_n2_0817",
@@ -49439,7 +49471,8 @@
       "part_of_speech": "adv",
       "word_ruby": "すくなくとも",
       "tts": "すくなくとも",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "少なくとも"
     },
     {
       "id": "w_n2_0828",
@@ -49543,7 +49576,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "すっぱい",
       "tts": "すっぱい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "酸っぱい"
     },
     {
       "id": "w_n2_0836",
@@ -49660,7 +49694,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "すまない",
       "tts": "すまない",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "済まない"
     },
     {
       "id": "w_n2_0846",
@@ -50206,7 +50241,8 @@
       "part_of_speech": "adv",
       "word_ruby": "ぜひとも",
       "tts": "ぜひとも",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "是非とも"
     },
     {
       "id": "w_n2_0889",
@@ -50240,9 +50276,9 @@
       "reading": "せめて",
       "romaji": "semete",
       "meaning_bn": "অন্তত",
-      "meaning_en": "offense, method of attack",
+      "meaning_en": "at least",
       "type": "n",
-      "part_of_speech": "n",
+      "part_of_speech": "adv",
       "word_ruby": "せめて",
       "tts": "せめて",
       "jlpt": "N2"
@@ -50518,7 +50554,8 @@
       "part_of_speech": "exp",
       "word_ruby": "そういえば",
       "tts": "そういえば",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "そう言えば"
     },
     {
       "id": "w_n2_0913",
@@ -50830,7 +50867,8 @@
       "part_of_speech": "conj, n, adv",
       "word_ruby": "そのうえ",
       "tts": "そのうえ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "その上"
     },
     {
       "id": "w_n2_0938",
@@ -50869,7 +50907,8 @@
       "part_of_speech": "exp, n, adj-no",
       "word_ruby": "そのほか",
       "tts": "そのほか",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "その他"
     },
     {
       "id": "w_n2_0941",
@@ -51038,7 +51077,8 @@
       "part_of_speech": "adj-no, n",
       "word_ruby": "だいいち",
       "tts": "だいいち",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "第一"
     },
     {
       "id": "w_n2_0956",
@@ -51579,7 +51619,7 @@
       "reading": "ダム",
       "romaji": "damu",
       "meaning_bn": "বাঁধ (ড্যাম)",
-      "meaning_en": "dumb",
+      "meaning_en": "dam",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ダム",
@@ -51883,7 +51923,8 @@
       "part_of_speech": "v5r, vt",
       "word_ruby": "ちぎる",
       "tts": "ちぎる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "千切る"
     },
     {
       "id": "w_n2_1024",
@@ -52268,7 +52309,7 @@
       "reading": "チョーク",
       "romaji": "chooku",
       "meaning_bn": "চক",
-      "meaning_en": "chock, chalk",
+      "meaning_en": "chalk",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "チョーク",
@@ -52468,7 +52509,8 @@
       "part_of_speech": "n",
       "word_ruby": "ついで",
       "tts": "ついで",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "次いで / 序で"
     },
     {
       "id": "w_n2_1069",
@@ -54084,7 +54126,8 @@
       "part_of_speech": "v5r, vi",
       "word_ruby": "どなる",
       "tts": "どなる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "怒鳴る"
     },
     {
       "id": "w_n2_1196",
@@ -54422,7 +54465,8 @@
       "part_of_speech": "v5r, vt",
       "word_ruby": "なぐる",
       "tts": "なぐる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "殴る"
     },
     {
       "id": "w_n2_1222",
@@ -54500,7 +54544,8 @@
       "part_of_speech": "adv",
       "word_ruby": "なにしろ",
       "tts": "なにしろ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "何しろ"
     },
     {
       "id": "w_n2_1228",
@@ -54630,7 +54675,8 @@
       "part_of_speech": "adv",
       "word_ruby": "なんとなく",
       "tts": "なんとなく",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "何となく"
     },
     {
       "id": "w_n2_1238",
@@ -54643,7 +54689,8 @@
       "part_of_speech": "adv",
       "word_ruby": "なんとも",
       "tts": "なんとも",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "何とも"
     },
     {
       "id": "w_n2_1239",
@@ -55358,7 +55405,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "ばからしい",
       "tts": "ばからしい",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "馬鹿らしい"
     },
     {
       "id": "w_n2_1299",
@@ -56424,7 +56472,8 @@
       "part_of_speech": "adv",
       "word_ruby": "ひとまず",
       "tts": "ひとまず",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "一先ず"
     },
     {
       "id": "w_n2_1383",
@@ -56476,7 +56525,8 @@
       "part_of_speech": "adv",
       "word_ruby": "ひとりでに",
       "tts": "ひとりでに",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "独りでに"
     },
     {
       "id": "w_n2_1387",
@@ -56619,7 +56669,8 @@
       "part_of_speech": "n",
       "word_ruby": "ひゃっかじてん",
       "tts": "ひゃっかじてん",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "百科事典"
     },
     {
       "id": "w_n2_1398",
@@ -57363,7 +57414,8 @@
       "part_of_speech": "v1, vt",
       "word_ruby": "ぶらさげる",
       "tts": "ぶらさげる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "ぶら下げる"
     },
     {
       "id": "w_n2_1458",
@@ -57371,7 +57423,7 @@
       "reading": "ブラシ",
       "romaji": "burashi",
       "meaning_bn": "ব্রাশ, তুলি",
-      "meaning_en": "brushy, brush",
+      "meaning_en": "brush",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ブラシ",
@@ -58247,7 +58299,8 @@
       "part_of_speech": "v5k, vt",
       "word_ruby": "ほどく",
       "tts": "ほどく",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "解く"
     },
     {
       "id": "w_n2_1526",
@@ -58910,7 +58963,8 @@
       "part_of_speech": "adj-na",
       "word_ruby": "みじめ",
       "tts": "みじめ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "惨め"
     },
     {
       "id": "w_n2_1583",
@@ -59495,7 +59549,8 @@
       "part_of_speech": "adj-na, n",
       "word_ruby": "めちゃくちゃ",
       "tts": "めちゃくちゃ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "滅茶苦茶"
     },
     {
       "id": "w_n2_1629",
@@ -60171,7 +60226,8 @@
       "part_of_speech": "exp, adj-i",
       "word_ruby": "やむをえない",
       "tts": "やむをえない",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "やむを得ない"
     },
     {
       "id": "w_n2_1683",
@@ -60704,7 +60760,8 @@
       "part_of_speech": "v5r, vi",
       "word_ruby": "よる",
       "tts": "よる",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "寄る"
     },
     {
       "id": "w_n2_1727",
@@ -60764,7 +60821,7 @@
       "reading": "ランチ",
       "romaji": "ranchi",
       "meaning_bn": "লাঞ্চ",
-      "meaning_en": "launch, lunch",
+      "meaning_en": "lunch",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ランチ",
@@ -61159,7 +61216,8 @@
       "part_of_speech": "n",
       "word_ruby": "ローマじ",
       "tts": "ローマじ",
-      "jlpt": "N2"
+      "jlpt": "N2",
+      "kanji_form": "ローマ字"
     },
     {
       "id": "w_n2_1763",

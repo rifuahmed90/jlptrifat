@@ -67,6 +67,11 @@ if (typeof TAXONOMY === "undefined") {
       proper_noun: "নামবাচক",
       pronoun: "সর্বনাম",
       phrase: "বাক্যাংশ",
+      "adj-pn": "নির্দেশক (বিশেষ্যের আগে)",
+      conj: "সংযোজক",
+      prt: "অব্যয় / পার্টিকেল",
+      "adj-na": "な-বিশেষণ",
+      suffix: "প্রত্যয়",
     },
     wordType: {
       On: "On'yomi (চীনা উচ্চারণ)",
@@ -1694,6 +1699,7 @@ function wordListMarkup(list) {
         <span class="word-jp">
           ${pitchAccentMarkup(w)}
           <span class="vocab-word">${w.ruby || escapeHtml(w.word)}</span>
+          ${w.kanjiForm ? `<span class="word-kanji" title="কাঞ্জি রূপ">(${escapeHtml(w.kanjiForm)})</span>` : ""}
           ${w.reading ? `<span class="vocab-reading">${escapeHtml(w.reading)}</span>` : ""}
         </span>
         <span class="word-body">

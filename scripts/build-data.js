@@ -40,6 +40,7 @@ for (const item of allVocabList) {
     jlpt: item.jlpt || null,
     ruby: item.word_ruby || "",
     tts: item.tts || item.reading || item.word,
+    ...(item.kanji_form ? { kanjiForm: item.kanji_form } : {}),
   });
 }
 

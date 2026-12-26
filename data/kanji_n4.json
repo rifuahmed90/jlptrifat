@@ -25101,7 +25101,7 @@
       "topics": [
         "calendar"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>七夕<rt>たなばた</rt></ruby>",
       "tts": "たなばた",
       "jlpt": null
@@ -25117,7 +25117,7 @@
       "topics": [
         "food_drink"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>夕食<rt>ゆうしょく</rt></ruby>",
       "tts": "ゆうしょく",
       "jlpt": null
@@ -25295,7 +25295,7 @@
       "meaning_en": "Puppy",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>子犬<rt>こいぬ</rt></ruby>",
       "tts": "こいぬ",
       "jlpt": null
@@ -25309,7 +25309,7 @@
       "meaning_en": "Guard dog",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>番犬<rt>ばんけん</rt></ruby>",
       "tts": "ばんけん",
       "jlpt": null
@@ -25325,7 +25325,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>愛犬<rt>あいけん</rt></ruby>",
       "tts": "あいけん",
       "jlpt": null
@@ -25357,7 +25357,7 @@
       "topics": [
         "calendar"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>正月<rt>しょうがつ</rt></ruby>",
       "tts": "しょうがつ",
       "jlpt": null
@@ -25388,7 +25388,7 @@
         "calendar",
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>お正月<rt>おしょうがつ</rt></ruby>",
       "tts": "おしょうがつ",
       "jlpt": null
@@ -25512,7 +25512,7 @@
       "meaning_en": "Serious, earnest",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>真面目<rt>まじめ</rt></ruby>",
       "tts": "まじめ",
       "jlpt": null
@@ -25526,7 +25526,7 @@
       "meaning_en": "Second",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>二番目<rt>にばんめ</rt></ruby>",
       "tts": "にばんめ",
       "jlpt": null
@@ -25646,7 +25646,7 @@
       "topics": [
         "calendar"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>元日<rt>がんじつ</rt></ruby>",
       "tts": "がんじつ",
       "jlpt": null
@@ -25910,7 +25910,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>読み方<rt>よみかた</rt></ruby>",
       "tts": "よみかた",
       "jlpt": null
@@ -25974,7 +25974,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>子牛<rt>こうし</rt></ruby>",
       "tts": "こうし",
       "jlpt": null
@@ -26066,7 +26066,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>冬休<rt>ふゆやす</rt></ruby>み",
       "tts": "ふゆやすみ",
       "jlpt": null
@@ -26082,7 +26082,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>冬服<rt>ふゆふく</rt></ruby>",
       "tts": "ふゆふく",
       "jlpt": null
@@ -26204,7 +26204,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "counter",
       "word_ruby": "<ruby>一台<rt>いちだい</rt></ruby>",
       "tts": "いちだい",
       "jlpt": null
@@ -26220,7 +26220,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "counter",
       "word_ruby": "<ruby>二<rt>に</rt></ruby><ruby>台<rt>だい</rt></ruby>",
       "tts": "にだい",
       "jlpt": null
@@ -26452,7 +26452,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>主人<rt>しゅじん</rt></ruby>",
       "tts": "しゅじん",
       "jlpt": null
@@ -26512,7 +26512,7 @@
       "meaning_en": "Instead of",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>代<rt>か</rt></ruby>わりに",
       "tts": "かわりに",
       "jlpt": null
@@ -26683,7 +26683,7 @@
         "transport",
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>ローマ字<rt>ろーまじ</rt></ruby>",
       "tts": "ローマじ",
       "jlpt": null
@@ -26711,7 +26711,7 @@
       "meaning_en": "early / quickly",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>早<rt>はや</rt></ruby>く",
       "tts": "はやく",
       "jlpt": null
@@ -26739,7 +26739,7 @@
       "meaning_en": "early rising; Getting Up Early",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": "",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>早起<rt>はやお</rt></ruby>き",
       "tts": "はやおき",
       "jlpt": null
@@ -26783,7 +26783,7 @@
       "meaning_en": "within a town / neighbourhood",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>町内<rt>ちょうない</rt></ruby>",
       "tts": "ちょうない",
       "jlpt": null
@@ -26799,7 +26799,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>港町<rt>みなとまち</rt></ruby>",
       "tts": "みなとまち",
       "jlpt": null
@@ -26935,7 +26935,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>赤<rt>あか</rt></ruby>ちゃん",
       "tts": "あかちゃん",
       "jlpt": null
@@ -27011,7 +27011,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "counter",
       "word_ruby": "<ruby>一足<rt>いっそく</rt></ruby>",
       "tts": "いっそく",
       "jlpt": null
@@ -27087,7 +27087,7 @@
       "meaning_en": "it can't be helped",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "phrase",
       "word_ruby": "<ruby>仕方<rt>しかた</rt></ruby>ない",
       "tts": "しかたない",
       "jlpt": null
@@ -27305,7 +27305,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>同時<rt>どうじ</rt></ruby>に",
       "tts": "どうじに",
       "jlpt": null
@@ -27333,7 +27333,7 @@
       "meaning_en": "probably",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>多分<rt>たぶん</rt></ruby>",
       "tts": "たぶん",
       "jlpt": null
@@ -27425,7 +27425,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>考え方<rt>かんがえかた</rt></ruby>",
       "tts": "かんがえかた",
       "jlpt": null
@@ -27603,7 +27603,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>色々<rt>いろいろ</rt></ruby>な",
       "tts": "いろいろな",
       "jlpt": null
@@ -27665,7 +27665,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>体育館<rt>たいいくかん</rt></ruby>",
       "tts": "たいいくかん",
       "jlpt": null
@@ -27789,7 +27789,7 @@
       "topics": [
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>弟子<rt>でし</rt></ruby>",
       "tts": "でし",
       "jlpt": null
@@ -27925,7 +27925,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>競走<rt>きょうそう</rt></ruby>",
       "tts": "きょうそう",
       "jlpt": null
@@ -27972,7 +27972,7 @@
         "food_drink",
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>ご馳走<rt>ごちそう</rt></ruby>",
       "tts": "ごちそう",
       "jlpt": null
@@ -28162,7 +28162,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>青信号<rt>あおしんごう</rt></ruby>",
       "tts": "あおしんごう",
       "jlpt": null
@@ -28374,7 +28374,7 @@
       "meaning_en": "To exist, to have",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "verb",
       "word_ruby": "<ruby>有<rt>あ</rt></ruby>る",
       "tts": "ある",
       "jlpt": null
@@ -28434,7 +28434,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "proper_noun",
       "word_ruby": "<ruby>東京<rt>とうきょう</rt></ruby>",
       "tts": "とうきょう",
       "jlpt": null
@@ -28450,7 +28450,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "proper_noun",
       "word_ruby": "<ruby>京都<rt>きょうと</rt></ruby>",
       "tts": "きょうと",
       "jlpt": null
@@ -28480,7 +28480,7 @@
       "meaning_en": "Capital City",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>京<rt>みやこ</rt></ruby>",
       "tts": "みやこ",
       "jlpt": null
@@ -28568,7 +28568,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>妹<rt>いもうと</rt></ruby>さん",
       "tts": "いもうとさん",
       "jlpt": null
@@ -28584,7 +28584,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": "",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>姉妹<rt>しまい</rt></ruby>",
       "tts": "しまい",
       "jlpt": null
@@ -28936,7 +28936,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>お知<rt>おし</rt></ruby>らせ",
       "tts": "おしらせ",
       "jlpt": null
@@ -29017,7 +29017,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>和室<rt>わしつ</rt></ruby>",
       "tts": "わしつ",
       "jlpt": null
@@ -29169,7 +29169,7 @@
       "meaning_en": "I, Me",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "pronoun",
       "word_ruby": "<ruby>私<rt>わたし</rt></ruby>",
       "tts": "わたし",
       "jlpt": "N5"
@@ -29199,7 +29199,7 @@
       "meaning_en": "Plain Clothes, Everyday Clothes",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>私服<rt>しふく</rt></ruby>",
       "tts": "しふく",
       "jlpt": null
@@ -29215,7 +29215,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "pronoun",
       "word_ruby": "<ruby>私<rt>わたし</rt></ruby>たち",
       "tts": "わたしたち",
       "jlpt": null
@@ -29323,7 +29323,7 @@
       "meaning_en": "Summer Festival",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>夏祭<rt>なつまつ</rt></ruby>り",
       "tts": "なつまつり",
       "jlpt": null
@@ -29339,7 +29339,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>真夏<rt>まなつ</rt></ruby>",
       "tts": "まなつ",
       "jlpt": null
@@ -29356,7 +29356,7 @@
         "calendar",
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>初夏<rt>しょか</rt></ruby>",
       "tts": "しょか",
       "jlpt": null
@@ -29483,7 +29483,7 @@
         "school_study",
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>折り紙<rt>おりがみ</rt></ruby>",
       "tts": "おりがみ",
       "jlpt": null
@@ -29825,7 +29825,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>魚屋<rt>さかなや</rt></ruby>",
       "tts": "さかなや",
       "jlpt": null
@@ -29841,7 +29841,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>鮮魚<rt>せんぎょ</rt></ruby>",
       "tts": "せんぎょ",
       "jlpt": null
@@ -29889,7 +29889,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>白鳥<rt>はくちょう</rt></ruby>",
       "tts": "はくちょう",
       "jlpt": null
@@ -29922,7 +29922,7 @@
         "money_shopping",
         "food_drink"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>鳥肉<rt>とりにく</rt></ruby>",
       "tts": "とりにく",
       "jlpt": null
@@ -30196,7 +30196,7 @@
         "work",
         "school_study"
       ],
-      "part_of_speech": "",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>",
       "tts": "けんきゅうしゃ",
       "jlpt": null
@@ -30256,7 +30256,7 @@
       "meaning_en": "Young person, youth",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>若者<rt>わかもの</rt></ruby>",
       "tts": "わかもの",
       "jlpt": null
@@ -30421,7 +30421,7 @@
       "meaning_en": "Breakfast",
       "type": "Kun; On",
       "topics": [],
-      "part_of_speech": "",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>朝ご飯<rt>あさごはん</rt></ruby>",
       "tts": "あさごはん",
       "jlpt": null
@@ -30453,7 +30453,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>答<rt>こた</rt></ruby>え",
       "tts": "こたえ",
       "jlpt": null
@@ -30551,7 +30551,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>買い手<rt>かいて</rt></ruby>",
       "tts": "かいて",
       "jlpt": null
@@ -30687,7 +30687,7 @@
       "meaning_en": "Comfortable, easy",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>楽<rt>らく</rt></ruby>な",
       "tts": "らくな",
       "jlpt": null
@@ -30811,7 +30811,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": "",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>使い方<rt>つかいかた</rt></ruby>",
       "tts": "つかいかた",
       "jlpt": null
@@ -31003,7 +31003,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>本屋<rt>ほんや</rt></ruby>",
       "tts": "ほんや",
       "jlpt": null
@@ -31172,7 +31172,7 @@
         "school_study",
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>持ち物<rt>もちもの</rt></ruby>",
       "tts": "もちもの",
       "jlpt": null
@@ -31204,7 +31204,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>世界中<rt>せかいじゅう</rt></ruby>",
       "tts": "せかいじゅう",
       "jlpt": null
@@ -31220,7 +31220,7 @@
       "topics": [
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>業界<rt>ぎょうかい</rt></ruby>",
       "tts": "ぎょうかい",
       "jlpt": null
@@ -31379,7 +31379,7 @@
       "topics": [
         "health_feelings"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>体重<rt>たいじゅう</rt></ruby>",
       "tts": "たいじゅう",
       "jlpt": null
@@ -31515,7 +31515,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>試着<rt>しちゃく</rt></ruby>",
       "tts": "しちゃく",
       "jlpt": null
@@ -31653,7 +31653,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "verb",
       "word_ruby": "<ruby>起<rt>お</rt></ruby>こす",
       "tts": "おこす",
       "jlpt": null
@@ -31747,7 +31747,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "verb",
       "word_ruby": "<ruby>終<rt>お</rt></ruby>わる",
       "tts": "おわる",
       "jlpt": null
@@ -31810,7 +31810,7 @@
         "transport",
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>終電<rt>しゅうでん</rt></ruby>",
       "tts": "しゅうでん",
       "jlpt": null
@@ -32072,7 +32072,7 @@
       "meaning_en": "Drinking Water",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>飲<rt>の</rt></ruby>み<ruby>水<rt>みず</rt></ruby>",
       "tts": "のみみず",
       "jlpt": null
@@ -32088,7 +32088,7 @@
       "topics": [
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>",
       "tts": "のみかい",
       "jlpt": null
@@ -32105,7 +32105,7 @@
         "money_shopping",
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>飲料水<rt>いんりょうすい</rt></ruby>",
       "tts": "いんりょうすい",
       "jlpt": null
@@ -32169,7 +32169,7 @@
       "topics": [
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>残業<rt>ざんぎょう</rt></ruby>",
       "tts": "ざんぎょう",
       "jlpt": null
@@ -32217,7 +32217,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>漢文<rt>かんぶん</rt></ruby>",
       "tts": "かんぶん",
       "jlpt": null
@@ -32233,7 +32233,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>漢和辞典<rt>かんわじてん</rt></ruby>",
       "tts": "かんわじてん",
       "jlpt": null
@@ -32289,7 +32289,7 @@
       "meaning_en": "Lyrics",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>歌詞<rt>かし</rt></ruby>",
       "tts": "かし",
       "jlpt": null
@@ -32397,7 +32397,7 @@
       "topics": [
         "health_feelings"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>病人<rt>びょうにん</rt></ruby>",
       "tts": "びょうにん",
       "jlpt": null
@@ -32469,7 +32469,7 @@
       "meaning_en": "Another, different",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adj-pn",
       "word_ruby": "<ruby>別<rt>べつ</rt></ruby>の",
       "tts": "べつの",
       "jlpt": null
@@ -32575,7 +32575,7 @@
       "topics": [
         "food_drink"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>洋食<rt>ようしょく</rt></ruby>",
       "tts": "ようしょく",
       "jlpt": null
@@ -32761,7 +32761,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>勉強会<rt>べんきょうかい</rt></ruby>",
       "tts": "べんきょうかい",
       "jlpt": null
@@ -32777,7 +32777,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>不勉強<rt>ふべんきょう</rt></ruby>",
       "tts": "ふべんきょう",
       "jlpt": null
@@ -32793,7 +32793,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "verb",
       "word_ruby": "<ruby>勉強<rt>べんきょう</rt></ruby>する",
       "tts": "べんきょうする",
       "jlpt": null
@@ -32903,7 +32903,7 @@
       "topics": [
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>会社員<rt>かいしゃいん</rt></ruby>",
       "tts": "かいしゃいん",
       "jlpt": null
@@ -32950,7 +32950,7 @@
         "money_shopping",
         "transport"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>自動ドア<rt>じどうどあ</rt></ruby>",
       "tts": "じどうドア",
       "jlpt": null
@@ -32978,7 +32978,7 @@
       "meaning_en": "Badmouthing, Insult",
       "type": "Kun",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "n",
       "word_ruby": "<ruby>悪口<rt>わるぐち</rt></ruby>",
       "tts": "わるぐち",
       "jlpt": "N3"
@@ -33022,7 +33022,7 @@
       "topics": [
         "health_feelings"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "phrase",
       "word_ruby": "<ruby>気分<rt>きぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>い",
       "tts": "きぶんがわるい",
       "jlpt": null
@@ -33038,7 +33038,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>悪天候<rt>あくてんこう</rt></ruby>",
       "tts": "あくてんこう",
       "jlpt": null
@@ -33054,7 +33054,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>水族館<rt>すいぞくかん</rt></ruby>",
       "tts": "すいぞくかん",
       "jlpt": null
@@ -33084,7 +33084,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>親族<rt>しんぞく</rt></ruby>",
       "tts": "しんぞく",
       "jlpt": null
@@ -33176,7 +33176,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>野原<rt>のはら</rt></ruby>",
       "tts": "のはら",
       "jlpt": null
@@ -33206,7 +33206,7 @@
       "meaning_en": "baseball",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>野球<rt>やきゅう</rt></ruby>",
       "tts": "やきゅう",
       "jlpt": null
@@ -33316,7 +33316,7 @@
       "meaning_en": "silver colour",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>銀色<rt>ぎんいろ</rt></ruby>",
       "tts": "ぎんいろ",
       "jlpt": null
@@ -33332,7 +33332,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "proper_noun",
       "word_ruby": "<ruby>銀座<rt>ぎんざ</rt></ruby>",
       "tts": "ぎんざ",
       "jlpt": null
@@ -33349,7 +33349,7 @@
         "money_shopping",
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>銀行員<rt>ぎんこういん</rt></ruby>",
       "tts": "ぎんこういん",
       "jlpt": null
@@ -33443,7 +33443,7 @@
       "topics": [
         "transport"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>駅員<rt>えきいん</rt></ruby>",
       "tts": "えきいん",
       "jlpt": null
@@ -33459,7 +33459,7 @@
       "topics": [
         "transport"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>駅前<rt>えきまえ</rt></ruby>",
       "tts": "えきまえ",
       "jlpt": null
@@ -33476,7 +33476,7 @@
         "transport",
         "food_drink"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>駅弁<rt>えきべん</rt></ruby>",
       "tts": "えきべん",
       "jlpt": null
@@ -33614,7 +33614,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>帰国<rt>きこく</rt></ruby>",
       "tts": "きこく",
       "jlpt": null
@@ -33646,7 +33646,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>春休<rt>はるやす</rt></ruby>み",
       "tts": "はるやすみ",
       "jlpt": null
@@ -33662,7 +33662,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>春風<rt>はるかぜ</rt></ruby>",
       "tts": "はるかぜ",
       "jlpt": null
@@ -33753,7 +33753,7 @@
         "school_study",
         "work"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>昼ご飯<rt>ひるごはん</rt></ruby>",
       "tts": "ひるごはん",
       "jlpt": null
@@ -33785,7 +33785,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>秋風<rt>あきかぜ</rt></ruby>",
       "tts": "あきかぜ",
       "jlpt": null
@@ -33801,7 +33801,7 @@
       "topics": [
         "nature_weather"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>秋空<rt>あきぞら</rt></ruby>",
       "tts": "あきぞら",
       "jlpt": null
@@ -33817,7 +33817,7 @@
       "topics": [
         "calendar"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>秋分<rt>しゅうぶん</rt></ruby>",
       "tts": "しゅうぶん",
       "jlpt": null
@@ -33956,7 +33956,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>英会話<rt>えいかいわ</rt></ruby>",
       "tts": "えいかいわ",
       "jlpt": null
@@ -33970,7 +33970,7 @@
       "meaning_en": "United Kingdom",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "proper_noun",
       "word_ruby": "<ruby>英国<rt>えいこく</rt></ruby>",
       "tts": "えいこく",
       "jlpt": null
@@ -34014,7 +34014,7 @@
       "meaning_en": "breakfast",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>朝御飯<rt>あさごはん</rt></ruby>",
       "tts": "あさごはん",
       "jlpt": null
@@ -34044,7 +34044,7 @@
       "topics": [
         "food_drink"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>ご飯<rt>ごはん</rt></ruby>",
       "tts": "ごはん",
       "jlpt": null
@@ -34060,7 +34060,7 @@
       "topics": [
         "people_family"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>晩ご飯<rt>ばんごはん</rt></ruby>",
       "tts": "ばんごはん",
       "jlpt": null
@@ -34124,7 +34124,7 @@
       "topics": [
         "school_study"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "phrase",
       "word_ruby": "<ruby>何曜日<rt>なんようび</rt></ruby>",
       "tts": "なんようび",
       "jlpt": null
@@ -34400,7 +34400,7 @@
       "topics": [
         "money_shopping"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>貸し借<rt>かしか</rt></ruby>り",
       "tts": "かしかり",
       "jlpt": null
@@ -34414,7 +34414,7 @@
       "meaning_en": "rented house",
       "type": "On",
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>借家<rt>しゃくや</rt></ruby>",
       "tts": "しゃくや",
       "jlpt": null
@@ -34539,7 +34539,7 @@
       "topics": [
         "places"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>貸し切<rt>かしき</rt></ruby>り",
       "tts": "かしきり",
       "jlpt": null
@@ -34585,7 +34585,7 @@
       "topics": [
         "health_feelings"
       ],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>耳鳴<rt>みみな</rt></ruby>り",
       "tts": "みみなり",
       "jlpt": null
@@ -34672,7 +34672,8 @@
       "part_of_speech": "noun",
       "word_ruby": "あかちゃん",
       "tts": "あかちゃん",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "赤ちゃん"
     },
     {
       "id": "w_n5_0050",
@@ -34851,7 +34852,7 @@
       "meaning_en": "such",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adj-pn",
       "word_ruby": "あんな",
       "tts": "あんな",
       "jlpt": "N4"
@@ -34910,7 +34911,8 @@
       "part_of_speech": "verb",
       "word_ruby": "いじめる",
       "tts": "いじめる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "苛める"
     },
     {
       "id": "w_n4_0516",
@@ -34938,7 +34940,8 @@
       "part_of_speech": "verb",
       "word_ruby": "いただく",
       "tts": "いただく",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "頂く"
     },
     {
       "id": "w_n4_0518",
@@ -34966,7 +34969,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "いっぱい",
       "tts": "いっぱい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "一杯"
     },
     {
       "id": "w_n4_0520",
@@ -35036,7 +35040,8 @@
       "part_of_speech": "verb",
       "word_ruby": "うかがう",
       "tts": "うかがう",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "伺う"
     },
     {
       "id": "w_n4_0525",
@@ -35092,7 +35097,8 @@
       "part_of_speech": "noun",
       "word_ruby": "うち",
       "tts": "うち",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "家 / 内"
     },
     {
       "id": "w_n4_0529",
@@ -35162,7 +35168,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "うまい",
       "tts": "うまい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "上手い / 美味い"
     },
     {
       "id": "w_n4_0534",
@@ -35484,7 +35491,8 @@
       "part_of_speech": "verb",
       "word_ruby": "おっしゃる",
       "tts": "おっしゃる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "仰る"
     },
     {
       "id": "w_n4_0557",
@@ -35512,7 +35520,8 @@
       "part_of_speech": "noun",
       "word_ruby": "おつり",
       "tts": "おつり",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "お釣り"
     },
     {
       "id": "w_n4_0559",
@@ -35624,7 +35633,8 @@
       "part_of_speech": "noun",
       "word_ruby": "おもちゃ",
       "tts": "おもちゃ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "玩具"
     },
     {
       "id": "w_n4_0566",
@@ -35904,7 +35914,8 @@
       "part_of_speech": "noun",
       "word_ruby": "かっこう",
       "tts": "かっこう",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "格好"
     },
     {
       "id": "w_n4_0585",
@@ -35988,7 +35999,8 @@
       "part_of_speech": "verb",
       "word_ruby": "かまう",
       "tts": "かまう",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "構う"
     },
     {
       "id": "w_n4_0590",
@@ -36422,7 +36434,8 @@
       "part_of_speech": "verb",
       "word_ruby": "くださる",
       "tts": "くださる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "下さる"
     },
     {
       "id": "w_n4_0620",
@@ -36478,7 +36491,8 @@
       "part_of_speech": "verb",
       "word_ruby": "くれる",
       "tts": "くれる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "呉れる"
     },
     {
       "id": "w_n4_0624",
@@ -36601,7 +36615,7 @@
       "meaning_en": "however",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "けれど",
       "tts": "けれど",
       "jlpt": "N4"
@@ -36755,7 +36769,7 @@
       "meaning_en": "international",
       "type": null,
       "topics": [],
-      "part_of_speech": "na_adjective",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>国際<rt>こくさい</rt></ruby>",
       "tts": "こくさい",
       "jlpt": "N4"
@@ -36828,7 +36842,8 @@
       "part_of_speech": "noun",
       "word_ruby": "こと",
       "tts": "こと",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "事"
     },
     {
       "id": "w_n4_0644",
@@ -36842,7 +36857,8 @@
       "part_of_speech": "noun",
       "word_ruby": "このあいだ",
       "tts": "このあいだ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "この間"
     },
     {
       "id": "w_n4_0645",
@@ -36856,7 +36872,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "このごろ",
       "tts": "このごろ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "この頃"
     },
     {
       "id": "w_n4_0646",
@@ -36926,7 +36943,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "ごらんになる",
       "tts": "ごらんになる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "ご覧になる"
     },
     {
       "id": "w_n4_0651",
@@ -37035,7 +37053,7 @@
       "meaning_en": "beginning; first",
       "type": null,
       "topics": [],
-      "part_of_speech": "na_adjective",
+      "part_of_speech": "noun",
       "word_ruby": "<ruby>最初<rt>さいしょ</rt></ruby>",
       "tts": "さいしょ",
       "jlpt": "N4"
@@ -37136,7 +37154,8 @@
       "part_of_speech": "noun",
       "word_ruby": "さっき",
       "tts": "さっき",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "先刻"
     },
     {
       "id": "w_n4_0665",
@@ -37301,7 +37320,7 @@
       "meaning_en": "a particular",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adj-pn",
       "word_ruby": "しかる",
       "tts": "しかる",
       "jlpt": "N4"
@@ -37332,7 +37351,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "しっかり",
       "tts": "しっかり",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "確り"
     },
     {
       "id": "w_n4_0679",
@@ -37374,7 +37394,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "しばらく",
       "tts": "しばらく",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "暫く"
     },
     {
       "id": "w_n4_0682",
@@ -37430,7 +37451,8 @@
       "part_of_speech": "noun",
       "word_ruby": "じゃま",
       "tts": "じゃま",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "邪魔"
     },
     {
       "id": "w_n4_0686",
@@ -37640,7 +37662,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "ずいぶん",
       "tts": "ずいぶん",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "随分"
     },
     {
       "id": "w_n4_0697",
@@ -37710,7 +37733,8 @@
       "part_of_speech": "verb",
       "word_ruby": "すく",
       "tts": "すく",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "空く"
     },
     {
       "id": "w_n4_0702",
@@ -37918,7 +37942,7 @@
       "meaning_en": "then",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "すると",
       "tts": "すると",
       "jlpt": "N4"
@@ -38005,7 +38029,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "ぜひ",
       "tts": "ぜひ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "是非"
     },
     {
       "id": "w_n4_0723",
@@ -38033,7 +38058,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "ぜんぜん",
       "tts": "ぜんぜん",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "全然"
     },
     {
       "id": "w_n4_0725",
@@ -38156,7 +38182,7 @@
       "meaning_en": "because of that",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "それで",
       "tts": "それで",
       "jlpt": "N4"
@@ -38170,7 +38196,7 @@
       "meaning_en": "moreover",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "それに",
       "tts": "それに",
       "jlpt": "N4"
@@ -38187,7 +38213,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "それほど",
       "tts": "それほど",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "それ程"
     },
     {
       "id": "w_n4_0736",
@@ -38212,7 +38239,7 @@
       "meaning_en": "that sort of",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "adj-pn",
       "word_ruby": "そんな",
       "tts": "そんな",
       "jlpt": "N4"
@@ -38285,7 +38312,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "たいてい",
       "tts": "たいてい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "大抵"
     },
     {
       "id": "w_n4_0743",
@@ -38338,7 +38366,7 @@
       "meaning_en": "so; therefore",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "だから",
       "tts": "だから",
       "jlpt": "N4"
@@ -38481,7 +38509,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "だめ",
       "tts": "だめ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "駄目"
     },
     {
       "id": "w_n5_0244",
@@ -38548,7 +38577,7 @@
       "meaning_en": "suffix for familiar female person",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "suffix",
       "word_ruby": "ちゃん",
       "tts": "ちゃん",
       "jlpt": "N4"
@@ -38593,7 +38622,8 @@
       "part_of_speech": "noun",
       "word_ruby": "つき",
       "tts": "つき",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "月"
     },
     {
       "id": "w_n4_0763",
@@ -38719,7 +38749,8 @@
       "part_of_speech": "noun",
       "word_ruby": "つもり",
       "tts": "つもり",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "積もり"
     },
     {
       "id": "w_n4_0772",
@@ -38803,7 +38834,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "できるだけ",
       "tts": "できるだけ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "出来るだけ"
     },
     {
       "id": "w_n4_0778",
@@ -38985,7 +39017,8 @@
       "part_of_speech": "noun",
       "word_ruby": "とこや",
       "tts": "とこや",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "床屋"
     },
     {
       "id": "w_n4_0790",
@@ -39223,7 +39256,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "なるべく",
       "tts": "なるべく",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "成るべく"
     },
     {
       "id": "w_n4_0807",
@@ -39265,7 +39299,8 @@
       "part_of_speech": "noun",
       "word_ruby": "におい",
       "tts": "におい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "匂い"
     },
     {
       "id": "w_n4_0810",
@@ -39405,7 +39440,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ねだん",
       "tts": "ねだん",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "値段"
     },
     {
       "id": "w_n4_0819",
@@ -39433,7 +39469,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "ねっしん",
       "tts": "ねっしん",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "熱心"
     },
     {
       "id": "w_n4_0821",
@@ -39503,7 +39540,8 @@
       "part_of_speech": "noun",
       "word_ruby": "のど",
       "tts": "のど",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "喉"
     },
     {
       "id": "w_n4_0826",
@@ -39556,7 +39594,7 @@
       "meaning_en": "part time",
       "type": null,
       "topics": [],
-      "part_of_speech": "na_adjective",
+      "part_of_speech": "noun",
       "word_ruby": "パート",
       "tts": "パート",
       "jlpt": "N4"
@@ -39598,7 +39636,7 @@
       "meaning_en": "it should be so",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "noun",
       "word_ruby": "はず",
       "tts": "はず",
       "jlpt": "N4"
@@ -39839,7 +39877,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ひげ",
       "tts": "ひげ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "髭"
     },
     {
       "id": "w_n4_0849",
@@ -39923,15 +39962,16 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "ひどい",
       "tts": "ひどい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "酷い"
     },
     {
       "id": "w_n4_0855",
       "word": "ビル",
       "reading": "ビル",
       "romaji": "biru",
-      "meaning_bn": "ভবন বা বিল",
-      "meaning_en": "building or bill",
+      "meaning_bn": "ভবন",
+      "meaning_en": "building",
       "type": null,
       "topics": [],
       "part_of_speech": "noun",
@@ -40035,7 +40075,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ぶどう",
       "tts": "ぶどう",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "葡萄"
     },
     {
       "id": "w_n4_0863",
@@ -40259,7 +40300,8 @@
       "part_of_speech": "noun",
       "word_ruby": "ほど",
       "tts": "ほど",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "程"
     },
     {
       "id": "w_n4_0879",
@@ -40287,7 +40329,8 @@
       "part_of_speech": "verb",
       "word_ruby": "ほめる",
       "tts": "ほめる",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "褒める"
     },
     {
       "id": "w_n4_0881",
@@ -40343,7 +40386,8 @@
       "part_of_speech": "na_adjective",
       "word_ruby": "まじめ",
       "tts": "まじめ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "真面目"
     },
     {
       "id": "w_n4_0885",
@@ -40357,7 +40401,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "まず",
       "tts": "まず",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "先ず"
     },
     {
       "id": "w_n4_0886",
@@ -40368,10 +40413,11 @@
       "meaning_en": "or; otherwise",
       "type": null,
       "topics": [],
-      "part_of_speech": null,
+      "part_of_speech": "conj",
       "word_ruby": "または",
       "tts": "または",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "又は"
     },
     {
       "id": "w_n4_0887",
@@ -40679,7 +40725,8 @@
       "part_of_speech": "phrase",
       "word_ruby": "もうすぐ",
       "tts": "もうすぐ",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "もう直ぐ"
     },
     {
       "id": "w_n4_0907",
@@ -40693,7 +40740,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "もし",
       "tts": "もし",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "若し"
     },
     {
       "id": "w_n4_0908",
@@ -40721,7 +40769,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "もっとも",
       "tts": "もっとも",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "最も"
     },
     {
       "id": "w_n4_0910",
@@ -40861,7 +40910,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "やっと",
       "tts": "やっと",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "漸と"
     },
     {
       "id": "w_n4_0920",
@@ -40875,7 +40925,8 @@
       "part_of_speech": "adverb",
       "word_ruby": "やはり",
       "tts": "やはり",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "矢張り"
     },
     {
       "id": "w_n4_0921",
@@ -41099,7 +41150,8 @@
       "part_of_speech": "i_adjective",
       "word_ruby": "よろしい",
       "tts": "よろしい",
-      "jlpt": "N4"
+      "jlpt": "N4",
+      "kanji_form": "宜しい"
     },
     {
       "id": "w_n4_0937",

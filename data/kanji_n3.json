@@ -44074,7 +44074,8 @@
       "part_of_speech": "adj-na, adv, n, adj-no",
       "word_ruby": "あいにく",
       "tts": "あいにく",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "生憎"
     },
     {
       "id": "w_n3_0009",
@@ -44321,7 +44322,8 @@
       "part_of_speech": "n",
       "word_ruby": "あと",
       "tts": "あと",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "後 / 跡"
     },
     {
       "id": "w_n3_0030",
@@ -44412,7 +44414,8 @@
       "part_of_speech": "adj-pn",
       "word_ruby": "あらゆる",
       "tts": "あらゆる",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "有らゆる"
     },
     {
       "id": "w_n3_0037",
@@ -44550,7 +44553,7 @@
       "reading": "あん",
       "romaji": "an",
       "meaning_bn": "পরিকল্পনা",
-      "meaning_en": "plan, suffix meaning draft",
+      "meaning_en": "plan",
       "type": "n",
       "part_of_speech": "n, n-suf",
       "word_ruby": "<ruby>案<rt>あん</rt></ruby>",
@@ -44601,13 +44604,14 @@
       "word": "あんまり",
       "reading": "あんまり",
       "romaji": "anmari",
-      "meaning_bn": "খুব একটা না, তেমন না; অবশিষ্ট",
-      "meaning_en": "not very, not much, remainder, rest",
+      "meaning_bn": "খুব একটা না, তেমন না",
+      "meaning_en": "not very, not much",
       "type": "adv",
       "part_of_speech": "adv",
       "word_ruby": "あんまり",
       "tts": "あんまり",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "余り"
     },
     {
       "id": "w_n3_0052",
@@ -44724,7 +44728,8 @@
       "part_of_speech": "exp, adj-i",
       "word_ruby": "いけない",
       "tts": "いけない",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "行けない"
     },
     {
       "id": "w_n3_0061",
@@ -44828,7 +44833,8 @@
       "part_of_speech": "pn",
       "word_ruby": "いずれ",
       "tts": "いずれ",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "何れ"
     },
     {
       "id": "w_n3_0069",
@@ -44893,7 +44899,8 @@
       "part_of_speech": "n, vs, vt, vi",
       "word_ruby": "いたずら",
       "tts": "いたずら",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "悪戯"
     },
     {
       "id": "w_n3_0074",
@@ -44932,7 +44939,8 @@
       "part_of_speech": "n",
       "word_ruby": "いち",
       "tts": "いち",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "市"
     },
     {
       "id": "w_n3_0077",
@@ -45088,7 +45096,8 @@
       "part_of_speech": "adv",
       "word_ruby": "いつでも",
       "tts": "いつでも",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "何時でも"
     },
     {
       "id": "w_n3_0090",
@@ -45296,7 +45305,8 @@
       "part_of_speech": "vs, n, adv, adv-to, vi",
       "word_ruby": "いらいら",
       "tts": "いらいら",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "苛々"
     },
     {
       "id": "w_n3_0107",
@@ -45374,7 +45384,8 @@
       "part_of_speech": "adj-pn",
       "word_ruby": "いわゆる",
       "tts": "いわゆる",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "言わゆる"
     },
     {
       "id": "w_n3_0114",
@@ -45465,7 +45476,8 @@
       "part_of_speech": "n, vs, vi",
       "word_ruby": "うがい",
       "tts": "うがい",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "含嗽"
     },
     {
       "id": "w_n3_0121",
@@ -46219,7 +46231,8 @@
       "part_of_speech": "adv",
       "word_ruby": "おそらく",
       "tts": "おそらく",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "恐らく"
     },
     {
       "id": "w_n3_0184",
@@ -46362,7 +46375,8 @@
       "part_of_speech": "pn",
       "word_ruby": "おまえ",
       "tts": "おまえ",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "お前"
     },
     {
       "id": "w_n3_0196",
@@ -46375,7 +46389,8 @@
       "part_of_speech": "int",
       "word_ruby": "おめでとう",
       "tts": "おめでとう",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "御目出度う"
     },
     {
       "id": "w_n3_0197",
@@ -46427,7 +46442,8 @@
       "part_of_speech": "adv",
       "word_ruby": "およそ",
       "tts": "およそ",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "凡そ"
     },
     {
       "id": "w_n3_0203",
@@ -46552,7 +46568,7 @@
       "reading": "カード",
       "romaji": "kaado",
       "meaning_bn": "কার্ড",
-      "meaning_en": "card, curd",
+      "meaning_en": "card",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "カード",
@@ -47404,7 +47420,8 @@
       "part_of_speech": "adv, adj-no, adj-na",
       "word_ruby": "かなり",
       "tts": "かなり",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "可成り"
     },
     {
       "id": "w_n3_0288",
@@ -47508,7 +47525,8 @@
       "part_of_speech": "exp",
       "word_ruby": "かもしれない",
       "tts": "かもしれない",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "かも知れない"
     },
     {
       "id": "w_n3_0297",
@@ -47599,7 +47617,8 @@
       "part_of_speech": "adj-na, n",
       "word_ruby": "かわいそう",
       "tts": "かわいそう",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "可哀想"
     },
     {
       "id": "w_n3_0304",
@@ -47612,7 +47631,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "かわいらしい",
       "tts": "かわいらしい",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "可愛らしい"
     },
     {
       "id": "w_n3_0305",
@@ -49197,7 +49217,7 @@
       "reading": "グラス",
       "romaji": "gurasu",
       "meaning_bn": "গ্লাস",
-      "meaning_en": "glass, grass",
+      "meaning_en": "glass",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "グラス",
@@ -49210,9 +49230,9 @@
       "reading": "グランド",
       "romaji": "gurando",
       "meaning_bn": "খেলার মাঠ, গ্রাউন্ড",
-      "meaning_en": "gland, grand, (electrical) ground",
+      "meaning_en": "grand, (electrical) ground",
       "type": "adj-f",
-      "part_of_speech": "adj-f",
+      "part_of_speech": "noun",
       "word_ruby": "グランド",
       "tts": "グランド",
       "jlpt": "N3"
@@ -50821,7 +50841,8 @@
       "part_of_speech": "pn",
       "word_ruby": "これら",
       "tts": "これら",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "これ等"
     },
     {
       "id": "w_n3_0567",
@@ -51721,7 +51742,8 @@
       "part_of_speech": "adv",
       "word_ruby": "しきりに",
       "tts": "しきりに",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "頻りに"
     },
     {
       "id": "w_n3_0642",
@@ -51959,7 +51981,8 @@
       "part_of_speech": "conj",
       "word_ruby": "したがって",
       "tts": "したがって",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "従って"
     },
     {
       "id": "w_n3_0660",
@@ -52517,7 +52540,7 @@
       "reading": "ジュース",
       "romaji": "juusu",
       "meaning_bn": "জুস (ফলের রস)",
-      "meaning_en": "juice, soft drink, deuce",
+      "meaning_en": "juice, soft drink",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ジュース",
@@ -54018,7 +54041,8 @@
       "part_of_speech": "adj-na",
       "word_ruby": "すてき",
       "tts": "すてき",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "素敵"
     },
     {
       "id": "w_n3_0836",
@@ -54044,7 +54068,8 @@
       "part_of_speech": "conj",
       "word_ruby": "すなわち",
       "tts": "すなわち",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "即ち"
     },
     {
       "id": "w_n3_0838",
@@ -55020,7 +55045,8 @@
       "part_of_speech": "exp, adv",
       "word_ruby": "そのうち",
       "tts": "そのうち",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "その内"
     },
     {
       "id": "w_n3_0916",
@@ -55470,7 +55496,7 @@
       "reading": "ダイヤ",
       "romaji": "daiya",
       "meaning_bn": "হীরা, সময়সূচি",
-      "meaning_en": "dyer, diagram, (railway) schedule, diamond",
+      "meaning_en": "diagram, (railway) schedule, diamond",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ダイヤ",
@@ -55800,7 +55826,8 @@
       "part_of_speech": "n",
       "word_ruby": "たとえ",
       "tts": "たとえ",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "例え"
     },
     {
       "id": "w_n3_0981",
@@ -55878,7 +55905,8 @@
       "part_of_speech": "adv",
       "word_ruby": "たびたび",
       "tts": "たびたび",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "度々"
     },
     {
       "id": "w_n3_0988",
@@ -55943,7 +55971,8 @@
       "part_of_speech": "exp, adj-i",
       "word_ruby": "たまらない",
       "tts": "たまらない",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "堪らない"
     },
     {
       "id": "w_n3_0993",
@@ -56558,7 +56587,8 @@
       "part_of_speech": "exp",
       "word_ruby": "ちょうだい",
       "tts": "ちょうだい",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "頂戴"
     },
     {
       "id": "w_n3_1048",
@@ -56896,7 +56926,8 @@
       "part_of_speech": "adv",
       "word_ruby": "つまり",
       "tts": "つまり",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "詰まり"
     },
     {
       "id": "w_n3_1075",
@@ -57702,7 +57733,8 @@
       "part_of_speech": "conj",
       "word_ruby": "ところが",
       "tts": "ところが",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "所が"
     },
     {
       "id": "w_n3_1147",
@@ -58177,7 +58209,8 @@
       "part_of_speech": "adv",
       "word_ruby": "なお",
       "tts": "なお",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "尚"
     },
     {
       "id": "w_n3_1184",
@@ -58307,7 +58340,8 @@
       "part_of_speech": "conj",
       "word_ruby": "なぜなら",
       "tts": "なぜなら",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "何故なら"
     },
     {
       "id": "w_n3_1194",
@@ -58359,7 +58393,8 @@
       "part_of_speech": "exp",
       "word_ruby": "なにも",
       "tts": "なにも",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "何も"
     },
     {
       "id": "w_n3_1199",
@@ -59786,8 +59821,8 @@
       "word": "バン",
       "reading": "バン",
       "romaji": "ban",
-      "meaning_bn": "ভ্যান (গাড়ি), বান (রুটি)",
-      "meaning_en": "bun, van (caravan), VAN (value-added network)",
+      "meaning_bn": "ভ্যান (গাড়ি)",
+      "meaning_en": "van (caravan), VAN (value-added network)",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "バン",
@@ -61342,8 +61377,8 @@
       "word": "ボール",
       "reading": "ボール",
       "romaji": "booru",
-      "meaning_bn": "বল (খেলার), বাটি",
-      "meaning_en": "ball, bowl",
+      "meaning_bn": "বল (খেলার)",
+      "meaning_en": "ball",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ボール",
@@ -61673,7 +61708,8 @@
       "part_of_speech": "adv",
       "word_ruby": "まさに",
       "tts": "まさに",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "正に"
     },
     {
       "id": "w_n3_1464",
@@ -61725,7 +61761,8 @@
       "part_of_speech": "adv",
       "word_ruby": "ますます",
       "tts": "ますます",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "益々"
     },
     {
       "id": "w_n3_1468",
@@ -63158,7 +63195,8 @@
       "part_of_speech": "adj-i",
       "word_ruby": "よい",
       "tts": "よい",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "良い"
     },
     {
       "id": "w_n3_1587",
@@ -63509,7 +63547,8 @@
       "part_of_speech": "exp, adv",
       "word_ruby": "よろしく",
       "tts": "よろしく",
-      "jlpt": "N3"
+      "jlpt": "N3",
+      "kanji_form": "宜しく"
     },
     {
       "id": "w_n3_1616",
@@ -63529,8 +63568,8 @@
       "word": "ライター",
       "reading": "ライター",
       "romaji": "raitaa",
-      "meaning_bn": "লাইটার, রাইডার, রাইটার",
-      "meaning_en": "lighter, rider, writer",
+      "meaning_bn": "লাইটার",
+      "meaning_en": "lighter",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ライター",
@@ -63845,7 +63884,7 @@
       "reading": "ロケット",
       "romaji": "roketto",
       "meaning_bn": "রকেট",
-      "meaning_en": "locket, rocket",
+      "meaning_en": "rocket",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ロケット",

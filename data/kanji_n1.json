@@ -132754,7 +132754,7 @@
       "reading": "あら",
       "romaji": "ara",
       "meaning_bn": "ওহ!",
-      "meaning_en": "oh, ah, saw-edged perch (Niphon spinosus)",
+      "meaning_en": "oh, ah",
       "type": "int",
       "part_of_speech": "int",
       "word_ruby": "あら",
@@ -134046,7 +134046,8 @@
       "part_of_speech": "n",
       "word_ruby": "いやいや",
       "tts": "いやいや",
-      "jlpt": "N1"
+      "jlpt": "N1",
+      "kanji_form": "否々"
     },
     {
       "id": "w_n1_0171",
@@ -139254,7 +139255,7 @@
       "reading": "カンニング",
       "romaji": "kanningu",
       "meaning_bn": "পরীক্ষায় নকল, ঠকানো",
-      "meaning_en": "cunning, cheat",
+      "meaning_en": "cheat",
       "type": "n",
       "part_of_speech": "n, vs, vi",
       "word_ruby": "カンニング",
@@ -141789,8 +141790,8 @@
       "word": "クラブ",
       "reading": "クラブ",
       "romaji": "kurabu",
-      "meaning_bn": "ক্লাব, কাঁকড়া",
-      "meaning_en": "club, crab",
+      "meaning_bn": "ক্লাব",
+      "meaning_en": "club",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "クラブ",
@@ -143521,7 +143522,7 @@
       "meaning_bn": "উজ্জ্বলভাবে, চকচকেভাবে",
       "meaning_en": "brilliantly, brightly",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>煌々<rt>こうこう</rt></ruby>と",
       "tts": "こうこうと",
       "jlpt": "N1"
@@ -144954,7 +144955,8 @@
       "part_of_speech": "v5r, vi",
       "word_ruby": "こもる",
       "tts": "こもる",
-      "jlpt": "N1"
+      "jlpt": "N1",
+      "kanji_form": "籠もる"
     },
     {
       "id": "w_n1_1020",
@@ -147694,7 +147696,7 @@
       "meaning_bn": "নরম, নমনীয়",
       "meaning_en": "supple, flexible, elastic",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>嫋<rt>しなや</rt></ruby>か",
       "tts": "しなやか",
       "jlpt": "N1"
@@ -151943,7 +151945,7 @@
       "reading": "ゼリー",
       "romaji": "zerii",
       "meaning_bn": "জেলি",
-      "meaning_en": "jelly, Jerry",
+      "meaning_en": "jelly",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ゼリー",
@@ -153076,7 +153078,7 @@
       "meaning_bn": "অথবা, নয়তো",
       "meaning_en": "or, or else",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "conj",
       "word_ruby": "<ruby>其<rt>そ</rt></ruby>れ<ruby>共<rt>とも</rt></ruby>",
       "tts": "それとも",
       "jlpt": "N1"
@@ -155221,7 +155223,7 @@
       "meaning_bn": "বিরক্ত, ক্রুদ্ধ",
       "meaning_en": "irritated, offended",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "na_adjective",
       "word_ruby": "<ruby>中腹<rt>ちゅうっぱら</rt></ruby>",
       "tts": "ちゅうっぱら",
       "jlpt": "N1"
@@ -157468,7 +157470,7 @@
       "reading": "と",
       "romaji": "to",
       "meaning_bn": "যদি",
-      "meaning_en": "if (conjunction), promoted pawn (shogi) (abbreviation)",
+      "meaning_en": "if (conjunction)",
       "type": "prt",
       "part_of_speech": "prt, conj",
       "word_ruby": "と",
@@ -159137,7 +159139,8 @@
       "part_of_speech": "adv",
       "word_ruby": "とりわけ",
       "tts": "とりわけ",
-      "jlpt": "N1"
+      "jlpt": "N1",
+      "kanji_form": "取り分け"
     },
     {
       "id": "w_n1_2130",
@@ -159147,7 +159150,7 @@
       "meaning_bn": "কোনটি (জোর দিয়ে)",
       "meaning_en": "which (emphatic)",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "pronoun",
       "word_ruby": "<ruby>何々<rt>どれどれ</rt></ruby>",
       "tts": "どれどれ",
       "jlpt": "N1"
@@ -159891,7 +159894,8 @@
       "part_of_speech": "adv",
       "word_ruby": "なんだかんだ",
       "tts": "なんだかんだ",
-      "jlpt": "N1"
+      "jlpt": "N1",
+      "kanji_form": "何だかんだ"
     },
     {
       "id": "w_n1_2188",
@@ -161849,7 +161853,7 @@
       "reading": "バット",
       "romaji": "batto",
       "meaning_bn": "ব্যাট",
-      "meaning_en": "bat, vat",
+      "meaning_en": "bat",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "バット",
@@ -162213,7 +162217,7 @@
       "reading": "ハンガー",
       "romaji": "hangaa",
       "meaning_bn": "কোট হ্যাঙ্গার",
-      "meaning_en": "hangar, (coat) hanger, hunger",
+      "meaning_en": "(coat) hanger",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ハンガー",
@@ -163474,7 +163478,7 @@
       "reading": "ファン",
       "romaji": "fan",
       "meaning_bn": "ভক্ত, ফ্যান",
-      "meaning_en": "fan, fun",
+      "meaning_en": "fan",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ファン",
@@ -164709,7 +164713,7 @@
       "reading": "ペア",
       "romaji": "pea",
       "meaning_bn": "জোড়া, পেয়ার",
-      "meaning_en": "pair, pear",
+      "meaning_en": "pair",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ペア",
@@ -165631,8 +165635,8 @@
       "word": "ホール",
       "reading": "ホール",
       "romaji": "hooru",
-      "meaning_bn": "হল, গর্ত",
-      "meaning_en": "hall, hole",
+      "meaning_bn": "হল",
+      "meaning_en": "hall",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ホール",
@@ -169066,7 +169070,7 @@
       "meaning_bn": "অবিচারিতভাবে, আশাব্যঞ্জকভাবে",
       "meaning_en": "randomly, recklessly, blindly",
       "type": "General",
-      "part_of_speech": "",
+      "part_of_speech": "adverb",
       "word_ruby": "<ruby>矢鱈<rt>やたら</rt></ruby>に",
       "tts": "やたらに",
       "jlpt": "N1"
@@ -170221,7 +170225,7 @@
       "reading": "ランプ",
       "romaji": "ranpu",
       "meaning_bn": "ল্যাম্প, বাতি",
-      "meaning_en": "lamp, ramp, headlight, light",
+      "meaning_en": "lamp, headlight, light",
       "type": "n",
       "part_of_speech": "n",
       "word_ruby": "ランプ",
