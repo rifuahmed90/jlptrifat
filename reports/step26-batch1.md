@@ -1,6 +1,6 @@
 # ধাপ-২৬ (ব্যাচ-১): Grammar বাংলা ব্যাখ্যা ও উদাহরণ অনুবাদ + Look-Alike শিরোনাম/merge
 
-- **Commit:** (এই রিপোর্টের কমিট — পরে বসানো হবে)
+- **Commit:** `db661f1` (পুশ: `origin master:main`)
 - **Cache:** `v133` → **`v134`** (`index.html`-এ ৮ জায়গায় `?v=134`, `sw.js`-এ `kanji-dark-v134`)
 - **Script:** `scripts/apply-step26-batch1.js` + `scripts/step26-batch1-content.json` (এক কমান্ডে apply)
 - **পুশ:** `git push origin master:main` (মালিকের নির্দেশে)
