@@ -376,8 +376,9 @@ function loadState() {
 let state = loadState();
 let currentView = "home";
 let heroOffset = 0;
-let heroAutoRotate = true;
+let heroAutoRotate = false;
 let heroAutoTimer = null;
+let sheetTab = "main";
 let browseFilter = "goal";
 let browseCategory = "all";
 let searchQuery = "";
@@ -1191,6 +1192,7 @@ function openKanji(char, fromHistory = false) {
     }
   }
   sheetChar = char;
+  sheetTab = "main";
   globalThis.sheetHistory = sheetHistory;
 
   try {
@@ -1205,7 +1207,7 @@ function openKanji(char, fromHistory = false) {
   sheet.classList.add("open");
   document.getElementById("scrim").classList.add("open");
   document.body.classList.add("sheet-open");
-  initStrokeViewer(k);
+  if (sheetTab === "learn") initStrokeViewer(k);
 
   const focusTarget = sheet.querySelector('[data-action="sheet-back"]') || sheet.querySelector('[data-action="close-sheet"]');
   if (focusTarget && !wasOpen) {
@@ -1248,7 +1250,24 @@ function refreshSheet() {
   const k = byChar[sheetChar];
   sheet.innerHTML = sheetMarkup(k);
   sheet.scrollTop = scroll;
-  initStrokeViewer(k);
+  if (sheetTab === "learn") initStrokeViewer(k);
+}
+
+function switchSheetTab(tab) {
+  if (!["main", "learn", "info"].includes(tab)) return;
+  sheetTab = tab;
+  const sheet = document.getElementById("sheet");
+  if (!sheet) return;
+  sheet.querySelectorAll("[data-sheet-panel]").forEach((el) => {
+    el.hidden = el.dataset.sheetPanel !== tab;
+  });
+  sheet.querySelectorAll('[data-action="sheet-tab"]').forEach((btn) => {
+    const active = btn.dataset.tab === tab;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-selected", active ? "true" : "false");
+  });
+  if (tab === "learn" && sheetChar && byChar[sheetChar]) initStrokeViewer(byChar[sheetChar]);
+  sheet.scrollTop = 0;
 }
 
 function closeSheet(fromPopState = false) {
@@ -4123,6 +4142,9 @@ function handleAction(event) {
       readerWordPopup = null;
       render(false);
       break;
+    case "sheet-tab":
+      switchSheetTab(target.dataset.tab);
+      break;
     case "sheet-back":
       sheetBack();
       break;
@@ -4219,11 +4241,14 @@ function handleAction(event) {
       snackbar(`নতুন কাঞ্জি: 「${nextK.char}」— ${primaryMeaning(nextK)}`, "refresh");
       break;
     }
-    case "toggle-hero-auto": {
-      heroAutoRotate = !heroAutoRotate;
-      refreshHeroCardInPlace();
-      setupHeroAutoRotate();
-      snackbar(heroAutoRotate ? "স্বয়ংক্রিয় কাঞ্জি পরিবর্তন চালু হয়েছে (প্রতি ২০ সেকেন্ডে)" : "স্বয়ংক্রিয় কাঞ্জি পরিবর্তন বন্ধ করা হয়েছে", "info");
+    case "start-new-lesson": {
+      const char = target.dataset.char || (typeof upcomingNewKanji === "function" ? upcomingNewKanji(1)[0]?.char : "");
+      if (char && byChar[char]) {
+        openKanji(char);
+        snackbar(`নতুন কাঞ্জি শেখা শুরু: 「${char}」`, "book");
+      } else if (typeof setView === "function") {
+        setView("browse");
+      }
       break;
     }
     case "toggle-study-level": {

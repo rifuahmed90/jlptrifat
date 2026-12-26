@@ -1001,21 +1001,47 @@ function studyLevelSelectorMarkup(compact = false) {
     </div>`;
 }
 
+function upcomingNewKanji(limit = 3) {
+  const selectedLevels = (typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"];
+  const targetSet = new Set(selectedLevels);
+  const learnedSet = new Set(state.learned || []);
+  return KANJI.filter((k) => targetSet.has(k.level) && !learnedSet.has(k.char)).slice(0, limit);
+}
+
+function homeNextActionMarkup() {
+  const dueList = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
+  const due = dueList.length;
+  if (due > 0) {
+    return `
+      <section class="home-next-card" aria-label="আজকের রিভিশন">
+        <span class="eyebrow">আজকের প্রথম পাঠ · Spaced Repetition</span>
+        <button type="button" class="btn primary home-next-btn" data-action="start-srs-review">
+          ${icon("sparkles", 20)} আজকের রিভিশন · ${due} due
+        </button>
+        <p class="home-next-sub">ভুলে যাওয়ার আগেই ${due}টি কাঞ্জি রিভিশন দিন — FSRS পরের বিরতি হিসাব করবে।</p>
+      </section>`;
+  }
+  const nextChars = upcomingNewKanji(3);
+  return `
+    <section class="home-next-card" aria-label="নতুন কাঞ্জি শিখুন">
+      <span class="eyebrow">আজকের প্রথম পাঠ · নতুন কাঞ্জি</span>
+      <button type="button" class="btn primary home-next-btn" data-action="start-new-lesson" ${nextChars.length ? `data-char="${nextChars[0].char}"` : ""}>
+        ${icon("book", 20)} নতুন ৩টি শিখুন
+      </button>
+      <p class="home-next-sub">${nextChars.length ? `প্রথম কাঞ্জি 「${nextChars[0].char}」 দিয়ে শুরু করুন — পরবর্তী ${nextChars.length}টি নতুন কাঞ্জি।` : "আপনার নির্বাচিত লেভেলের সব কাঞ্জি শেখা শেষ। লাইব্রেরি থেকে অন্য লেভেল বেছে নিন।"}</p>
+    </section>`;
+}
+
 function heroCardMarkup() {
   const today = todayKanji();
   const isFav = state.favorites.includes(today.char);
   const isLearned = state.learned.includes(today.char);
-  const autoOn = typeof heroAutoRotate !== "undefined" ? heroAutoRotate : true;
 
   return `
     <section class="hero-card" id="home-hero-card">
       <div class="hero-head">
         <span class="eyebrow"><span class="live-dot"></span>Today's kanji · আজকের কাঞ্জি</span>
         <div class="hero-head-tools">
-          <button class="hero-pill-btn ${autoOn ? "active" : ""}" data-action="toggle-hero-auto" title="২০ সেকেন্ড পর পর স্বয়ংক্রিয়ভাবে নতুন কাঞ্জি দেখাবে" aria-pressed="${autoOn}">
-            <span class="hero-auto-dot"></span>
-            <span>${autoOn ? "Auto · অন" : "Auto · অফ"}</span>
-          </button>
           <button class="hero-pill-btn" data-action="next-daily-kanji" title="নতুন আরেকটি কাঞ্জি দেখুন" aria-label="Next kanji">
             ${icon("refresh", 13)}
             <span>বদলান</span>
@@ -1144,12 +1170,17 @@ function renderHome() {
   const firstName = fullName.trim() ? fullName.trim().split(/\s+/)[0] : "";
 
   return `
+    ${homeNextActionMarkup()}
+
     <div class="home-head">
       <span class="eyebrow">${greetingText()}${firstName ? ` · ${escapeHtml(firstName)}` : ""}</span>
       <h2>${firstName ? `${escapeHtml(firstName)}'s daily kanji` : "Your daily kanji"}</h2>
       <p>${firstName ? `স্বাগতম ${escapeHtml(fullName)} — আপনার নির্বাচিত ${selectedLevels.join(" + ")} লেভেল থেকে আজকের কাঞ্জি দেখানো হচ্ছে।` : `আপনার নির্বাচিত ${selectedLevels.join(" + ")} লেভেল থেকে আজকের কাঞ্জি দেখানো হচ্ছে।`}</p>
     </div>
 
+    <details class="home-more-fold">
+      <summary class="home-more-summary">${icon("chevron", 15)} <span>আরও দেখুন · অগ্রগতি, আজকের কাঞ্জি ও টুলস</span></summary>
+      <div class="home-more-body">
     ${homeAccountBarMarkup()}
 
     ${heroCardMarkup()}
@@ -1274,6 +1305,8 @@ function renderHome() {
       </div>
       <div class="level-list">${levelRows()}</div>
     </section>
+      </div>
+    </details>
   `;
 }
 
@@ -5954,9 +5987,29 @@ function renderSettings() {
   `;
 }
 
+function vocabRowMarkup(v, k) {
+  return `
+    <div class="vocab-row">
+      <div class="vocab-row-main">
+        <span class="vocab-jp" lang="ja">
+          ${pitchAccentMarkup(v)}
+          <span class="vocab-word" lang="ja">${v.ruby || escapeHtml(v.word)}</span>
+          ${v.reading ? `<span class="vocab-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
+        </span>
+        <span class="vocab-meaning">
+          ${(v.meaning_bn || v.meaning) ? `<span class="vocab-meaning-bn">${escapeHtml(v.meaning_bn || v.meaning)}</span>` : ""}
+          ${v.meaningEn ? `<small class="vocab-meaning-en">${escapeHtml(v.meaningEn)}</small>` : ""}
+        </span>
+        ${v.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(v.tts)}" aria-label="Speak ${escapeHtml(v.word)}">${icon("volume", 15)}</button>` : ""}
+      </div>
+      ${renderJukugoEquationMarkup(v.word, k.char)}
+    </div>`;
+}
+
 function sheetMarkup(k) {
   const fav = state.favorites.includes(k.char);
   const learned = state.learned.includes(k.char);
+  const activeTab = (typeof sheetTab !== "undefined" && ["main", "learn", "info"].includes(sheetTab)) ? sheetTab : "main";
   const idx = KANJI.findIndex((x) => x.char === k.char);
   const prev = KANJI[(idx - 1 + KANJI.length) % KANJI.length];
   const next = KANJI[(idx + 1) % KANJI.length];
@@ -5970,6 +6023,8 @@ function sheetMarkup(k) {
   const primary = k.primaryReading || null;
   const allOnTts = onList.map((r) => cleanReadingForTts(r)).filter(Boolean).join("、");
   const allKunTts = kunList.map((r) => cleanReadingForTts(r)).filter(Boolean).join("、");
+  const primaryWord = vocab.find((v) => v.is_primary) || vocab[0] || null;
+  const primaryExample = examples[0] || null;
 
   const historyList = (typeof sheetHistory !== "undefined" && Array.isArray(sheetHistory))
     ? sheetHistory
@@ -6102,6 +6157,37 @@ function sheetMarkup(k) {
       </div>
     </div>
 
+    <div class="sheet-tabs" role="tablist" aria-label="কাঞ্জি বিস্তারিত ট্যাব">
+      <button type="button" class="sheet-tab-btn ${activeTab === "main" ? "active" : ""}" role="tab" aria-selected="${activeTab === "main"}" data-action="sheet-tab" data-tab="main">মূল</button>
+      <button type="button" class="sheet-tab-btn ${activeTab === "learn" ? "active" : ""}" role="tab" aria-selected="${activeTab === "learn"}" data-action="sheet-tab" data-tab="learn">শিখুন</button>
+      <button type="button" class="sheet-tab-btn ${activeTab === "info" ? "active" : ""}" role="tab" aria-selected="${activeTab === "info"}" data-action="sheet-tab" data-tab="info">তথ্য</button>
+    </div>
+
+    <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
+      ${primaryWord ? `
+        <section class="detail-panel main-word-panel">
+          <div class="panel-head">
+            <span class="eyebrow">প্রধান শব্দ · ১টি</span>
+            <span class="small muted">পিচ অ্যাকসেন্ট শব্দের পাশে দেখানো হয়েছে</span>
+          </div>
+          <div class="vocab-list">${vocabRowMarkup(primaryWord, k)}</div>
+        </section>` : (!vocab.length && k.example ? `
+        <div class="example-card">
+          <span class="eyebrow">Example word</span>
+          <div class="example-word" lang="ja">${escapeHtml(k.example.word)}<span>${escapeHtml(k.example.reading)}</span></div>
+          <p>${escapeHtml(k.example.meaning_bn || k.example.meaning)}</p>
+        </div>` : "")}
+      ${primaryExample ? `
+        <section class="detail-panel main-sentence-panel">
+          <div class="panel-head">
+            <span class="eyebrow">উদাহরণ বাক্য · ১টি</span>
+            <span class="small muted">${examples.length > 1 ? `আরও ${examples.length - 1}টি «তথ্য» ট্যাবে` : ""}</span>
+          </div>
+          <div class="sentence-list">${sentenceMarkup(primaryExample)}</div>
+        </section>` : ""}
+    </div>
+
+    <div class="sheet-tab-panel" data-sheet-panel="learn" ${activeTab === "learn" ? "" : "hidden"}>
     <div class="kanji-stage-container" id="kanji-stage-container">
       <div class="kanji-stage" id="kanji-stage">
         <!-- 8-way Japanese calligraphy dashed practice grid -->
@@ -6316,7 +6402,9 @@ function sheetMarkup(k) {
         ${icon("eye", 13)} <span>অ্যাডভান্সড সহায়িকা: ${displayPrefs().advancedKanji !== false ? "চালু" : "লুকানো"}</span>
       </button>
     </div>
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
     <details class="advanced-readings">
       <summary>সব উচ্চারণ দেখুন (Show all readings)</summary>
       <div class="reading-grid">
@@ -6354,7 +6442,9 @@ function sheetMarkup(k) {
       ${icon("info", 14)}
       <span><strong>সহজ নিয়ম:</strong> কাঞ্জি যখন অন্য কাঞ্জির সাথে জোড় বাঁধে (যেমন 休日) তখন সাধারণত <strong>On'yomi</strong> হয়; আর কাঞ্জি একা থাকলে বা সাথে ওকুরিগানা (হিরাগানা লেজ) থাকলে <strong>Kun'yomi</strong> হয়। ডটের পরের অংশটি (যেমন <code>.つ</code>) কাঞ্জির বাইরে ওকুরিগানা হিসেবে বসে।</span>
     </div>
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="learn" ${activeTab === "learn" ? "" : "hidden"}>
     <!-- Personal Note & Mnemonic Box (Feature 3) -->
     ${(() => {
       const savedNote = (state.notes && state.notes[k.char]) ? state.notes[k.char] : "";
@@ -6415,7 +6505,9 @@ function sheetMarkup(k) {
           </div>` : `<p class="small muted radical-empty-copy">No other kanji in this deck share this radical.</p>`}
       </section>`;
     })() : ""}
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
     <!-- Phonetic Component / Sound Clues (Feature 2) -->
     ${displayPrefs().advancedKanji !== false ? (() => {
       const soundFam = typeof getSoundFamilyForKanji === "function" ? getSoundFamilyForKanji(k) : null;
@@ -6542,7 +6634,7 @@ function sheetMarkup(k) {
                     ${okuriganaWords.map((v) => `
                       <div class="okuri-word-item">
                         <div class="owi-main">
-                          <span class="owi-word" lang="ja">${formatOkuriganaHighlight(v.word, k.char)}</span>
+                          ${pitchAccentMarkup(v)}<span class="owi-word" lang="ja">${formatOkuriganaHighlight(v.word, k.char)}</span>
                           ${v.reading ? `<span class="owi-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
                         </div>
                         <span class="owi-meaning">${escapeHtml(v.meaning_bn || v.meaning || v.meaningEn || "")}</span>
@@ -6564,7 +6656,7 @@ function sheetMarkup(k) {
                       <div class="okuri-word-item" style="flex-direction:column;align-items:stretch;gap:4px">
                         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
                           <div class="owi-main">
-                            <span class="owi-word" lang="ja">${formatJukugoHighlight(v.word, k.char)}</span>
+                            ${pitchAccentMarkup(v)}<span class="owi-word" lang="ja">${formatJukugoHighlight(v.word, k.char)}</span>
                             ${v.reading ? `<span class="owi-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
                           </div>
                           <span class="owi-meaning">${escapeHtml(v.meaning_bn || v.meaning || v.meaningEn || "")}</span>
@@ -6582,6 +6674,9 @@ function sheetMarkup(k) {
       `;
     })() : ""}
 
+    </div>
+
+    <div class="sheet-tab-panel" data-sheet-panel="learn" ${activeTab === "learn" ? "" : "hidden"}>
     ${(() => {
       // The story text is already shown in the Visual Emoji Formula card (identical
       // originStory + part pills). Only render this standalone section when no
@@ -6655,9 +6750,13 @@ function sheetMarkup(k) {
         </details>
       `;
     })()}
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
     ${k.usageBn ? `<p class="usage-note">${escapeHtml(k.usageBn)}</p>` : ""}
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
     ${examples.length ? `
       <section class="detail-panel">
         <span class="eyebrow">Example sentences</span>
@@ -6674,22 +6773,7 @@ function sheetMarkup(k) {
         </div>
         <div class="vocab-list">
           ${(() => {
-            const rowHtml = (v) => `
-            <div class="vocab-row">
-              <div class="vocab-row-main">
-                <span class="vocab-jp" lang="ja">
-                  ${pitchAccentMarkup(v)}
-                  <span class="vocab-word" lang="ja">${v.ruby || escapeHtml(v.word)}</span>
-                  ${v.reading ? `<span class="vocab-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
-                </span>
-                <span class="vocab-meaning">
-                  ${(v.meaning_bn || v.meaning) ? `<span class="vocab-meaning-bn">${escapeHtml(v.meaning_bn || v.meaning)}</span>` : ""}
-                  ${v.meaningEn ? `<small class="vocab-meaning-en">${escapeHtml(v.meaningEn)}</small>` : ""}
-                </span>
-                ${v.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(v.tts)}" aria-label="Speak ${escapeHtml(v.word)}">${icon("volume", 15)}</button>` : ""}
-              </div>
-              ${renderJukugoEquationMarkup(v.word, k.char)}
-            </div>`;
+            const rowHtml = (v) => vocabRowMarkup(v, k);
             const primary = vocab.find((v) => v.is_primary) || vocab[0];
             const rest = vocab.filter((v) => v !== primary);
             if (!rest.length) return rowHtml(primary);
@@ -6710,7 +6794,9 @@ function sheetMarkup(k) {
         <div class="example-word" lang="ja">${escapeHtml(k.example.word)}<span>${escapeHtml(k.example.reading)}</span></div>
         <p>${escapeHtml(k.example.meaning_bn || k.example.meaning)}</p>
       </div>` : ""}
+    </div>
 
+    <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
     ${(() => {
       const srs = (typeof srsInfoForChar === "function") ? srsInfoForChar(k.char) : { isLearned: learned, stage: learned ? 1 : 0 };
       if (!srs.isLearned) {
@@ -6779,6 +6865,7 @@ function sheetMarkup(k) {
           </div>
         </div>`;
     })()}
+    </div>
 
     <div class="sheet-nav">
       <button class="btn ghost" data-action="open-kanji" data-char="${prev.char}" aria-label="Previous kanji ${prev.char}" title="পূর্ববর্তী কাঞ্জি (← বা J)">

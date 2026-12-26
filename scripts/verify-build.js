@@ -570,8 +570,8 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache142 = indexHtml.includes("?v=142") && swJs.includes("kanji-dark-v142")
-  && !indexHtml.includes("?v=141") && !swJs.includes("kanji-dark-v141");
+step14Check.cache143 = indexHtml.includes("?v=143") && swJs.includes("kanji-dark-v143")
+  && !indexHtml.includes("?v=142") && !swJs.includes("kanji-dark-v142");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
 console.log("24. Step 14 Life Track Check:", { ...step14Check, perDomain: Object.fromEntries(Object.entries(step14Check.perDomain).map(([k,v]) => [k, v.words + "/" + v.sentences])) });
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache142 || !step14Check.lifeCss) {
+  || !step14Check.cache143 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,8 +635,8 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache142 = indexHtml.includes("?v=142") && swJs.includes("kanji-dark-v142")
-  && !indexHtml.includes("?v=141") && !swJs.includes("kanji-dark-v141");
+step15Check.cache143 = indexHtml.includes("?v=143") && swJs.includes("kanji-dark-v143")
+  && !indexHtml.includes("?v=142") && !swJs.includes("kanji-dark-v142");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
   shop: [148, 99], hospital: [50, 79], bank_post: [36, 40], work: [133, 130],
@@ -651,7 +651,7 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 605 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 624 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache142) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache143) {
   throw new Error("Step 15 check failed");
 }
 
@@ -715,13 +715,13 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache142 = indexHtml.includes("?v=142") && swJs.includes("kanji-dark-v142")
-  && !indexHtml.includes("?v=141") && !swJs.includes("kanji-dark-v141");
+step19Check.cache143 = indexHtml.includes("?v=143") && swJs.includes("kanji-dark-v143")
+  && !indexHtml.includes("?v=142") && !swJs.includes("kanji-dark-v142");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
 if (step19Check.kanjiN54 !== 247 || step19Check.compiledNewNoteCount !== 247 || step19Check.compiledNoteWithLatin !== 0
   || step19Check.srcN5Exact !== 80 || step19Check.srcN4Exact !== 167
-  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache142) {
+  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache143) {
   throw new Error("Step 19 story_note_bn check failed");
 }
 
@@ -921,6 +921,48 @@ const step34Check = vm.runInContext(`(() => {
 })()`, ctx);
 console.log("31. Step 34 Weak-spot / Interleaving / Confusable Check:", step34Check);
 if (!Object.values(step34Check).every(Boolean)) throw new Error("Step 34 check failed");
+
+// Step 35: dialog dedupe · Home single path · 3-tab kanji sheet · pitch by word
+const step35DialogCount = (step32IndexHtml.match(/id="progress-import-dialog"/g) || []).length;
+const step35Check = vm.runInContext(`(() => {
+  const savedSrs = state.srs, savedLog = state.reviewLog, savedLearned = state.learned;
+  const homeDue = renderHome();
+  const firstCtaIdx = homeDue.indexOf("home-next-card");
+  const heroIdx = homeDue.indexOf("hero-card");
+  const foldIdx = homeDue.indexOf("home-more-fold");
+  const dueCta = homeDue.includes("আজকের রিভিশন ·") && homeDue.includes('data-action="start-srs-review"');
+  const orderOk = firstCtaIdx >= 0 && firstCtaIdx < foldIdx && foldIdx < heroIdx;
+
+  state.srs = {};
+  state.learned = [];
+  state.reviewLog = [];
+  const homeNoDue = renderHome();
+  const noDueCta = homeNoDue.includes("নতুন ৩টি শিখুন") && homeNoDue.includes('data-action="start-new-lesson"');
+  state.srs = savedSrs;
+  state.learned = savedLearned;
+  state.reviewLog = savedLog;
+
+  const sheet = sheetMarkup(byChar["休"] || KANJI[0]);
+  const tabs = ["মূল", "শিখুন", "তথ্য"].every((t) => sheet.includes(">" + t + "</button>"));
+  const panels = ["main", "learn", "info"].every((p) => sheet.includes('data-sheet-panel="' + p + '"'));
+  const mainPanel = sheet.slice(sheet.indexOf('data-sheet-panel="main"'), sheet.indexOf('data-sheet-panel="learn"'));
+  const mainCore = mainPanel.includes("প্রধান শব্দ") && mainPanel.includes("উদাহরণ বাক্য")
+    && (mainPanel.includes("vocab-word") || mainPanel.includes("example-word"));
+  const learnPanel = sheet.slice(sheet.indexOf('data-sheet-panel="learn"'), sheet.indexOf('data-sheet-panel="info"', sheet.indexOf('data-sheet-panel="learn"')));
+  const learnOk = learnPanel.includes("kanji-stage-container") && (learnPanel.includes("Memory story") || learnPanel.includes("kanji-visual-formula-card"));
+  const infoPanel = sheet.slice(sheet.indexOf('data-sheet-panel="info"'), sheet.indexOf('data-sheet-panel="main"', sheet.indexOf('data-sheet-panel="info"')));
+  const infoOk = infoPanel.includes("advanced-readings") && infoPanel.includes("sound-clue-panel") && infoPanel.includes("sheet-lookalike-panel");
+  const pitchByWord = typeof vocabRowMarkup === "function" && vocabRowMarkup.toString().includes("pitchAccentMarkup(v)")
+    && sheet.includes('class="pitch-over"');
+  const autoRotateOff = heroAutoRotate === false;
+  return { orderOk, dueCta, noDueCta, tabs, panels, mainCore, learnOk, infoOk, pitchByWord, autoRotateOff };
+})()`, ctx);
+step35Check.dialogSingle = step35DialogCount === 1;
+step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
+step35Check.cache143 = step32IndexHtml.includes("?v=143") && swJs.includes("kanji-dark-v143")
+  && !step32IndexHtml.includes("?v=142") && !swJs.includes("kanji-dark-v142");
+console.log("32. Step 35 Layers Check:", step35Check);
+if (!Object.values(step35Check).every(Boolean)) throw new Error("Step 35 check failed");
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
