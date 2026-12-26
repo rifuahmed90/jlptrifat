@@ -3868,7 +3868,7 @@
     "meaning_bn": "ততটা … না (তুলনা)",
     "meaningEn": "not as ... as",
     "formation": "Noun / Verb-plain + ほど + i-Adj-ku + ない / na-Adj + ではない",
-    "explanationBn": "",
+    "explanationBn": "তুলনার মানদণ্ডের মতো ততটা নয় বোঝায়; সবসময় নেতিবাচক রূপের সাথে বসে। ほど-এর আগের জিনিসটাই মানদণ্ড।",
     "explanationEn": "The item before ほど is the standard of comparison. Always followed by a negative.",
     "tags": [
       "comparison",
@@ -3879,7 +3879,7 @@
         "japanese": "今年の夏は去年ほど暑くない。",
         "reading": "ことしのなつはきょねんほどあつくない。",
         "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>ほど<ruby>暑<rt>あつ</rt></ruby>くない。",
-        "meaning_bn": "",
+        "meaning_bn": "এ বছরের গ্রীষ্ম গত বছরের মতো গরম নয়।",
         "meaningEn": "This summer isn't as hot as last year.",
         "tts": "ことしのなつはきょねんほどあつくない"
       },
@@ -3887,7 +3887,7 @@
         "japanese": "私の町は東京ほどにぎやかではありません。",
         "reading": "わたしのまちはとうきょうほどにぎやかではありません。",
         "ruby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>町<rt>まち</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>ほどにぎやかではありません。",
-        "meaning_bn": "",
+        "meaning_bn": "আমার শহর টোকিওর মতো জমজমাট নয়।",
         "meaningEn": "My town isn't as lively as Tokyo.",
         "tts": "わたしのまちはとうきょうほどにぎやかではありません"
       },
@@ -3895,7 +3895,7 @@
         "japanese": "テストは思ったほど難しくなかった。",
         "reading": "テストはおもったほどむずかしくなかった。",
         "ruby": "テストは<ruby>思<rt>おも</rt></ruby>ったほど<ruby>難<rt>むずか</rt></ruby>しくなかった。",
-        "meaning_bn": "",
+        "meaning_bn": "পরীক্ষা ভাববার মতো কঠিন ছিল না।",
         "meaningEn": "The test wasn't as hard as I'd expected.",
         "tts": "テストはおもったほどむずかしくなかった"
       }
@@ -3909,7 +3909,7 @@
     "meaning_bn": "করাই ভালো; করা উচিত",
     "meaningEn": "had better; should",
     "formation": "Verb-ta / Verb-nai + ほうがいい",
-    "explanationBn": "",
+    "explanationBn": "পরামর্শ দিতে 'করাই ভালো' বোঝায়। সাধারণত た-রূপ বসে (行ったほうがいい) এবং শুনতে একটু জোরালো লাগে। নেতিবাচক রূপ ない-এর সাথেই বসে, অতীত রূপে নয়।",
     "explanationEn": "For advice, the past form (行ったほうがいい) is the usual choice and sounds stronger. The negative uses the ない form, not the past.",
     "tags": [
       "advice"
@@ -3919,7 +3919,7 @@
         "japanese": "熱があるなら、病院に行ったほうがいいですよ。",
         "reading": "ねつがあるなら、びょういんにいったほうがいいですよ。",
         "ruby": "<ruby>熱<rt>ねつ</rt></ruby>があるなら、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったほうがいいですよ。",
-        "meaning_bn": "",
+        "meaning_bn": "জ্বর থাকলে হাসপাতালে যাওয়াই ভালো।",
         "meaningEn": "If you have a fever, you'd better go to the hospital.",
         "tts": "ねつがあるならびょういんにいったほうがいいですよ"
       },
@@ -3927,7 +3927,7 @@
         "japanese": "夜遅くに一人で歩かないほうがいい。",
         "reading": "よるおそくにひとりであるかないほうがいい。",
         "ruby": "<ruby>夜<rt>よる</rt></ruby><ruby>遅<rt>おそ</rt></ruby>くに<ruby>一人<rt>ひとり</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>かないほうがいい。",
-        "meaning_bn": "",
+        "meaning_bn": "রাত করে একা হাঁটা উচিত নয়।",
         "meaningEn": "You'd better not walk alone late at night.",
         "tts": "よるおそくにひとりであるかないほうがいい"
       },
@@ -3935,7 +3935,7 @@
         "japanese": "大事な書類は、コピーしておいたほうがいいですよ。",
         "reading": "だいじなしょるいは、コピーしておいたほうがいいですよ。",
         "ruby": "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>は、コピーしておいたほうがいいですよ。",
-        "meaning_bn": "",
+        "meaning_bn": "গুরুত্বপূর্ণ কাগজপত্রের কপি করে রাখা ভালো।",
         "meaningEn": "It's a good idea to make copies of important documents.",
         "tts": "だいじなしょるいはコピーしておいたほうがいいですよ"
       }
@@ -3949,7 +3949,7 @@
     "meaning_bn": "কি না",
     "meaningEn": "whether or not",
     "formation": "Verb-plain / i-Adj / na-Adj / Noun + かどうか",
-    "explanationBn": "",
+    "explanationBn": "হ্যাঁ/না প্রশ্ন বাক্যের ভেতরে বসে 'কি না' বোঝায়। প্রশ্নবোধক শব্দ থাকলে শুধু か বসে (何時に来るか)।",
     "explanationEn": "Embeds a yes-no question in a sentence. For questions with a question word, use 〜か alone (何時に来るか).",
     "tags": [
       "question"
@@ -3959,7 +3959,7 @@
         "japanese": "明日行けるかどうか、まだ分かりません。",
         "reading": "あしたいけるかどうか、まだわかりません。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby><ruby>行<rt>い</rt></ruby>けるかどうか、まだ<ruby>分<rt>わ</rt></ruby>かりません。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল যেতে পারব কি না, এখনো জানি না।",
         "meaningEn": "I don't know yet whether I can go tomorrow.",
         "tts": "あしたいけるかどうかまだわかりません"
       },
@@ -3967,7 +3967,7 @@
         "japanese": "この服が似合うかどうか、ちょっと着てみます。",
         "reading": "このふくがにあうかどうか、ちょっときてみます。",
         "ruby": "この<ruby>服<rt>ふく</rt></ruby>が<ruby>似合<rt>にあ</rt></ruby>うかどうか、ちょっと<ruby>着<rt>き</rt></ruby>てみます。",
-        "meaning_bn": "",
+        "meaning_bn": "এই জামাটা মানবে কি না, একটু পরে দেখি।",
         "meaningEn": "I'll try this on to see whether it suits me.",
         "tts": "このふくがにあうかどうかちょっときてみます"
       },
@@ -3975,7 +3975,7 @@
         "japanese": "そのレストランがおいしいかどうか、友達に聞いてみよう。",
         "reading": "そのレストランがおいしいかどうか、ともだちにきいてみよう。",
         "ruby": "そのレストランがおいしいかどうか、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみよう。",
-        "meaning_bn": "",
+        "meaning_bn": "ওই রেস্টুরেন্টের খাবার মজার কি না, বন্ধুকে জিজ্ঞেস করি।",
         "meaningEn": "I'll ask my friend whether that restaurant is any good.",
         "tts": "そのレストランがおいしいかどうかともだちにきいてみよう"
       }
@@ -4030,7 +4030,7 @@
     "meaning_bn": "কি না জানি না (মনে মনে ভাবা)",
     "meaningEn": "I wonder",
     "formation": "Verb-plain / i-Adj / na-Adj / Noun + かな / かしら",
-    "explanationBn": "",
+    "explanationBn": "নিজেকেই জিজ্ঞেস করার মতো নরম প্রশ্ন ('কি জানি')। かしら মেয়েলি ও একটু পুরনো ধাঁচের। 〜ないかな দিয়ে ইচ্ছাও বোঝায় (早く来ないかな)।",
     "explanationEn": "A soft question, often said to oneself. かしら sounds feminine and a little old-fashioned. 〜ないかな can express a wish (早く来ないかな).",
     "tags": [
       "question",
@@ -4041,7 +4041,7 @@
         "japanese": "明日は晴れるかな。",
         "reading": "あしたははれるかな。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるかな。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল রোদ উঠবে কি জানি।",
         "meaningEn": "I wonder if it'll be sunny tomorrow.",
         "tts": "あしたははれるかな"
       },
@@ -4049,7 +4049,7 @@
         "japanese": "このお菓子、誰が買ってきたのかな。",
         "reading": "このおかし、だれがかってきたのかな。",
         "ruby": "このお<ruby>菓子<rt>かし</rt></ruby>、<ruby>誰<rt>だれ</rt></ruby>が<ruby>買<rt>か</rt></ruby>ってきたのかな。",
-        "meaning_bn": "",
+        "meaning_bn": "এই মিষ্টিটা কে কিনে এনেছে?",
         "meaningEn": "I wonder who bought these snacks.",
         "tts": "このおかしだれがかってきたのかな"
       },
@@ -4057,7 +4057,7 @@
         "japanese": "この服、私に似合うかしら。",
         "reading": "このふく、わたしににあうかしら。",
         "ruby": "この<ruby>服<rt>ふく</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>に<ruby>似合<rt>にあ</rt></ruby>うかしら。",
-        "meaning_bn": "",
+        "meaning_bn": "এই জামাটা আমাকে মানবে কি না।",
         "meaningEn": "I wonder if this outfit suits me.",
         "tts": "このふくわたしににあうかしら"
       }
@@ -4071,7 +4071,7 @@
     "meaning_bn": "করার পদ্ধতি; কীভাবে করতে হয়",
     "meaningEn": "how to; way of doing",
     "formation": "Verb-stem + 方",
-    "explanationBn": "",
+    "explanationBn": "কোনো কাজ কীভাবে করতে হয় সেটা বোঝায় ('করার পদ্ধতি')। ফলাফলটি নাম, তাই কর্মের সাথে を নয় の বসে (日本語の話し方)। する-নামে 勉強のしかた।",
     "explanationEn": "The result is a noun, so the object takes の instead of を (日本語の話し方). With する-verbs: 勉強のしかた.",
     "tags": [
       "manner",
@@ -4082,7 +4082,7 @@
         "japanese": "この機械の使い方を教えてください。",
         "reading": "このきかいのつかいかたをおしえてください。",
         "ruby": "この<ruby>機械<rt>きかい</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。",
-        "meaning_bn": "",
+        "meaning_bn": "এই মেশিনটা কীভাবে ব্যবহার করতে হয় শিখিয়ে দিন।",
         "meaningEn": "Please show me how to use this machine.",
         "tts": "このきかいのつかいかたをおしえてください"
       },
@@ -4090,7 +4090,7 @@
         "japanese": "この漢字の読み方が分かりません。",
         "reading": "このかんじのよみかたがわかりません。",
         "ruby": "この<ruby>漢字<rt>かんじ</rt></ruby>の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりません。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কাঞ্জিটা কীভাবে পড়ে জানি না।",
         "meaningEn": "I don't know how to read this kanji.",
         "tts": "このかんじのよみかたがわかりません"
       },
@@ -4098,7 +4098,7 @@
         "japanese": "祖母においしいみそ汁の作り方を習った。",
         "reading": "そぼにおいしいみそしるのつくりかたをならった。",
         "ruby": "<ruby>祖母<rt>そぼ</rt></ruby>においしいみそ<ruby>汁<rt>しる</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>習<rt>なら</rt></ruby>った。",
-        "meaning_bn": "",
+        "meaning_bn": "দাদির কাছে মজার মিসো স্যুপ বানানোর নিয়ম শিখেছি।",
         "meaningEn": "I learned how to make tasty miso soup from my grandmother.",
         "tts": "そぼにおいしいみそしるのつくりかたをならった"
       }
@@ -4112,7 +4112,7 @@
     "meaning_bn": "কিন্তু; তবে",
     "meaningEn": "but; although; (soft lead-in)",
     "formation": "Sentence + けど / けれども",
-    "explanationBn": "",
+    "explanationBn": "'কিন্তু / তবে' বোঝায়; が-র চেয়ে বেশি কথ্য। けれども けど-র চেয়ে একটু আনুষ্ঠানিক। প্রশ্ন বা অনুরোধের আগে নরম ভূমিকাতেও বসে।",
     "explanationEn": "More conversational than が; けれども is a little more formal than けど. Often used as a soft lead-in before a question or request.",
     "tags": [
       "contrast",
@@ -4123,7 +4123,7 @@
         "japanese": "この店は高いけど、おいしい。",
         "reading": "このみせはたかいけど、おいしい。",
         "ruby": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いけど、おいしい。",
-        "meaning_bn": "",
+        "meaning_bn": "এই দোকান দামি, কিন্তু খাবার মজার।",
         "meaningEn": "This place is expensive, but the food is good.",
         "tts": "このみせはたかいけどおいしい"
       },
@@ -4131,7 +4131,7 @@
         "japanese": "すみません、駅に行きたいんですけど、どう行けばいいですか。",
         "reading": "すみません、えきにいきたいんですけど、どういけばいいですか。",
         "ruby": "すみません、<ruby>駅<rt>えき</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいんですけど、どう<ruby>行<rt>い</rt></ruby>けばいいですか。",
-        "meaning_bn": "",
+        "meaning_bn": "মাফ করবেন, স্টেশনে যেতে চাই — কীভাবে যাব?",
         "meaningEn": "Excuse me, I'd like to get to the station. How do I get there?",
         "tts": "すみませんえきにいきたいんですけどどういけばいいですか"
       },
@@ -4139,7 +4139,7 @@
         "japanese": "何度も電話したけれども、誰も出なかった。",
         "reading": "なんどもでんわしたけれども、だれもでなかった。",
         "ruby": "<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>電話<rt>でんわ</rt></ruby>したけれども、<ruby>誰<rt>だれ</rt></ruby>も<ruby>出<rt>で</rt></ruby>なかった。",
-        "meaning_bn": "",
+        "meaning_bn": "কয়েকবার ফোন করেছি, কিন্তু কেউ ধরেনি।",
         "meaningEn": "I called several times, but nobody answered.",
         "tts": "なんどもでんわしたけれどもだれもでなかった"
       }
@@ -4153,7 +4153,7 @@
     "meaning_bn": "বিনয়সূচক ক্রিয়া (নিজের কাজ বর্ণনায়)",
     "meaningEn": "humble verbs; modest language for one's own actions",
     "formation": "参る（行く・来る） / おる（いる） / いただく（食べる・飲む・もらう） / 申す（言う） / いたす（する） / 拝見する（見る） / 伺う（聞く・訪ねる）",
-    "explanationBn": "",
+    "explanationBn": "নিজের বা নিজের দলের কাজকে নিচু করে সম্মানের পাত্রকে উঁচু দেখানো বিনয়সূচক ক্রিয়া। 参る, おる, 申す, いたす সাধারণভাবে কথাকে আনুষ্ঠানিকও করে।",
     "explanationEn": "Lowers your own actions, or your group's, toward someone you respect. 参る, おる, 申す and いたす also make speech sound formal in general.",
     "tags": [
       "humble",
@@ -4164,7 +4164,7 @@
         "japanese": "明日の午後、そちらに伺います。",
         "reading": "あしたのごご、そちらにうかがいます。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、そちらに<ruby>伺<rt>うかが</rt></ruby>います。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল দুপুরের পরে আপনার ওখানে যাব।",
         "meaningEn": "I'll come to your office tomorrow afternoon.",
         "tts": "あしたのごごそちらにうかがいます"
       },
@@ -4172,7 +4172,7 @@
         "japanese": "初めまして。リンと申します。",
         "reading": "はじめまして。リンともうします。",
         "ruby": "<ruby>初<rt>はじ</rt></ruby>めまして。リンと<ruby>申<rt>もう</rt></ruby>します。",
-        "meaning_bn": "",
+        "meaning_bn": "প্রথম দেখায়। আমার নাম লিন।",
         "meaningEn": "Nice to meet you. My name is Lin.",
         "tts": "はじめましてリンともうします"
       },
@@ -4180,7 +4180,7 @@
         "japanese": "お手紙、拝見しました。",
         "reading": "おてがみ、はいけんしました。",
         "ruby": "お<ruby>手紙<rt>てがみ</rt></ruby>、<ruby>拝見<rt>はいけん</rt></ruby>しました。",
-        "meaning_bn": "",
+        "meaning_bn": "আপনার চিঠি পড়ে নিয়েছি।",
         "meaningEn": "I have read your letter.",
         "tts": "おてがみはいけんしました"
       }
@@ -4194,7 +4194,7 @@
     "meaning_bn": "মাঝে মাঝে হয়",
     "meaningEn": "sometimes; there are times when",
     "formation": "Verb-dict / Verb-nai + ことがある",
-    "explanationBn": "",
+    "explanationBn": "মাঝে মাঝে এমন হয় বোঝায়। সাধারণ রূপ বা ない-রূপের সাথে বসে। অতীত た-রূপের সাথে (〜たことがある) হলে 'কখনো করেছি' বোঝায়।",
     "explanationEn": "Takes the dictionary or ない form. With the past form (〜たことがある) it means 'have done before' instead.",
     "tags": [
       "tendency",
@@ -4205,7 +4205,7 @@
         "japanese": "忙しいときは、朝ご飯を食べないことがあります。",
         "reading": "いそがしいときは、あさごはんをたべないことがあります。",
         "ruby": "<ruby>忙<rt>いそが</rt></ruby>しいときは、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べないことがあります。",
-        "meaning_bn": "",
+        "meaning_bn": "ব্যস্ত থাকলে মাঝে মাঝে নাশতা করি না।",
         "meaningEn": "When I'm busy, I sometimes skip breakfast.",
         "tts": "いそがしいときはあさごはんをたべないことがあります"
       },
@@ -4213,7 +4213,7 @@
         "japanese": "この道は冬になると、雪で通れなくなることがある。",
         "reading": "このみちはふゆになると、ゆきでとおれなくなることがある。",
         "ruby": "この<ruby>道<rt>みち</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>になると、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>通<rt>とお</rt></ruby>れなくなることがある。",
-        "meaning_bn": "",
+        "meaning_bn": "শীতে এই রাস্তা বরফের কারণে মাঝে মাঝে চলাচলের অযোগ্য হয়ে যায়।",
         "meaningEn": "In winter, this road sometimes becomes impassable because of snow.",
         "tts": "このみちはふゆになるとゆきでとおれなくなることがある"
       },
@@ -4221,7 +4221,7 @@
         "japanese": "週末は家族で料理をすることがある。",
         "reading": "しゅうまつはかぞくでりょうりをすることがある。",
         "ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>で<ruby>料理<rt>りょうり</rt></ruby>をすることがある。",
-        "meaning_bn": "",
+        "meaning_bn": "সপ্তাহান্তে মাঝে মাঝে পরিবারের সাথে রান্না করি।",
         "meaningEn": "On weekends, my family sometimes cooks together.",
         "tts": "しゅうまつはかぞくでりょうりをすることがある"
       }
@@ -4235,7 +4235,7 @@
     "meaning_bn": "পারা; সম্ভব হওয়া",
     "meaningEn": "can; be able to; be possible to",
     "formation": "Verb-dict + ことができる",
-    "explanationBn": "",
+    "explanationBn": "পারা বা সম্ভব হওয়া বোঝায়; সামর্থ্যের রূপের চেয়ে একটু আনুষ্ঠানিক। অনুমোদিত কাজেও চলে (ここでたばこを吸うことはできません)।",
     "explanationEn": "A bit more formal than the potential form. Also used for what is possible or allowed (ここでたばこを吸うことはできません).",
     "tags": [
       "ability",
@@ -4246,7 +4246,7 @@
         "japanese": "この図書館では、本を二週間借りることができます。",
         "reading": "このとしょかんでは、ほんをにしゅうかんかりることができます。",
         "ruby": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を<ruby>二<rt>に</rt></ruby><ruby>週間<rt>しゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りることができます。",
-        "meaning_bn": "",
+        "meaning_bn": "এই লাইব্রেরি থেকে দুই সপ্তাহের জন্য বই ধার নেওয়া যায়।",
         "meaningEn": "At this library, you can borrow books for two weeks.",
         "tts": "このとしょかんではほんをにしゅうかんかりることができます"
       },
@@ -4254,7 +4254,7 @@
         "japanese": "妹はピアノを弾くことができる。",
         "reading": "いもうとはピアノをひくことができる。",
         "ruby": "<ruby>妹<rt>いもうと</rt></ruby>はピアノを<ruby>弾<rt>ひ</rt></ruby>くことができる。",
-        "meaning_bn": "",
+        "meaning_bn": "ছোট বোন পিয়ানো বাজাতে পারে।",
         "meaningEn": "My little sister can play the piano.",
         "tts": "いもうとはピアノをひくことができる"
       },
@@ -4262,7 +4262,7 @@
         "japanese": "ここからは富士山を見ることができません。",
         "reading": "ここからはふじさんをみることができません。",
         "ruby": "ここからは<ruby>富士山<rt>ふじさん</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができません。",
-        "meaning_bn": "",
+        "meaning_bn": "এখান থেকে ফুজি পর্বত দেখা যায় না।",
         "meaningEn": "You can't see Mt. Fuji from here.",
         "tts": "ここからはふじさんをみることができません"
       }
@@ -4276,7 +4276,7 @@
     "meaning_bn": "সিদ্ধান্ত হয়ে গেছে; ঠিক হয়েছে",
     "meaningEn": "it has been decided that; it turns out that",
     "formation": "Verb-dict / Verb-nai + ことになる",
-    "explanationBn": "",
+    "explanationBn": "অন্য কারও বা পরিস্থিতির সিদ্ধান্ত হিসেবে 'ঠিক হয়ে গেছে' বোঝায়। নিজের সিদ্ধান্তও কম জোরালোভাবে বলতে এটা চলে।",
     "explanationEn": "Presents a decision as made by others or by circumstances. People also use it for their own decisions to sound less assertive.",
     "tags": [
       "decision",
@@ -4287,7 +4287,7 @@
         "japanese": "来年の春から、名古屋の店で働くことになりました。",
         "reading": "らいねんのはるから、なごやのみせではたらくことになりました。",
         "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から、<ruby>名古屋<rt>なごや</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くことになりました。",
-        "meaning_bn": "",
+        "meaning_bn": "পরের বছর বসন্ত থেকে নাগোয়ার দোকানে কাজ করার কথা হয়েছে।",
         "meaningEn": "It's been decided that I'll work at the Nagoya store from next spring.",
         "tts": "らいねんのはるからなごやのみせではたらくことになりました"
       },
@@ -4295,7 +4295,7 @@
         "japanese": "今度の日曜日、クラスのみんなでバーベキューをすることになった。",
         "reading": "こんどのにちようび、クラスのみんなでバーベキューをすることになった。",
         "ruby": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>、クラスのみんなでバーベキューをすることになった。",
-        "meaning_bn": "",
+        "meaning_bn": "আসন্ন রবিবার ক্লাসের সবাই মিলে বারবিকিউ করার ঠিক হয়েছে।",
         "meaningEn": "It's been settled that the whole class will have a barbecue this Sunday.",
         "tts": "こんどのにちようびクラスのみんなでバーベキューをすることになった"
       },
@@ -4303,7 +4303,7 @@
         "japanese": "友達の結婚式で、私がスピーチをすることになりました。",
         "reading": "ともだちのけっこんしきで、わたしがスピーチをすることになりました。",
         "ruby": "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>結婚式<rt>けっこんしき</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>がスピーチをすることになりました。",
-        "meaning_bn": "",
+        "meaning_bn": "বন্ধুর বিয়েতে আমাকেই বক্তব্য দিতে হবে, এমনটাই ঠিক হয়েছে।",
         "meaningEn": "It turns out I'll be giving a speech at my friend's wedding.",
         "tts": "ともだちのけっこんしきでわたしがスピーチをすることになりました"
       }
@@ -4317,7 +4317,7 @@
     "meaning_bn": "নিজে ঠিক করেছি",
     "meaningEn": "decide to",
     "formation": "Verb-dict / Verb-nai + ことにする",
-    "explanationBn": "",
+    "explanationBn": "নিজে সিদ্ধান্ত নেওয়া বোঝায়; 〜ことになる-র সাথে তুলনা করুন। 〜ことにしている হলে 'নিয়ম করে করি' বোঝায়।",
     "explanationEn": "A decision made by the speaker; compare 〜ことになる. 〜ことにしている (N3) means 'make it a rule to'.",
     "tags": [
       "decision"
@@ -4327,7 +4327,7 @@
         "japanese": "健康のために、毎朝歩くことにした。",
         "reading": "けんこうのために、まいあさあるくことにした。",
         "ruby": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにした。",
-        "meaning_bn": "",
+        "meaning_bn": "স্বাস্থ্যের জন্য প্রতিদিন সকালে হাঁটার সিদ্ধান্ত নিলাম।",
         "meaningEn": "I decided to walk every morning for my health.",
         "tts": "けんこうのためにまいあさあるくことにした"
       },
@@ -4335,7 +4335,7 @@
         "japanese": "高かったので、買わないことにしました。",
         "reading": "たかかったので、かわないことにしました。",
         "ruby": "<ruby>高<rt>たか</rt></ruby>かったので、<ruby>買<rt>か</rt></ruby>わないことにしました。",
-        "meaning_bn": "",
+        "meaning_bn": "দাম বেশি ছিল, তাই না কেনার সিদ্ধান্ত নিলাম।",
         "meaningEn": "It was expensive, so I decided not to buy it.",
         "tts": "たかかったのでかわないことにしました"
       },
@@ -4343,7 +4343,7 @@
         "japanese": "もう遅いから、タクシーで帰ることにしよう。",
         "reading": "もうおそいから、タクシーでかえることにしよう。",
         "ruby": "もう<ruby>遅<rt>おそ</rt></ruby>いから、タクシーで<ruby>帰<rt>かえ</rt></ruby>ることにしよう。",
-        "meaning_bn": "",
+        "meaning_bn": "দেরি হয়ে গেছে, তাই ট্যাক্সিতে ফেরার সিদ্ধান্ত নিই।",
         "meaningEn": "It's already late, so let's take a taxi home.",
         "tts": "もうおそいからタクシーでかえることにしよう"
       }
@@ -4357,7 +4357,7 @@
     "meaning_bn": "বানানো (কোনো অবস্থায় পরিণত করা)",
     "meaningEn": "make (something) ...; change something to a state",
     "formation": "i-Adj-ku + する / na-Adj + に + する / Noun + に + する",
-    "explanationBn": "",
+    "explanationBn": "কেউ ইচ্ছা করে কিছুকে অন্য অবস্থায় বদলে দেয় বোঝায়। 〜くなる / 〜になる-তে পরিবর্তন নিজে থেকেই ঘটে।",
     "explanationEn": "Someone deliberately changes something. Compare 〜くなる / 〜になる, where the change happens by itself.",
     "tags": [
       "change"
@@ -4367,7 +4367,7 @@
         "japanese": "テレビの音を小さくしてください。",
         "reading": "テレビのおとをちいさくしてください。",
         "ruby": "テレビの<ruby>音<rt>おと</rt></ruby>を<ruby>小<rt>ちい</rt></ruby>さくしてください。",
-        "meaning_bn": "",
+        "meaning_bn": "টিভির আওয়াজ একটু কমিয়ে দিন।",
         "meaningEn": "Please turn the TV down.",
         "tts": "テレビのおとをちいさくしてください"
       },
@@ -4375,7 +4375,7 @@
         "japanese": "お客さんが来るから、部屋をきれいにしよう。",
         "reading": "おきゃくさんがくるから、へやをきれいにしよう。",
         "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>るから、<ruby>部屋<rt>へや</rt></ruby>をきれいにしよう。",
-        "meaning_bn": "",
+        "meaning_bn": "অতিথি আসবেন, তাই ঘরটা পরিষ্কার করে নিই।",
         "meaningEn": "We have guests coming, so let's tidy up the room.",
         "tts": "おきゃくさんがくるからへやをきれいにしよう"
       },
@@ -4383,7 +4383,7 @@
         "japanese": "暑いので、髪を短くしました。",
         "reading": "あついので、かみをみじかくしました。",
         "ruby": "<ruby>暑<rt>あつ</rt></ruby>いので、<ruby>髪<rt>かみ</rt></ruby>を<ruby>短<rt>みじか</rt></ruby>くしました。",
-        "meaning_bn": "",
+        "meaning_bn": "গরম বলে চুল ছোট করে নিয়েছি।",
         "meaningEn": "It's hot, so I had my hair cut short.",
         "tts": "あついのでかみをみじかくしました"
       }
@@ -4397,7 +4397,7 @@
     "meaning_bn": "সময়ের মধ্যে (ডেডলাইন পর্যন্ত)",
     "meaningEn": "by (a deadline); before",
     "formation": "Noun / Verb-dict + までに",
-    "explanationBn": "",
+    "explanationBn": "কোনো এককালীন কাজের সময়সীমা ('এর মধ্যে') বোঝায়। まで দিয়ে কাজ কতক্ষণ চলবে সেটা বোঝায় (六時まで働く)।",
     "explanationEn": "までに marks a deadline for a one-time action; まで marks how long something continues (六時まで働く).",
     "tags": [
       "time"
@@ -4407,7 +4407,7 @@
         "japanese": "レポートは金曜日までに出してください。",
         "reading": "レポートはきんようびまでにだしてください。",
         "ruby": "レポートは<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>出<rt>だ</rt></ruby>してください。",
-        "meaning_bn": "",
+        "meaning_bn": "রিপোর্ট শুক্রবারের মধ্যে জমা দিন।",
         "meaningEn": "Please hand in the report by Friday.",
         "tts": "レポートはきんようびまでにだしてください"
       },
@@ -4415,7 +4415,7 @@
         "japanese": "六時までに家に帰らなければならない。",
         "reading": "ろくじまでにいえにかえらなければならない。",
         "ruby": "<ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>までに<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>らなければならない。",
-        "meaning_bn": "",
+        "meaning_bn": "৬টার মধ্যে বাড়ি ফিরতে হবে।",
         "meaningEn": "I have to be home by six.",
         "tts": "ろくじまでにいえにかえらなければならない"
       },
@@ -4423,7 +4423,7 @@
         "japanese": "暗くなるまでに山を下りよう。",
         "reading": "くらくなるまでにやまをおりよう。",
         "ruby": "<ruby>暗<rt>くら</rt></ruby>くなるまでに<ruby>山<rt>やま</rt></ruby>を<ruby>下<rt>お</rt></ruby>りよう。",
-        "meaning_bn": "",
+        "meaning_bn": "অন্ধকার হওয়ার আগেই পাহাড় থেকে নেমে আসি।",
         "meaningEn": "Let's get down the mountain before it gets dark.",
         "tts": "くらくなるまでにやまをおりよう"
       }
@@ -4477,7 +4477,7 @@
     "meaning_bn": "মনে হচ্ছে; মতো (কথ্য)",
     "meaningEn": "seems like; looks like; like (casual)",
     "formation": "Verb-plain / i-Adj / na-Adj / Noun + みたい",
-    "explanationBn": "",
+    "explanationBn": "ようだ-র কথ্য রূপ ('মনে হচ্ছে / মতো')। নাম ও না-বিশেষণের সাথে সরাসরি বসে (静かみたい), な বা の লাগে না। নামের আগে হলে みたいな হয়।",
     "explanationEn": "Casual equivalent of ようだ. It attaches directly to nouns and na-adjectives (静かみたい) without な or の. Before a noun it becomes みたいな.",
     "tags": [
       "conjecture",
@@ -4489,7 +4489,7 @@
         "japanese": "隣の部屋に誰か来たみたい。",
         "reading": "となりのへやにだれかきたみたい。",
         "ruby": "<ruby>隣<rt>となり</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>に<ruby>誰<rt>だれ</rt></ruby>か<ruby>来<rt>き</rt></ruby>たみたい。",
-        "meaning_bn": "",
+        "meaning_bn": "পাশের ঘরে কেউ এসেছে মনে হচ্ছে।",
         "meaningEn": "Sounds like someone has come to the room next door.",
         "tts": "となりのへやにだれかきたみたい"
       },
@@ -4497,7 +4497,7 @@
         "japanese": "今日の彼女は元気がないみたいだね。",
         "reading": "きょうのかのじょはげんきがないみたいだね。",
         "ruby": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>がないみたいだね。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ ওকে একটু মনমরা লাগছে, তাই না?",
         "meaningEn": "She doesn't seem very cheerful today, does she?",
         "tts": "きょうのかのじょはげんきがないみたいだね"
       },
@@ -4505,7 +4505,7 @@
         "japanese": "このケーキ、お店のケーキみたい！",
         "reading": "このケーキ、おみせのケーキみたい！",
         "ruby": "このケーキ、お<ruby>店<rt>みせ</rt></ruby>のケーキみたい！",
-        "meaning_bn": "",
+        "meaning_bn": "এই কেকটা দোকানের কেকের মতোই!",
         "meaningEn": "This cake is just like a store-bought one!",
         "tts": "このケーキおみせのケーキみたい！"
       }
@@ -4519,7 +4519,7 @@
     "meaning_bn": "… জিনিসটা (ব্যাখ্যামূলক)",
     "meaningEn": "it's that ...; (explaining or asking for an explanation)",
     "formation": "Verb-plain / i-Adj + んです / na-Adj + な + んです / Noun + な + んです",
-    "explanationBn": "",
+    "explanationBn": "পরিস্থিতি ব্যাখ্যা করতে বা ব্যাখ্যা চাইতে বাক্যে বসে ('… জিনিসটা')। কথ্য রূপ 〜んだ ও 〜の। বেশি ব্যবহার করলে জোরাজুরি শোনায়।",
     "explanationEn": "Adds a sense of explaining a situation or asking for the background. Casual forms are 〜んだ and 〜の. Overusing it can sound pushy.",
     "tags": [
       "reason",
@@ -4530,7 +4530,7 @@
         "japanese": "どうしたんですか。顔色が悪いですよ。",
         "reading": "どうしたんですか。かおいろがわるいですよ。",
         "ruby": "どうしたんですか。<ruby>顔色<rt>かおいろ</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いですよ。",
-        "meaning_bn": "",
+        "meaning_bn": "কী হয়েছে? মুখটা ফ্যাকাশে লাগছে।",
         "meaningEn": "What's the matter? You look pale.",
         "tts": "どうしたんですかかおいろがわるいですよ"
       },
@@ -4538,7 +4538,7 @@
         "japanese": "すみません、遅れました。電車が止まっていたんです。",
         "reading": "すみません、おくれました。でんしゃがとまっていたんです。",
         "ruby": "すみません、<ruby>遅<rt>おく</rt></ruby>れました。<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まっていたんです。",
-        "meaning_bn": "",
+        "meaning_bn": "মাফ করবেন, দেরি হয়ে গেল। ট্রেন বন্ধ ছিল।",
         "meaningEn": "Sorry I'm late. The trains had stopped.",
         "tts": "すみませんおくれましたでんしゃがとまっていたんです"
       },
@@ -4546,7 +4546,7 @@
         "japanese": "日本語で手紙を書きたいんですが、手伝ってくれませんか。",
         "reading": "にほんごでてがみをかきたいんですが、てつだってくれませんか。",
         "ruby": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きたいんですが、<ruby>手伝<rt>てつだ</rt></ruby>ってくれませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানি ভাষায় চিঠি লিখতে চাই, একটু সাহায্য করবেন?",
         "meaningEn": "I want to write a letter in Japanese. Could you help me?",
         "tts": "にほんごでてがみをかきたいんですがてつだってくれませんか"
       }
@@ -4560,7 +4560,7 @@
     "meaning_bn": "ইত্যাদি; যেমন",
     "meaningEn": "etc.; and so on; such as",
     "formation": "Noun + など",
-    "explanationBn": "",
+    "explanationBn": "'ইত্যাদি / যেমন' বোঝায়। や-র সাথে মিলে প্রায়ই বসে (本やノートなど)। একা নামের পরে বসলে প্রস্তাব নরম করে।",
     "explanationEn": "Often paired with や (AやBなど). After a single noun it softens a suggestion.",
     "tags": [
       "example"
@@ -4570,7 +4570,7 @@
         "japanese": "机の上に本やノートなどがあります。",
         "reading": "つくえのうえにほんやノートなどがあります。",
         "ruby": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>やノートなどがあります。",
-        "meaning_bn": "",
+        "meaning_bn": "টেবিলে বই, খাতা ইত্যাদি আছে।",
         "meaningEn": "On the desk there are books, notebooks and so on.",
         "tts": "つくえのうえにほんやノートなどがあります"
       },
@@ -4578,7 +4578,7 @@
         "japanese": "夏休みに京都や奈良などに行きました。",
         "reading": "なつやすみにきょうとやならなどにいきました。",
         "ruby": "<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>京都<rt>きょうと</rt></ruby>や<ruby>奈良<rt>なら</rt></ruby>などに<ruby>行<rt>い</rt></ruby>きました。",
-        "meaning_bn": "",
+        "meaning_bn": "গ্রীষ্মের ছুটিতে কিয়োতো, নারা ইত্যাদি জায়গায় গিয়েছিলাম।",
         "meaningEn": "During summer vacation I went to places like Kyoto and Nara.",
         "tts": "なつやすみにきょうとやならなどにいきました"
       },
@@ -4586,7 +4586,7 @@
         "japanese": "お茶など、いかがですか。",
         "reading": "おちゃなど、いかがですか。",
         "ruby": "お<ruby>茶<rt>ちゃ</rt></ruby>など、いかがですか。",
-        "meaning_bn": "",
+        "meaning_bn": "চা জাতীয় কিছু নেবেন?",
         "meaningEn": "Would you care for some tea or something?",
         "tts": "おちゃなどいかがですか"
       }
@@ -4600,7 +4600,7 @@
     "meaning_bn": "করতে হবে (কথ্য রূপ)",
     "meaningEn": "have to; must (conversational)",
     "formation": "Verb-nai + といけない / Verb-nai stem + なくちゃ",
-    "explanationBn": "",
+    "explanationBn": "করতে হবে — কথ্য রূপ। なければならない-র দৈনন্দিন বিকল্প। なくちゃ なくては থেকে এসেছে; なきゃ (なければ থেকে)ও খুব চলে।",
     "explanationEn": "Everyday alternatives to なければならない. なくちゃ comes from なくては; なきゃ (from なければ) is also very common.",
     "tags": [
       "obligation",
@@ -4611,7 +4611,7 @@
         "japanese": "明日は早いから、もう寝ないといけない。",
         "reading": "あしたははやいから、もうねないといけない。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>早<rt>はや</rt></ruby>いから、もう<ruby>寝<rt>ね</rt></ruby>ないといけない。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল সকালে উঠতে হবে, তাই এখনই ঘুমাতে হবে।",
         "meaningEn": "I have an early start tomorrow, so I need to go to bed now.",
         "tts": "あしたははやいからもうねないといけない"
       },
@@ -4619,7 +4619,7 @@
         "japanese": "あ、もうこんな時間！帰らなくちゃ。",
         "reading": "あ、もうこんなじかん！かえらなくちゃ。",
         "ruby": "あ、もうこんな<ruby>時間<rt>じかん</rt></ruby>！<ruby>帰<rt>かえ</rt></ruby>らなくちゃ。",
-        "meaning_bn": "",
+        "meaning_bn": "ওহ, এত সময় হয়ে গেল! বাড়ি ফিরতে হবে।",
         "meaningEn": "Oh, look at the time! I have to go home.",
         "tts": "あもうこんなじかん！かえらなくちゃ"
       },
@@ -4627,7 +4627,7 @@
         "japanese": "この薬は毎日飲まないといけません。",
         "reading": "このくすりはまいにちのまないといけません。",
         "ruby": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby><ruby>飲<rt>の</rt></ruby>まないといけません。",
-        "meaning_bn": "",
+        "meaning_bn": "এই ওষুধ প্রতিদিন খেতে হবে।",
         "meaningEn": "You have to take this medicine every day.",
         "tts": "このくすりはまいにちのまないといけません"
       }
@@ -4641,7 +4641,7 @@
     "meaning_bn": "না করে; ছাড়া",
     "meaningEn": "without doing; instead of doing",
     "formation": "Verb-nai + で",
-    "explanationBn": "",
+    "explanationBn": "না করে বোঝায় ('ছাড়া / না করে')। 〜ずに একই অর্থ দেয় কিন্তু বেশি আনুষ্ঠানিক। 〜なくて কারণ বোঝায়, এটা নয়।",
     "explanationEn": "〜ずに (N3) means the same but is more formal. Differs from 〜なくて, which gives a reason.",
     "tags": [
       "negation",
@@ -4652,7 +4652,7 @@
         "japanese": "今朝は朝ご飯を食べないで学校に行った。",
         "reading": "けさはあさごはんをたべないでがっこうにいった。",
         "ruby": "<ruby>今朝<rt>けさ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べないで<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ সকালে নাশতা না করেই স্কুলে গিয়েছি।",
         "meaningEn": "This morning I went to school without eating breakfast.",
         "tts": "けさはあさごはんをたべないでがっこうにいった"
       },
@@ -4660,7 +4660,7 @@
         "japanese": "傘を持たないで出かけて、雨にぬれてしまった。",
         "reading": "かさをもたないででかけて、あめにぬれてしまった。",
         "ruby": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たないで<ruby>出<rt>で</rt></ruby>かけて、<ruby>雨<rt>あめ</rt></ruby>にぬれてしまった。",
-        "meaning_bn": "",
+        "meaning_bn": "ছাতা না নিয়েই বেরিয়েছিলাম, আর বৃষ্টিতে ভিজে গেছি।",
         "meaningEn": "I went out without an umbrella and got soaked.",
         "tts": "かさをもたないででかけてあめにぬれてしまった"
       },
@@ -4668,7 +4668,7 @@
         "japanese": "エレベーターを使わないで、階段で上がりましょう。",
         "reading": "エレベーターをつかわないで、かいだんであがりましょう。",
         "ruby": "エレベーターを<ruby>使<rt>つか</rt></ruby>わないで、<ruby>階段<rt>かいだん</rt></ruby>で<ruby>上<rt>あ</rt></ruby>がりましょう。",
-        "meaning_bn": "",
+        "meaning_bn": "লিফট ব্যবহার না করে সিঁড়ি দিয়ে উঠি।",
         "meaningEn": "Let's take the stairs instead of the elevator.",
         "tts": "エレベーターをつかわないでかいだんであがりましょう"
       }
@@ -4682,7 +4682,7 @@
     "meaning_bn": "সহজে না হয়; জমে না",
     "meaningEn": "not easily; just won't; not readily",
     "formation": "なかなか + Verb-nai",
-    "explanationBn": "",
+    "explanationBn": "কিছু সহজে বা তাড়াতাড়ি হয় না বোঝায়। ইতিবাচক রূপে なかなか মানে 'বেশ' (なかなかおいしい)।",
     "explanationEn": "Shows that something doesn't happen as quickly or easily as hoped. With a positive form, なかなか means 'quite' (なかなかおいしい).",
     "tags": [
       "negation",
@@ -4693,7 +4693,7 @@
         "japanese": "バスがなかなか来ない。",
         "reading": "バスがなかなかこない。",
         "ruby": "バスがなかなか<ruby>来<rt>こ</rt></ruby>ない。",
-        "meaning_bn": "",
+        "meaning_bn": "বাসটা কিছুতেই আসছে না।",
         "meaningEn": "The bus just isn't coming.",
         "tts": "バスがなかなかこない"
       },
@@ -4701,7 +4701,7 @@
         "japanese": "漢字がなかなか覚えられません。",
         "reading": "かんじがなかなかおぼえられません。",
         "ruby": "<ruby>漢字<rt>かんじ</rt></ruby>がなかなか<ruby>覚<rt>おぼ</rt></ruby>えられません。",
-        "meaning_bn": "",
+        "meaning_bn": "কাঞ্জি সহজে মুখস্থ হয় না।",
         "meaningEn": "I just can't seem to memorize kanji.",
         "tts": "かんじがなかなかおぼえられません"
       },
@@ -4709,7 +4709,7 @@
         "japanese": "子どもがなかなか寝てくれない。",
         "reading": "こどもがなかなかねてくれない。",
         "ruby": "<ruby>子<rt>こ</rt></ruby>どもがなかなか<ruby>寝<rt>ね</rt></ruby>てくれない。",
-        "meaning_bn": "",
+        "meaning_bn": "বাচ্চাটা কিছুতেই ঘুমাতে চায় না।",
         "meaningEn": "The kids just won't go to sleep.",
         "tts": "こどもがなかなかねてくれない"
       }
@@ -4723,7 +4723,7 @@
     "meaning_bn": "করো (বড়দের নির্দেশ)",
     "meaningEn": "do (instruction from a parent, teacher, etc.)",
     "formation": "Verb-stem + なさい",
-    "explanationBn": "",
+    "explanationBn": "বড়দের পক্ষ থেকে নির্দেশ ('করো')। আদেশের চেয়ে নরম, তবু কড়া নির্দেশ; বাবা-মা, শিক্ষক আর পরীক্ষার নির্দেশে চলে, উঁচু ব্যক্তির সাথে কখনো নয়।",
     "explanationEn": "Softer than the imperative form but still a firm instruction; used by parents, teachers and in exam directions, never toward superiors.",
     "tags": [
       "command"
@@ -4733,7 +4733,7 @@
         "japanese": "もう九時よ。早く寝なさい。",
         "reading": "もうくじよ。はやくねなさい。",
         "ruby": "もう<ruby>九<rt>く</rt></ruby><ruby>時<rt>じ</rt></ruby>よ。<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>なさい。",
-        "meaning_bn": "",
+        "meaning_bn": "এখনই নটা বাজে। তাড়াতাড়ি ঘুমাতে যাও।",
         "meaningEn": "It's already nine. Go to bed now.",
         "tts": "もうくじよはやくねなさい"
       },
@@ -4741,7 +4741,7 @@
         "japanese": "次の文を読んで、質問に答えなさい。",
         "reading": "つぎのぶんをよんで、しつもんにこたえなさい。",
         "ruby": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>文<rt>ぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えなさい。",
-        "meaning_bn": "",
+        "meaning_bn": "পরের লেখাটা পড়ে প্রশ্নগুলোর উত্তর দাও।",
         "meaningEn": "Read the following passage and answer the questions.",
         "tts": "つぎのぶんをよんでしつもんにこたえなさい"
       },
@@ -4749,7 +4749,7 @@
         "japanese": "ご飯の前に手を洗いなさい。",
         "reading": "ごはんのまえにてをあらいなさい。",
         "ruby": "ご<ruby>飯<rt>はん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いなさい。",
-        "meaning_bn": "",
+        "meaning_bn": "খাওয়ার আগে হাত ধুয়ে নাও।",
         "meaningEn": "Wash your hands before eating.",
         "tts": "ごはんのまえにてをあらいなさい"
       }
@@ -4763,7 +4763,7 @@
     "meaning_bn": "করাটা (ক্রিয়াকে নামে পরিণত করে)",
     "meaningEn": "the act of doing (turns a verb phrase into a noun)",
     "formation": "Verb-plain + の / Verb-plain + こと",
-    "explanationBn": "",
+    "explanationBn": "ক্রিয়াকে নামে পরিণত করে ('করাটা')। দেখা, শোনা জাতীয় অনুভূতি-ক্রিয়ার সাথে の বেশি চলে; です / だ-র আগে আর 〜ことができる-র মতো বাঁধা গঠনে こと লাগে।",
     "explanationEn": "の is preferred with perception verbs (見る, 聞こえる) and in casual speech; こと is needed before です/だ and in set patterns such as 〜ことができる.",
     "tags": [
       "nominalization"
@@ -4773,7 +4773,7 @@
         "japanese": "私は写真を撮るのが好きです。",
         "reading": "わたしはしゃしんをとるのがすきです。",
         "ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>るのが<ruby>好<rt>す</rt></ruby>きです。",
-        "meaning_bn": "",
+        "meaning_bn": "আমি ছবি তুলতে ভালোবাসি।",
         "meaningEn": "I like taking photos.",
         "tts": "わたしはしゃしんをとるのがすきです"
       },
@@ -4781,7 +4781,7 @@
         "japanese": "趣味は古い映画を見ることです。",
         "reading": "しゅみはふるいえいがをみることです。",
         "ruby": "<ruby>趣味<rt>しゅみ</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることです。",
-        "meaning_bn": "",
+        "meaning_bn": "শখ হলো পুরনো সিনেমা দেখা।",
         "meaningEn": "My hobby is watching old movies.",
         "tts": "しゅみはふるいえいがをみることです"
       },
@@ -4789,7 +4789,7 @@
         "japanese": "かぎをかけるのを忘れました。",
         "reading": "かぎをかけるのをわすれました。",
         "ruby": "かぎをかけるのを<ruby>忘<rt>わす</rt></ruby>れました。",
-        "meaning_bn": "",
+        "meaning_bn": "দরজায় তালা দিতে ভুলে গেছি।",
         "meaningEn": "I forgot to lock the door.",
         "tts": "かぎをかけるのをわすれました"
       }
@@ -4803,7 +4803,7 @@
     "meaning_bn": "কারণ; তাই (নম্র)",
     "meaningEn": "because; since",
     "formation": "Verb-plain / i-Adj + ので / na-Adj + な + ので / Noun + な + ので",
-    "explanationBn": "",
+    "explanationBn": "'কারণ / তাই' — から-র চেয়ে নরম ও বেশি বস্তুনিষ্ঠ। ভদ্রভাবে কারণ বলা বা ক্ষমা চাওয়ার সময় এটাই বেশি চলে।",
     "explanationEn": "Sounds softer and more objective than から, so it is preferred when giving reasons politely or apologizing.",
     "tags": [
       "reason"
@@ -4813,7 +4813,7 @@
         "japanese": "頭が痛いので、今日は早く帰ります。",
         "reading": "あたまがいたいので、きょうははやくかえります。",
         "ruby": "<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>ります。",
-        "meaning_bn": "",
+        "meaning_bn": "মাথা ব্যথা করছে, তাই আজ তাড়াতাড়ি বাড়ি ফিরব।",
         "meaningEn": "I have a headache, so I'm going home early today.",
         "tts": "あたまがいたいのできょうははやくかえります"
       },
@@ -4821,7 +4821,7 @@
         "japanese": "明日はテストなので、今夜は勉強します。",
         "reading": "あしたはテストなので、こんやはべんきょうします。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>はテストなので、<ruby>今夜<rt>こんや</rt></ruby>は<ruby>勉強<rt>べんきょう</rt></ruby>します。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল পরীক্ষা, তাই আজ রাতে পড়ব।",
         "meaningEn": "I have a test tomorrow, so I'm studying tonight.",
         "tts": "あしたはテストなのでこんやはべんきょうします"
       },
@@ -4829,7 +4829,7 @@
         "japanese": "道がこんでいたので、少し遅れました。",
         "reading": "みちがこんでいたので、すこしおくれました。",
         "ruby": "<ruby>道<rt>みち</rt></ruby>がこんでいたので、<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れました。",
-        "meaning_bn": "",
+        "meaning_bn": "রাস্তায় ভিড় ছিল, তাই একটু দেরি হয়ে গেল।",
         "meaningEn": "The roads were crowded, so I was a little late.",
         "tts": "みちがこんでいたのですこしおくれました"
       }
@@ -4843,7 +4843,7 @@
     "meaning_bn": "অথচ (অবাক বা অসন্তোষ)",
     "meaningEn": "although; even though (with surprise or dissatisfaction)",
     "formation": "Verb-plain / i-Adj + のに / na-Adj + な + のに / Noun + な + のに",
-    "explanationBn": "",
+    "explanationBn": "অবাক, হতাশা বা অসন্তোষসহ 'অথচ / যদিও' বোঝায়। প্রধান বাক্যে অনুরোধ বা ইচ্ছা বসে না; সেখানে けど বা ても বসে।",
     "explanationEn": "Carries surprise, disappointment or complaint. The main clause cannot be a request or intention; use けど or ても there.",
     "tags": [
       "concession",
@@ -4854,7 +4854,7 @@
         "japanese": "一生懸命勉強したのに、試験に落ちてしまった。",
         "reading": "いっしょうけんめいべんきょうしたのに、しけんにおちてしまった。",
         "ruby": "<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちてしまった。",
-        "meaning_bn": "",
+        "meaning_bn": "খুব পরিশ্রম করে পড়েছিলাম, তবু পরীক্ষায় ফেল করলাম।",
         "meaningEn": "Even though I studied really hard, I failed the exam.",
         "tts": "いっしょうけんめいべんきょうしたのにしけんにおちてしまった"
       },
@@ -4862,7 +4862,7 @@
         "japanese": "日曜日なのに、会社に行かなければならない。",
         "reading": "にちようびなのに、かいしゃにいかなければならない。",
         "ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなければならない。",
-        "meaning_bn": "",
+        "meaning_bn": "রবিবার অথচ অফিসে যেতেই হবে।",
         "meaningEn": "Even though it's Sunday, I have to go to work.",
         "tts": "にちようびなのにかいしゃにいかなければならない"
       },
@@ -4870,7 +4870,7 @@
         "japanese": "約束したのに、彼は来なかった。",
         "reading": "やくそくしたのに、かれはこなかった。",
         "ruby": "<ruby>約束<rt>やくそく</rt></ruby>したのに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった。",
-        "meaning_bn": "",
+        "meaning_bn": "প্রতিশ্রুতি দিয়েছিল, তবু সে আসেনি।",
         "meaningEn": "He didn't come, even though he promised.",
         "tts": "やくそくしたのにかれはこなかった"
       }
@@ -4884,7 +4884,7 @@
     "meaning_bn": "(সম্মানসূচক) করেন",
     "meaningEn": "(honorific) someone respected does",
     "formation": "お + Verb-stem + になる",
-    "explanationBn": "",
+    "explanationBn": "সম্মানসূচক রূপ: সম্মানের পাত্রের কাজ বোঝায়। এক-অক্ষরের কাণ্ড (見る, 寝る) বা আলাদা রূপওয়ালা ক্রিয়ায় (行く → いらっしゃる) বসে না। する-নামে ご + নাম + になる (ご利用になる)।",
     "explanationEn": "Not used with one-syllable stems (見る, 寝る) or verbs that have special forms (行く → いらっしゃる). する-nouns take ご + Noun + になる (ご利用になる).",
     "tags": [
       "honorific"
@@ -4894,7 +4894,7 @@
         "japanese": "先生はもうお帰りになりました。",
         "reading": "せんせいはもうおかえりになりました。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>はもうお<ruby>帰<rt>かえ</rt></ruby>りになりました。",
-        "meaning_bn": "",
+        "meaning_bn": "শিক্ষক তো ইতিমধ্যে বাড়ি চলে গেছেন।",
         "meaningEn": "The teacher has already gone home.",
         "tts": "せんせいはもうおかえりになりました"
       },
@@ -4902,7 +4902,7 @@
         "japanese": "この本をお読みになりましたか。",
         "reading": "このほんをおよみになりましたか。",
         "ruby": "この<ruby>本<rt>ほん</rt></ruby>をお<ruby>読<rt>よ</rt></ruby>みになりましたか。",
-        "meaning_bn": "",
+        "meaning_bn": "এই বইটা পড়েছেন?",
         "meaningEn": "Have you read this book?",
         "tts": "このほんをおよみになりましたか"
       },
@@ -4910,7 +4910,7 @@
         "japanese": "社長はいつもこのホテルにお泊まりになります。",
         "reading": "しゃちょうはいつもこのホテルにおとまりになります。",
         "ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>はいつもこのホテルにお<ruby>泊<rt>と</rt></ruby>まりになります。",
-        "meaning_bn": "",
+        "meaning_bn": "সভাপতি সবসময় এই হোটেলেই ওঠেন।",
         "meaningEn": "The company president always stays at this hotel.",
         "tts": "しゃちょうはいつもこのホテルにおとまりになります"
       }
@@ -4924,7 +4924,7 @@
     "meaning_bn": "(বিনয়সূচক) করি",
     "meaningEn": "(humble) I do (for someone respected)",
     "formation": "お + Verb-stem + する / ご + Noun + する",
-    "explanationBn": "",
+    "explanationBn": "বিনয়সূচক রূপ: সম্মানের পাত্রের জন্য নিজে কিছু করা বোঝায়। শুধু অন্যের উপকার বা সম্পর্কিত কাজে বসে। お〜いたします আরও আনুষ্ঠানিক।",
     "explanationEn": "Only for actions that affect or benefit the other person. お〜いたします is even more formal.",
     "tags": [
       "humble"
@@ -4934,7 +4934,7 @@
         "japanese": "重そうですね。お持ちしましょうか。",
         "reading": "おもそうですね。おもちしましょうか。",
         "ruby": "<ruby>重<rt>おも</rt></ruby>そうですね。お<ruby>持<rt>も</rt></ruby>ちしましょうか。",
-        "meaning_bn": "",
+        "meaning_bn": "ভারী মনে হচ্ছে। আমি বহন করে দিই?",
         "meaningEn": "That looks heavy. Shall I carry it for you?",
         "tts": "おもそうですねおもちしましょうか"
       },
@@ -4942,7 +4942,7 @@
         "japanese": "後で詳しくご説明します。",
         "reading": "あとでくわしくごせつめいします。",
         "ruby": "<ruby>後<rt>あと</rt></ruby>で<ruby>詳<rt>くわ</rt></ruby>しくご<ruby>説明<rt>せつめい</rt></ruby>します。",
-        "meaning_bn": "",
+        "meaning_bn": "পরে বিস্তারিত ব্যাখ্যা করব।",
         "meaningEn": "I'll explain in detail later.",
         "tts": "あとでくわしくごせつめいします"
       },
@@ -4950,7 +4950,7 @@
         "japanese": "駅までお送りします。",
         "reading": "えきまでおおくりします。",
         "ruby": "<ruby>駅<rt>えき</rt></ruby>までお<ruby>送<rt>おく</rt></ruby>りします。",
-        "meaning_bn": "",
+        "meaning_bn": "স্টেশন পর্যন্ত পৌঁছে দেব।",
         "meaningEn": "I'll see you to the station.",
         "tts": "えきまでおおくりします"
       }
@@ -4964,7 +4964,7 @@
     "meaning_bn": "পরপর (ব্যবধানে)",
     "meaningEn": "every other; at intervals of",
     "formation": "Noun (number + counter) + おきに",
-    "explanationBn": "",
+    "explanationBn": "নিয়মিত ব্যবধানে 'পরপর / প্রতি' বোঝায়। দিনের ক্ষেত্রে (一日おき) একটি দিন বাদ পড়ে — 'একদিন পরপর'। মিনিট বা দূরত্বের ক্ষেত্রে সাধারণত 'প্রতি …' বোঝায়।",
     "explanationEn": "With days (一日おき) it skips one unit, meaning 'every other day'. With minutes or distances it usually just means 'every X'.",
     "tags": [
       "time",
@@ -4975,7 +4975,7 @@
         "japanese": "このバスは十五分おきに来ます。",
         "reading": "このバスはじゅうごふんおきにきます。",
         "ruby": "このバスは<ruby>十<rt>じゅう</rt></ruby><ruby>五<rt>ご</rt></ruby><ruby>分<rt>ふん</rt></ruby>おきに<ruby>来<rt>き</rt></ruby>ます。",
-        "meaning_bn": "",
+        "meaning_bn": "এই বাস প্রতি পনেরো মিনিটে আসে।",
         "meaningEn": "This bus comes every fifteen minutes.",
         "tts": "このバスはじゅうごふんおきにきます"
       },
@@ -4983,7 +4983,7 @@
         "japanese": "一日おきにジョギングをしています。",
         "reading": "いちにちおきにジョギングをしています。",
         "ruby": "<ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby>おきにジョギングをしています。",
-        "meaning_bn": "",
+        "meaning_bn": "একদিন পরপর জগিং করি।",
         "meaningEn": "I go jogging every other day.",
         "tts": "いちにちおきにジョギングをしています"
       },
@@ -4991,7 +4991,7 @@
         "japanese": "道の両側に、木が五メートルおきに植えてある。",
         "reading": "みちのりょうがわに、きがごメートルおきにうえてある。",
         "ruby": "<ruby>道<rt>みち</rt></ruby>の<ruby>両側<rt>りょうがわ</rt></ruby>に、<ruby>木<rt>き</rt></ruby>が<ruby>五<rt>ご</rt></ruby>メートルおきに<ruby>植<rt>う</rt></ruby>えてある。",
-        "meaning_bn": "",
+        "meaning_bn": "রাস্তার দুই পাশে প্রতি পাঁচ মিটার পরপর গাছ লাগানো আছে।",
         "meaningEn": "Trees are planted every five meters on both sides of the road.",
         "tts": "みちのりょうがわにきがごメートルおきにうえてある"
       }
@@ -5005,7 +5005,7 @@
     "meaning_bn": "চলো … করি (কথ্য volitional)",
     "meaningEn": "let's (casual); I'll (volitional form)",
     "formation": "Verb-dict (Group 1: final u → o) + う / Verb-stem + よう (Group 2)",
-    "explanationBn": "",
+    "explanationBn": "কথ্য ভাষায় 'চলো … করি' (ইচ্ছাসূচক রূপ)। অনিয়মিত: する → しよう, 来る → 来よう। 〜ましょう-র সাধারণ রূপ।",
     "explanationEn": "Irregular: する → しよう, 来る → 来よう. The plain equivalent of 〜ましょう.",
     "tags": [
       "conjugation",
@@ -5017,7 +5017,7 @@
         "japanese": "疲れたね。少し休もう。",
         "reading": "つかれたね。すこしやすもう。",
         "ruby": "<ruby>疲<rt>つか</rt></ruby>れたね。<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>もう。",
-        "meaning_bn": "",
+        "meaning_bn": "ক্লান্ত হয়ে গেছি, তাই না? একটু বিশ্রাম নিই।",
         "meaningEn": "That was tiring, huh? Let's take a short break.",
         "tts": "つかれたねすこしやすもう"
       },
@@ -5025,7 +5025,7 @@
         "japanese": "週末、一緒に映画を見ようよ。",
         "reading": "しゅうまつ、いっしょにえいがをみようよ。",
         "ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ようよ。",
-        "meaning_bn": "",
+        "meaning_bn": "সপ্তাহান্তে একসাথে সিনেমা দেখি।",
         "meaningEn": "Let's watch a movie together this weekend.",
         "tts": "しゅうまついっしょにえいがをみようよ"
       },
@@ -5033,7 +5033,7 @@
         "japanese": "よし、今日から毎日日記を書こう。",
         "reading": "よし、きょうからまいにちにっきをかこう。",
         "ruby": "よし、<ruby>今日<rt>きょう</rt></ruby>から<ruby>毎日<rt>まいにち</rt></ruby><ruby>日記<rt>にっき</rt></ruby>を<ruby>書<rt>か</rt></ruby>こう。",
-        "meaning_bn": "",
+        "meaning_bn": "ঠিক আছে, আজ থেকে প্রতিদিন ডায়েরি লিখব।",
         "meaningEn": "Right, starting today I'll write in my diary every day.",
         "tts": "よしきょうからまいにちにっきをかこう"
       }
@@ -5047,7 +5047,7 @@
     "meaning_bn": "মনে হচ্ছে; শুনেছি এমন",
     "meaningEn": "apparently; it seems; I hear",
     "formation": "Verb-plain / i-Adj / na-Adj / Noun + らしい",
-    "explanationBn": "",
+    "explanationBn": "শোনা বা পড়া তথ্যের ভিত্তিতে 'মনে হচ্ছে / শুনেছি' বোঝায়; বক্তা একটু দূরত্ব বজায় রাখে। 'ওইরকমই' বোঝানো らしい (男らしい) আলাদা বিষয়।",
     "explanationEn": "Based on something heard or read, so the speaker sounds a little detached. The 'typical of' らしい (男らしい) is a separate N3 point.",
     "tags": [
       "hearsay",
@@ -5058,7 +5058,7 @@
         "japanese": "駅の近くに新しいカフェができたらしい。",
         "reading": "えきのちかくにあたらしいカフェができたらしい。",
         "ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>新<rt>あたら</rt></ruby>しいカフェができたらしい。",
-        "meaning_bn": "",
+        "meaning_bn": "স্টেশনের কাছে নতুন ক্যাফে খুলেছে শুনেছি।",
         "meaningEn": "Apparently a new café has opened near the station.",
         "tts": "えきのちかくにあたらしいカフェができたらしい"
       },
@@ -5066,7 +5066,7 @@
         "japanese": "部屋の電気が消えている。もう寝たらしい。",
         "reading": "へやのでんきがきえている。もうねたらしい。",
         "ruby": "<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えている。もう<ruby>寝<rt>ね</rt></ruby>たらしい。",
-        "meaning_bn": "",
+        "meaning_bn": "ঘরের বাতি নিভে আছে। ওরা বুঝি ঘুমিয়ে পড়েছে।",
         "meaningEn": "The light in the room is off. Looks like they've already gone to bed.",
         "tts": "へやのでんきがきえているもうねたらしい"
       },
@@ -5074,7 +5074,7 @@
         "japanese": "あの店のラーメンはとても有名らしいです。",
         "reading": "あのみせのラーメンはとてもゆうめいらしいです。",
         "ruby": "あの<ruby>店<rt>みせ</rt></ruby>のラーメンはとても<ruby>有名<rt>ゆうめい</rt></ruby>らしいです。",
-        "meaning_bn": "",
+        "meaning_bn": "ওই দোকানের রামেন নাকি খুব বিখ্যাত।",
         "meaningEn": "Apparently that shop's ramen is really famous.",
         "tts": "あのみせのラーメンはとてもゆうめいらしいです"
       }
@@ -5088,7 +5088,7 @@
     "meaning_bn": "করা হয় (passive voice)",
     "meaningEn": "be done (by someone); passive voice",
     "formation": "Verb-nai stem + れる (Group 1) / Verb-nai stem + られる (Group 2)",
-    "explanationBn": "",
+    "explanationBn": "কর্মবাচ্য: কেউ কাজটা করে ('করা হয়')। কাজের কর্তার সাথে に বসে। অন্যের কাজে বিরক্ত হওয়া প্রায়ই বোঝায় (雨に降られた)। অনিয়মিত: する → される, 来る → 来られる।",
     "explanationEn": "Irregular: する → される, 来る → 来られる. The doer is marked with に. Often shows that the subject was troubled by someone's action (雨に降られた).",
     "tags": [
       "voice",
@@ -5099,7 +5099,7 @@
         "japanese": "先生に作文をほめられました。",
         "reading": "せんせいにさくぶんをほめられました。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>作文<rt>さくぶん</rt></ruby>をほめられました。",
-        "meaning_bn": "",
+        "meaning_bn": "শিক্ষকের কাছে রচনার প্রশংসা পেয়েছি।",
         "meaningEn": "My essay was praised by my teacher.",
         "tts": "せんせいにさくぶんをほめられました"
       },
@@ -5107,7 +5107,7 @@
         "japanese": "電車の中で足を踏まれた。",
         "reading": "でんしゃのなかであしをふまれた。",
         "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>足<rt>あし</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>まれた。",
-        "meaning_bn": "",
+        "meaning_bn": "ট্রেনে কেউ আমার পায়ে মাড়িয়ে দিয়েছে।",
         "meaningEn": "Someone stepped on my foot on the train.",
         "tts": "でんしゃのなかであしをふまれた"
       },
@@ -5115,7 +5115,7 @@
         "japanese": "この寺は六百年前に建てられました。",
         "reading": "このてらはろっぴゃくねんまえにたてられました。",
         "ruby": "この<ruby>寺<rt>てら</rt></ruby>は<ruby>六百<rt>ろっぴゃく</rt></ruby><ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられました。",
-        "meaning_bn": "",
+        "meaning_bn": "এই মন্দির ছশো বছর আগে তৈরি হয়েছিল।",
         "meaningEn": "This temple was built six hundred years ago.",
         "tts": "このてらはろっぴゃくねんまえにたてられました"
       }
@@ -5129,7 +5129,7 @@
     "meaning_bn": "-আপন (গুণকে নামে রূপান্তর করে)",
     "meaningEn": "-ness (turns an adjective into a noun of degree)",
     "formation": "i-Adj stem + さ / na-Adj + さ",
-    "explanationBn": "",
+    "explanationBn": "বিশেষণকে নামে বদলে মাত্রা বোঝায় ('-তা')। いい → よさ। মাপ বোঝাতে খুব চলে (高さ, 重さ, 大きさ, 長さ)।",
     "explanationEn": "いい becomes よさ. Common for measurements (高さ, 重さ, 大きさ, 長さ).",
     "tags": [
       "nominalization",
@@ -5140,7 +5140,7 @@
         "japanese": "この橋の長さはどのくらいですか。",
         "reading": "このはしのながさはどのくらいですか。",
         "ruby": "この<ruby>橋<rt>はし</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さはどのくらいですか。",
-        "meaning_bn": "",
+        "meaning_bn": "এই সেতুর দৈর্ঘ্য কত?",
         "meaningEn": "How long is this bridge?",
         "tts": "このはしのながさはどのくらいですか"
       },
@@ -5148,7 +5148,7 @@
         "japanese": "山の上の寒さにびっくりした。",
         "reading": "やまのうえのさむさにびっくりした。",
         "ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さにびっくりした。",
-        "meaning_bn": "",
+        "meaning_bn": "পাহাড়ের চূড়ার ঠান্ডায় আমি অবাক হয়েছি।",
         "meaningEn": "I was surprised by how cold it was at the top of the mountain.",
         "tts": "やまのうえのさむさにびっくりした"
       },
@@ -5156,7 +5156,7 @@
         "japanese": "この仕事の大変さは、やってみないと分からない。",
         "reading": "このしごとのたいへんさは、やってみないとわからない。",
         "ruby": "この<ruby>仕事<rt>しごと</rt></ruby>の<ruby>大変<rt>たいへん</rt></ruby>さは、やってみないと<ruby>分<rt>わ</rt></ruby>からない。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কাজের কষ্ট চেষ্টা না করে বোঝা যায় না।",
         "meaningEn": "You can't understand how tough this job is until you try it.",
         "tts": "このしごとのたいへんさはやってみないとわからない"
       }
@@ -5170,7 +5170,7 @@
     "meaning_bn": "করতে দিন প্লিজ",
     "meaningEn": "please let me (do)",
     "formation": "Verb-nai stem + せてください (Group 1) / Verb-nai stem + させてください (Group 2)",
-    "explanationBn": "",
+    "explanationBn": "কিছু করতে অনুমতি চাওয়া ('করতে দিন')। কারণসূচক て-রূপের ওপর তৈরি (する → させて)। 〜させていただけませんか আরও ভদ্র।",
     "explanationEn": "Built on the causative て-form (する → させて). 〜させていただけませんか is more polite.",
     "tags": [
       "request",
@@ -5181,7 +5181,7 @@
         "japanese": "少し考えさせてください。",
         "reading": "すこしかんがえさせてください。",
         "ruby": "<ruby>少<rt>すこ</rt></ruby>し<ruby>考<rt>かんが</rt></ruby>えさせてください。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু ভাবার সুযোগ দিন।",
         "meaningEn": "Please let me think about it for a bit.",
         "tts": "すこしかんがえさせてください"
       },
@@ -5189,7 +5189,7 @@
         "japanese": "今日は私に払わせてください。",
         "reading": "きょうはわたしにはらわせてください。",
         "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>に<ruby>払<rt>はら</rt></ruby>わせてください。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ আমাকেই বিলটা দিতে দিন।",
         "meaningEn": "Please let me pay today.",
         "tts": "きょうはわたしにはらわせてください"
       },
@@ -5197,7 +5197,7 @@
         "japanese": "体の調子が悪いので、今日は早く帰らせてください。",
         "reading": "からだのちょうしがわるいので、きょうははやくかえらせてください。",
         "ruby": "<ruby>体<rt>からだ</rt></ruby>の<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>らせてください。",
-        "meaning_bn": "",
+        "meaning_bn": "শরীরটা ভালো নেই, তাই আজ তাড়াতাড়ি বাড়ি যেতে দেন।",
         "meaningEn": "I'm not feeling well, so please let me go home early today.",
         "tts": "からだのちょうしがわるいのできょうははやくかえらせてください"
       }
@@ -5211,7 +5211,7 @@
     "meaning_bn": "বাধ্য হয়ে করানো হয়",
     "meaningEn": "be made to do (against one's will)",
     "formation": "Verb-nai stem + せられる (Group 1; short form される) / Verb-nai stem + させられる (Group 2)",
-    "explanationBn": "",
+    "explanationBn": "অনিচ্ছাসত্ত্বেও কাউকে দিয়ে করানো বোঝায় ('বাধ্য হয়ে করানো হয়')। দল-১-এর সংক্ষিপ্ত রূপ (待たされる) কথায় খুব চলে, তবে す-তে শেষ হওয়া ক্রিয়ায় নয় (話させられる)। অনিয়মিত: する → させられる, 来る → 来させられる।",
     "explanationEn": "Irregular: する → させられる, 来る → 来させられる. The short Group 1 form (待たされる) is common in speech, but not with verbs ending in す (話させられる).",
     "tags": [
       "voice",
@@ -5222,7 +5222,7 @@
         "japanese": "子どものころ、母に毎日ピアノを練習させられた。",
         "reading": "こどものころ、ははにまいにちピアノをれんしゅうさせられた。",
         "ruby": "<ruby>子<rt>こ</rt></ruby>どものころ、<ruby>母<rt>はは</rt></ruby>に<ruby>毎日<rt>まいにち</rt></ruby>ピアノを<ruby>練習<rt>れんしゅう</rt></ruby>させられた。",
-        "meaning_bn": "",
+        "meaning_bn": "ছোটবেলায় মা প্রতিদিন পিয়ানো প্র্যাকটিস করাতেন।",
         "meaningEn": "When I was a child, my mother made me practice the piano every day.",
         "tts": "こどものころははにまいにちピアノをれんしゅうさせられた"
       },
@@ -5230,7 +5230,7 @@
         "japanese": "駅で三十分も待たされました。",
         "reading": "えきでさんじゅっぷんもまたされました。",
         "ruby": "<ruby>駅<rt>えき</rt></ruby>で<ruby>三十分<rt>さんじゅっぷん</rt></ruby>も<ruby>待<rt>ま</rt></ruby>たされました。",
-        "meaning_bn": "",
+        "meaning_bn": "স্টেশনে পুরো ত্রিশ মিনিট অপেক্ষা করানো হলো।",
         "meaningEn": "I was kept waiting at the station for a whole thirty minutes.",
         "tts": "えきでさんじゅっぷんもまたされました"
       },
@@ -5238,7 +5238,7 @@
         "japanese": "会社の飲み会で歌を歌わされた。",
         "reading": "かいしゃののみかいでうたをうたわされた。",
         "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>で<ruby>歌<rt>うた</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>わされた。",
-        "meaning_bn": "",
+        "meaning_bn": "অফিসের পার্টিতে গান গাইতে বাধ্য করা হলো।",
         "meaningEn": "I was made to sing at the company drinking party.",
         "tts": "かいしゃののみかいでうたをうたわされた"
       }
@@ -5252,7 +5252,7 @@
     "meaning_bn": "করানো (causative)",
     "meaningEn": "make someone do; let someone do (causative)",
     "formation": "Verb-nai stem + せる (Group 1) / Verb-nai stem + させる (Group 2)",
-    "explanationBn": "",
+    "explanationBn": "কাউকে দিয়ে করানো (কারণসূচক) — 'করানো', অনুমতি দিলে 'করতে দেওয়া'। অকর্মক ক্রিয়ায় ব্যক্তির সাথে を, সকর্মক ক্রিয়ায় に বসে; প্রসঙ্গই ঠিক করে 'করানো' না 'দিতে দেওয়া'। অনিয়মিত: する → させる, 来る → 来させる।",
     "explanationEn": "Irregular: する → させる, 来る → 来させる. With intransitive verbs the person takes を; with transitive verbs, に. Context decides 'make' or 'let'.",
     "tags": [
       "voice",
@@ -5263,7 +5263,7 @@
         "japanese": "母は毎日弟に野菜を食べさせる。",
         "reading": "はははまいにちおとうとにやさいをたべさせる。",
         "ruby": "<ruby>母<rt>はは</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby><ruby>弟<rt>おとうと</rt></ruby>に<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べさせる。",
-        "meaning_bn": "",
+        "meaning_bn": "মা প্রতিদিন ছোট ভাইকে সবজি খাওয়ান।",
         "meaningEn": "My mother makes my little brother eat vegetables every day.",
         "tts": "はははまいにちおとうとにやさいをたべさせる"
       },
@@ -5271,7 +5271,7 @@
         "japanese": "コーチは毎日、選手たちを走らせた。",
         "reading": "コーチはまいにち、せんしゅたちをはしらせた。",
         "ruby": "コーチは<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>選手<rt>せんしゅ</rt></ruby>たちを<ruby>走<rt>はし</rt></ruby>らせた。",
-        "meaning_bn": "",
+        "meaning_bn": "কোচ প্রতিদিন খেলোয়াড়দের দৌড় করাতেন।",
         "meaningEn": "The coach made the players run every day.",
         "tts": "コーチはまいにちせんしゅたちをはしらせた"
       },
@@ -5279,7 +5279,7 @@
         "japanese": "息子が行きたいと言ったので、一人で旅行に行かせました。",
         "reading": "むすこがいきたいといったので、ひとりでりょこうにいかせました。",
         "ruby": "<ruby>息子<rt>むすこ</rt></ruby>が<ruby>行<rt>い</rt></ruby>きたいと<ruby>言<rt>い</rt></ruby>ったので、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>かせました。",
-        "meaning_bn": "",
+        "meaning_bn": "ছেলে যেতে চাইল, তাই একা ভ্রমণে যেতে দিলাম।",
         "meaningEn": "My son said he wanted to go, so I let him travel on his own.",
         "tts": "むすこがいきたいといったのでひとりでりょこうにいかせました"
       }
@@ -5293,7 +5293,7 @@
     "meaning_bn": "এবং তাছাড়া (কারণ তালিকা করে)",
     "meaningEn": "and what's more; and besides (listing reasons)",
     "formation": "Verb-plain / i-Adj + し / na-Adj + だ + し / Noun + だ + し",
-    "explanationBn": "",
+    "explanationBn": "কারণ বা বিষয়গুলো তালিকা করে 'এবং তাছাড়া' বোঝায়। একটি し থাকলে বোঝায় আরও কারণ আছে।",
     "explanationEn": "Lists several reasons or points. A single し hints that there are other reasons too.",
     "tags": [
       "reason",
@@ -5304,7 +5304,7 @@
         "japanese": "この部屋は広いし、駅から近いし、とても気に入っています。",
         "reading": "このへやはひろいし、えきからちかいし、とてもきにいっています。",
         "ruby": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>広<rt>ひろ</rt></ruby>いし、<ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いし、とても<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>っています。",
-        "meaning_bn": "",
+        "meaning_bn": "এই ঘরটা বড়, স্টেশনও কাছে — খুব পছন্দ হয়েছে।",
         "meaningEn": "This apartment is spacious and close to the station, so I really like it.",
         "tts": "このへやはひろいしえきからちかいしとてもきにいっています"
       },
@@ -5312,7 +5312,7 @@
         "japanese": "今日は雨だし、疲れているし、どこにも行きたくない。",
         "reading": "きょうはあめだし、つかれているし、どこにもいきたくない。",
         "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>だし、<ruby>疲<rt>つか</rt></ruby>れているし、どこにも<ruby>行<rt>い</rt></ruby>きたくない。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ বৃষ্টিও হচ্ছে, ক্লান্তও লাগছে, তাই কোথাও যেতে ইচ্ছে করে না।",
         "meaningEn": "It's raining and I'm tired, so I don't want to go anywhere today.",
         "tts": "きょうはあめだしつかれているしどこにもいきたくない"
       },
@@ -5320,7 +5320,7 @@
         "japanese": "もう遅いし、そろそろ帰ろうか。",
         "reading": "もうおそいし、そろそろかえろうか。",
         "ruby": "もう<ruby>遅<rt>おそ</rt></ruby>いし、そろそろ<ruby>帰<rt>かえ</rt></ruby>ろうか。",
-        "meaning_bn": "",
+        "meaning_bn": "দেরিও হয়ে গেছে, চলো এবার বাড়ি ফিরি।",
         "meaningEn": "It's getting late, so shall we head home?",
         "tts": "もうおそいしそろそろかえろうか"
       }
@@ -5334,7 +5334,7 @@
     "meaning_bn": "শুধু (নেতিবাচক ক্রিয়ার সাথে)",
     "meaningEn": "only; nothing but",
     "formation": "Noun + しか + Verb-nai",
-    "explanationBn": "",
+    "explanationBn": "নেতিবাচক ক্রিয়ার সাথেই বসে 'শুধু' বোঝায়। だけ-র চেয়ে এটা পরিমাণ কম বা যথেষ্ট নয় বলে জোর দেয়।",
     "explanationEn": "Always paired with a negative verb. Compared with だけ, it stresses that the amount is small or not enough.",
     "tags": [
       "limitation",
@@ -5345,7 +5345,7 @@
         "japanese": "財布に五百円しかない。",
         "reading": "さいふにごひゃくえんしかない。",
         "ruby": "<ruby>財布<rt>さいふ</rt></ruby>に<ruby>五<rt>ご</rt></ruby><ruby>百<rt>ひゃく</rt></ruby><ruby>円<rt>えん</rt></ruby>しかない。",
-        "meaning_bn": "",
+        "meaning_bn": "মানিব্যাগে মাত্র পাঁচশো ইয়েন আছে।",
         "meaningEn": "I only have 500 yen in my wallet.",
         "tts": "さいふにごひゃくえんしかない"
       },
@@ -5353,7 +5353,7 @@
         "japanese": "このことは、あなたにしか話していません。",
         "reading": "このことは、あなたにしかはなしていません。",
         "ruby": "このことは、あなたにしか<ruby>話<rt>はな</rt></ruby>していません。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কথা তোমাকে ছাড়া আর কাউকে বলিনি।",
         "meaningEn": "I haven't told anyone but you about this.",
         "tts": "このことはあなたにしかはなしていません"
       },
@@ -5361,7 +5361,7 @@
         "japanese": "朝はコーヒーしか飲みません。",
         "reading": "あさはコーヒーしかのみません。",
         "ruby": "<ruby>朝<rt>あさ</rt></ruby>はコーヒーしか<ruby>飲<rt>の</rt></ruby>みません。",
-        "meaning_bn": "",
+        "meaning_bn": "সকালে শুধু কফি খাই।",
         "meaningEn": "I only drink coffee in the morning.",
         "tts": "あさはコーヒーしかのみません"
       }
@@ -5375,7 +5375,7 @@
     "meaning_bn": "সম্মানসূচক ক্রিয়া (অন্যের কাজ বর্ণনায়)",
     "meaningEn": "honorific verbs; respectful language for others' actions",
     "formation": "いらっしゃる（行く・来る・いる） / 召し上がる（食べる・飲む） / おっしゃる（言う） / なさる（する） / ご覧になる（見る） / くださる（くれる）",
-    "explanationBn": "",
+    "explanationBn": "সম্মানের পাত্রের কাজ উঁচু করে দেখানো সম্মানসূচক ক্রিয়া। ক্রেতা, শিক্ষক, উঁচু ব্যক্তিদের জন্য চলে; নিজের কাজে কখনো নয়।",
     "explanationEn": "Raises the actions of people you respect, such as customers, teachers and superiors. Never use it for your own actions.",
     "tags": [
       "honorific",
@@ -5386,7 +5386,7 @@
         "japanese": "社長は何時ごろいらっしゃいますか。",
         "reading": "しゃちょうはなんじごろいらっしゃいますか。",
         "ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>は<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>ごろいらっしゃいますか。",
-        "meaning_bn": "",
+        "meaning_bn": "সভাপতি কটার দিকে আসবেন?",
         "meaningEn": "Around what time will the company president be here?",
         "tts": "しゃちょうはなんじごろいらっしゃいますか"
       },
@@ -5394,7 +5394,7 @@
         "japanese": "先生、どうぞ召し上がってください。",
         "reading": "せんせい、どうぞめしあがってください。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>、どうぞ<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がってください。",
-        "meaning_bn": "",
+        "meaning_bn": "স্যার, আপনি খান।",
         "meaningEn": "Please help yourself, sensei.",
         "tts": "せんせいどうぞめしあがってください"
       },
@@ -5402,7 +5402,7 @@
         "japanese": "部長は会議でそうおっしゃいました。",
         "reading": "ぶちょうはかいぎでそうおっしゃいました。",
         "ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>会議<rt>かいぎ</rt></ruby>でそうおっしゃいました。",
-        "meaning_bn": "",
+        "meaning_bn": "বিভাগীয় প্রধান মিটিংয়ে তাই বলেছেন।",
         "meaningEn": "The department manager said so at the meeting.",
         "tts": "ぶちょうはかいぎでそうおっしゃいました"
       }
@@ -5416,7 +5416,7 @@
     "meaning_bn": "দেখে মনে হচ্ছে; হতে চলেছে বলে মনে হয়",
     "meaningEn": "looks like; seems; looks about to",
     "formation": "Verb-stem / i-Adj stem / na-Adj + そうだ",
-    "explanationBn": "",
+    "explanationBn": "দেখে মনে হওয়া বোঝায় ('মনে হচ্ছে / হতে চলেছে')। いい → よさそう, ない → なさそう। চোখে সরাসরি দেখা যায় এমন বিশেষণে (赤い, かわいい) বসে না; かわいそう মানে 'করুণ'।",
     "explanationEn": "A judgment from what you see. いい → よさそう, ない → なさそう. Not used with adjectives for plainly visible traits (赤い, かわいい); かわいそう means 'pitiful'.",
     "tags": [
       "appearance",
@@ -5427,7 +5427,7 @@
         "japanese": "そのカレー、辛そうだね。",
         "reading": "そのカレー、からそうだね。",
         "ruby": "そのカレー、<ruby>辛<rt>から</rt></ruby>そうだね。",
-        "meaning_bn": "",
+        "meaning_bn": "ওই কারিটা ঝাল মনে হচ্ছে।",
         "meaningEn": "That curry looks spicy.",
         "tts": "そのカレーからそうだね"
       },
@@ -5435,7 +5435,7 @@
         "japanese": "空が暗いですね。雨が降りそうです。",
         "reading": "そらがくらいですね。あめがふりそうです。",
         "ruby": "<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>いですね。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうです。",
-        "meaning_bn": "",
+        "meaning_bn": "আকাশ অন্ধকার। বৃষ্টি নামতে যাচ্ছে মনে হচ্ছে।",
         "meaningEn": "The sky is dark. It looks like it's going to rain.",
         "tts": "そらがくらいですねあめがふりそうです"
       },
@@ -5443,7 +5443,7 @@
         "japanese": "久しぶりに会った祖父は元気そうだった。",
         "reading": "ひさしぶりにあったそふはげんきそうだった。",
         "ruby": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>祖父<rt>そふ</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>そうだった。",
-        "meaning_bn": "",
+        "meaning_bn": "অনেকদিন পরে দেখা দাদা সুস্থই মনে হলেন।",
         "meaningEn": "My grandfather, whom I hadn't seen in a while, looked well.",
         "tts": "ひさしぶりにあったそふはげんきそうだった"
       }
@@ -5457,7 +5457,7 @@
     "meaning_bn": "অতিরিক্ত; খুব বেশি",
     "meaningEn": "too; too much; excessively",
     "formation": "Verb-stem / i-Adj stem / na-Adj + すぎる",
-    "explanationBn": "",
+    "explanationBn": "অতিরিক্ত বা খুব বেশি বোঝায়। দল-২ ক্রিয়ার মতো রূপ বদলায় (すぎた, すぎて)। いい → よすぎる, বিশেষণ ない → なさすぎる।",
     "explanationEn": "Conjugates like a Group 2 verb (すぎた, すぎて). いい → よすぎる, and the adjective ない → なさすぎる.",
     "tags": [
       "degree"
@@ -5467,7 +5467,7 @@
         "japanese": "ゆうべ飲みすぎて、頭が痛い。",
         "reading": "ゆうべのみすぎて、あたまがいたい。",
         "ruby": "ゆうべ<ruby>飲<rt>の</rt></ruby>みすぎて、<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>い。",
-        "meaning_bn": "",
+        "meaning_bn": "গতরাতে বেশি খেয়ে ফেলেছি, মাথা ব্যথা করছে।",
         "meaningEn": "I drank too much last night, and now I have a headache.",
         "tts": "ゆうべのみすぎてあたまがいたい"
       },
@@ -5475,7 +5475,7 @@
         "japanese": "この靴は私には大きすぎます。",
         "reading": "このくつはわたしにはおおきすぎます。",
         "ruby": "この<ruby>靴<rt>くつ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>には<ruby>大<rt>おお</rt></ruby>きすぎます。",
-        "meaning_bn": "",
+        "meaning_bn": "এই জুতোটা আমার জন্য খুব বড়।",
         "meaningEn": "These shoes are too big for me.",
         "tts": "このくつはわたしにはおおきすぎます"
       },
@@ -5483,7 +5483,7 @@
         "japanese": "この問題は簡単すぎて、つまらない。",
         "reading": "このもんだいはかんたんすぎて、つまらない。",
         "ruby": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>簡単<rt>かんたん</rt></ruby>すぎて、つまらない。",
-        "meaning_bn": "",
+        "meaning_bn": "এই প্রশ্নটা খুব সহজ, তাই একঘেয়ে।",
         "meaningEn": "This question is too easy, so it's boring.",
         "tts": "このもんだいはかんたんすぎてつまらない"
       }
@@ -5497,7 +5497,7 @@
     "meaning_bn": "এইমাত্র করেছি",
     "meaningEn": "have just done",
     "formation": "Verb-ta + ばかり",
-    "explanationBn": "",
+    "explanationBn": "এইমাত্র কিছু করেছি বোঝায়; সপ্তাহ পার হলেও বক্তার মনে হয় অল্প সময় গেছে। 〜たところ শুধু কয়েক মুহূর্ত আগে বোঝায়।",
     "explanationEn": "Shows the speaker feels little time has passed, even if it was weeks ago. 〜たところ refers to only moments ago.",
     "tags": [
       "time",
@@ -5508,7 +5508,7 @@
         "japanese": "日本に来たばかりなので、まだ日本語がよく分かりません。",
         "reading": "にほんにきたばかりなので、まだにほんごがよくわかりません。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たばかりなので、まだ<ruby>日本語<rt>にほんご</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>かりません。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানে এইমাত্র এসেছি, তাই এখনো জাপানি ভালো বুঝি না।",
         "meaningEn": "I've only just come to Japan, so I don't understand Japanese well yet.",
         "tts": "にほんにきたばかりなのでまだにほんごがよくわかりません"
       },
@@ -5516,7 +5516,7 @@
         "japanese": "さっき昼ご飯を食べたばかりだから、おなかがいっぱいだ。",
         "reading": "さっきひるごはんをたべたばかりだから、おなかがいっぱいだ。",
         "ruby": "さっき<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたばかりだから、おなかがいっぱいだ。",
-        "meaning_bn": "",
+        "meaning_bn": "এইমাত্র দুপুরের খাবার খেয়েছি, তাই পেট ভরা।",
         "meaningEn": "I just had lunch, so I'm full.",
         "tts": "さっきひるごはんをたべたばかりだからおなかがいっぱいだ"
       },
@@ -5524,7 +5524,7 @@
         "japanese": "買ったばかりの傘をなくしてしまった。",
         "reading": "かったばかりのかさをなくしてしまった。",
         "ruby": "<ruby>買<rt>か</rt></ruby>ったばかりの<ruby>傘<rt>かさ</rt></ruby>をなくしてしまった。",
-        "meaning_bn": "",
+        "meaning_bn": "এইমাত্র কেনা ছাতাটা হারিয়ে ফেলেছি।",
         "meaningEn": "I lost the umbrella I had just bought.",
         "tts": "かったばかりのかさをなくしてしまった"
       }
@@ -5538,7 +5538,7 @@
     "meaning_bn": "(অন্য কেউ) করতে চায়",
     "meaningEn": "(someone else) wants to",
     "formation": "Verb-stem + たがる",
-    "explanationBn": "",
+    "explanationBn": "অন্য কেউ কিছু করতে চাইছে বোঝায়; অন্যের ইচ্ছা সরাসরি জানা যায় না বলে এটা বসে। এখনকার ইচ্ছা সাধারণত 〜たがっている দিয়ে বলে।",
     "explanationEn": "Used for other people, since you can't directly know their wishes. Current wishes are usually expressed with 〜たがっている.",
     "tags": [
       "desire"
@@ -5548,7 +5548,7 @@
         "japanese": "子どもたちは外で遊びたがっている。",
         "reading": "こどもたちはそとであそびたがっている。",
         "ruby": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>外<rt>そと</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>びたがっている。",
-        "meaning_bn": "",
+        "meaning_bn": "বাচ্চারা বাইরে খেলতে চাইছে।",
         "meaningEn": "The children want to play outside.",
         "tts": "こどもたちはそとであそびたがっている"
       },
@@ -5556,7 +5556,7 @@
         "japanese": "弟はいつも私のゲームをやりたがる。",
         "reading": "おとうとはいつもわたしのゲームをやりたがる。",
         "ruby": "<ruby>弟<rt>おとうと</rt></ruby>はいつも<ruby>私<rt>わたし</rt></ruby>のゲームをやりたがる。",
-        "meaning_bn": "",
+        "meaning_bn": "ছোট ভাই সবসময় আমার গেম খেলতে চায়।",
         "meaningEn": "My little brother always wants to play my games.",
         "tts": "おとうとはいつもわたしのゲームをやりたがる"
       },
@@ -5564,7 +5564,7 @@
         "japanese": "犬が散歩に行きたがっています。",
         "reading": "いぬがさんぽにいきたがっています。",
         "ruby": "<ruby>犬<rt>いぬ</rt></ruby>が<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたがっています。",
-        "meaning_bn": "",
+        "meaning_bn": "কুকুরটা হাঁটতে যেতে চাইছে।",
         "meaningEn": "The dog wants to go for a walk.",
         "tts": "いぬがさんぽにいきたがっています"
       }
@@ -5578,7 +5578,7 @@
     "meaning_bn": "জন্য; উদ্দেশ্যে",
     "meaningEn": "in order to; for (the sake of); because of",
     "formation": "Verb-dict / Verb-ta / Noun + の + ために",
-    "explanationBn": "",
+    "explanationBn": "উদ্দেশ্য ('জন্য / করার জন্য') বা কারণ ('এর কারণে') বোঝায়। উদ্দেশ্যের ক্ষেত্রে ক্রিয়াটি কর্তার নিয়ন্ত্রণে থাকা উচিত (〜ように-র সাথে তুলনা করুন); কারণের অর্থে এটা বেশ আনুষ্ঠানিক।",
     "explanationEn": "For purpose, the verb must be something the subject can control (compare 〜ように). The 'because of' use sounds fairly formal.",
     "tags": [
       "purpose",
@@ -5589,7 +5589,7 @@
         "japanese": "日本の大学に入るために、毎日勉強しています。",
         "reading": "にほんのだいがくにはいるために、まいにちべんきょうしています。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しています。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানের বিশ্ববিদ্যালয়ে ঢোকার জন্য প্রতিদিন পড়ছি।",
         "meaningEn": "I study every day in order to get into a Japanese university.",
         "tts": "にほんのだいがくにはいるためにまいにちべんきょうしています"
       },
@@ -5597,7 +5597,7 @@
         "japanese": "家族のために、一生懸命働いている。",
         "reading": "かぞくのために、いっしょうけんめいはたらいている。",
         "ruby": "<ruby>家族<rt>かぞく</rt></ruby>のために、<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>働<rt>はたら</rt></ruby>いている。",
-        "meaning_bn": "",
+        "meaning_bn": "পরিবারের জন্য পরিশ্রম করে কাজ করছি।",
         "meaningEn": "I work hard for my family.",
         "tts": "かぞくのためにいっしょうけんめいはたらいている"
       },
@@ -5605,7 +5605,7 @@
         "japanese": "大雪のために、電車が止まりました。",
         "reading": "おおゆきのために、でんしゃがとまりました。",
         "ruby": "<ruby>大雪<rt>おおゆき</rt></ruby>のために、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
-        "meaning_bn": "",
+        "meaning_bn": "ভারী তুষারপাতের কারণে ট্রেন বন্ধ হয়ে গেল।",
         "meaningEn": "The trains stopped because of the heavy snow.",
         "tts": "おおゆきのためにでんしゃがとまりました"
       }
@@ -5619,7 +5619,7 @@
     "meaning_bn": "করলে কেমন হয়? (পরামর্শ)",
     "meaningEn": "why don't you ...?; how about ...?",
     "formation": "Verb-ta + らどう",
-    "explanationBn": "",
+    "explanationBn": "পরামর্শ দেয় ('করলে কেমন হয়?')। প্রায়ই 〜たら？-তে ছোট হয়। উঁচু ব্যক্তির সাথে জোরাজুরি শোনাতে পারে; ভদ্র রূপ 〜たらいかがですか।",
     "explanationEn": "Often shortened to 〜たら？. Can sound pushy toward superiors; 〜たらいかがですか is the polite version.",
     "tags": [
       "suggestion",
@@ -5630,7 +5630,7 @@
         "japanese": "疲れているなら、少し休んだらどう？",
         "reading": "つかれているなら、すこしやすんだらどう？",
         "ruby": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>んだらどう？",
-        "meaning_bn": "",
+        "meaning_bn": "ক্লান্ত লাগলে একটু বিশ্রাম নিলে কেমন হয়?",
         "meaningEn": "If you're tired, why not rest a bit?",
         "tts": "つかれているならすこしやすんだらどう？"
       },
@@ -5638,7 +5638,7 @@
         "japanese": "分からなければ、先生に聞いてみたらどうですか。",
         "reading": "わからなければ、せんせいにきいてみたらどうですか。",
         "ruby": "<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみたらどうですか。",
-        "meaning_bn": "",
+        "meaning_bn": "না বুঝলে শিক্ষককে জিজ্ঞেস করে দেখলে কেমন হয়?",
         "meaningEn": "If you don't understand, why don't you try asking the teacher?",
         "tts": "わからなければせんせいにきいてみたらどうですか"
       }
@@ -5652,7 +5652,7 @@
     "meaning_bn": "কারো জন্য উপকার করে দেওয়া",
     "meaningEn": "do something for someone (as a favor)",
     "formation": "Verb-te + あげる",
-    "explanationBn": "",
+    "explanationBn": "কারও জন্য উপকার করে দেওয়া বোঝায়। উঁচু ব্যক্তিকে সরাসরি বললে দাম্ভিক শোনাতে পারে; বদলে বিনয়সূচক お〜しましょうか (お持ちしましょうか) বসে।",
     "explanationEn": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead.",
     "tags": [
       "giving-receiving"
@@ -5662,7 +5662,7 @@
         "japanese": "妹の宿題を手伝ってあげました。",
         "reading": "いもうとのしゅくだいをてつだってあげました。",
         "ruby": "<ruby>妹<rt>いもうと</rt></ruby>の<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>ってあげました。",
-        "meaning_bn": "",
+        "meaning_bn": "ছোট বোনের হোমওয়ার্কে সাহায্য করেছি।",
         "meaningEn": "I helped my little sister with her homework.",
         "tts": "いもうとのしゅくだいをてつだってあげました"
       },
@@ -5670,7 +5670,7 @@
         "japanese": "道に迷っている人に、駅までの行き方を教えてあげた。",
         "reading": "みちにまよっているひとに、えきまでのいきかたをおしえてあげた。",
         "ruby": "<ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>に、<ruby>駅<rt>えき</rt></ruby>までの<ruby>行<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてあげた。",
-        "meaning_bn": "",
+        "meaning_bn": "পথ হারানো একজনকে স্টেশনের রাস্তা বলে দিলাম।",
         "meaningEn": "I showed someone who was lost how to get to the station.",
         "tts": "みちにまよっているひとにえきまでのいきかたをおしえてあげた"
       },
@@ -5678,7 +5678,7 @@
         "japanese": "重そうだね。持ってあげようか。",
         "reading": "おもそうだね。もってあげようか。",
         "ruby": "<ruby>重<rt>おも</rt></ruby>そうだね。<ruby>持<rt>も</rt></ruby>ってあげようか。",
-        "meaning_bn": "",
+        "meaning_bn": "ভারী মনে হচ্ছে। আমি বহন করে দিই?",
         "meaningEn": "That looks heavy. Want me to carry it for you?",
         "tts": "おもそうだねもってあげようか"
       }
@@ -5692,7 +5692,7 @@
     "meaning_bn": "করা আছে (ইচ্ছাকৃত কাজের ফলাফল)",
     "meaningEn": "has been done (and stays that way); resulting state of a deliberate action",
     "formation": "Verb-te + ある",
-    "explanationBn": "",
+    "explanationBn": "ইচ্ছা করে করা কোনো কাজের ফলাফল এখনো আছে বোঝায় ('করা আছে')। সকর্মক ক্রিয়ার সাথে বসে, কর্মের সাথে সাধারণত が; কেউ ইচ্ছা করে করেছে এমন আভাস থাকে — 〜ている (窓が開いている)-র থেকে আলাদা।",
     "explanationEn": "Used with transitive verbs, and the object usually takes が. It implies someone did it on purpose, unlike 〜ている with intransitive verbs (窓が開いている).",
     "tags": [
       "state",
@@ -5703,7 +5703,7 @@
         "japanese": "入り口に地図がはってあります。",
         "reading": "いりぐちにちずがはってあります。",
         "ruby": "<ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>に<ruby>地図<rt>ちず</rt></ruby>がはってあります。",
-        "meaning_bn": "",
+        "meaning_bn": "ঢোকার পথে একটা ম্যাপ লাগানো আছে।",
         "meaningEn": "There's a map put up at the entrance.",
         "tts": "いりぐちにちずがはってあります"
       },
@@ -5711,7 +5711,7 @@
         "japanese": "テーブルの上にお皿が並べてあった。",
         "reading": "テーブルのうえにおさらがならべてあった。",
         "ruby": "テーブルの<ruby>上<rt>うえ</rt></ruby>にお<ruby>皿<rt>さら</rt></ruby>が<ruby>並<rt>なら</rt></ruby>べてあった。",
-        "meaning_bn": "",
+        "meaning_bn": "টেবিলে প্লেটগুলো সাজিয়ে রাখা ছিল।",
         "meaningEn": "Plates had been set out on the table.",
         "tts": "テーブルのうえにおさらがならべてあった"
       },
@@ -5719,7 +5719,7 @@
         "japanese": "ビールなら冷蔵庫に入れてあるよ。",
         "reading": "ビールなられいぞうこにいれてあるよ。",
         "ruby": "ビールなら<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れてあるよ。",
-        "meaning_bn": "",
+        "meaning_bn": "বিয়ার চাইলে ফ্রিজে রেখে দিয়েছি।",
         "meaningEn": "If you want beer, I've put some in the fridge.",
         "tts": "ビールなられいぞうこにいれてあるよ"
       }
@@ -5733,7 +5733,7 @@
     "meaning_bn": "কাউকে দিয়ে করাতে চাই",
     "meaningEn": "want someone to do",
     "formation": "Verb-te + ほしい / Verb-nai + で + ほしい",
-    "explanationBn": "",
+    "explanationBn": "কাউকে দিয়ে কিছু করাতে চাওয়া বোঝায় ('… করে দাও চাই')। যাকে কাজটা করতে চাই তার সাথে に বসে। উঁচু ব্যক্তিকে বললে দাবি শোনাতে পারে; 〜ていただきたいです বেশি ভদ্র।",
     "explanationEn": "The person you want to act is marked with に. Said to a superior it can sound demanding; 〜ていただきたいです is more polite.",
     "tags": [
       "desire",
@@ -5744,7 +5744,7 @@
         "japanese": "もう少しゆっくり話してほしいです。",
         "reading": "もうすこしゆっくりはなしてほしいです。",
         "ruby": "もう<ruby>少<rt>すこ</rt></ruby>しゆっくり<ruby>話<rt>はな</rt></ruby>してほしいです。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু ধীরে বললে ভালো হয়।",
         "meaningEn": "I'd like you to speak a little more slowly.",
         "tts": "もうすこしゆっくりはなしてほしいです"
       },
@@ -5752,7 +5752,7 @@
         "japanese": "この話は誰にも言わないでほしい。",
         "reading": "このはなしはだれにもいわないでほしい。",
         "ruby": "この<ruby>話<rt>はなし</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>にも<ruby>言<rt>い</rt></ruby>わないでほしい。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কথা কাউকে বলবেন না, চাই।",
         "meaningEn": "I don't want you to tell anyone about this.",
         "tts": "このはなしはだれにもいわないでほしい"
       },
@@ -5760,7 +5760,7 @@
         "japanese": "早く春が来てほしいなあ。",
         "reading": "はやくはるがきてほしいなあ。",
         "ruby": "<ruby>早<rt>はや</rt></ruby>く<ruby>春<rt>はる</rt></ruby>が<ruby>来<rt>き</rt></ruby>てほしいなあ。",
-        "meaning_bn": "",
+        "meaning_bn": "তাড়াতাড়ি বসন্ত এলেই ভালো হয়!",
         "meaningEn": "I wish spring would hurry up and come.",
         "tts": "はやくはるがきてほしいなあ"
       }
@@ -5774,7 +5774,7 @@
     "meaning_bn": "করে যাওয়া; এগিয়ে যাওয়া (ভবিষ্যতের দিকে)",
     "meaningEn": "do something and go; go on doing (from now into the future)",
     "formation": "Verb-te + いく",
-    "explanationBn": "",
+    "explanationBn": "করে যাওয়া / ভবিষ্যতের দিকে এগিয়ে যাওয়া বোঝায়। বক্তার থেকে দূরে সরে যাওয়া বা এখন থেকে ভবিষ্যতের দিকে পরিবর্তন; 〜てくる-র সাথে তুলনা করুন।",
     "explanationEn": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる.",
     "tags": [
       "change",
@@ -5785,7 +5785,7 @@
         "japanese": "雨が降りそうだから、傘を持っていきます。",
         "reading": "あめがふりそうだから、かさをもっていきます。",
         "ruby": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだから、<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていきます。",
-        "meaning_bn": "",
+        "meaning_bn": "বৃষ্টি আসবে মনে হচ্ছে, তাই ছাতা নিয়ে যাব।",
         "meaningEn": "It looks like rain, so I'll take an umbrella.",
         "tts": "あめがふりそうだからかさをもっていきます"
       },
@@ -5793,7 +5793,7 @@
         "japanese": "これからもっと寒くなっていくでしょう。",
         "reading": "これからもっとさむくなっていくでしょう。",
         "ruby": "これからもっと<ruby>寒<rt>さむ</rt></ruby>くなっていくでしょう。",
-        "meaning_bn": "",
+        "meaning_bn": "এখন থেকে আরও ঠান্ডা হতে থাকবে সম্ভবত।",
         "meaningEn": "It will probably keep getting colder from now on.",
         "tts": "これからもっとさむくなっていくでしょう"
       },
@@ -5801,7 +5801,7 @@
         "japanese": "時間があるなら、お茶を飲んでいきませんか。",
         "reading": "じかんがあるなら、おちゃをのんでいきませんか。",
         "ruby": "<ruby>時間<rt>じかん</rt></ruby>があるなら、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでいきませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "সময় থাকলে একটু চা খেয়ে যাবেন না?",
         "meaningEn": "If you have time, won't you have some tea before you go?",
         "tts": "じかんがあるならおちゃをのんでいきませんか"
       }
@@ -5815,7 +5815,7 @@
     "meaning_bn": "(সম্মানসূচক/বিনয়সূচক) অনুগ্রহ করে করা",
     "meaningEn": "(honorific) someone kindly does for me; (humble) I receive the favor of someone doing",
     "formation": "Verb-te + くださる / Verb-te + いただく",
-    "explanationBn": "",
+    "explanationBn": "সম্মানসূচক ও বিনয়সূচক রূপ: সম্মানের পাত্র অনুগ্রহ করে আমার জন্য কিছু করেন (〜てくださる) বা আমি সেই অনুগ্রহ পাই (〜ていただく)। くださる হলো くれる-র সম্মানসূচক (ます-রূপ: くださいます), いただく হলো もらう-র বিনয়সূচক।",
     "explanationEn": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう.",
     "tags": [
       "giving-receiving",
@@ -5827,7 +5827,7 @@
         "japanese": "先生が私の作文を直してくださいました。",
         "reading": "せんせいがわたしのさくぶんをなおしてくださいました。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>の<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>直<rt>なお</rt></ruby>してくださいました。",
-        "meaning_bn": "",
+        "meaning_bn": "শিক্ষক আমার রচনাটা ঠিক করে দিয়েছেন।",
         "meaningEn": "My teacher kindly corrected my essay.",
         "tts": "せんせいがわたしのさくぶんをなおしてくださいました"
       },
@@ -5835,7 +5835,7 @@
         "japanese": "ホテルの方に、おいしい店を教えていただきました。",
         "reading": "ホテルのかたに、おいしいみせをおしえていただきました。",
         "ruby": "ホテルの<ruby>方<rt>かた</rt></ruby>に、おいしい<ruby>店<rt>みせ</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えていただきました。",
-        "meaning_bn": "",
+        "meaning_bn": "হোটেলের কর্মীর কাছে ভালো রেস্টুরেন্টের খোঁজ পেয়েছি।",
         "meaningEn": "The hotel staff kindly told me about a good restaurant.",
         "tts": "ホテルのかたにおいしいみせをおしえていただきました"
       },
@@ -5843,7 +5843,7 @@
         "japanese": "今日は来ていただいて、ありがとうございました。",
         "reading": "きょうはきていただいて、ありがとうございました。",
         "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>来<rt>き</rt></ruby>ていただいて、ありがとうございました。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ আসার জন্য অনেক ধন্যবাদ।",
         "meaningEn": "Thank you very much for coming today.",
         "tts": "きょうはきていただいてありがとうございました"
       }
@@ -5857,7 +5857,7 @@
     "meaning_bn": "করবেন কি? (ভদ্র অনুরোধ)",
     "meaningEn": "could you please ...? (polite request)",
     "formation": "Verb-te + くれませんか / Verb-te + いただけませんか",
-    "explanationBn": "",
+    "explanationBn": "ভদ্র অনুরোধ ('করবেন কি?')। 〜てください-র চেয়ে নরম। ভদ্রতা বাড়ে 〜てくれませんか → 〜てもらえませんか → 〜ていただけませんか ক্রমে।",
     "explanationEn": "Softer than 〜てください. Politeness rises from 〜てくれませんか to 〜てもらえませんか to 〜ていただけませんか.",
     "tags": [
       "request",
@@ -5868,7 +5868,7 @@
         "japanese": "すみません、写真を撮ってくれませんか。",
         "reading": "すみません、しゃしんをとってくれませんか。",
         "ruby": "すみません、<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "মাফ করবেন, একটা ছবি তুলে দেবেন?",
         "meaningEn": "Excuse me, could you take my picture?",
         "tts": "すみませんしゃしんをとってくれませんか"
       },
@@ -5876,7 +5876,7 @@
         "japanese": "この書類の書き方を教えていただけませんか。",
         "reading": "このしょるいのかきかたをおしえていただけませんか。",
         "ruby": "この<ruby>書類<rt>しょるい</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えていただけませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কাগজটা কীভাবে পূরণ করব, একটু দেখিয়ে দেবেন?",
         "meaningEn": "Could you please show me how to fill out this form?",
         "tts": "このしょるいのかきかたをおしえていただけませんか"
       },
@@ -5884,7 +5884,7 @@
         "japanese": "もう少し大きい声で話していただけませんか。",
         "reading": "もうすこしおおきいこえではなしていただけませんか。",
         "ruby": "もう<ruby>少<rt>すこ</rt></ruby>し<ruby>大<rt>おお</rt></ruby>きい<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>していただけませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু জোরে বলবেন?",
         "meaningEn": "Could you speak a little louder, please?",
         "tts": "もうすこしおおきいこえではなしていただけませんか"
       }
@@ -5898,7 +5898,7 @@
     "meaning_bn": "কেউ আমার জন্য করে দেয়",
     "meaningEn": "someone does something for me (or my group)",
     "formation": "Verb-te + くれる",
-    "explanationBn": "",
+    "explanationBn": "কেউ আমার বা আমার দলের জন্য কিছু করে দেয় বোঝায়। কর্তা হলো যে উপকার করে; উপকারভোগী বক্তা বা তার কাছের কেউ।",
     "explanationEn": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them.",
     "tags": [
       "giving-receiving"
@@ -5908,7 +5908,7 @@
         "japanese": "友達が引っ越しを手伝ってくれた。",
         "reading": "ともだちがひっこしをてつだってくれた。",
         "ruby": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しを<ruby>手伝<rt>てつだ</rt></ruby>ってくれた。",
-        "meaning_bn": "",
+        "meaning_bn": "বন্ধু বাসা বদলে সাহায্য করেছে।",
         "meaningEn": "A friend helped me move.",
         "tts": "ともだちがひっこしをてつだってくれた"
       },
@@ -5916,7 +5916,7 @@
         "japanese": "父が駅まで車で送ってくれました。",
         "reading": "ちちがえきまでくるまでおくってくれました。",
         "ruby": "<ruby>父<rt>ちち</rt></ruby>が<ruby>駅<rt>えき</rt></ruby>まで<ruby>車<rt>くるま</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ってくれました。",
-        "meaning_bn": "",
+        "meaning_bn": "বাবা গাড়িতে স্টেশন পর্যন্ত পৌঁছে দিয়েছেন।",
         "meaningEn": "My father drove me to the station.",
         "tts": "ちちがえきまでくるまでおくってくれました"
       },
@@ -5924,7 +5924,7 @@
         "japanese": "母が毎朝お弁当を作ってくれます。",
         "reading": "ははがまいあさおべんとうをつくってくれます。",
         "ruby": "<ruby>母<rt>はは</rt></ruby>が<ruby>毎朝<rt>まいあさ</rt></ruby>お<ruby>弁当<rt>べんとう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ってくれます。",
-        "meaning_bn": "",
+        "meaning_bn": "মা প্রতিদিন সকালে লাঞ্চবক্স বানিয়ে দেন।",
         "meaningEn": "My mother makes me a boxed lunch every morning.",
         "tts": "ははがまいあさおべんとうをつくってくれます"
       }
@@ -5938,7 +5938,7 @@
     "meaning_bn": "করে আসা; শুরু হয়ে যাওয়া; এখন পর্যন্ত চলে আসা",
     "meaningEn": "do something and come back; come doing; (change) up to now; start to",
     "formation": "Verb-te + くる",
-    "explanationBn": "",
+    "explanationBn": "করে আসা, করে করে আসা, অতীত থেকে এখন পর্যন্ত চলা বা শুরু হয়ে যাওয়া বোঝায়। 行ってきます মানে আক্ষরিক অর্থে 'গিয়ে ফিরে আসব'।",
     "explanationEn": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'",
     "tags": [
       "change",
@@ -5949,7 +5949,7 @@
         "japanese": "ちょっとコンビニに行ってきます。",
         "reading": "ちょっとコンビニにいってきます。",
         "ruby": "ちょっとコンビニに<ruby>行<rt>い</rt></ruby>ってきます。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু কনভিনিয়েন্স স্টোরে গিয়ে আসি।",
         "meaningEn": "I'm just popping out to the convenience store.",
         "tts": "ちょっとコンビニにいってきます"
       },
@@ -5957,7 +5957,7 @@
         "japanese": "日本語が少しずつ分かってきた。",
         "reading": "にほんごがすこしずつわかってきた。",
         "ruby": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>分<rt>わ</rt></ruby>かってきた。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানি ভাষা অল্প অল্প করে বুঝতে শুরু করেছি।",
         "meaningEn": "I've gradually started to understand Japanese.",
         "tts": "にほんごがすこしずつわかってきた"
       },
@@ -5965,7 +5965,7 @@
         "japanese": "おなかがすいてきた。",
         "reading": "おなかがすいてきた。",
         "ruby": "おなかがすいてきた。",
-        "meaning_bn": "",
+        "meaning_bn": "খিদে পেতে শুরু করেছে।",
         "meaningEn": "I'm starting to get hungry.",
         "tts": "おなかがすいてきた"
       }
@@ -5979,7 +5979,7 @@
     "meaning_bn": "করে দেখা (চেষ্টা করা)",
     "meaningEn": "try doing (to see what it is like)",
     "formation": "Verb-te + みる",
-    "explanationBn": "",
+    "explanationBn": "ফলাফল দেখার জন্য করে দেখা বোঝায় ('চেষ্টা করে দেখা'), কঠিন কিছু করার চেষ্টা নয়।",
     "explanationEn": "Means trying something out to see the result, not making an effort to do something difficult.",
     "tags": [
       "attempt"
@@ -5989,7 +5989,7 @@
         "japanese": "このシャツ、着てみてもいいですか。",
         "reading": "このシャツ、きてみてもいいですか。",
         "ruby": "このシャツ、<ruby>着<rt>き</rt></ruby>てみてもいいですか。",
-        "meaning_bn": "",
+        "meaning_bn": "এই শার্টটা পরে দেখতে পারি?",
         "meaningEn": "May I try this shirt on?",
         "tts": "このシャツきてみてもいいですか"
       },
@@ -5997,7 +5997,7 @@
         "japanese": "新しくできたラーメン屋に行ってみた。",
         "reading": "あたらしくできたラーメンやにいってみた。",
         "ruby": "<ruby>新<rt>あたら</rt></ruby>しくできたラーメン<ruby>屋<rt>や</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみた。",
-        "meaning_bn": "",
+        "meaning_bn": "নতুন খোলা রামেনের দোকানে গিয়ে দেখে এলাম।",
         "meaningEn": "I went to check out the new ramen shop.",
         "tts": "あたらしくできたラーメンやにいってみた"
       },
@@ -6005,7 +6005,7 @@
         "japanese": "日本の料理を自分で作ってみたいです。",
         "reading": "にほんのりょうりをじぶんでつくってみたいです。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>を<ruby>自分<rt>じぶん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ってみたいです。",
-        "meaning_bn": "",
+        "meaning_bn": "নিজে হাতে জাপানি খাবার বানিয়ে দেখতে চাই।",
         "meaningEn": "I want to try making Japanese food myself.",
         "tts": "にほんのりょうりをじぶんでつくってみたいです"
       }
@@ -6019,7 +6019,7 @@
     "meaning_bn": "হলেও সমস্যা নেই",
     "meaningEn": "don't mind if; it's fine if",
     "formation": "Verb-te + も構わない / i-Adj-ku + ても構わない / na-Adj + でも構わない / Noun + でも構わない",
-    "explanationBn": "",
+    "explanationBn": "কিছু হলেও সমস্যা নেই বোঝায়; 〜てもいい-র চেয়ে একটু আনুষ্ঠানিক। 〜なくても構わない মানে 'না করলেও চলবে'।",
     "explanationEn": "A little more formal than 〜てもいい. 〜なくても構わない means 'it's fine not to'.",
     "tags": [
       "permission"
@@ -6029,7 +6029,7 @@
         "japanese": "ここに荷物を置いても構いませんか。",
         "reading": "ここににもつをおいてもかまいませんか。",
         "ruby": "ここに<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>置<rt>お</rt></ruby>いても<ruby>構<rt>かま</rt></ruby>いませんか。",
-        "meaning_bn": "",
+        "meaning_bn": "এখানে ব্যাগ রেখে দিলে কোনো সমস্যা নেই?",
         "meaningEn": "Do you mind if I leave my bags here?",
         "tts": "ここににもつをおいてもかまいませんか"
       },
@@ -6037,7 +6037,7 @@
         "japanese": "少しぐらい高くても構わないから、いい辞書を買いたい。",
         "reading": "すこしぐらいたかくてもかまわないから、いいじしょをかいたい。",
         "ruby": "<ruby>少<rt>すこ</rt></ruby>しぐらい<ruby>高<rt>たか</rt></ruby>くても<ruby>構<rt>かま</rt></ruby>わないから、いい<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたい。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু দামি হলেও সমস্যা নেই, একটা ভালো অভিধান কিনতে চাই।",
         "meaningEn": "I don't mind if it's a bit pricey; I want to buy a good dictionary.",
         "tts": "すこしぐらいたかくてもかまわないからいいじしょをかいたい"
       },
@@ -6045,7 +6045,7 @@
         "japanese": "返事は明日でも構いませんよ。",
         "reading": "へんじはあしたでもかまいませんよ。",
         "ruby": "<ruby>返事<rt>へんじ</rt></ruby>は<ruby>明日<rt>あした</rt></ruby>でも<ruby>構<rt>かま</rt></ruby>いませんよ。",
-        "meaning_bn": "",
+        "meaning_bn": "উত্তর কাল দিলেও সমস্যা নেই।",
         "meaningEn": "It's fine if you answer tomorrow.",
         "tts": "へんじはあしたでもかまいませんよ"
       }
@@ -6059,7 +6059,7 @@
     "meaning_bn": "কাউকে দিয়ে করানো; করাই পাওয়া",
     "meaningEn": "have someone do something (for me); get someone to do",
     "formation": "Verb-te + もらう",
-    "explanationBn": "",
+    "explanationBn": "কাউকে দিয়ে করানো / করে নেওয়া বোঝায়। উপকারভোগীই কর্তা, আর যে কাজটা করে তার সাথে に বসে।",
     "explanationEn": "The receiver of the favor is the subject, and the person who does the action is marked with に.",
     "tags": [
       "giving-receiving"
@@ -6069,7 +6069,7 @@
         "japanese": "先輩にレポートを見てもらった。",
         "reading": "せんぱいにレポートをみてもらった。",
         "ruby": "<ruby>先輩<rt>せんぱい</rt></ruby>にレポートを<ruby>見<rt>み</rt></ruby>てもらった。",
-        "meaning_bn": "",
+        "meaning_bn": "সিনিয়রের কাছে রিপোর্টটা দেখিয়ে নিয়েছি।",
         "meaningEn": "I had a senior student look over my report.",
         "tts": "せんぱいにレポートをみてもらった"
       },
@@ -6077,7 +6077,7 @@
         "japanese": "友達に写真を撮ってもらった。",
         "reading": "ともだちにしゃしんをとってもらった。",
         "ruby": "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもらった。",
-        "meaning_bn": "",
+        "meaning_bn": "বন্ধুকে দিয়ে ছবি তুলে নিয়েছি।",
         "meaningEn": "I had a friend take my picture.",
         "tts": "ともだちにしゃしんをとってもらった"
       },
@@ -6085,7 +6085,7 @@
         "japanese": "分からないところを先生に説明してもらいました。",
         "reading": "わからないところをせんせいにせつめいしてもらいました。",
         "ruby": "<ruby>分<rt>わ</rt></ruby>からないところを<ruby>先生<rt>せんせい</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>してもらいました。",
-        "meaning_bn": "",
+        "meaning_bn": "না বোঝা অংশগুলো শিক্ষককে দিয়ে বুঝিয়ে নিয়েছি।",
         "meaningEn": "I had the teacher explain the parts I didn't understand.",
         "tts": "わからないところをせんせいにせつめいしてもらいました"
       }
@@ -6099,7 +6099,7 @@
     "meaning_bn": "আগে থেকে করে রাখা (প্রস্তুতি)",
     "meaningEn": "do in advance (to prepare); do and leave as is",
     "formation": "Verb-te + おく",
-    "explanationBn": "",
+    "explanationBn": "আগে থেকে করে রাখা (প্রস্তুতি) বা করে রেখে দেওয়া বোঝায়। কথ্য ভাষায় 〜ておく প্রায়ই 〜とく (買っとく) আর 〜でおく 〜どく (読んどく) হয়।",
     "explanationEn": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく).",
     "tags": [
       "purpose",
@@ -6110,7 +6110,7 @@
         "japanese": "旅行の前に、ホテルを予約しておきます。",
         "reading": "りょこうのまえに、ホテルをよやくしておきます。",
         "ruby": "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、ホテルを<ruby>予約<rt>よやく</rt></ruby>しておきます。",
-        "meaning_bn": "",
+        "meaning_bn": "ভ্রমণের আগে হোটেলটা বুক করে রাখব।",
         "meaningEn": "I'll book the hotel before the trip.",
         "tts": "りょこうのまえにホテルをよやくしておきます"
       },
@@ -6118,7 +6118,7 @@
         "japanese": "パーティーのために、飲み物を冷やしておいた。",
         "reading": "パーティーのために、のみものをひやしておいた。",
         "ruby": "パーティーのために、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>冷<rt>ひ</rt></ruby>やしておいた。",
-        "meaning_bn": "",
+        "meaning_bn": "পার্টির জন্য পানীয় ঠান্ডা করে রেখেছিলাম।",
         "meaningEn": "I chilled the drinks for the party.",
         "tts": "パーティーのためにのみものをひやしておいた"
       },
@@ -6126,7 +6126,7 @@
         "japanese": "エアコンはつけておいてください。",
         "reading": "エアコンはつけておいてください。",
         "ruby": "エアコンはつけておいてください。",
-        "meaning_bn": "",
+        "meaning_bn": "এসি চালু রেখে দিন।",
         "meaningEn": "Please leave the air conditioner on.",
         "tts": "エアコンはつけておいてください"
       }
@@ -6140,7 +6140,7 @@
     "meaning_bn": "সম্পূর্ণ শেষ করা; ভুল করে ফেলা (আফসোস)",
     "meaningEn": "finish completely; do by accident; end up doing (with regret)",
     "formation": "Verb-te + しまう",
-    "explanationBn": "",
+    "explanationBn": "সম্পূর্ণ শেষ করা, ভুল করে ফেলা বা আফসোসসহ 'হয়ে গেল' বোঝায়। কথ্য ভাষায় 〜てしまう → 〜ちゃう, 〜でしまう → 〜じゃう (飲んじゃう)।",
     "explanationEn": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう).",
     "tags": [
       "completion",
@@ -6152,7 +6152,7 @@
         "japanese": "電車に傘を忘れてしまいました。",
         "reading": "でんしゃにかさをわすれてしまいました。",
         "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
-        "meaning_bn": "",
+        "meaning_bn": "ট্রেনে ছাতা ফেলে এসেছি।",
         "meaningEn": "I left my umbrella on the train.",
         "tts": "でんしゃにかさをわすれてしまいました"
       },
@@ -6160,7 +6160,7 @@
         "japanese": "この本はおもしろくて、一晩で読んでしまった。",
         "reading": "このほんはおもしろくて、ひとばんでよんでしまった。",
         "ruby": "この<ruby>本<rt>ほん</rt></ruby>はおもしろくて、<ruby>一晩<rt>ひとばん</rt></ruby>で<ruby>読<rt>よ</rt></ruby>んでしまった。",
-        "meaning_bn": "",
+        "meaning_bn": "বইটা এত মজার ছিল যে এক রাতেই পড়ে শেষ করেছি।",
         "meaningEn": "This book was so interesting that I read the whole thing in one night.",
         "tts": "このほんはおもしろくてひとばんでよんでしまった"
       },
@@ -6168,7 +6168,7 @@
         "japanese": "あ、ケーキを全部食べちゃった。",
         "reading": "あ、ケーキをぜんぶたべちゃった。",
         "ruby": "あ、ケーキを<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べちゃった。",
-        "meaning_bn": "",
+        "meaning_bn": "ওহ, কেকটা পুরোটাই খেয়ে ফেলেছি।",
         "meaningEn": "Oops, I ate all the cake.",
         "tts": "あケーキをぜんぶたべちゃった"
       }
@@ -6182,7 +6182,7 @@
     "meaning_bn": "বলা; বলে জানানো",
     "meaningEn": "say that; tell (quotation)",
     "formation": "「Sentence」 + と言う / Sentence (plain) + と言う",
-    "explanationBn": "",
+    "explanationBn": "'বলা / বলে জানানো' — উদ্ধৃতি বোঝায়। সরাসরি উদ্ধৃতি 「」-এ, পরোক্ষ উদ্ধৃতিতে সাধারণ রূপ। অন্যের কথা জানাতে 〜と言っていた খুব চলে।",
     "explanationEn": "Direct quotes go inside 「」; indirect quotes use plain forms. 〜と言っていた is common when passing on what someone said.",
     "tags": [
       "quotation"
@@ -6192,7 +6192,7 @@
         "japanese": "先生は「明日はテストがあります」と言いました。",
         "reading": "せんせいは「あしたはテストがあります」といいました。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>は「<ruby>明日<rt>あした</rt></ruby>はテストがあります」と<ruby>言<rt>い</rt></ruby>いました。",
-        "meaning_bn": "",
+        "meaning_bn": "শিক্ষক বললেন, 'কাল পরীক্ষা আছে।'",
         "meaningEn": "The teacher said, \"There's a test tomorrow.\"",
         "tts": "せんせいは「あしたはテストがあります」といいました"
       },
@@ -6200,7 +6200,7 @@
         "japanese": "兄は今晩、帰りが遅くなると言っていた。",
         "reading": "あにはこんばん、かえりがおそくなるといっていた。",
         "ruby": "<ruby>兄<rt>あに</rt></ruby>は<ruby>今晩<rt>こんばん</rt></ruby>、<ruby>帰<rt>かえ</rt></ruby>りが<ruby>遅<rt>おそ</rt></ruby>くなると<ruby>言<rt>い</rt></ruby>っていた。",
-        "meaning_bn": "",
+        "meaning_bn": "বড় ভাই বলেছিল, আজ রাতে দেরি করে ফিরবে।",
         "meaningEn": "My older brother said he'd be home late tonight.",
         "tts": "あにはこんばんかえりがおそくなるといっていた"
       },
@@ -6208,7 +6208,7 @@
         "japanese": "日本では食べる前に「いただきます」と言います。",
         "reading": "にほんではたべるまえに「いただきます」といいます。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に「いただきます」と<ruby>言<rt>い</rt></ruby>います。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানে খাওয়ার আগে 'ইতাদাকিমাস' বলে।",
         "meaningEn": "In Japan, people say \"itadakimasu\" before eating.",
         "tts": "にほんではたべるまえに「いただきます」といいます"
       }
@@ -6222,7 +6222,7 @@
     "meaning_bn": "মনে করি",
     "meaningEn": "I think that",
     "formation": "Verb-plain / i-Adj + と思う / na-Adj + だ + と思う / Noun + だ + と思う",
-    "explanationBn": "",
+    "explanationBn": "'মনে করি' বোঝায়। জাপানি ভাষায় সাধারণত 思う নয়, উদ্ধৃত অংশটাকেই নেতিবাচক করা হয় (来ないと思う)। অন্যের মত বোঝাতে 〜と思っている বসে।",
     "explanationEn": "Japanese usually negates the quoted clause (来ないと思う) rather than 思う. For another person's opinion, use 〜と思っている.",
     "tags": [
       "quotation",
@@ -6233,7 +6233,7 @@
         "japanese": "この映画はきっと人気が出ると思う。",
         "reading": "このえいがはきっとにんきがでるとおもう。",
         "ruby": "この<ruby>映画<rt>えいが</rt></ruby>はきっと<ruby>人気<rt>にんき</rt></ruby>が<ruby>出<rt>で</rt></ruby>ると<ruby>思<rt>おも</rt></ruby>う。",
-        "meaning_bn": "",
+        "meaning_bn": "এই সিনেমাটা নিশ্চয়ই জনপ্রিয় হবে বলে মনে করি।",
         "meaningEn": "I'm sure this movie will become popular.",
         "tts": "このえいがはきっとにんきがでるとおもう"
       },
@@ -6241,7 +6241,7 @@
         "japanese": "彼女は今日は来ないと思います。",
         "reading": "かのじょはきょうはこないとおもいます。",
         "ruby": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>は<ruby>来<rt>こ</rt></ruby>ないと<ruby>思<rt>おも</rt></ruby>います。",
-        "meaning_bn": "",
+        "meaning_bn": "সে আজ আসবে না বলে মনে করি।",
         "meaningEn": "I don't think she's coming today.",
         "tts": "かのじょはきょうはこないとおもいます"
       },
@@ -6249,7 +6249,7 @@
         "japanese": "日本の電車はとても便利だと思います。",
         "reading": "にほんのでんしゃはとてもべんりだとおもいます。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>はとても<ruby>便利<rt>べんり</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানের ট্রেন খুব সুবিধাজনক বলে মনে করি।",
         "meaningEn": "I think trains in Japan are very convenient.",
         "tts": "にほんのでんしゃはとてもべんりだとおもいます"
       }
@@ -6263,7 +6263,7 @@
     "meaning_bn": "এ-ও ও-ও জাতীয় (কথ্য তালিকা)",
     "meaningEn": "things like A and B; A, B and so on (casual)",
     "formation": "Noun + とか + Noun + とか / Verb-dict + とか + Verb-dict + とか",
-    "explanationBn": "",
+    "explanationBn": "কথ্য তালিকা ('এ-ও ও-ও জাতীয়')। 〜や〜など-এর চেয়ে বেশি কথ্য, আর ক্রিয়া বা পুরো বাক্যাংশও তালিকায় দেওয়া যায়।",
     "explanationEn": "More casual than 〜や〜など, and it can also list verbs or whole phrases.",
     "tags": [
       "example",
@@ -6274,7 +6274,7 @@
         "japanese": "冷蔵庫に卵とか牛乳とかが入っています。",
         "reading": "れいぞうこにたまごとかぎゅうにゅうとかがはいっています。",
         "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>卵<rt>たまご</rt></ruby>とか<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とかが<ruby>入<rt>はい</rt></ruby>っています。",
-        "meaning_bn": "",
+        "meaning_bn": "ফ্রিজে ডিম, দুধ ইত্যাদি আছে।",
         "meaningEn": "There are things like eggs and milk in the fridge.",
         "tts": "れいぞうこにたまごとかぎゅうにゅうとかがはいっています"
       },
@@ -6282,7 +6282,7 @@
         "japanese": "休みの日は、映画とか買い物とかに行きます。",
         "reading": "やすみのひは、えいがとかかいものとかにいきます。",
         "ruby": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>とか<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とかに<ruby>行<rt>い</rt></ruby>きます。",
-        "meaning_bn": "",
+        "meaning_bn": "ছুটির দিনে সিনেমা, কেনাকাটা — এসব করতে যাই।",
         "meaningEn": "On my days off, I go to the movies, go shopping, that kind of thing.",
         "tts": "やすみのひはえいがとかかいものとかにいきます"
       },
@@ -6290,7 +6290,7 @@
         "japanese": "健康のために、野菜を食べるとか運動するとか、何かしたほうがいい。",
         "reading": "けんこうのために、やさいをたべるとかうんどうするとか、なにかしたほうがいい。",
         "ruby": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるとか<ruby>運動<rt>うんどう</rt></ruby>するとか、<ruby>何<rt>なに</rt></ruby>かしたほうがいい。",
-        "meaning_bn": "",
+        "meaning_bn": "স্বাস্থ্যের জন্য সবজি খাওয়া বা ব্যায়াম করা — এমন কিছু করা ভালো।",
         "meaningEn": "For your health, you should do something, like eating vegetables or exercising.",
         "tts": "けんこうのためにやさいをたべるとかうんどうするとかなにかしたほうがいい"
       }
@@ -6304,7 +6304,7 @@
     "meaning_bn": "যখন; …-এর সময়",
     "meaningEn": "when; at the time when",
     "formation": "Verb-plain / i-Adj / na-Adj + な / Noun + の + とき",
-    "explanationBn": "",
+    "explanationBn": "'যখন / …-এর সময়' বোঝায়। ক্রিয়ার কাল ক্রম ঠিক করে: 行くとき মানে যাওয়ার আগে বা পথে (যাওয়া এখনো শেষ হয়নি); 行ったとき মানে পৌঁছানোর পরে। কাঞ্জিতে 時 লেখা হয়।",
     "explanationEn": "The verb's tense shows the order: 行くとき means before or on the way (the going isn't finished yet); 行ったとき means after arriving. Often written 時 in kanji.",
     "tags": [
       "time",
@@ -6315,7 +6315,7 @@
         "japanese": "子どものとき、よく川で泳ぎました。",
         "reading": "こどものとき、よくかわでおよぎました。",
         "ruby": "<ruby>子<rt>こ</rt></ruby>どものとき、よく<ruby>川<rt>かわ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぎました。",
-        "meaning_bn": "",
+        "meaning_bn": "ছোটবেলায় প্রায়ই নদীতে সাঁতার কাটতাম।",
         "meaningEn": "When I was a child, I often swam in the river.",
         "tts": "こどものときよくかわでおよぎました"
       },
@@ -6323,7 +6323,7 @@
         "japanese": "日本へ行くとき、新しいかばんを買いました。",
         "reading": "にほんへいくとき、あたらしいかばんをかいました。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くとき、<ruby>新<rt>あたら</rt></ruby>しいかばんを<ruby>買<rt>か</rt></ruby>いました。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানে যাওয়ার আগে নতুন ব্যাগ কিনেছিলাম।",
         "meaningEn": "I bought a new bag before my trip to Japan.",
         "tts": "にほんへいくときあたらしいかばんをかいました"
       },
@@ -6331,7 +6331,7 @@
         "japanese": "日本へ行ったとき、友達にお土産を買いました。",
         "reading": "にほんへいったとき、ともだちにおみやげをかいました。",
         "ruby": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったとき、<ruby>友達<rt>ともだち</rt></ruby>にお<ruby>土産<rt>みやげ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানে গিয়ে বন্ধুদের জন্য স্মারক কিনেছিলাম।",
         "meaningEn": "When I went to Japan, I bought souvenirs for my friends there.",
         "tts": "にほんへいったときともだちにおみやげをかいました"
       }
@@ -6345,7 +6345,7 @@
     "meaning_bn": "এইমাত্র / এখন / হতে চলেছে",
     "meaningEn": "be about to; be in the middle of; have just done",
     "formation": "Verb-dict / Verb-te + いる / Verb-ta + ところだ",
-    "explanationBn": "",
+    "explanationBn": "কাজের কোন পর্যায়ে আছে তা দেখায়: সাধারণ রূপ মানে 'এখনই করতে চলেছি', 〜ているところ মানে 'মাঝপথে', 〜たところ মানে 'এইমাত্র শেষ করেছি'।",
     "explanationEn": "Dictionary form: about to. 〜ているところ: in the middle of. 〜たところ: just finished. It pinpoints the stage of an action.",
     "tags": [
       "time",
@@ -6356,7 +6356,7 @@
         "japanese": "今から出かけるところです。",
         "reading": "いまからでかけるところです。",
         "ruby": "<ruby>今<rt>いま</rt></ruby>から<ruby>出<rt>で</rt></ruby>かけるところです。",
-        "meaning_bn": "",
+        "meaning_bn": "এখনই বের হতে যাচ্ছি।",
         "meaningEn": "I'm just about to go out.",
         "tts": "いまからでかけるところです"
       },
@@ -6364,7 +6364,7 @@
         "japanese": "今、晩ご飯を作っているところだから、後で電話するね。",
         "reading": "いま、ばんごはんをつくっているところだから、あとででんわするね。",
         "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っているところだから、<ruby>後<rt>あと</rt></ruby>で<ruby>電話<rt>でんわ</rt></ruby>するね。",
-        "meaning_bn": "",
+        "meaning_bn": "এখন রাতের খাবার বানাচ্ছি, পরে ফোন করব।",
         "meaningEn": "I'm in the middle of making dinner, so I'll call you later.",
         "tts": "いまばんごはんをつくっているところだからあとででんわするね"
       },
@@ -6372,7 +6372,7 @@
         "japanese": "ちょうど今、駅に着いたところです。",
         "reading": "ちょうどいま、えきについたところです。",
         "ruby": "ちょうど<ruby>今<rt>いま</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
-        "meaning_bn": "",
+        "meaning_bn": "এইমাত্র স্টেশনে পৌঁছেছি।",
         "meaningEn": "I've just this moment arrived at the station.",
         "tts": "ちょうどいまえきについたところです"
       }
@@ -6386,7 +6386,7 @@
     "meaning_bn": "ইচ্ছা আছে; পরিকল্পনা করা",
     "meaningEn": "intend to; plan to",
     "formation": "Verb-dict / Verb-nai + つもり",
-    "explanationBn": "",
+    "explanationBn": "দৃঢ় ব্যক্তিগত ইচ্ছা বা পরিকল্পনা বোঝায় ('করব বলে মনে আছে')। 〜つもりはない মানে 'করার ইচ্ছা নেই'। উঁচু ব্যক্তিকে 〜つもりですか বললে সরাসরি শোনাতে পারে।",
     "explanationEn": "States a firm personal intention. 〜つもりはない means 'have no intention of'. Asking a superior 〜つもりですか can sound blunt.",
     "tags": [
       "intention"
@@ -6396,7 +6396,7 @@
         "japanese": "夏休みは北海道を旅行するつもりです。",
         "reading": "なつやすみはほっかいどうをりょこうするつもりです。",
         "ruby": "<ruby>夏休<rt>なつやす</rt></ruby>みは<ruby>北海道<rt>ほっかいどう</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>するつもりです。",
-        "meaning_bn": "",
+        "meaning_bn": "গ্রীষ্মের ছুটিতে হোক্কাইদো ঘোরার পরিকল্পনা আছে।",
         "meaningEn": "I intend to travel around Hokkaido during the summer break.",
         "tts": "なつやすみはほっかいどうをりょこうするつもりです"
       },
@@ -6404,7 +6404,7 @@
         "japanese": "今日はお酒を飲まないつもりです。",
         "reading": "きょうはおさけをのまないつもりです。",
         "ruby": "<ruby>今日<rt>きょう</rt></ruby>はお<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>まないつもりです。",
-        "meaning_bn": "",
+        "meaning_bn": "আজ মদ খাব না বলে ঠিক করেছি।",
         "meaningEn": "I intend not to drink alcohol today.",
         "tts": "きょうはおさけをのまないつもりです"
       },
@@ -6412,7 +6412,7 @@
         "japanese": "大学を出たら、どうするつもりですか。",
         "reading": "だいがくをでたら、どうするつもりですか。",
         "ruby": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>たら、どうするつもりですか。",
-        "meaning_bn": "",
+        "meaning_bn": "বিশ্ববিদ্যালয় শেষ করে কী করার পরিকল্পনা?",
         "meaningEn": "What do you plan to do after you graduate from university?",
         "tts": "だいがくをでたらどうするつもりですか"
       }
@@ -6426,7 +6426,7 @@
     "meaning_bn": "সহজে হয় / কঠিনে হয়",
     "meaningEn": "easy to; hard to",
     "formation": "Verb-stem + やすい / Verb-stem + にくい",
-    "explanationBn": "",
+    "explanationBn": "সহজে হয় বা কঠিনে হয় বোঝায়। দুটোই ই-বিশেষণের মতো রূপ বদলায়। やすい 'প্রবণতা' অর্থেও চলে (この服は汚れやすい)।",
     "explanationEn": "Both conjugate like i-adjectives. やすい can also mean 'tends to' (この服は汚れやすい).",
     "tags": [
       "degree",
@@ -6437,7 +6437,7 @@
         "japanese": "このペンは書きやすいです。",
         "reading": "このペンはかきやすいです。",
         "ruby": "このペンは<ruby>書<rt>か</rt></ruby>きやすいです。",
-        "meaning_bn": "",
+        "meaning_bn": "এই কলমটা দিয়ে সহজে লেখা যায়।",
         "meaningEn": "This pen is easy to write with.",
         "tts": "このペンはかきやすいです"
       },
@@ -6445,7 +6445,7 @@
         "japanese": "先生の説明は分かりやすい。",
         "reading": "せんせいのせつめいはわかりやすい。",
         "ruby": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>は<ruby>分<rt>わ</rt></ruby>かりやすい。",
-        "meaning_bn": "",
+        "meaning_bn": "শিক্ষকের ব্যাখ্যা সহজে বোঝা যায়।",
         "meaningEn": "The teacher's explanations are easy to understand.",
         "tts": "せんせいのせつめいはわかりやすい"
       },
@@ -6453,7 +6453,7 @@
         "japanese": "この魚は骨が多くて食べにくい。",
         "reading": "このさかなはほねがおおくてたべにくい。",
         "ruby": "この<ruby>魚<rt>さかな</rt></ruby>は<ruby>骨<rt>ほね</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて<ruby>食<rt>た</rt></ruby>べにくい。",
-        "meaning_bn": "",
+        "meaning_bn": "এই মাছে কাঁটা বেশি, তাই খেতে কষ্ট হয়।",
         "meaningEn": "This fish has a lot of bones, so it's hard to eat.",
         "tts": "このさかなはほねがおおくてたべにくい"
       }
@@ -6467,7 +6467,7 @@
     "meaning_bn": "পরিকল্পিত; নির্ধারিত",
     "meaningEn": "plan to; be scheduled to",
     "formation": "Verb-dict + 予定 / Noun + の + 予定",
-    "explanationBn": "",
+    "explanationBn": "নির্ধারিত সূচি বা পরিকল্পনা বোঝায়, প্রায়ই অন্যদের সাথে সম্পর্কিত; つもり-র চেয়ে বেশি বস্তুনিষ্ঠ।",
     "explanationEn": "Refers to a fixed schedule or arrangement, often involving other people; more objective than つもり.",
     "tags": [
       "intention",
@@ -6478,7 +6478,7 @@
         "japanese": "来月、大阪に引っ越す予定です。",
         "reading": "らいげつ、おおさかにひっこすよていです。",
         "ruby": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す<ruby>予定<rt>よてい</rt></ruby>です。",
-        "meaning_bn": "",
+        "meaning_bn": "পরের মাসে ওসাকায় বাসা বদলানোর কথা আছে।",
         "meaningEn": "I'm planning to move to Osaka next month.",
         "tts": "らいげつおおさかにひっこすよていです"
       },
@@ -6486,7 +6486,7 @@
         "japanese": "会議は三時に終わる予定です。",
         "reading": "かいぎはさんじにおわるよていです。",
         "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わる<ruby>予定<rt>よてい</rt></ruby>です。",
-        "meaning_bn": "",
+        "meaning_bn": "মিটিং তিনটায় শেষ হওয়ার কথা।",
         "meaningEn": "The meeting is scheduled to end at three.",
         "tts": "かいぎはさんじにおわるよていです"
       },
@@ -6494,7 +6494,7 @@
         "japanese": "出発は朝八時の予定です。",
         "reading": "しゅっぱつはあさはちじのよていです。",
         "ruby": "<ruby>出発<rt>しゅっぱつ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby><ruby>八<rt>はち</rt></ruby><ruby>時<rt>じ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>です。",
-        "meaning_bn": "",
+        "meaning_bn": "সকাল আটটায় রওনা দেওয়ার কথা।",
         "meaningEn": "Departure is scheduled for eight in the morning.",
         "tts": "しゅっぱつはあさはちじのよていです"
       }
@@ -6508,7 +6508,7 @@
     "meaning_bn": "প্রমাণ দেখে মনে হচ্ছে",
     "meaningEn": "it seems; it appears (judging from evidence)",
     "formation": "Verb-plain / i-Adj + ようだ / na-Adj + な + ようだ / Noun + の + ようだ",
-    "explanationBn": "",
+    "explanationBn": "দেখা বা অনুভব করা প্রমাণ থেকে মনে হওয়া বোঝায় ('মনে হচ্ছে') — কিছুটা আনুষ্ঠানিক; কথ্য রূপ みたいだ। 'মতো / যেন' অর্থের ব্যবহার আলাদা বিষয়।",
     "explanationEn": "A somewhat formal way to state a judgment from what you observe or feel; みたいだ is the casual equivalent. The 'like, as if' use is covered at N3.",
     "tags": [
       "conjecture",
@@ -6519,7 +6519,7 @@
         "japanese": "誰もいないようですね。",
         "reading": "だれもいないようですね。",
         "ruby": "<ruby>誰<rt>だれ</rt></ruby>もいないようですね。",
-        "meaning_bn": "",
+        "meaning_bn": "কেউ নেই মনে হচ্ছে।",
         "meaningEn": "It seems nobody's here.",
         "tts": "だれもいないようですね"
       },
@@ -6527,7 +6527,7 @@
         "japanese": "かぜをひいたようで、朝からのどが痛い。",
         "reading": "かぜをひいたようで、あさからのどがいたい。",
         "ruby": "かぜをひいたようで、<ruby>朝<rt>あさ</rt></ruby>からのどが<ruby>痛<rt>いた</rt></ruby>い。",
-        "meaning_bn": "",
+        "meaning_bn": "ঠান্ডা লেগেছে মনে হচ্ছে, সকাল থেকে গলা ব্যথা করছে।",
         "meaningEn": "I seem to have caught a cold; my throat has hurt since this morning.",
         "tts": "かぜをひいたようであさからのどがいたい"
       },
@@ -6535,7 +6535,7 @@
         "japanese": "外は寒いようだ。みんなコートを着ている。",
         "reading": "そとはさむいようだ。みんなコートをきている。",
         "ruby": "<ruby>外<rt>そと</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いようだ。みんなコートを<ruby>着<rt>き</rt></ruby>ている。",
-        "meaning_bn": "",
+        "meaning_bn": "বাইরে ঠান্ডা মনে হচ্ছে। সবাই কোট পরে আছে।",
         "meaningEn": "It seems cold outside. Everyone is wearing a coat.",
         "tts": "そとはさむいようだみんなコートをきている"
       }
@@ -6549,7 +6549,7 @@
     "meaning_bn": "যাতে; উদ্দেশ্যে",
     "meaningEn": "so that; in order that",
     "formation": "Verb-dict / Verb-nai + ように",
-    "explanationBn": "",
+    "explanationBn": "'যাতে' — উদ্দেশ্য বোঝায়। কর্তা সরাসরি নিয়ন্ত্রণ করতে পারে না এমন ক্রিয়ার সাথে বসে: সামর্থ্যের রূপ, 分かる, 見える, নেতিবাচক। ইচ্ছাকৃত কাজে ために বসে।",
     "explanationEn": "Used with verbs the subject can't directly control: potential forms, 分かる, 見える, negatives. For deliberate actions use ために.",
     "tags": [
       "purpose"
@@ -6559,7 +6559,7 @@
         "japanese": "後ろの人にも聞こえるように、大きな声で話してください。",
         "reading": "うしろのひとにもきこえるように、おおきなこえではなしてください。",
         "ruby": "<ruby>後<rt>うし</rt></ruby>ろの<ruby>人<rt>ひと</rt></ruby>にも<ruby>聞<rt>き</rt></ruby>こえるように、<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>してください。",
-        "meaning_bn": "",
+        "meaning_bn": "পেছনের লোকেরাও যাতে শুনতে পায়, জোরে বলুন।",
         "meaningEn": "Please speak loudly so that the people in the back can hear too.",
         "tts": "うしろのひとにもきこえるようにおおきなこえではなしてください"
       },
@@ -6567,7 +6567,7 @@
         "japanese": "忘れないように、手にメモを書いた。",
         "reading": "わすれないように、てにメモをかいた。",
         "ruby": "<ruby>忘<rt>わす</rt></ruby>れないように、<ruby>手<rt>て</rt></ruby>にメモを<ruby>書<rt>か</rt></ruby>いた。",
-        "meaning_bn": "",
+        "meaning_bn": "ভুলে না যেতে হাতে একটা নোট লিখে রাখলাম।",
         "meaningEn": "I wrote a note on my hand so I wouldn't forget.",
         "tts": "わすれないようにてにメモをかいた"
       },
@@ -6575,7 +6575,7 @@
         "japanese": "かぜをひかないように、暖かくして寝てください。",
         "reading": "かぜをひかないように、あたたかくしてねてください。",
         "ruby": "かぜをひかないように、<ruby>暖<rt>あたた</rt></ruby>かくして<ruby>寝<rt>ね</rt></ruby>てください。",
-        "meaning_bn": "",
+        "meaning_bn": "ঠান্ডা না লাগে সেজন্য গরম কাপড় জড়িয়ে ঘুমান।",
         "meaningEn": "Keep warm when you sleep so you don't catch a cold.",
         "tts": "かぜをひかないようにあたたかくしてねてください"
       }
@@ -6589,7 +6589,7 @@
     "meaning_bn": "চেষ্টা করা; নিশ্চিত করা; অভ্যাস করা",
     "meaningEn": "try to; make sure to; make a habit of",
     "formation": "Verb-dict / Verb-nai + ようにする",
-    "explanationBn": "",
+    "explanationBn": "চেষ্টা করা, নিশ্চিত করা বা অভ্যাস করা বোঝায় ('করার চেষ্টা করি')। 〜ようにしている চলমান অভ্যাস বোঝায়; 〜ようになる হলো হয়ে ওঠা পরিবর্তন।",
     "explanationEn": "〜ようにしている describes a habit you keep up. Compare 〜ようになる, a change that comes about.",
     "tags": [
       "attempt",
@@ -6600,7 +6600,7 @@
         "japanese": "毎日野菜を食べるようにしています。",
         "reading": "まいにちやさいをたべるようにしています。",
         "ruby": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるようにしています。",
-        "meaning_bn": "",
+        "meaning_bn": "প্রতিদিন সবজি খাওয়ার চেষ্টা করি।",
         "meaningEn": "I make a point of eating vegetables every day.",
         "tts": "まいにちやさいをたべるようにしています"
       },
@@ -6608,7 +6608,7 @@
         "japanese": "これからは遅刻しないようにします。",
         "reading": "これからはちこくしないようにします。",
         "ruby": "これからは<ruby>遅刻<rt>ちこく</rt></ruby>しないようにします。",
-        "meaning_bn": "",
+        "meaning_bn": "এখন থেকে দেরি না করার চেষ্টা করব।",
         "meaningEn": "From now on, I'll make sure not to be late.",
         "tts": "これからはちこくしないようにします"
       },
@@ -6616,7 +6616,7 @@
         "japanese": "寝る前にスマホを見ないようにしている。",
         "reading": "ねるまえにスマホをみないようにしている。",
         "ruby": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>にスマホを<ruby>見<rt>み</rt></ruby>ないようにしている。",
-        "meaning_bn": "",
+        "meaning_bn": "ঘুমানোর আগে ফোন না দেখার চেষ্টা করি।",
         "meaningEn": "I try not to look at my phone before bed.",
         "tts": "ねるまえにスマホをみないようにしている"
       }
@@ -6630,7 +6630,7 @@
     "meaning_bn": "করার কথা ভাবছি",
     "meaningEn": "be thinking of doing; plan to",
     "formation": "Verb-volitional + と思う",
-    "explanationBn": "",
+    "explanationBn": "কিছু করার কথা ভাবা বোঝায় ('করব ভাবছি')। 〜と思う প্রায়ই এইমাত্র নেওয়া সিদ্ধান্ত জানায়; 〜と思っている কিছুদিন ধরে চলা পরিকল্পনা। つもり-র চেয়ে নরম।",
     "explanationEn": "〜と思う often reports a decision made just now; 〜と思っている shows a plan held for some time. Softer than つもり.",
     "tags": [
       "intention"
@@ -6640,7 +6640,7 @@
         "japanese": "今年の夏は海に行こうと思っています。",
         "reading": "ことしのなつはうみにいこうとおもっています。",
         "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>っています。",
-        "meaning_bn": "",
+        "meaning_bn": "এ বছর গ্রীষ্মে সমুদ্রে যাব বলে ভাবছি।",
         "meaningEn": "I'm thinking of going to the beach this summer.",
         "tts": "ことしのなつはうみにいこうとおもっています"
       },
@@ -6648,7 +6648,7 @@
         "japanese": "明日は早く起きて、公園を走ろうと思う。",
         "reading": "あしたははやくおきて、こうえんをはしろうとおもう。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて、<ruby>公園<rt>こうえん</rt></ruby>を<ruby>走<rt>はし</rt></ruby>ろうと<ruby>思<rt>おも</rt></ruby>う。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল তাড়াতাড়ি উঠে পার্কে দৌড়াব বলে ভাবছি।",
         "meaningEn": "I think I'll get up early tomorrow and go for a run in the park.",
         "tts": "あしたははやくおきてこうえんをはしろうとおもう"
       },
@@ -6656,7 +6656,7 @@
         "japanese": "新しいパソコンを買おうと思ったけど、やめました。",
         "reading": "あたらしいパソコンをかおうとおもったけど、やめました。",
         "ruby": "<ruby>新<rt>あたら</rt></ruby>しいパソコンを<ruby>買<rt>か</rt></ruby>おうと<ruby>思<rt>おも</rt></ruby>ったけど、やめました。",
-        "meaning_bn": "",
+        "meaning_bn": "নতুন কম্পিউটার কিনব ভেবেছিলাম, পরে আর কিনিনি।",
         "meaningEn": "I was going to buy a new computer, but I decided against it.",
         "tts": "あたらしいパソコンをかおうとおもったけどやめました"
       }
@@ -6878,7 +6878,7 @@
     "meaning_bn": "একে অপরকে করা; একসাথে করা",
     "meaningEn": "do to each other; do together",
     "formation": "Verb-stem + 合う",
-    "explanationBn": "",
+    "explanationBn": "একে অপরকে করা বা একসাথে করা বোঝায়। অনেক যুক্তশব্দ বাঁধা শব্দ হয়ে গেছে: 話し合う, 知り合う, 付き合う, 助け合う।",
     "explanationEn": "Reciprocal or shared action. Many compounds are set words: 話し合う, 知り合う, 付き合う, 助け合う.",
     "tags": [
       "manner",
@@ -6889,7 +6889,7 @@
         "japanese": "困ったときは、お互いに助け合いましょう。",
         "reading": "こまったときは、おたがいにたすけあいましょう。",
         "ruby": "<ruby>困<rt>こま</rt></ruby>ったときは、お<ruby>互<rt>たが</rt></ruby>いに<ruby>助<rt>たす</rt></ruby>け<ruby>合<rt>あ</rt></ruby>いましょう。",
-        "meaning_bn": "",
+        "meaning_bn": "বিপদে পড়লে একে অপরকে সাহায্য করি।",
         "meaningEn": "Let's help each other out when things get tough.",
         "tts": "こまったときはおたがいにたすけあいましょう"
       },
@@ -6897,7 +6897,7 @@
         "japanese": "旅行の計画について、家族で話し合った。",
         "reading": "りょこうのけいかくについて、かぞくではなしあった。",
         "ruby": "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>計画<rt>けいかく</rt></ruby>について、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
-        "meaning_bn": "",
+        "meaning_bn": "ভ্রমণের পরিকল্পনা নিয়ে পরিবারে আলোচনা করলাম।",
         "meaningEn": "We talked over the travel plans as a family.",
         "tts": "りょこうのけいかくについてかぞくではなしあった"
       },
@@ -6905,7 +6905,7 @@
         "japanese": "優勝が決まると、選手たちは抱き合って喜んだ。",
         "reading": "ゆうしょうがきまると、せんしゅたちはだきあってよろこんだ。",
         "ruby": "<ruby>優勝<rt>ゆうしょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まると、<ruby>選手<rt>せんしゅ</rt></ruby>たちは<ruby>抱<rt>だ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>って<ruby>喜<rt>よろこ</rt></ruby>んだ。",
-        "meaning_bn": "",
+        "meaning_bn": "জয় নিশ্চিত হতেই খেলোয়াড়রা গলে জড়িয়ে উল্লাস করল।",
         "meaningEn": "When their victory was confirmed, the players hugged each other in joy.",
         "tts": "ゆうしょうがきまるとせんしゅたちはだきあってよろこんだ"
       }
@@ -6919,7 +6919,7 @@
     "meaning_bn": "যত … তত",
     "meaningEn": "the more ... the more",
     "formation": "Verb-ba + Verb-dict + ほど / i-Adj stem + ければ + i-Adj + ほど / na-Adj + なら + na-Adj + な + ほど",
-    "explanationBn": "",
+    "explanationBn": "'যত … তত' বোঝায়; একই শব্দ দুবার আসে — আগে ば / なら রূপে, পরে সাধারণ রূপে। প্রথম অংশ বাদও পড়ে: 考えるほど分からなくなる।",
     "explanationEn": "The same word is repeated, first in the ば/なら form, then in plain form. The first part can be dropped: 考えるほど分からなくなる.",
     "tags": [
       "condition",
@@ -6931,7 +6931,7 @@
         "japanese": "日本語は、勉強すればするほど面白くなる。",
         "reading": "にほんごは、べんきょうすればするほどおもしろくなる。",
         "ruby": "<ruby>日本語<rt>にほんご</rt></ruby>は、<ruby>勉強<rt>べんきょう</rt></ruby>すればするほど<ruby>面白<rt>おもしろ</rt></ruby>くなる。",
-        "meaning_bn": "",
+        "meaning_bn": "জাপানি ভাষা যত পড়া যায়, তত মজার হয়।",
         "meaningEn": "The more you study Japanese, the more interesting it gets.",
         "tts": "にほんごはべんきょうすればするほどおもしろくなる"
       },
@@ -6939,7 +6939,7 @@
         "japanese": "スマホの画面は大きければ大きいほど見やすいが、持ち歩くのは大変だ。",
         "reading": "スマホのがめんはおおきければおおきいほどみやすいが、もちあるくのはたいへんだ。",
         "ruby": "スマホの<ruby>画面<rt>がめん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きければ<ruby>大<rt>おお</rt></ruby>きいほど<ruby>見<rt>み</rt></ruby>やすいが、<ruby>持<rt>も</rt></ruby>ち<ruby>歩<rt>ある</rt></ruby>くのは<ruby>大変<rt>たいへん</rt></ruby>だ。",
-        "meaning_bn": "",
+        "meaning_bn": "ফোনের স্ক্রিন যত বড়, তত দেখতে সহজ — তবে বহন করা কষ্ট।",
         "meaningEn": "The bigger a phone screen, the easier it is to see, but it's a pain to carry around.",
         "tts": "スマホのがめんはおおきければおおきいほどみやすいがもちあるくのはたいへんだ"
       },
@@ -6947,7 +6947,7 @@
         "japanese": "部屋が静かなら静かなほど、よく眠れる。",
         "reading": "へやがしずかならしずかなほど、よくねむれる。",
         "ruby": "<ruby>部屋<rt>へや</rt></ruby>が<ruby>静<rt>しず</rt></ruby>かなら<ruby>静<rt>しず</rt></ruby>かなほど、よく<ruby>眠<rt>ねむ</rt></ruby>れる。",
-        "meaning_bn": "",
+        "meaning_bn": "ঘর যত শান্ত, তত ভালো ঘুম হয়।",
         "meaningEn": "The quieter the room, the better I sleep.",
         "tts": "へやがしずかならしずかなほどよくねむれる"
       }
@@ -6961,7 +6961,7 @@
     "meaning_bn": "করলেই হবে",
     "meaningEn": "should; all you need to do is; I hope (with のに/けど: I wish)",
     "formation": "Verb-ba + いい / i-Adj stem + ければ + いい",
-    "explanationBn": "",
+    "explanationBn": "'করলেই হবে' — পরামর্শ চাওয়া বা দেওয়া (〜ばいいですか = 'কী করা উচিত?')। 〜ばいいのに মানে 'হলেই ভালো হতো'। 〜たらいい প্রায় সমার্থক; 〜ほうがいい বেশি জোরালো।",
     "explanationEn": "Asks for or gives advice (〜ばいいですか = 'what should I do?'). 〜ばいいのに = 'I wish'. 〜たらいい is a near-synonym; 〜ほうがいい sounds more insistent.",
     "tags": [
       "advice",
@@ -6973,7 +6973,7 @@
         "japanese": "「この書類、どこに出せばいいですか。」「二階の受付に出してください。」",
         "reading": "「このしょるい、どこにだせばいいですか。」「にかいのうけつけにだしてください。」",
         "ruby": "「この<ruby>書類<rt>しょるい</rt></ruby>、どこに<ruby>出<rt>だ</rt></ruby>せばいいですか。」「<ruby>二<rt>に</rt></ruby><ruby>階<rt>かい</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>してください。」",
-        "meaning_bn": "",
+        "meaning_bn": "'এই কাগজটা কোথায় জমা দিলে ভালো?' 'দ্বিতীয় তলার রিসেপশনে দিন।'",
         "meaningEn": "'Where should I hand in this form?' 'Please take it to the reception desk on the second floor.'",
         "tts": "「このしょるいどこにだせばいいですか」「にかいのうけつけにだしてください」"
       },
@@ -6981,7 +6981,7 @@
         "japanese": "分からないことがあったら、遠慮しないで私に聞けばいいよ。",
         "reading": "わからないことがあったら、えんりょしないでわたしにきけばいいよ。",
         "ruby": "<ruby>分<rt>わ</rt></ruby>からないことがあったら、<ruby>遠慮<rt>えんりょ</rt></ruby>しないで<ruby>私<rt>わたし</rt></ruby>に<ruby>聞<rt>き</rt></ruby>けばいいよ。",
-        "meaning_bn": "",
+        "meaning_bn": "না বুঝলে সংকোচ না করে আমাকে জিজ্ঞেস করলেই হবে।",
         "meaningEn": "If there's anything you don't understand, just ask me. Don't be shy.",
         "tts": "わからないことがあったらえんりょしないでわたしにきけばいいよ"
       },
@@ -6989,7 +6989,7 @@
         "japanese": "明日、雨が降らなければいいんだけど。",
         "reading": "あした、あめがふらなければいいんだけど。",
         "ruby": "<ruby>明日<rt>あした</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らなければいいんだけど。",
-        "meaning_bn": "",
+        "meaning_bn": "কাল বৃষ্টি না হলেই ভালো হয়।",
         "meaningEn": "I hope it doesn't rain tomorrow.",
         "tts": "あしたあめがふらなければいいんだけど"
       }
@@ -7003,7 +7003,7 @@
     "meaning_bn": "ক্ষেত্রে; যদি",
     "meaningEn": "in the case of; if; in the event that",
     "formation": "Verb-plain / i-Adj / na-Adj + な / Noun + の + 場合（は）",
-    "explanationBn": "",
+    "explanationBn": "সম্ভাব্য পরিস্থিতির নিয়ম, নির্দেশ বা ঘোষণায় চলে ('ক্ষেত্রে / যদি')। 〜たら-র মতো অতীতের এককালীন ঘটনা বর্ণনায় বসে না।",
     "explanationEn": "Typical of instructions, rules and announcements about possible situations. Unlike 〜たら, it is not used to narrate a one-off past event.",
     "tags": [
       "condition",
@@ -7014,7 +7014,7 @@
         "japanese": "雨の場合は、試合は中止になります。",
         "reading": "あめのばあいは、しあいはちゅうしになります。",
         "ruby": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>試合<rt>しあい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>になります。",
-        "meaning_bn": "",
+        "meaning_bn": "বৃষ্টি হলে খেলা বাতিল হবে।",
         "meaningEn": "In case of rain, the game will be canceled.",
         "tts": "あめのばあいはしあいはちゅうしになります"
       },
@@ -7022,7 +7022,7 @@
         "japanese": "カードをなくした場合は、すぐに銀行に連絡してください。",
         "reading": "カードをなくしたばあいは、すぐにぎんこうにれんらくしてください。",
         "ruby": "カードをなくした<ruby>場合<rt>ばあい</rt></ruby>は、すぐに<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>してください。",
-        "meaning_bn": "",
+        "meaning_bn": "কার্ড হারালে সাথে সাথে ব্যাংকে জানান।",
         "meaningEn": "If you lose your card, contact the bank immediately.",
         "tts": "カードをなくしたばあいはすぐにぎんこうにれんらくしてください"
       },
@@ -7030,7 +7030,7 @@
         "japanese": "予約の時間に遅れる場合は、お電話でお知らせください。",
         "reading": "よやくのじかんにおくれるばあいは、おでんわでおしらせください。",
         "ruby": "<ruby>予約<rt>よやく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れる<ruby>場合<rt>ばあい</rt></ruby>は、お<ruby>電話<rt>でんわ</rt></ruby>でお<ruby>知<rt>し</rt></ruby>らせください。",
-        "meaning_bn": "",
+        "meaning_bn": "নির্ধারিত সময়ে দেরি হলে ফোনে জানিয়ে দিন।",
         "meaningEn": "If you are going to be late for your appointment, please let us know by phone.",
         "tts": "よやくのじかんにおくれるばあいはおでんわでおしらせください"
       }
@@ -7084,7 +7084,7 @@
     "meaning_bn": "করা উচিত / করা উচিত নয়",
     "meaningEn": "should; ought to / should not",
     "formation": "Verb-dict + べきだ / Verb-dict + べきではない",
-    "explanationBn": "",
+    "explanationBn": "কী করা ঠিক বা কর্তব্য তার ওপর জোরালো মত ('করা উচিত / উচিত নয়')। উঁচু ব্যক্তির সাথে সরাসরি বলা রুক্ষ শোনায়। する → すべき বা するべき। 〜ほうがいい (পরামর্শ) ও 〜ものだ (সামাজিক রীতি)-র সাথে তুলনা করুন।",
     "explanationEn": "A strong opinion about what is right or one's duty; too blunt to use toward superiors. する → すべき or するべき. Compare 〜ほうがいい (advice) and 〜ものだ (social norm).",
     "tags": [
       "obligation",
@@ -7095,7 +7095,7 @@
         "japanese": "自分が悪いと思ったら、すぐに謝るべきだ。",
         "reading": "じぶんがわるいとおもったら、すぐにあやまるべきだ。",
         "ruby": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>ったら、すぐに<ruby>謝<rt>あやま</rt></ruby>るべきだ。",
-        "meaning_bn": "",
+        "meaning_bn": "নিজের ভুল হয়েছে মনে হলে সাথে সাথে ক্ষমা চাওয়া উচিত।",
         "meaningEn": "If you think you were in the wrong, you should apologize right away.",
         "tts": "じぶんがわるいとおもったらすぐにあやまるべきだ"
       },
@@ -7103,7 +7103,7 @@
         "japanese": "環境のために、私たちはもっとエネルギーを大切に使うべきだ。",
         "reading": "かんきょうのために、わたしたちはもっとエネルギーをたいせつにつかうべきだ。",
         "ruby": "<ruby>環境<rt>かんきょう</rt></ruby>のために、<ruby>私<rt>わたし</rt></ruby>たちはもっとエネルギーを<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>うべきだ。",
-        "meaning_bn": "",
+        "meaning_bn": "পরিবেশের জন্য আমাদের আরও সাশ্রয়ীভাবে শক্তি ব্যবহার করা উচিত।",
         "meaningEn": "For the sake of the environment, we should use energy more carefully.",
         "tts": "かんきょうのためにわたしたちはもっとエネルギーをたいせつにつかうべきだ"
       },
@@ -7111,7 +7111,7 @@
         "japanese": "病院の中では、大きな声で話すべきではない。",
         "reading": "びょういんのなかでは、おおきなこえではなすべきではない。",
         "ruby": "<ruby>病院<rt>びょういん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>すべきではない。",
-        "meaning_bn": "",
+        "meaning_bn": "হাসপাতালের ভেতরে জোরে কথা বলা উচিত নয়।",
         "meaningEn": "You shouldn't talk loudly inside a hospital.",
         "tts": "びょういんのなかではおおきなこえではなすべきではない"
       }
@@ -7125,7 +7125,7 @@
     "meaning_bn": "… পরে প্রথম; করার ভাব",
     "meaningEn": "for the first time in (a period); manner, way of doing",
     "formation": "Noun + ぶり / Verb-stem + ぶり",
-    "explanationBn": "",
+    "explanationBn": "সময়কাল + ぶり হলে '… পরে প্রথম' (〜ぶりに / 〜ぶりの)। নাম বা ক্রিয়ার কাণ্ড + ぶり হলে কারও কাজের ধরন (仕事ぶり, 話しぶり)।",
     "explanationEn": "Time span + ぶり: the first time in that long (〜ぶりに / 〜ぶりの). Noun or Verb-stem + ぶり: the way someone does something (仕事ぶり, 話しぶり).",
     "tags": [
       "time",
@@ -7136,7 +7136,7 @@
         "japanese": "五年ぶりに高校の友達に会って、話が止まらなかった。",
         "reading": "ごねんぶりにこうこうのともだちにあって、はなしがとまらなかった。",
         "ruby": "<ruby>五<rt>ご</rt></ruby><ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>高校<rt>こうこう</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>って、<ruby>話<rt>はなし</rt></ruby>が<ruby>止<rt>と</rt></ruby>まらなかった。",
-        "meaning_bn": "",
+        "meaning_bn": "পাঁচ বছর পরে হাই স্কুলের বন্ধুদের সাথে দেখা, কথা আর থামছিল না।",
         "meaningEn": "I saw my high school friends for the first time in five years, and we couldn't stop talking.",
         "tts": "ごねんぶりにこうこうのともだちにあってはなしがとまらなかった"
       },
@@ -7144,7 +7144,7 @@
         "japanese": "久しぶりですね。お元気でしたか。",
         "reading": "ひさしぶりですね。おげんきでしたか。",
         "ruby": "<ruby>久<rt>ひさ</rt></ruby>しぶりですね。お<ruby>元気<rt>げんき</rt></ruby>でしたか。",
-        "meaning_bn": "",
+        "meaning_bn": "অনেকদিন পরে দেখছি। ভালো ছিলেন?",
         "meaningEn": "It's been a long time. How have you been?",
         "tts": "ひさしぶりですねおげんきでしたか"
       },
@@ -7152,7 +7152,7 @@
         "japanese": "新入社員の仕事ぶりを見て、部長は安心したようだ。",
         "reading": "しんにゅうしゃいんのしごとぶりをみて、ぶちょうはあんしんしたようだ。",
         "ruby": "<ruby>新入<rt>しんにゅう</rt></ruby><ruby>社員<rt>しゃいん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>ぶりを<ruby>見<rt>み</rt></ruby>て、<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>安心<rt>あんしん</rt></ruby>したようだ。",
-        "meaning_bn": "",
+        "meaning_bn": "নতুন কর্মীর কাজের ধরন দেখে প্রধান যেন স্বস্তি পেলেন।",
         "meaningEn": "The manager seemed relieved after seeing how the new employee works.",
         "tts": "しんにゅうしゃいんのしごとぶりをみてぶちょうはあんしんしたようだ"
       }
@@ -7206,7 +7206,7 @@
     "meaning_bn": "ভরা; ছেয়ে আছে",
     "meaningEn": "full of; covered with; riddled with",
     "formation": "Noun + だらけ",
-    "explanationBn": "",
+    "explanationBn": "কোনো কিছু দিয়ে ভরা বা ছেয়ে থাকা — সাধারণত অপ্রিয়, বেশি পরিমাণে; প্রায়ই নেতিবাচক অর্থে। 〜まみれ (চিটচিটে বা নোংরা কিছুতে ভরা)-র সাথে তুলনা করুন।",
     "explanationEn": "An unpleasantly large amount of something covering or filling a place; usually negative. Compare N1 〜まみれ (covered in something sticky or dirty).",
     "tags": [
       "quantity",
@@ -7217,7 +7217,7 @@
         "japanese": "子どもたちは、泥だらけになって帰ってきた。",
         "reading": "こどもたちは、どろだらけになってかえってきた。",
         "ruby": "<ruby>子<rt>こ</rt></ruby>どもたちは、<ruby>泥<rt>どろ</rt></ruby>だらけになって<ruby>帰<rt>かえ</rt></ruby>ってきた。",
-        "meaning_bn": "",
+        "meaning_bn": "বাচ্চারা কাদায় ভরা শরীরে বাড়ি ফিরল।",
         "meaningEn": "The children came home covered in mud.",
         "tts": "こどもたちはどろだらけになってかえってきた"
       },
@@ -7225,7 +7225,7 @@
         "japanese": "急いで書いたレポートは、間違いだらけだった。",
         "reading": "いそいでかいたレポートは、まちがいだらけだった。",
         "ruby": "<ruby>急<rt>いそ</rt></ruby>いで<ruby>書<rt>か</rt></ruby>いたレポートは、<ruby>間違<rt>まちが</rt></ruby>いだらけだった。",
-        "meaning_bn": "",
+        "meaning_bn": "তাড়াহুড়ো করে লেখা রিপোর্টে ভুলে ভরা ছিল।",
         "meaningEn": "The report I wrote in a hurry was full of mistakes.",
         "tts": "いそいでかいたレポートはまちがいだらけだった"
       },
@@ -7233,7 +7233,7 @@
         "japanese": "引っ越したばかりで、部屋はまだ段ボールだらけだ。",
         "reading": "ひっこしたばかりで、へやはまだだんボールだらけだ。",
         "ruby": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したばかりで、<ruby>部屋<rt>へや</rt></ruby>はまだ<ruby>段<rt>だん</rt></ruby>ボールだらけだ。",
-        "meaning_bn": "",
+        "meaning_bn": "সদ্য বাসা বদলেছি, তাই ঘরটা এখনো কার্টনে ভরা।",
         "meaningEn": "I've just moved, so my place is still full of cardboard boxes.",
         "tts": "ひっこしたばかりでへやはまだだんボールだらけだ"
       }
@@ -7247,7 +7247,7 @@
     "meaning_bn": "ভান করা",
     "meaningEn": "pretend to; act as if",
     "formation": "Verb-plain / i-Adj / na-Adj + な / Noun + の + ふりをする",
-    "explanationBn": "",
+    "explanationBn": "ইচ্ছা করে মিথ্যা আভাস দেওয়া ('ভান করা')। た-রূপ খুব চলে: 寝たふり, 死んだふり।",
     "explanationEn": "Deliberately giving a false impression. Verb-ta is common: 寝たふり, 死んだふり.",
     "tags": [
       "appearance",
@@ -7258,7 +7258,7 @@
         "japanese": "母に呼ばれたが、聞こえないふりをしてゲームを続けた。",
         "reading": "ははによばれたが、きこえないふりをしてゲームをつづけた。",
         "ruby": "<ruby>母<rt>はは</rt></ruby>に<ruby>呼<rt>よ</rt></ruby>ばれたが、<ruby>聞<rt>き</rt></ruby>こえないふりをしてゲームを<ruby>続<rt>つづ</rt></ruby>けた。",
-        "meaning_bn": "",
+        "meaning_bn": "মা ডাকলেন, কিন্তু না শোনার ভান করে গেম খেলতে থাকলাম।",
         "meaningEn": "My mother called me, but I pretended not to hear and kept playing my game.",
         "tts": "ははによばれたがきこえないふりをしてゲームをつづけた"
       },
@@ -7266,7 +7266,7 @@
         "japanese": "彼は本当は知っているのに、知らないふりをしている。",
         "reading": "かれはほんとうはしっているのに、しらないふりをしている。",
         "ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>は<ruby>知<rt>し</rt></ruby>っているのに、<ruby>知<rt>し</rt></ruby>らないふりをしている。",
-        "meaning_bn": "",
+        "meaning_bn": "সে আসলে জানে, তবু না জানার ভান করছে।",
         "meaningEn": "He actually knows, but he's pretending not to.",
         "tts": "かれはほんとうはしっているのにしらないふりをしている"
       },
@@ -7274,7 +7274,7 @@
         "japanese": "電車の中で、寝たふりをして席を譲らない人がいる。",
         "reading": "でんしゃのなかで、ねたふりをしてせきをゆずらないひとがいる。",
         "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>寝<rt>ね</rt></ruby>たふりをして<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>らない<ruby>人<rt>ひと</rt></ruby>がいる。",
-        "meaning_bn": "",
+        "meaning_bn": "ট্রেনে কেউ কেউ ঘুমের ভান করে সিট ছাড়ে না।",
         "meaningEn": "Some people on the train pretend to be asleep so they don't have to give up their seats.",
         "tts": "でんしゃのなかでねたふりをしてせきをゆずらないひとがいる"
       }
@@ -7288,7 +7288,7 @@
     "meaning_bn": "ঝোঁক থাকে; প্রায়ই হয়",
     "meaningEn": "tend to; be prone to; often",
     "formation": "Verb-stem / Noun + がち",
-    "explanationBn": "",
+    "explanationBn": "সাধারণত অনাকাঙ্ক্ষিত কিছু ঘন ঘন হওয়ার প্রবণতা বোঝায়। 〜やすい (সহজে ঘটে, নিরপেক্ষও হতে পারে) ও 〜気味 (এখন একটু সেই অবস্থা)-এর সাথে তুলনা করুন।",
     "explanationEn": "A frequent tendency toward something undesirable. Compare 〜やすい (easily happens, can be neutral) and 〜気味 (a slight sign of a condition now).",
     "tags": [
       "tendency"
@@ -7298,7 +7298,7 @@
         "japanese": "冬になると、つい家にこもりがちになる。",
         "reading": "ふゆになると、ついいえにこもりがちになる。",
         "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>になると、つい<ruby>家<rt>いえ</rt></ruby>にこもりがちになる。",
-        "meaning_bn": "",
+        "meaning_bn": "শীতে প্রায়ই ঘরে বন্দি হয়ে থাকার প্রবণতা হয়।",
         "meaningEn": "When winter comes, I tend to stay cooped up at home.",
         "tts": "ふゆになるとついいえにこもりがちになる"
       },
@@ -7306,7 +7306,7 @@
         "japanese": "娘は小さいころ病気がちだったが、今はとても元気だ。",
         "reading": "むすめはちいさいころびょうきがちだったが、いまはとてもげんきだ。",
         "ruby": "<ruby>娘<rt>むすめ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さいころ<ruby>病気<rt>びょうき</rt></ruby>がちだったが、<ruby>今<rt>いま</rt></ruby>はとても<ruby>元気<rt>げんき</rt></ruby>だ。",
-        "meaning_bn": "",
+        "meaning_bn": "মেয়ে ছোটবেলায় প্রায়ই অসুস্থ থাকত, এখন খুব সুস্থ।",
         "meaningEn": "My daughter was often sick when she was little, but now she's very healthy.",
         "tts": "むすめはちいさいころびょうきがちだったがいまはとてもげんきだ"
       },
@@ -7314,7 +7314,7 @@
         "japanese": "一人暮らしだと、野菜が不足しがちです。",
         "reading": "ひとりぐらしだと、やさいがふそくしがちです。",
         "ruby": "<ruby>一人暮<rt>ひとりぐ</rt></ruby>らしだと、<ruby>野菜<rt>やさい</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>しがちです。",
-        "meaning_bn": "",
+        "meaning_bn": "একা থাকলে সবজি কম পড়ার প্রবণতা হয়।",
         "meaningEn": "When you live alone, you tend not to get enough vegetables.",
         "tts": "ひとりぐらしだとやさいがふそくしがちです"
       }
@@ -7328,7 +7328,7 @@
     "meaning_bn": "একটু; সামান্য (সেই অবস্থায়)",
     "meaningEn": "a touch of; slightly; somewhat (in that condition)",
     "formation": "Noun / Verb-stem + 気味",
-    "explanationBn": "",
+    "explanationBn": "এখন একটু সেই অবস্থা বোঝায় ('সামান্য / একটু') — সাধারণত নেতিবাচক। 〜がち (ঘন ঘন ঘটে)-র সাথে তুলনা করুন।",
     "explanationEn": "A slight sign of a (usually negative) condition at present. Compare 〜がち, which means something happens often.",
     "tags": [
       "tendency",
@@ -7340,7 +7340,7 @@
         "japanese": "少し風邪気味なので、今日は早めに帰ります。",
         "reading": "すこしかぜぎみなので、きょうははやめにかえります。",
         "ruby": "<ruby>少<rt>すこ</rt></ruby>し<ruby>風邪<rt>かぜ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby>なので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>めに<ruby>帰<rt>かえ</rt></ruby>ります。",
-        "meaning_bn": "",
+        "meaning_bn": "একটু ঠান্ডা লেগেছে মনে হচ্ছে, তাই আজ তাড়াতাড়ি ফিরব।",
         "meaningEn": "I have a bit of a cold, so I'll head home early today.",
         "tts": "すこしかぜぎみなのできょうははやめにかえります"
       },
@@ -7348,7 +7348,7 @@
         "japanese": "最近、仕事が忙しくて疲れ気味だ。",
         "reading": "さいきん、しごとがいそがしくてつかれぎみだ。",
         "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しくて<ruby>疲<rt>つか</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>だ。",
-        "meaning_bn": "",
+        "meaning_bn": "সম্প্রতি কাজের চাপে একটু ক্লান্ত লাগছে।",
         "meaningEn": "Work has been busy lately, and I'm feeling a little worn out.",
         "tts": "さいきんしごとがいそがしくてつかれぎみだ"
       },
@@ -7356,7 +7356,7 @@
         "japanese": "人手が足りず、工事は予定より遅れ気味だ。",
         "reading": "ひとでがたりず、こうじはよていよりおくれぎみだ。",
         "ruby": "<ruby>人手<rt>ひとで</rt></ruby>が<ruby>足<rt>た</rt></ruby>りず、<ruby>工事<rt>こうじ</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>より<ruby>遅<rt>おく</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>だ。",
-        "meaning_bn": "",
+        "meaning_bn": "লোক কম, তাই নির্মাণকাজ পরিকল্পনার চেয়ে একটু পিছিয়ে।",
         "meaningEn": "They're short-handed, so the construction is running a little behind schedule.",
         "tts": "ひとでがたりずこうじはよていよりおくれぎみだ"
       }
@@ -7370,7 +7370,7 @@
     "meaning_bn": "প্রতি; পরপর",
     "meaningEn": "every; each; at intervals of",
     "formation": "Noun + ごとに / Verb-dict + ごとに",
-    "explanationBn": "",
+    "explanationBn": "নিয়মিত পুনরাবৃত্তি বা প্রতিটি একক আলাদাভাবে ('প্রতি / পরপর')। ক্রিয়ার সাধারণ রূপের সাথে 〜たびに-র কাছাকাছি। সাবধান: 一日ごとに = প্রতিদিন, কিন্তু 一日おきに = একদিন পরপর।",
     "explanationEn": "Regular repetition, or each unit in turn. With Verb-dict it's close to 〜たびに. Careful: 一日ごとに = every day, but 一日おきに (N4) = every other day.",
     "tags": [
       "time",
@@ -7381,7 +7381,7 @@
         "japanese": "このバスは十五分ごとに出ています。",
         "reading": "このバスはじゅうごふんごとにでています。",
         "ruby": "このバスは<ruby>十<rt>じゅう</rt></ruby><ruby>五<rt>ご</rt></ruby><ruby>分<rt>ふん</rt></ruby>ごとに<ruby>出<rt>で</rt></ruby>ています。",
-        "meaning_bn": "",
+        "meaning_bn": "এই বাস প্রতি পনেরো মিনিটে ছাড়ে।",
         "meaningEn": "This bus leaves every fifteen minutes.",
         "tts": "このバスはじゅうごふんごとにでています"
       },
@@ -7389,7 +7389,7 @@
         "japanese": "季節ごとに、店の飾りが変わる。",
         "reading": "きせつごとに、みせのかざりがかわる。",
         "ruby": "<ruby>季節<rt>きせつ</rt></ruby>ごとに、<ruby>店<rt>みせ</rt></ruby>の<ruby>飾<rt>かざ</rt></ruby>りが<ruby>変<rt>か</rt></ruby>わる。",
-        "meaning_bn": "",
+        "meaning_bn": "প্রতি ঋতুতে দোকানের সাজ বদলায়।",
         "meaningEn": "The shop's decorations change with each season.",
         "tts": "きせつごとにみせのかざりがかわる"
       },
@@ -7397,7 +7397,7 @@
         "japanese": "一回使うごとにポイントがたまるカードです。",
         "reading": "いっかいつかうごとにポイントがたまるカードです。",
         "ruby": "<ruby>一回<rt>いっかい</rt></ruby><ruby>使<rt>つか</rt></ruby>うごとにポイントがたまるカードです。",
-        "meaning_bn": "",
+        "meaning_bn": "প্রতিবার ব্যবহারেই পয়েন্ট জমা হয় — এমন কার্ড।",
         "meaningEn": "It's a card that earns you points every time you use it.",
         "tts": "いっかいつかうごとにポイントがたまるカードです"
       }
@@ -7411,7 +7411,7 @@
     "meaning_bn": "যতটা; এতই যে",
     "meaningEn": "to the extent that; so ... that",
     "formation": "Verb-plain / i-Adj / na-Adj + な / Noun + ほど",
-    "explanationBn": "",
+    "explanationBn": "উদাহরণ বা তুলনা দিয়ে মাত্রা বোঝায় ('যতটা / এতই যে')। প্রায়ই 〜くらい-র বদলে চলে, তবে ほど বেশি আনুষ্ঠানিক ও তীব্র মাত্রায় মানায়; খুব কম বোঝাতে বসে না।",
     "explanationEn": "Shows degree with an example or comparison. Often interchangeable with 〜くらい, but ほど sounds more formal and suits high degrees; it can't mark something as minimal.",
     "tags": [
       "degree"
@@ -7421,7 +7421,7 @@
         "japanese": "昨日は、立っていられないほど疲れていた。",
         "reading": "きのうは、たっていられないほどつかれていた。",
         "ruby": "<ruby>昨日<rt>きのう</rt></ruby>は、<ruby>立<rt>た</rt></ruby>っていられないほど<ruby>疲<rt>つか</rt></ruby>れていた。",
-        "meaning_bn": "",
+        "meaning_bn": "গতকাল দাঁড়িয়ে থাকা না যাওয়ার মতো ক্লান্ত ছিলাম।",
         "meaningEn": "Yesterday I was so tired I could hardly stand.",
         "tts": "きのうはたっていられないほどつかれていた"
       },
@@ -7429,7 +7429,7 @@
         "japanese": "試験に合格したと聞いて、涙が出るほどうれしかった。",
         "reading": "しけんにごうかくしたときいて、なみだがでるほどうれしかった。",
         "ruby": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したと<ruby>聞<rt>き</rt></ruby>いて、<ruby>涙<rt>なみだ</rt></ruby>が<ruby>出<rt>で</rt></ruby>るほどうれしかった。",
-        "meaning_bn": "",
+        "meaning_bn": "পরীক্ষায় পাসের খবর শুনে চোখে জল আসার মতো খুশি হয়েছি।",
         "meaningEn": "When I heard I'd passed the exam, I was so happy I cried.",
         "tts": "しけんにごうかくしたときいてなみだがでるほどうれしかった"
       },
@@ -7437,7 +7437,7 @@
         "japanese": "このあたりは、夜になると怖いほど静かだ。",
         "reading": "このあたりは、よるになるとこわいほどしずかだ。",
         "ruby": "このあたりは、<ruby>夜<rt>よる</rt></ruby>になると<ruby>怖<rt>こわ</rt></ruby>いほど<ruby>静<rt>しず</rt></ruby>かだ。",
-        "meaning_bn": "",
+        "meaning_bn": "এই এলাকা রাতে ভয় পাওয়ার মতো শান্ত হয়ে যায়।",
         "meaningEn": "At night this area gets so quiet it's scary.",
         "tts": "このあたりはよるになるとこわいほどしずかだ"
       }
@@ -7451,7 +7451,7 @@
     "meaning_bn": "এর চেয়ে ভালো কিছু নেই",
     "meaningEn": "nothing is as ... as; there's no ... like",
     "formation": "Noun + ほど + i-Adj / na-Adj + な + Noun + はない",
-    "explanationBn": "",
+    "explanationBn": "সবচেয়ে বেশি … — এর চেয়ে ভালো কিছু নেই বোঝায়, সাধারণত নিজের অভিজ্ঞতা বা অনুভূতি থেকে। 〜くらい〜はない-ও চলে।",
     "explanationEn": "Says X is the most ... of all, usually from personal experience or feeling. Also 〜くらい〜はない.",
     "tags": [
       "comparison",
@@ -7462,7 +7462,7 @@
         "japanese": "仕事の後に飲む冷たいビールほどおいしいものはない。",
         "reading": "しごとのあとにのむつめたいビールほどおいしいものはない。",
         "ruby": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>後<rt>あと</rt></ruby>に<ruby>飲<rt>の</rt></ruby>む<ruby>冷<rt>つめ</rt></ruby>たいビールほどおいしいものはない。",
-        "meaning_bn": "",
+        "meaning_bn": "কাজের পরে ঠান্ডা বিয়ারের চেয়ে মজার কিছু নেই।",
         "meaningEn": "Nothing tastes as good as an ice-cold beer after work.",
         "tts": "しごとのあとにのむつめたいビールほどおいしいものはない"
       },
@@ -7470,7 +7470,7 @@
         "japanese": "この町で、あの店ほど安くておいしいラーメン屋はない。",
         "reading": "このまちで、あのみせほどやすくておいしいラーメンやはない。",
         "ruby": "この<ruby>町<rt>まち</rt></ruby>で、あの<ruby>店<rt>みせ</rt></ruby>ほど<ruby>安<rt>やす</rt></ruby>くておいしいラーメン<ruby>屋<rt>や</rt></ruby>はない。",
-        "meaning_bn": "",
+        "meaning_bn": "এই শহরে ওই দোকানের মতো সস্তা ও মজার রামেনের দোকান নেই।",
         "meaningEn": "There's no ramen shop in this town as cheap and tasty as that one.",
         "tts": "このまちであのみせほどやすくておいしいラーメンやはない"
       },
@@ -7478,7 +7478,7 @@
         "japanese": "健康ほど大切なものはないと、病気になって気づいた。",
         "reading": "けんこうほどたいせつなものはないと、びょうきになってきづいた。",
         "ruby": "<ruby>健康<rt>けんこう</rt></ruby>ほど<ruby>大切<rt>たいせつ</rt></ruby>なものはないと、<ruby>病気<rt>びょうき</rt></ruby>になって<ruby>気<rt>き</rt></ruby>づいた。",
-        "meaning_bn": "",
+        "meaning_bn": "অসুস্থ হয়ে বুঝলাম, স্বাস্থ্যের চেয়ে গুরুত্বপূর্ণ কিছু নেই।",
         "meaningEn": "When I got sick, I realized that nothing is as important as good health.",
         "tts": "けんこうほどたいせつなものはないとびょうきになってきづいた"
       }
