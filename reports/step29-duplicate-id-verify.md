@@ -130,4 +130,4 @@
 
 ## ৫. Commit
 
-- রিপোর্ট commit: `PLACEHOLDER_COMMIT` (push করা হয়নি)
+- রিপোর্ট commit: `6a1bb77` (push করা হয়নি)
