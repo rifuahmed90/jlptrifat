@@ -83,5 +83,6 @@
 
 ## ৬. Commit
 
-- প্রয়োগ ও রিপোর্ট commit: `PLACEHOLDER_COMMIT`
+- প্রয়োগ ও রিপোর্ট commit: `e41925e`
+- রিপোর্টে commit hash যোগ: `PLACEHOLDER_HASH_COMMIT`
 - Push: `git push origin master:main`
