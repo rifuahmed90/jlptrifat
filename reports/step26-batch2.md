@@ -1,6 +1,6 @@
 # ধাপ-২৬ (ব্যাচ-২): Grammar বাংলা ব্যাখ্যা ও উদাহরণ অনুবাদ
 
-- **Commit:** (এই রিপোর্টের কমিট — পরে বসানো হবে)
+- **Commit:** `f30b957` (পুশ: `origin master:main`)
 - **Cache:** `v134` → **`v135`** (`index.html`-এ ৮ জায়গায় `?v=135`, `sw.js`-এ `kanji-dark-v135`)
 - **Script:** `scripts/apply-step26-batch2.js` + `scripts/step26-batch2-content.json` (এক কমান্ডে apply)
 - **পুশ:** `git push origin master:main`
