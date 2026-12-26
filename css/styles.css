@@ -9823,3 +9823,10 @@ button.srs-chip:hover {
 }
 
 .import-merge-rule { font-size: 12.5px; line-height: 1.6; color: var(--text-2); background: rgba(124, 92, 255, 0.08); border: 1px solid rgba(124, 92, 255, 0.22); border-radius: 12px; padding: 10px 12px; text-align: left; }
+
+
+/* Recall-before-reveal: গল্প ও নিজের নোট */
+.recall-story-wrap { margin-top: 12px; }
+.recall-story-box { margin-top: 8px; padding: 10px 12px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); font-size: 13px; line-height: 1.6; color: var(--text-2); text-align: left; display: flex; flex-direction: column; gap: 8px; }
+.recall-own-note { color: var(--text); }
+.recall-own-note strong, .recall-app-story strong { color: var(--primary); }

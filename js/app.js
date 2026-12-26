@@ -3722,6 +3722,11 @@ function submitFlashcardRating(rating) {
     quiz.questions.push(q);
   }
   quiz.revealed = false;
+  quiz.showStory = false;
+  if (!quiz.storyForChars || typeof quiz.storyForChars !== "object") quiz.storyForChars = {};
+  /* ভুল হলে (Again) ওই কার্ড আবার এলে গল্প স্বয়ংক্রিয়ভাবে দেখানো হবে */
+  if (rating === "again") quiz.storyForChars[q.char] = true;
+  else delete quiz.storyForChars[q.char];
 
   if (quiz.index >= quiz.questions.length) {
     quiz.active = false;
@@ -4685,6 +4690,13 @@ function handleAction(event) {
     case "flashcard-reveal":
       if (quiz && quiz.active) {
         quiz.revealed = true;
+        quiz.showStory = false;
+        render(false);
+      }
+      break;
+    case "toggle-recall-story":
+      if (quiz && quiz.active && quiz.revealed) {
+        quiz.showStory = !quiz.showStory;
         render(false);
       }
       break;

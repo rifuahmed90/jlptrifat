@@ -5220,29 +5220,24 @@ function renderQuizActive() {
       </div>
 
       <div class="quiz-body">
-        <div class="flashcard-box ${revealed ? "revealed" : ""}" data-action="flashcard-reveal">
+        <div class="flashcard-box ${revealed ? "revealed" : ""}">
           <div class="flashcard-top-bar">
             <span class="level-badge ${q.level}">JLPT ${q.level}${q.strokes ? ` · ${strokesText(q.strokes)}` : ""}</span>
-            <button type="button" class="stage-pill-btn" data-action="speak" data-text="${escapeHtml(cardTts)}" title="উচ্চারণ শুনুন (S)">
-              ${icon("volume", 13)} শুনুন
-            </button>
+            ${revealed ? `
+              <button type="button" class="stage-pill-btn" data-action="speak" data-text="${escapeHtml(cardTts)}" title="উচ্চারণ শুনুন (S)">
+                ${icon("volume", 13)} শুনুন
+              </button>
+            ` : ""}
           </div>
 
-          ${frontIsMeaning && !revealed ? `
-            <div class="flashcard-meaning-front">
-              <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
-              ${secondaryMeaning(k) ? `<div class="flashcard-meaning-en">${escapeHtml(secondaryMeaning(k))}</div>` : ""}
-            </div>
-          ` : `
-            <div class="flashcard-char" lang="ja">${q.char}</div>
-          `}
+          <div class="flashcard-char" lang="ja">${q.char}</div>
 
           ${!revealed ? `
             <div class="flashcard-hint">
-              ${icon("sparkles", 15)} স্মৃতি থেকে মনে করুন, তারপর <kbd>Space</kbd> চেপে উত্তর দেখুন
+              ${icon("sparkles", 15)} প্রথমে অর্থ ও পাঠ নিজে মনে করুন, তারপর উত্তর দেখুন
             </div>
             <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:10px">
-              ${icon("eye", 16)} উত্তর দেখাও
+              ${icon("eye", 16)} মনে করে উত্তর দেখাও
             </button>
           ` : `
             <div class="flashcard-back-content">
@@ -5260,6 +5255,26 @@ function renderQuizActive() {
                   ${k.example.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(k.example.tts)}" aria-label="Pronounce" style="display:inline-flex;vertical-align:middle;margin-left:4px">${icon("volume", 13)}</button>` : ""}
                 </div>
               ` : ""}
+
+              ${(() => {
+                const ownNote = (state.notes && state.notes[k.char]) || "";
+                const appStory = k.storyBn || "";
+                const show = !!(quiz.showStory || (quiz.storyForChars && quiz.storyForChars[q.char]));
+                return `
+                  <div class="recall-story-wrap" data-recall-story="${show ? "visible" : "hidden"}">
+                    <button type="button" class="stage-pill-btn" data-action="toggle-recall-story">
+                      📖 ${show ? "গল্প লুকান" : "গল্প দেখুন"}
+                    </button>
+                    ${show ? `
+                      <div class="recall-story-box">
+                        ${ownNote ? `<div class="recall-own-note"><strong>আপনার নোট:</strong> ${escapeHtml(ownNote)}</div>` : ""}
+                        ${appStory ? `<div class="recall-app-story"><strong>মনে রাখার গল্প:</strong> ${escapeHtml(appStory)}</div>` : ""}
+                        ${!ownNote && !appStory ? `<div class="muted">এই কাঞ্জির নোট বা গল্প নেই।</div>` : ""}
+                      </div>
+                    ` : ""}
+                  </div>
+                `;
+              })()}
 
               <div style="margin-top:12px">
                 <button type="button" class="stage-pill-btn" data-action="open-kanji" data-char="${escapeHtml(k.char)}">
