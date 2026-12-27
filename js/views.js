@@ -1443,6 +1443,10 @@ function scheduleKanjiHydration(delayMs = 150) {
 }
 
 function renderKanjiGrid(options = {}) {
+  if (kanjiHydrateTimer) {
+    clearTimeout(kanjiHydrateTimer);
+    kanjiHydrateTimer = null;
+  }
   const list = filteredKanji();
   const grid = document.getElementById("kanji-grid");
   const useSkeleton = options.showSkeleton !== false && list.length > 0 && typeof window !== "undefined";
@@ -3033,7 +3037,7 @@ function renderGrammar() {
                 ${g.examples.map((ex) => `
                   <div style="background:rgba(var(--white-rgb), 0.02);border-radius:var(--radius-button);padding:8px 12px">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
-                      <div style="font-family:var(--font-jp);font-size:15px;line-height:1.5" lang="ja">${ex.ruby || escapeHtml(ex.japanese)}</div>
+                      <div class="grammar-ex-jp" lang="ja">${ex.ruby || escapeHtml(ex.japanese)}</div>
                       <button class="speak-btn" data-action="speak" data-text="${escapeHtml(ex.japanese)}" aria-label="Listen">${icon("volume", 13)}</button>
                     </div>
                     <div style="font-size:12.5px;color:var(--muted);margin-top:2px">${escapeHtml(ex.meaning_bn || ex.meaningEn || "")}</div>
@@ -5270,19 +5274,25 @@ function renderQuizActive() {
               <div class="flashcard-meaning" style="font-size:20px">${escapeHtml(sentenceFront)}</div>
               <div class="flashcard-hint" style="margin-top:6px">ফাঁকা জায়গায় কোন কাঞ্জি বসবে?</div>
             </div>
+          ` : frontIsMeaning ? `
+            <div class="flashcard-meaning-front">
+              <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
+              <div class="flashcard-hint" style="margin-top:6px">এই অর্থের কাঞ্জি ও উচ্চারণ মনে করুন</div>
+            </div>
           ` : `
             <div class="flashcard-char" lang="ja">${q.char}</div>
           `}
 
           ${!revealed ? `
             <div class="flashcard-hint">
-              ${icon("sparkles", 15)} প্রথমে নিজে মনে করুন (${kindLabel}), তারপর উত্তর দেখুন
+              ${icon("sparkles", 15)} প্রথমে নিজে মনে করুন (${frontIsMeaning ? "কাঞ্জি" : kindLabel}), তারপর উত্তর দেখুন
             </div>
             <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:10px">
               ${icon("eye", 16)} মনে করে উত্তর দেখাও
             </button>
           ` : `
             <div class="flashcard-back-content">
+              ${frontIsMeaning ? `<div class="flashcard-char" lang="ja" style="margin-bottom:8px">${escapeHtml(q.char)}</div>` : ""}
               <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
               ${secondaryMeaning(k) ? `<div class="flashcard-meaning-en">${escapeHtml(secondaryMeaning(k))}</div>` : ""}
 

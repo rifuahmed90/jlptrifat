@@ -7,10 +7,12 @@
   /* KanjiTomo design system — single palette (step 36 UI polish) */
   --bg: #11141A;
   --bg-deep: #0D1015;
+  --bg-soft: var(--surface-2);
   --surface: #181C24;
   --surface-2: #202632;
   --surface-3: #293141;
   --text: #E4E8F0;
+  --text-1: var(--text);
   --text-2: #C3CBD9;
   --muted: #8D97A8;
   --white: #FFFFFF;
@@ -57,6 +59,7 @@
 
   /* RGB channels for alpha variants */
   --bg-rgb: 17, 20, 26;
+  --bg-deep-rgb: 13, 16, 21;
   --surface-rgb: 24, 28, 36;
   --surface-2-rgb: 32, 38, 50;
   --text-rgb: 228, 232, 240;
@@ -71,7 +74,9 @@
 
   /* radii & motion */
   --radius-button: 14px;
+  --radius-md: 16px;
   --radius-card: 20px;
+  --radius-xl: 20px;
   --radius-chip: 999px;
   --radius-sm: 10px;
   --shadow-primary: 0 8px 24px rgba(99, 121, 245, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.28);
@@ -1664,6 +1669,25 @@ ruby rt {
   line-height: 1.15;
   letter-spacing: 0.02em;
   user-select: none;
+}
+
+.grammar-ex-jp {
+  font-family: var(--font-jp);
+  font-size: 20px;
+  line-height: 2.15;
+  color: var(--text);
+}
+
+.grammar-ex-jp ruby {
+  ruby-align: center;
+  ruby-position: over;
+  margin: 0 0.08em;
+}
+
+.grammar-ex-jp ruby rt {
+  font-size: 11.5px !important;
+  line-height: 1.1;
+  letter-spacing: 0;
 }
 
 /* Step 13: pitch accent line + number badge above a word (UniDic aType) */
@@ -6134,13 +6158,8 @@ body.search-focus-active .browse-level-filter .chips::-webkit-scrollbar {
 
 /* ---------- Kanji Grid Content-Visibility, Skeleton Screen & Lazy Load Footer ---------- */
 
-.kanji-card {
-  content-visibility: auto;
-  contain-intrinsic-size: 96px;
-}
-
 .kanji-card.kc-reveal {
-  animation: kanjiCardReveal 0.24s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: kanjiCardReveal 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   animation-delay: var(--kc-delay, 0ms);
 }
 
