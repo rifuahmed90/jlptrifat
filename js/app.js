@@ -1003,6 +1003,7 @@ function render(animate = false) {
   else if (currentView === "quiz" && quiz && quiz.done) viewName = "quiz-results";
   else if (currentView === "quiz") viewName = "quiz-setup";
   viewEl.dataset.view = viewName;
+  if (document.body && document.body.dataset) document.body.dataset.view = viewName;
 
   viewEl.innerHTML = html;
   updateChrome();
@@ -1104,7 +1105,14 @@ function snackbar(message, iconName = "check") {
   snackbarTimer = setTimeout(() => el.classList.remove("show"), 2500);
 }
 
+function hideSnackbar() {
+  clearTimeout(snackbarTimer);
+  const el = document.getElementById("snackbar");
+  if (el && el.classList) el.classList.remove("show");
+}
+
 function setView(name, fromHistory = false) {
+  hideSnackbar();
   const leavingQuiz = currentView === "quiz" && name !== "quiz";
   if (leavingQuiz && quiz) {
     snapshotQuiz();
@@ -3384,6 +3392,7 @@ function restoreQuizSnapshot() {
 }
 
 function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, customPool = null, opts = {}) {
+  hideSnackbar();
   // প্রশ্নের বাক্য-প্রম্পট, JLPT কনটেক্সট ও শব্দ-রিডিংয়ের জন্য chunk প্রস্তুত না হলে আগে লোড করি
   const needsQuizData = (typeof KanjiDataLoader !== "undefined" && !KanjiDataLoader.isReady() && KanjiDataLoader.getStatus() !== "error")
     || (typeof VocabDataLoader !== "undefined" && !VocabDataLoader.isReady() && VocabDataLoader.getStatus() !== "error");
@@ -3977,19 +3986,15 @@ function japaneseVoiceAvailable() {
 }
 
 if ("speechSynthesis" in window) {
-  const warnIfNoJapaneseVoice = () => {
-    if (jaVoiceWarned || japaneseVoiceAvailable()) return;
-    const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
-    if (voices.length === 0) return;
-    jaVoiceWarned = true;
-    snackbar("জাপানি ভয়েস পাওয়া যায়নি — ডিভাইসের টেক্সট-টু-স্পিচ সেটিংসে Japanese voice ইনস্টল করুন", "info");
+  /* Auto-load toast বন্ধ: শুধু ব্যবহারকারী অডিও চালালে ও ভয়েস না থাকলে জানানো হবে */
+  const cacheJaVoiceState = () => {
+    if (japaneseVoiceAvailable()) jaVoiceWarned = false;
   };
   if (typeof speechSynthesis.addEventListener === "function") {
-    speechSynthesis.addEventListener("voiceschanged", warnIfNoJapaneseVoice);
+    speechSynthesis.addEventListener("voiceschanged", cacheJaVoiceState);
   } else {
-    speechSynthesis.onvoiceschanged = warnIfNoJapaneseVoice;
+    speechSynthesis.onvoiceschanged = cacheJaVoiceState;
   }
-  warnIfNoJapaneseVoice();
 }
 
 function speakJapanese(text, triggerEl) {
@@ -4746,6 +4751,7 @@ function handleAction(event) {
       render(false);
       break;
     case "quiz-mode":
+      hideSnackbar();
       quizMode = target.dataset.mode || "meaning";
       render(false);
       break;

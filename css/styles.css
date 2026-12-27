@@ -5085,8 +5085,31 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 }
 
 .flashcard-box.revealed {
+  min-height: 0;
+  padding: 16px 16px 14px;
   background: linear-gradient(145deg, var(--bg), var(--bg));
   border-color: rgba(var(--success-rgb), 0.4);
+}
+
+.flashcard-box.revealed .flashcard-char {
+  font-size: 52px;
+  margin-bottom: 6px;
+}
+
+.flashcard-box.revealed .flashcard-meaning {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.flashcard-box.revealed .flashcard-meaning-en {
+  margin-bottom: 8px;
+}
+
+.flashcard-box.revealed .flashcard-readings {
+  font-size: 13px;
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  gap: 10px;
 }
 
 .flashcard-char {
@@ -5143,8 +5166,8 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 .flashcard-rate-row {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: 16px;
+  gap: 6px;
+  margin-top: 10px;
   width: 100%;
   position: relative;
 }
@@ -5222,7 +5245,7 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 }
 
 .flashcard-rate-row .btn {
-  height: 48px;
+  height: 44px;
   min-width: 0;
   font-size: 11.5px;
   font-weight: 700;
@@ -6111,20 +6134,32 @@ body.search-focus-active .browse-level-filter .chips::-webkit-scrollbar {
 }
 
 /* Horizontally scrollable chip rows: right-edge fade + padding signal more chips */
-.view > .filter-block .chips.scroll-hint-chips {
+.view > .filter-block .chips.scroll-hint-chips,
+.scroll-hint-chips,
+.quiz-category-scroll,
+.bushu-filter-scroll {
   padding-right: 28px;
   -webkit-mask-image: linear-gradient(to right, var(--black) calc(100% - 28px), transparent);
   mask-image: linear-gradient(to right, var(--black) calc(100% - 28px), transparent);
 }
 
-.scroll-hint-chips::-webkit-scrollbar {
+.scroll-hint-chips::-webkit-scrollbar,
+.quiz-category-scroll::-webkit-scrollbar,
+.bushu-filter-scroll::-webkit-scrollbar {
   display: block;
   height: 4px;
 }
 
-.scroll-hint-chips::-webkit-scrollbar-thumb {
+.scroll-hint-chips::-webkit-scrollbar-thumb,
+.quiz-category-scroll::-webkit-scrollbar-thumb,
+.bushu-filter-scroll::-webkit-scrollbar-thumb {
   background: var(--border);
   border-radius: var(--radius-chip);
+}
+
+/* Home already displays streak in home-stat-strip; avoid duplicate topbar pill */
+body[data-view="home"] .streak-pill {
+  display: none;
 }
 
 .soft-chips .chip {

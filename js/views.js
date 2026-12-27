@@ -88,6 +88,14 @@ if (typeof GRAMMAR === "undefined") globalThis.GRAMMAR = [];
 const KANJI_CATEGORIES = Object.entries(TAXONOMY.kanjiCategories || {}).map(([id, bn]) => ({ id, bn }));
 const WORD_TOPICS = Object.entries(TAXONOMY.wordTopics || {}).map(([id, bn]) => ({ id, bn }));
 const PARTS_OF_SPEECH = Object.entries(TAXONOMY.partsOfSpeech || {}).map(([id, bn]) => ({ id, bn }));
+const WORD_POS_ALIASES = { na_adjective: ["na_adjective", "adj-na"], "adj-na": ["na_adjective", "adj-na"] };
+const PARTS_OF_SPEECH_CHIPS = PARTS_OF_SPEECH.filter((p, idx, arr) => arr.findIndex((x) => x.bn === p.bn) === idx);
+function matchesWordPos(wordPosRaw, selectedPos) {
+  if (selectedPos === "all") return true;
+  const targets = WORD_POS_ALIASES[selectedPos] || [selectedPos];
+  const parts = String(wordPosRaw || "").split(";").map((s) => s.trim());
+  return parts.some((p) => targets.includes(p));
+}
 const SITUATION_EXTRA = {
   exam: "পরীক্ষা",
   nature: "প্রকৃতি",
@@ -1517,7 +1525,7 @@ function renderBrowse() {
           <span class="eyebrow">JLPT Level</span>
           <span class="small muted">Filter by proficiency</span>
         </div>
-        <div class="chips" role="tablist" aria-label="Filter kanji">
+        <div class="chips scroll-hint-chips" role="tablist" aria-label="Filter kanji">
           <button class="chip ${browseFilter === "goal" ? "active" : ""}" data-action="filter" data-filter="goal" role="tab" aria-selected="${browseFilter === "goal"}">
             🎯 লক্ষ্য (${((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"]).join("·")})
           </button>
@@ -1533,7 +1541,7 @@ function renderBrowse() {
           <span class="eyebrow">Topic · বিষয়</span>
           <span class="small muted" id="kanji-topic-count">${categoryCount} kanji</span>
         </div>
-        <div class="chips soft-chips" role="group" aria-label="Filter by topic">
+        <div class="chips soft-chips scroll-hint-chips" role="group" aria-label="Filter by topic">
           <button class="chip ${browseCategory === "all" ? "active" : ""}" data-action="filter-category" data-category="all" aria-pressed="${browseCategory === "all"}">All topics</button>
           ${KANJI_CATEGORIES.map((c) => `
             <button class="chip ${browseCategory === c.id ? "active" : ""}" data-action="filter-category" data-category="${c.id}" aria-pressed="${browseCategory === c.id}">
@@ -1709,7 +1717,7 @@ function filteredWords() {
       }
     }
     if (wordsTopic !== "all" && !(w.topics || []).includes(wordsTopic)) continue;
-    if (wordsPos !== "all" && !String(w.pos || "").split(";").map((s) => s.trim()).includes(wordsPos)) continue;
+    if (!matchesWordPos(w.pos, wordsPos)) continue;
     if (!q) { scored.push({ w, tier: 0 }); continue; }
     const tier = wordMatchTier(w, q, qHira);
     if (tier >= 0) scored.push({ w, tier });
@@ -1753,7 +1761,7 @@ function renderWords() {
   const loadingBanner = (typeof dataLoadingBanner === "function" && typeof VocabDataLoader !== "undefined")
     ? dataLoadingBanner([VocabDataLoader], "শব্দের তথ্য") : "";
   const topicCount = WORD_LIST.filter((w) => wordsTopic === "all" || (w.topics || []).includes(wordsTopic)).length;
-  const posCount = WORD_LIST.filter((w) => wordsPos === "all" || w.pos === wordsPos).length;
+  const posCount = WORD_LIST.filter((w) => matchesWordPos(w.pos, wordsPos)).length;
 
   return `
     <button class="back-link" data-action="open-browse">${icon("arrowLeft", 15)} Kanji library</button>
@@ -1800,9 +1808,9 @@ function renderWords() {
         <span class="eyebrow">Part of speech</span>
         <span class="small muted">${posCount} word${posCount === 1 ? "" : "s"}</span>
       </div>
-      <div class="chips soft-chips" role="group" aria-label="Filter words by part of speech">
+      <div class="chips soft-chips scroll-hint-chips" role="group" aria-label="Filter words by part of speech">
         <button class="chip ${wordsPos === "all" ? "active" : ""}" data-action="word-pos" data-pos="all" aria-pressed="${wordsPos === "all"}">All grammar</button>
-        ${PARTS_OF_SPEECH.map((p) => `
+        ${PARTS_OF_SPEECH_CHIPS.map((p) => `
           <button class="chip ${wordsPos === p.id ? "active" : ""}" data-action="word-pos" data-pos="${p.id}" aria-pressed="${wordsPos === p.id}">${escapeHtml(p.bn)}</button>`).join("")}
       </div>
     </div>
@@ -2007,7 +2015,7 @@ function renderRadicals() {
         ${[1, 2, 3, 4, 5, 6, 7, 8].map(s => `
           <button class="bushu-chip ${activeStroke === String(s) ? 'active' : ''}" data-action="set-radical-stroke-filter" data-strokes="${s}">${s}画</button>
         `).join("")}
-        <button class="bushu-chip ${activeStroke === '9+' ? 'active' : ''}" data-action="set-radical-stroke-filter" data-strokes="9+">৯+画</button>
+        <button class="bushu-chip ${activeStroke === '9+' ? 'active' : ''}" data-action="set-radical-stroke-filter" data-strokes="9+">9+画</button>
       </div>
     </div>
 
