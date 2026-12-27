@@ -2,6 +2,19 @@
    KanjiTomo — app state, quiz engine and interactions
    ========================================================= */
 
+/* Single palette tokens for Canvas/SVG (mirrors css/styles.css :root, step 36) */
+const UI_PALETTE = Object.freeze({
+  bg: "#11141A", surface: "#181C24", surface2: "#202632",
+  text: "#E4E8F0", muted: "#8D97A8",
+  primary: "#7C93FF", primaryStrong: "#6379F5",
+  accent: "#F2B34A", success: "#5FD0A0", danger: "#FF8080",
+  levelN5: "#5FD0A0", levelN4: "#5BC0EB", levelN3: "#F2B34A", levelN2: "#FF9A6B", levelN1: "#FF7A8A",
+  successGlow: "rgba(95, 208, 160, 0.35)",
+  paperInk: "#111111", paperMid: "#222222", paperLine: "#333333", paperSub: "#444444",
+  paperLight: "#555555", paperFaint: "#666666", paperGray: "#c4c8ce", paperBorder: "#e0e4e8",
+  white: "#ffffff", black: "#000000",
+});
+
 const STORAGE_KEY = "kanji-dark-v1";
 const QUIZ_PERSIST_KEY = "kanji-dark-v1-active-quiz";
 const LEVEL_NAMES = {
@@ -1603,8 +1616,8 @@ function redrawPracticeCanvas() {
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   ctx.lineWidth = PEN_SIZES[penSizeIdx].width;
-  ctx.strokeStyle = "#5fd3ac";
-  ctx.shadowColor = "rgba(95, 211, 172, 0.35)";
+  ctx.strokeStyle = UI_PALETTE.success;
+  ctx.shadowColor = UI_PALETTE.successGlow;
   ctx.shadowBlur = 4;
 
   drawnStrokes.forEach((stroke) => {
@@ -1640,8 +1653,8 @@ function setupPracticeCanvas(preserveStrokes = false) {
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   ctx.lineWidth = PEN_SIZES[penSizeIdx].width;
-  ctx.strokeStyle = "#5fd3ac";
-  ctx.shadowColor = "rgba(95, 211, 172, 0.35)";
+  ctx.strokeStyle = UI_PALETTE.success;
+  ctx.shadowColor = UI_PALETTE.successGlow;
   ctx.shadowBlur = 4;
 
   if (preserveStrokes && drawnStrokes.length > 0) {
@@ -1661,7 +1674,7 @@ function setupPracticeCanvas(preserveStrokes = false) {
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
     ctx.lineWidth = PEN_SIZES[penSizeIdx].width;
-    ctx.strokeStyle = "#5fd3ac";
+    ctx.strokeStyle = UI_PALETTE.success;
     ctx.beginPath();
     ctx.moveTo(lastX, lastY);
     ctx.lineTo(lastX, lastY);
@@ -1852,14 +1865,14 @@ function showStrokeCheckOverlay(result) {
   // Dim expected paths to a semi-transparent overlay
   svg.querySelectorAll(".stage-stroke-path").forEach((p) => {
     p.style.opacity = "0.3";
-    p.style.stroke = "#7aa7ff";
+    p.style.stroke = UI_PALETTE.primary;
   });
   // Highlight strokes that deviated most (position mismatch) in red
   svg.querySelectorAll(".stage-stroke-path").forEach((p, i) => {
     const info = result.perStroke[i];
     if (info && !info.pos) {
       p.style.opacity = "0.85";
-      p.style.stroke = "#ff6b7a";
+      p.style.stroke = UI_PALETTE.danger;
     }
   });
   strokeCheckOverlayActive = true;
@@ -2015,8 +2028,8 @@ function redrawKanaCanvas() {
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   ctx.lineWidth = 8;
-  ctx.strokeStyle = "#5fd3ac";
-  ctx.shadowColor = "rgba(95, 211, 172, 0.35)";
+  ctx.strokeStyle = UI_PALETTE.success;
+  ctx.shadowColor = UI_PALETTE.successGlow;
   ctx.shadowBlur = 4;
 
   kanaDrawnStrokes.forEach((stroke) => {
@@ -2060,8 +2073,8 @@ function setupKanaCanvas(preserveStrokes = false) {
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   ctx.lineWidth = 8;
-  ctx.strokeStyle = "#5fd3ac";
-  ctx.shadowColor = "rgba(95, 211, 172, 0.35)";
+  ctx.strokeStyle = UI_PALETTE.success;
+  ctx.shadowColor = UI_PALETTE.successGlow;
   ctx.shadowBlur = 4;
 
   if (preserveStrokes && kanaDrawnStrokes.length > 0) {
@@ -2081,7 +2094,7 @@ function setupKanaCanvas(preserveStrokes = false) {
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
     ctx.lineWidth = 8;
-    ctx.strokeStyle = "#5fd3ac";
+    ctx.strokeStyle = UI_PALETTE.success;
     ctx.beginPath();
     ctx.moveTo(kanaLastX, kanaLastY);
     ctx.lineTo(kanaLastX, kanaLastY);
@@ -3653,7 +3666,7 @@ function startQuiz(level = quizLevel, mode = quizMode, category = quizCategory, 
       level: k.level,
       strokes: k.strokes,
       twinTipBn: confusableQuiz ? ((twinTipMap && twinTipMap[k.char]) || "") : "",
-      twinChars: (confusableQuiz && twinPartnerMap && twinPartnerMap[k.char]) ? [...twinPartnerMap[k.char], k.char] : null,
+      twinChars: (confusableQuiz && twinPartnerMap && twinPartnerMap[k.char]) ? [...new Set([...twinPartnerMap[k.char], k.char])] : null,
       reviewKind,
       options: shuffle([answer, ...finalDistractors]),
     };
@@ -5657,11 +5670,11 @@ function downloadSchoolWorksheetCanvas() {
   const fontUI = "'Noto Sans Bengali', 'Inter', sans-serif";
 
   // 1. White paper background
-  ctx.fillStyle = "#ffffff";
+  ctx.fillStyle = UI_PALETTE.white;
   ctx.fillRect(0, 0, pageW, pageH);
 
   // 2. Worksheet Header
-  ctx.fillStyle = "#444444";
+  ctx.fillStyle = UI_PALETTE.paperSub;
   ctx.font = `700 17px ${fontJP}`;
   ctx.textBaseline = "top";
   ctx.textAlign = "left";
@@ -5678,17 +5691,17 @@ function downloadSchoolWorksheetCanvas() {
     ? "Custom Set"
     : printableLevel;
 
-  ctx.fillStyle = "#111111";
+  ctx.fillStyle = UI_PALETTE.paperInk;
   ctx.font = `700 30px ${fontUI}`;
   ctx.fillText(`JLPT ${titleLabel} — কাঞ্জি ও 読み方 অনুশীলন শিট`, padX, padTop + 24);
 
-  ctx.fillStyle = "#222222";
+  ctx.fillStyle = UI_PALETTE.paperMid;
   ctx.font = `500 19px ${fontJP}`;
   ctx.textAlign = "right";
   ctx.fillText("名前 (Name): ______________________   日付 (Date): ____/____/____", pageW - padX, padTop + 32);
 
   // Header bottom divider
-  ctx.strokeStyle = "#111111";
+  ctx.strokeStyle = UI_PALETTE.paperInk;
   ctx.lineWidth = 3;
   ctx.beginPath();
   ctx.moveTo(padX, padTop + headerH - 18);
@@ -5708,11 +5721,11 @@ function downloadSchoolWorksheetCanvas() {
     const by = curY;
 
     // Top Number Bar fill
-    ctx.fillStyle = "#f4f6f8";
+    ctx.fillStyle = UI_PALETTE.white;
     ctx.fillRect(bx, by, blockW, numBarH);
 
     // Number badge cell (aligned with sidebarW)
-    ctx.strokeStyle = "#222222";
+    ctx.strokeStyle = UI_PALETTE.paperMid;
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(bx + sidebarW, by);
@@ -5721,7 +5734,7 @@ function downloadSchoolWorksheetCanvas() {
     ctx.lineTo(bx + blockW, by + numBarH);
     ctx.stroke();
 
-    ctx.fillStyle = "#111111";
+    ctx.fillStyle = UI_PALETTE.paperInk;
     ctx.font = `700 24px ${fontUI}`;
     ctx.textAlign = "left";
     ctx.textBaseline = "middle";
@@ -5738,14 +5751,14 @@ function downloadSchoolWorksheetCanvas() {
       const mEn = secondaryMeaning(k);
       metaText = `${mBn}${mEn ? " · " + mEn : ""}  |  ${readingSummary}  (${k.level} · ${k.strokes} strokes)`;
     }
-    ctx.fillStyle = "#333333";
+    ctx.fillStyle = UI_PALETTE.paperLine;
     ctx.font = `600 18.5px ${fontUI}`;
     ctx.fillText(metaText, bx + sidebarW + 18, by + numBarH / 2);
 
     // Row 1: Master Kanji + 10 Practice Boxes
     const mainY = by + numBarH;
     // Master cell right border & row bottom border
-    ctx.strokeStyle = "#111111";
+    ctx.strokeStyle = UI_PALETTE.paperInk;
     ctx.lineWidth = 2.5;
     ctx.beginPath();
     ctx.moveTo(bx + sidebarW, mainY);
@@ -5755,7 +5768,7 @@ function downloadSchoolWorksheetCanvas() {
     ctx.stroke();
 
     // Master Kanji character
-    ctx.fillStyle = "#000000";
+    ctx.fillStyle = UI_PALETTE.black;
     ctx.font = `700 92px ${fontJP}`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
@@ -5768,7 +5781,7 @@ function downloadSchoolWorksheetCanvas() {
       const cellX = bx + sidebarW + c * kboxW;
       // Dashed crosshairs
       ctx.save();
-      ctx.strokeStyle = "#e0e4e8";
+      ctx.strokeStyle = UI_PALETTE.paperBorder;
       ctx.lineWidth = 1;
       ctx.setLineDash([5, 5]);
       ctx.beginPath();
@@ -5781,7 +5794,7 @@ function downloadSchoolWorksheetCanvas() {
 
       // Trace character in first 3 boxes
       if (c < 3) {
-        ctx.fillStyle = "#c4c8ce";
+        ctx.fillStyle = UI_PALETTE.paperGray;
         ctx.font = `500 80px ${fontJP}`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
@@ -5790,7 +5803,7 @@ function downloadSchoolWorksheetCanvas() {
 
       // Cell right border
       if (c < 9) {
-        ctx.strokeStyle = "#333333";
+        ctx.strokeStyle = UI_PALETTE.paperLine;
         ctx.lineWidth = 1.5;
         ctx.beginPath();
         ctx.moveTo(cellX + kboxW, mainY);
@@ -5804,14 +5817,14 @@ function downloadSchoolWorksheetCanvas() {
     const yomiTotalH = yomiRowH * 2;
 
     // Sidebar vertical dividers
-    ctx.strokeStyle = "#111111";
+    ctx.strokeStyle = UI_PALETTE.paperInk;
     ctx.lineWidth = 2.5;
     ctx.beginPath();
     ctx.moveTo(bx + sidebarW, yomiY);
     ctx.lineTo(bx + sidebarW, yomiY + yomiTotalH);
     ctx.stroke();
 
-    ctx.strokeStyle = "#333333";
+    ctx.strokeStyle = UI_PALETTE.paperLine;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(bx + vLabelW, yomiY);
@@ -5822,7 +5835,7 @@ function downloadSchoolWorksheetCanvas() {
     ctx.stroke();
 
     // Vertical "読み方" text
-    ctx.fillStyle = "#111111";
+    ctx.fillStyle = UI_PALETTE.paperInk;
     ctx.font = `700 24px ${fontJP}`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
@@ -5838,7 +5851,7 @@ function downloadSchoolWorksheetCanvas() {
       const ry = yomiY + rIdx * yomiRowH;
       const lbl = rObj.label || "";
       const fontSize = lbl.length >= 5 ? 24 : lbl.length === 4 ? 27 : 31;
-      ctx.fillStyle = "#111111";
+      ctx.fillStyle = UI_PALETTE.paperInk;
       ctx.font = `700 ${fontSize}px ${fontJP}`;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
@@ -5851,7 +5864,7 @@ function downloadSchoolWorksheetCanvas() {
       const ry = yomiY + rIdx * yomiRowH;
 
       // Furigana bottom line
-      ctx.strokeStyle = "#555555";
+      ctx.strokeStyle = UI_PALETTE.paperLight;
       ctx.lineWidth = 1.2;
       ctx.beginPath();
       ctx.moveTo(bx + sidebarW, ry + furiH);
@@ -5860,7 +5873,7 @@ function downloadSchoolWorksheetCanvas() {
 
       // Row divider between Row 1 and Row 2
       if (rIdx === 0) {
-        ctx.strokeStyle = "#222222";
+        ctx.strokeStyle = UI_PALETTE.paperMid;
         ctx.lineWidth = 2;
         ctx.beginPath();
         ctx.moveTo(bx + sidebarW, ry + yomiRowH);
@@ -5874,7 +5887,7 @@ function downloadSchoolWorksheetCanvas() {
         // Furigana text
         if (cell.furi) {
           const fSize = cell.furi.length >= 3 ? 16 : 19;
-          ctx.fillStyle = "#111111";
+          ctx.fillStyle = UI_PALETTE.paperInk;
           ctx.font = `600 ${fSize}px ${fontJP}`;
           ctx.textAlign = "center";
           ctx.textBaseline = "middle";
@@ -5883,7 +5896,7 @@ function downloadSchoolWorksheetCanvas() {
 
         // Word trace character
         if (cell.traceChar) {
-          ctx.fillStyle = "#c4c8ce";
+          ctx.fillStyle = UI_PALETTE.paperGray;
           ctx.font = `500 62px ${fontJP}`;
           ctx.textAlign = "center";
           ctx.textBaseline = "middle";
@@ -5892,7 +5905,7 @@ function downloadSchoolWorksheetCanvas() {
 
         // Column right border
         if (cIdx < 11) {
-          ctx.strokeStyle = cell.groupEnd ? "#222222" : "#666666";
+          ctx.strokeStyle = cell.groupEnd ? UI_PALETTE.paperMid : UI_PALETTE.paperFaint;
           ctx.lineWidth = cell.groupEnd ? 2 : 1.2;
           ctx.beginPath();
           ctx.moveTo(cx + wColW, ry);
@@ -5903,7 +5916,7 @@ function downloadSchoolWorksheetCanvas() {
     });
 
     // Outer heavy black border around the entire Kanji block
-    ctx.strokeStyle = "#111111";
+    ctx.strokeStyle = UI_PALETTE.paperInk;
     ctx.lineWidth = 3.5;
     ctx.strokeRect(bx, by, blockW, blockH);
 

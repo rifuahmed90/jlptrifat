@@ -1165,54 +1165,21 @@ function renderHome() {
   const upcoming = targetTotalKanji.filter((k) => !state.learned.includes(k.char)).slice(0, 8);
   const streakCount = streak();
   const dueList = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
-  const user = window.firebaseSync?.currentUser;
-  const fullName = (user && user.displayName) || (state && state.userName) || "";
-  const firstName = fullName.trim() ? fullName.trim().split(/\s+/)[0] : "";
 
   return `
     ${homeNextActionMarkup()}
 
-    <div class="home-head">
-      <span class="eyebrow">${greetingText()}${firstName ? ` · ${escapeHtml(firstName)}` : ""}</span>
-      <h2>${firstName ? `${escapeHtml(firstName)}'s daily kanji` : "Your daily kanji"}</h2>
-      <p>${firstName ? `স্বাগতম ${escapeHtml(fullName)} — আপনার নির্বাচিত ${selectedLevels.join(" + ")} লেভেল থেকে আজকের কাঞ্জি দেখানো হচ্ছে।` : `আপনার নির্বাচিত ${selectedLevels.join(" + ")} লেভেল থেকে আজকের কাঞ্জি দেখানো হচ্ছে।`}</p>
+    <div class="home-stat-strip stat-row" aria-label="আজকের সংক্ষিপ্ত পরিসংখ্যান">
+      <div class="stat"><span class="stat-value">${learned.length}</span><span class="stat-label">শিখা কাঞ্জি</span></div>
+      <div class="stat"><span class="stat-value">${streakCount}</span><span class="stat-label">দিনের ধারা</span></div>
+      <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">কুইজ সঠিকতা</span></div>
     </div>
-
-    <details class="home-more-fold">
-      <summary class="home-more-summary">${icon("chevron", 15)} <span>আরও দেখুন · অগ্রগতি, আজকের কাঞ্জি ও টুলস</span></summary>
-      <div class="home-more-body">
-    ${homeAccountBarMarkup()}
 
     ${heroCardMarkup()}
 
-    <!--  -->
-
-    <div class="stat-row">
-      <div class="stat"><span class="stat-value">${learned.length}</span><span class="stat-label">Learned</span></div>
-      <div class="stat"><span class="stat-value">${streakCount}</span><span class="stat-label">Day streak</span></div>
-      <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">Quiz accuracy</span></div>
-    </div>
-
-    ${(() => {
-      const weakChars = (typeof weeklyWeakSpotChars === "function") ? weeklyWeakSpotChars() : [];
-      if (!weakChars.length) return "";
-      return `
-        <section class="weak-spot-card">
-          <div class="srs-head">
-            <span class="srs-badge">🎯 সাপ্তাহিক দুর্বল বিন্দু (${weakChars.length})</span>
-            <span class="small muted">ভুল উত্তর আগামীকাল আবার আসবে</span>
-          </div>
-          <div class="srs-chips">
-            ${weakChars.slice(0, 10).map((ch) => `<button type="button" class="srs-chip" data-action="open-kanji" data-char="${ch}" lang="ja">${ch}</button>`).join("")}
-            ${weakChars.length > 10 ? `<span class="small muted">+${weakChars.length - 10}</span>` : ""}
-          </div>
-          <button type="button" class="btn tonal wide" data-action="start-weak-spot-review">
-            ${icon("refresh", 15)} দুর্বল বিন্দু অনুশীলন (${weakChars.length})
-          </button>
-        </section>
-      `;
-    })()}
-
+    <details class="home-more-fold">
+      <summary class="home-more-summary">${icon("chevron", 15)} <span>আরও দেখুন · রিভিশন ড্যাশবোর্ড, জীবন-ধারা, অগ্রগতি, পরবর্তী কাঞ্জি ও লেভেল</span></summary>
+      <div class="home-more-body">
     <section class="srs-card ${dueList.length ? "is-due" : ""}">
       <div class="srs-head">
         <span class="srs-badge">${icon(dueList.length ? "refresh" : "check", 13)} Spaced Repetition (FSRS)</span>
@@ -1220,7 +1187,7 @@ function renderHome() {
       </div>
       <h3>${dueList.length ? "আজকের রিভিশন প্রস্তুত" : "সব রিভিশন সম্পন্ন!"}</h3>
       <p>${dueList.length ? "ভুলে যাওয়ার আগেই এই কাঞ্জিগুলো রিভিশন দিয়ে স্মৃতিতে স্থায়ী করুন।" : "দারুন! আজকের মতো সব রিভিশন শেষ। নতুন কাঞ্জি শিখুন অথবা কুইজ খেলুন।"}</p>
-      
+
       <div class="srs-dashboard-grid">
         ${(() => {
           const sc = (typeof srsStageCounts === "function") ? srsStageCounts() : { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
@@ -1305,10 +1272,13 @@ function renderHome() {
       </div>
       <div class="level-list">${levelRows()}</div>
     </section>
+
+    ${homeAccountBarMarkup()}
       </div>
     </details>
   `;
 }
+
 
 function filteredKanji() {
   const rawQ = searchQuery.trim();
@@ -2110,7 +2080,7 @@ function renderRadicals() {
             </div>
 
             <div class="radical-family-head">
-              <span class="eyebrow" style="font-size:11px">এই র‍্যাডিক্যালের কাঞ্জি পরিবার (${r.kanji.length} টি)</span>
+              <span class="eyebrow" style="font-size:11.5px">এই র‍্যাডিক্যালের কাঞ্জি পরিবার (${r.kanji.length} টি)</span>
             </div>
             <div class="radical-family">${radicalFamilyChips(r)}</div>
           </div>
@@ -2134,7 +2104,7 @@ function renderConjugationGuide() {
     <div class="guide-container" style="display:flex;flex-direction:column;gap:18px">
       
       <!-- Intro Banner -->
-      <div style="background:linear-gradient(135deg, rgba(143,231,198,0.15) 0%, rgba(100,181,246,0.1) 100%);border:1px solid var(--border);border-radius:20px;padding:20px 22px">
+      <div style="background:linear-gradient(135deg, rgba(var(--success-rgb), 0.15) 0%, rgba(var(--level-n4-rgb), 0.1) 100%);border:1px solid var(--border);border-radius:var(--radius-card);padding:20px 22px">
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
           <span style="font-size:24px">📖</span>
           <h3 style="margin:0;font-size:18px;color:var(--text);font-weight:700">রূপান্তরই জাপানি ভাষার আসল প্রাণ!</h3>
@@ -2161,7 +2131,7 @@ function renderConjugationGuide() {
         <!-- Verb Groups Explanation -->
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:16px">
           
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
               <strong style="color:var(--primary);font-size:15px">গ্রুপ ১: গোদান (五段動詞)</strong>
               <span class="chip-pill">U-ending</span>
@@ -2185,9 +2155,9 @@ function renderConjugationGuide() {
             </div>
           </div>
 
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
-              <strong style="color:#64b5f6;font-size:15px">গ্রুপ ২: ইচিদান (一段動詞)</strong>
+              <strong style="color:var(--level-n4);font-size:15px">গ্রুপ ২: ইচিদান (一段動詞)</strong>
               <span class="chip-pill">iru / eru</span>
             </div>
             <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 8px">
@@ -2203,9 +2173,9 @@ function renderConjugationGuide() {
             </div>
           </div>
 
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
-              <strong style="color:#ffb74d;font-size:15px">গ্রুপ ৩: অনিয়মিত (不規則)</strong>
+              <strong style="color:var(--accent);font-size:15px">গ্রুপ ৩: অনিয়মিত (不規則)</strong>
               <span class="chip-pill">মাত্র ২টি!</span>
             </div>
             <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 8px">
@@ -2221,7 +2191,7 @@ function renderConjugationGuide() {
 
         <!-- The 8 Imposters Warning -->
         <div class="guide-callout warning">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:#ff9800;font-size:14px;margin-bottom:6px">
+          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--accent);font-size:14px;margin-bottom:6px">
             ${icon("alert", 16)} <span>সাবধান! ছদ্মবেশী ৮টি ট্র্যাপ (Group 1 Imposters)</span>
           </div>
           <p style="margin:0 0 10px;font-size:13px">
@@ -2333,7 +2303,7 @@ function renderConjugationGuide() {
 
         <!-- Super Exception Alert -->
         <div class="guide-callout danger">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:#f44336;font-size:14px;margin-bottom:4px">
+          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--danger);font-size:14px;margin-bottom:4px">
             ${icon("alert", 16)} <span>চরম ব্যতিক্রম ফাঁদ (Super Exception Alert)</span>
           </div>
           <div style="font-size:13px;line-height:1.6">
@@ -2343,7 +2313,7 @@ function renderConjugationGuide() {
 
         <!-- Ta form tip -->
         <div class="guide-callout success">
-          <div style="font-weight:700;color:#4caf50;font-size:14px;margin-bottom:4px">
+          <div style="font-weight:700;color:var(--success);font-size:14px;margin-bottom:4px">
             💡 তা-ফর্ম (Ta-form - অতীত কাল) শেখার শর্টকাট:
           </div>
           <div style="font-size:13px;line-height:1.6">
@@ -2438,27 +2408,27 @@ function renderConjugationGuide() {
                 <td>話した</td>
                 <td>話さない</td>
               </tr>
-              <tr style="background:rgba(100,181,246,0.06)">
+              <tr style="background:rgba(var(--level-n4-rgb), 0.06)">
                 <td><strong>G2</strong> (iru/eru)</td>
                 <td><span lang="ja">食べる</span> (খাওয়া)</td>
                 <td>食べます</td>
-                <td><strong style="color:#64b5f6" lang="ja">食べて</strong></td>
+                <td><strong style="color:var(--level-n4)" lang="ja">食べて</strong></td>
                 <td>食べた</td>
                 <td>食べない</td>
               </tr>
-              <tr style="background:rgba(255,183,77,0.06)">
+              <tr style="background:rgba(var(--accent-rgb), 0.06)">
                 <td><strong>G3</strong> (suru)</td>
                 <td><span lang="ja">する</span> (করা)</td>
                 <td>します</td>
-                <td><strong style="color:#ffb74d" lang="ja">して</strong></td>
+                <td><strong style="color:var(--accent)" lang="ja">して</strong></td>
                 <td>した</td>
                 <td>しない</td>
               </tr>
-              <tr style="background:rgba(255,183,77,0.06)">
+              <tr style="background:rgba(var(--accent-rgb), 0.06)">
                 <td><strong>G3</strong> (kuru)</td>
                 <td><span lang="ja">来る</span> (আসা)</td>
                 <td>来ます (きます)</td>
-                <td><strong style="color:#ffb74d" lang="ja">来て (きて)</strong></td>
+                <td><strong style="color:var(--accent)" lang="ja">来て (きて)</strong></td>
                 <td>来た (きた)</td>
                 <td>来ない (こない)</td>
               </tr>
@@ -2485,7 +2455,7 @@ function renderConjugationGuide() {
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:14px;margin-bottom:14px">
           
           <!-- I-adj -->
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:16px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px">
             <h4 style="margin:0 0 8px;color:var(--primary);font-size:16px">১. い-বিশেষণ (True Adjectives)</h4>
             <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 10px">
               শব্দের শেষ অক্ষরটি <strong>い</strong> (যেমন: 高い, 寒い, 暑い, 美味しい)। শেষ 'い' অক্ষরটি পরিবর্তন করে ৪টি রূপ তৈরি হয়:
@@ -2501,8 +2471,8 @@ function renderConjugationGuide() {
           </div>
 
           <!-- Na-adj -->
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:16px">
-            <h4 style="margin:0 0 8px;color:#64b5f6;font-size:16px">২. な-বিশেষণ (Nominal Adjectives)</h4>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px">
+            <h4 style="margin:0 0 8px;color:var(--level-n4);font-size:16px">২. な-বিশেষণ (Nominal Adjectives)</h4>
             <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 10px">
               এরা বিশেষণের কাজ করলেও ব্যাকরণে বিশেষ্যের মতো আচরণ করে (যেমন: 静か, きれい, 元気, 親切)। বিশেষ্যের সাথে বসলে মাঝখানে <strong>な</strong> লাগে!
             </p>
@@ -2520,16 +2490,16 @@ function renderConjugationGuide() {
 
         <!-- The II Trap -->
         <div class="guide-callout danger">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:#f44336;font-size:14px;margin-bottom:6px">
+          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--danger);font-size:14px;margin-bottom:6px">
             ${icon("alert", 16)} <span>শতাব্দীর সেরা ট্র্যাপ: 「いい」 (ভালো)</span>
           </div>
           <div style="font-size:13px;line-height:1.6">
             <code>いい</code> শব্দটি এসেছে প্রাচীন জাপানি শব্দ <strong>「よい」 (yoi)</strong> থেকে! তাই বর্তমান হ্যাঁ-বোধক ছাড়া আর সব রূপান্তরে <code>よい</code>-এর ওপর সূত্র প্রয়োগ করতে হবে। পরীক্ষায় <code>いくない</code> লিখলেই শূন্য!
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
-              <span class="chip-pill" style="border-color:#4caf50;color:#4caf50">না-বোধক: よくない (❌ いくない নয়)</span>
-              <span class="chip-pill" style="border-color:#4caf50;color:#4caf50">অতীত: よかった (❌ いかった নয়)</span>
-              <span class="chip-pill" style="border-color:#4caf50;color:#4caf50">অতীত না: よくなかった</span>
-              <span class="chip-pill" style="border-color:#4caf50;color:#4caf50">সংযুক্তি: よくて</span>
+              <span class="chip-pill" style="border-color:var(--success);color:var(--success)">না-বোধক: よくない (❌ いくない নয়)</span>
+              <span class="chip-pill" style="border-color:var(--success);color:var(--success)">অতীত: よかった (❌ いかった নয়)</span>
+              <span class="chip-pill" style="border-color:var(--success);color:var(--success)">অতীত না: よくなかった</span>
+              <span class="chip-pill" style="border-color:var(--success);color:var(--success)">সংযুক্তি: よくて</span>
             </div>
           </div>
         </div>
@@ -2615,7 +2585,7 @@ function renderGrammarTraps() {
     <div class="guide-container" style="display:flex;flex-direction:column;gap:18px">
       
       <!-- Intro Banner -->
-      <div style="background:linear-gradient(135deg, rgba(244,67,54,0.12) 0%, rgba(255,152,0,0.1) 100%);border:1px solid rgba(244,67,54,0.25);border-radius:20px;padding:20px 22px">
+      <div style="background:linear-gradient(135deg, rgba(var(--danger-rgb), 0.12) 0%, rgba(var(--accent-rgb), 0.1) 100%);border:1px solid rgba(var(--danger-rgb), 0.25);border-radius:var(--radius-card);padding:20px 22px">
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
           <span style="font-size:24px">⚠️</span>
           <h3 style="margin:0;font-size:18px;color:var(--text);font-weight:700">JLPT পরীক্ষায় মানুষ যেগুলোতে সবচেয়ে বেশি ভুল করে!</h3>
@@ -2628,7 +2598,7 @@ function renderGrammarTraps() {
       <!-- Trap 1: Wa vs Ga -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#f44336;background:rgba(244,67,54,0.12)">1</div>
+          <div class="guide-card-icon" style="color:var(--danger);background:rgba(var(--danger-rgb), 0.12)">1</div>
           <div>
             <h3 class="guide-card-title">「は」 (Wa) বনাম 「が」 (Ga) — স্পটলাইট কার ওপর?</h3>
             <div class="guide-card-subtitle">জাপানি ভাষার চিরন্তন বিভ্রান্তি ও জাদুকরী সমাধান</div>
@@ -2640,14 +2610,14 @@ function renderGrammarTraps() {
         </p>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <strong style="color:var(--primary);font-size:15px">A は B (আলো B-এর ওপর)</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               "A সম্পর্কে বলছি (Topic), আসল নতুন খবরটা হলো B!" যেমন: <code>私は田中です</code> (আমি হলাম তানাকা - নামটাই আসল খবর)।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
-            <strong style="color:#64b5f6;font-size:15px">A が B (আলো A-এর ওপর)</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
+            <strong style="color:var(--level-n4);font-size:15px">A が B (আলো A-এর ওপর)</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               "আসল নায়ক হলো A! কে কাজটা করেছে? A করেছে!" যেমন: <code>田中さんが来ました</code> (তানাকা সাহেব এসেছেন - তিনিই নায়ক!)।
             </p>
@@ -2676,7 +2646,7 @@ function renderGrammarTraps() {
       <!-- Trap 2: Ni vs De -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#ff9800;background:rgba(255,152,0,0.12)">2</div>
+          <div class="guide-card-icon" style="color:var(--accent);background:rgba(var(--accent-rgb), 0.12)">2</div>
           <div>
             <h3 class="guide-card-title">「に」 (Ni) বনাম 「で」 (De) — স্থান নির্বাচনের মারাত্মক ভুল</h3>
             <div class="guide-card-subtitle">কাজের স্থান (Action) বনাম অস্তিত্বের স্থান (Existence)</div>
@@ -2688,15 +2658,15 @@ function renderGrammarTraps() {
         </p>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <strong style="color:var(--primary);font-size:15px">で (কাজের স্থান / Action Location)</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               যেখানে মানুষ বা প্রাণী সক্রিয়ভাবে কোনো কর্ম করে।
               <br><code>図書館で勉強する</code> (লাইব্রেরিতে পড়াশোনা করা)।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
-            <strong style="color:#64b5f6;font-size:15px">に (থাকার স্থান / Static Existence)</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
+            <strong style="color:var(--level-n4);font-size:15px">に (থাকার স্থান / Static Existence)</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               যেখানে কোনো ব্যক্তি বা বস্তু কেবল অবস্থান করে বা থাকে (いる / ある / 住む)।
               <br><code>部屋に猫がいる</code> (রুমে বিড়াল আছে)।
@@ -2721,7 +2691,7 @@ function renderGrammarTraps() {
       <!-- Trap 3: Ageru vs Kureru vs Morau -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#4caf50;background:rgba(76,175,80,0.12)">3</div>
+          <div class="guide-card-icon" style="color:var(--success);background:rgba(var(--success-rgb), 0.12)">3</div>
           <div>
             <h3 class="guide-card-title">「あげる」 / 「くれる」 / 「もらう」 — অনুগ্রহের দিকনির্দেশক কম্পাস</h3>
             <div class="guide-card-subtitle">উপহার ও উপকার আদান-প্রদানের মানসিক মানচিত্র</div>
@@ -2732,7 +2702,7 @@ function renderGrammarTraps() {
           জাপানি সংস্কৃতিতে সুবিধার দিক (Direction of Benefit) অত্যন্ত স্পর্শকাতর। এই কম্পাসটি মনে রাখুন:
         </p>
 
-        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:14px">
+        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px;margin-bottom:14px">
           <div style="font-size:13.5px;line-height:1.8;color:var(--text)">
             👉 <strong>あげる (বাইরের দিকে):</strong> আমি অন্যকে দিই (বা একজন অপরজনকে দেয়)। <strong>কেউ আমাকে দিলে কখনোই あげる বলা যাবে না!</strong>
             <br>👉 <strong>くれる (ভেতরের দিকে):</strong> কেউ আমাকে বা আমার পরিবারের কাউকে দিলে বা উপকার করলে।
@@ -2761,7 +2731,7 @@ function renderGrammarTraps() {
       <!-- Trap 4: Transitive vs Intransitive -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#ab47bc;background:rgba(171,71,188,0.12)">4</div>
+          <div class="guide-card-icon" style="color:var(--primary);background:rgba(var(--primary-rgb), 0.12)">4</div>
           <div>
             <h3 class="guide-card-title">「自動詞」 (অকর্মক) বনাম 「他動詞」 (সকর্মক) — কে কাজ করছে?</h3>
             <div class="guide-card-subtitle">স্বয়ংক্রিয় অবস্থা বনাম মানুষের ইচ্ছাকৃত কর্ম</div>
@@ -2773,15 +2743,15 @@ function renderGrammarTraps() {
         </p>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
             <strong style="color:var(--primary);font-size:15px">他動詞 (Tadoushi - সকর্মক): を</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               মানুষ ইচ্ছাকৃতভাবে কোনো বস্তুর ওপর কাজটা করে। সাথে <strong>を</strong> বসে।
               <br><code>私がドアを開ける (akeru)</code> ➔ আমি দরজা খুলি।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px">
-            <strong style="color:#64b5f6;font-size:15px">自動詞 (Jidoushi - অকর্মক): が</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
+            <strong style="color:var(--level-n4);font-size:15px">自動詞 (Jidoushi - অকর্মক): が</strong>
             <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
               স্বয়ংক্রিয়ভাবে বা প্রাকৃতিকভাবে কোনো অবস্থা তৈরি হওয়া। সাথে <strong>が</strong> বসে।
               <br><code>ドアが開く (aku)</code> ➔ দরজা খোলে / খোলা আছে।
@@ -2803,43 +2773,43 @@ function renderGrammarTraps() {
             <tbody>
               <tr>
                 <td>খোলা (Open)</td>
-                <td><strong lang="ja" style="color:#64b5f6">開く</strong> (あく)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">開く</strong> (あく)</td>
                 <td><strong lang="ja" style="color:var(--primary)">開ける</strong> (あける)</td>
                 <td>~eru থাকলে সচরাচর সকর্মক হয়</td>
               </tr>
               <tr>
                 <td>বন্ধ হওয়া (Close)</td>
-                <td><strong lang="ja" style="color:#64b5f6">閉まる</strong> (しまる)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">閉まる</strong> (しまる)</td>
                 <td><strong lang="ja" style="color:var(--primary)">閉める</strong> (しめる)</td>
                 <td>-aru অকর্মক, -eru সকর্মক</td>
               </tr>
               <tr>
                 <td>নিভে যাওয়া (Turn off)</td>
-                <td><strong lang="ja" style="color:#64b5f6">消える</strong> (きえる)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">消える</strong> (きえる)</td>
                 <td><strong lang="ja" style="color:var(--primary)">消す</strong> (けす)</td>
                 <td>-su থাকলে সবসময় সকর্মক!</td>
               </tr>
               <tr>
                 <td>জ্বলা (Turn on)</td>
-                <td><strong lang="ja" style="color:#64b5f6">つく</strong> (付く)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">つく</strong> (付く)</td>
                 <td><strong lang="ja" style="color:var(--primary)">つける</strong> (付ける)</td>
                 <td>বাত্তি নিজে জ্বললে つく, মানুষ জ্বালালে つける</td>
               </tr>
               <tr>
                 <td>পড়া (Drop / Fall)</td>
-                <td><strong lang="ja" style="color:#64b5f6">落ちる</strong> (おちる)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">落ちる</strong> (おちる)</td>
                 <td><strong lang="ja" style="color:var(--primary)">落とす</strong> (おとす)</td>
                 <td>-su সকর্মক (মানুষ হাত থেকে ফেলল)</td>
               </tr>
               <tr>
                 <td>বের হওয়া (Exit)</td>
-                <td><strong lang="ja" style="color:#64b5f6">出る</strong> (でる)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">出る</strong> (でる)</td>
                 <td><strong lang="ja" style="color:var(--primary)">出す</strong> (だす)</td>
                 <td>আমি বের হই 出る, চিঠি ড্রপবক্সে ফেলি 出す</td>
               </tr>
               <tr>
                 <td>ঢোকা (Enter)</td>
-                <td><strong lang="ja" style="color:#64b5f6">入る</strong> (はいる)</td>
+                <td><strong lang="ja" style="color:var(--level-n4)">入る</strong> (はいる)</td>
                 <td><strong lang="ja" style="color:var(--primary)">入れる</strong> (いれる)</td>
                 <td>চিনি কাপে ঢালি 入れる, রুমে ঢুকি 入る</td>
               </tr>
@@ -2851,7 +2821,7 @@ function renderGrammarTraps() {
       <!-- Trap 5: Potential / Tai Particle Trap -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#00acc1;background:rgba(0,172,193,0.12)">5</div>
+          <div class="guide-card-icon" style="color:rgba(var(--level-n4-rgb), 0.12);background:rgba(var(--level-n4-rgb), 0.12)">5</div>
           <div>
             <h3 class="guide-card-title">সক্ষমতা ও ইচ্ছার পার্টিকেল ট্র্যাপ — 「を」 নাকি 「が」?</h3>
             <div class="guide-card-subtitle">Potential Form (〜できる / 〜話せる) ও 〜たい এর ব্যাকরণ নিয়ম</div>
@@ -2883,7 +2853,7 @@ function renderGrammarTraps() {
       <!-- Trap 6: Plain form in subordinate clauses -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#e91e63;background:rgba(233,30,99,0.12)">6</div>
+          <div class="guide-card-icon" style="color:var(--danger);background:rgba(var(--danger-rgb), 0.12)">6</div>
           <div>
             <h3 class="guide-card-title">উপবাক্যে (Subordinate Clauses) সাধারণ রূপের (Plain Form) বাধ্যবাধকতা</h3>
             <div class="guide-card-subtitle">〜とき, 〜まえに, 〜あとで, 〜から এর আগে মাসু ফর্মের ভুল</div>
@@ -2911,7 +2881,7 @@ function renderGrammarTraps() {
       <!-- Trap 7: Causative-Passive -->
       <article class="guide-card">
         <div class="guide-card-head">
-          <div class="guide-card-icon" style="color:#d32f2f;background:rgba(211,47,47,0.12)">7</div>
+          <div class="guide-card-icon" style="color:var(--danger);background:rgba(var(--danger-rgb), 0.12)">7</div>
           <div>
             <h3 class="guide-card-title">使役受身 (Causative-Passive) — "অনিচ্ছা সত্ত্বেও বাধ্য হওয়া"</h3>
             <div class="guide-card-subtitle">〜させられる / 〜される (N4 ও N3-র সবচেয়ে ভীতিকর প্যাটার্ন)</div>
@@ -2923,7 +2893,7 @@ function renderGrammarTraps() {
         </p>
 
         <div class="guide-callout danger">
-          <div style="font-size:14px;font-weight:700;color:#f44336;margin-bottom:6px">
+          <div style="font-size:14px;font-weight:700;color:var(--danger);margin-bottom:6px">
             💡 মূল ভাব: "নিজের বিন্দুমাত্র ইচ্ছা ছিল না, কিন্তু কারও চাপে বা নির্দেশে বাধ্য হয়ে করতে হয়েছে!"
           </div>
           <div style="font-size:13px;line-height:1.6">
@@ -2959,13 +2929,13 @@ function renderGrammarTraps() {
               <tr>
                 <td>গ্রুপ ২ (Ichidan)</td>
                 <td>食べる (খাওয়া)</td>
-                <td><strong style="color:#64b5f6">食べさせられる</strong></td>
+                <td><strong style="color:var(--level-n4)">食べさせられる</strong></td>
                 <td>—</td>
               </tr>
               <tr>
                 <td>গ্রুপ ৩ (Irregular)</td>
                 <td>する (করা)</td>
-                <td><strong style="color:#ffb74d">させられる</strong></td>
+                <td><strong style="color:var(--accent)">させられる</strong></td>
                 <td>—</td>
               </tr>
             </tbody>
@@ -3039,7 +3009,7 @@ function renderGrammar() {
 
       <div class="grammar-list" style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
         ${filtered.length ? filtered.map((g) => `
-          <article class="grammar-card" style="background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px 18px">
+          <article class="grammar-card" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:16px 18px">
             <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
               <div>
                 <h3 style="font-family:var(--font-jp);font-size:20px;font-weight:700;color:var(--text);margin:0">${escapeHtml(g.pattern)}</h3>
@@ -3052,7 +3022,7 @@ function renderGrammar() {
               ${g.meaning_bn ? escapeHtml(g.meaning_bn) + " " : ""}<span style="font-size:12px;font-weight:400;color:var(--text-2)">(${escapeHtml(g.meaningEn)})</span>
             </div>
 
-            <div style="background:var(--surface-2);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--text);margin-bottom:10px;border-left:3px solid var(--primary)">
+            <div style="background:var(--surface-2);border-radius:var(--radius-sm);padding:8px 12px;font-size:12.5px;color:var(--text);margin-bottom:10px;border-left:3px solid var(--primary)">
               <strong>গঠন (Formation):</strong> <code style="font-family:inherit;color:var(--text)">${escapeHtml(g.formation)}</code>
             </div>
 
@@ -3061,7 +3031,7 @@ function renderGrammar() {
             ${g.examples && g.examples.length ? `
               <div style="border-top:1px dashed var(--border);padding-top:10px;display:flex;flex-direction:column;gap:8px">
                 ${g.examples.map((ex) => `
-                  <div style="background:rgba(255,255,255,0.02);border-radius:12px;padding:8px 12px">
+                  <div style="background:rgba(var(--white-rgb), 0.02);border-radius:var(--radius-button);padding:8px 12px">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
                       <div style="font-family:var(--font-jp);font-size:15px;line-height:1.5" lang="ja">${ex.ruby || escapeHtml(ex.japanese)}</div>
                       <button class="speak-btn" data-action="speak" data-text="${escapeHtml(ex.japanese)}" aria-label="Listen">${icon("volume", 13)}</button>
@@ -3097,8 +3067,8 @@ function renderReader() {
       <p>যেকোনো জাপানি প্যারাগ্রাফ বা বাক্য পেস্ট করুন — স্বয়ংক্রিয়ভাবে ফুরিগানা তৈরি হবে এবং কাঞ্জিতে ট্যাপ করলেই ডিটেইলস দেখতে পাবেন।</p>
     </div>
 
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px;margin-bottom:14px">
-      <textarea id="reader-textarea" rows="4" style="width:100%;box-sizing:border-box;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px;font-family:var(--font-jp);font-size:16px;line-height:1.6;resize:vertical" placeholder="এখানে জাপানি টেক্সট পেস্ট করুন (যেমন: 私は毎朝七時に起きて、日本語を勉強します。)">${escapeHtml(readerInputText)}</textarea>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:16px;margin-bottom:14px">
+      <textarea id="reader-textarea" rows="4" style="width:100%;box-sizing:border-box;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-button);padding:12px;font-family:var(--font-jp);font-size:16px;line-height:1.6;resize:vertical" placeholder="এখানে জাপানি টেক্সট পেস্ট করুন (যেমন: 私は毎朝七時に起きて、日本語を勉強します。)">${escapeHtml(readerInputText)}</textarea>
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px">
         <div style="display:flex;flex-wrap:wrap;gap:6px">
@@ -3115,7 +3085,7 @@ function renderReader() {
     </div>
 
     ${readerAnalyzedTokens ? `
-      <section style="background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px">
+      <section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:20px">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
           <span class="eyebrow" style="color:var(--primary)">শব্দে ট্যাপ করলে বাংলা অর্থ · কাঞ্জিতে ট্যাপ করলে বিস্তারিত</span>
           <button class="btn tonal small" data-action="speak" data-text="${escapeHtml(readerInputText)}">
@@ -3674,7 +3644,7 @@ function renderPrintable() {
         <div class="school-blocks-list">
           ${items.length > 0
             ? items.map((k, idx) => renderSchoolBlockMarkup(k, baseNum + idx)).join("")
-            : `<div style="padding:32px;text-align:center;color:#444">এই সেটে কোনো কাঞ্জি পাওয়া যায়নি। অন্য লেভেল নির্বাচন করুন।</div>`
+            : `<div style="padding:32px;text-align:center;color:rgba(var(--surface-rgb), 0.12)">এই সেটে কোনো কাঞ্জি পাওয়া যায়নি। অন্য লেভেল নির্বাচন করুন।</div>`
           }
         </div>
       </div>
@@ -4721,19 +4691,17 @@ function groupLevelLabel(g) {
 function getLookAlikeCharsForKanji(k) {
   if (!k) return [];
   const group = getConfusableGroupForChar(k.char);
+  /* বর্তমান কাঞ্জি ইতিমধ্যে «বর্তমান» কার্ডে দেখানো হয় — তুলনা তালিকায় আবার দেখানো যাবে না */
   const rawList = [];
   if (group) {
     for (const c of group.chars) {
-      if (byChar[c] && !rawList.includes(c)) rawList.push(c);
+      if (c !== k.char && byChar[c] && !rawList.includes(c)) rawList.push(c);
     }
   }
   if (typeof CONFUSABLE_KANJI !== "undefined" && CONFUSABLE_KANJI[k.char]) {
     for (const c of CONFUSABLE_KANJI[k.char]) {
-      if (byChar[c] && !rawList.includes(c)) rawList.push(c);
+      if (c !== k.char && byChar[c] && !rawList.includes(c)) rawList.push(c);
     }
-  }
-  if (rawList.length > 0 && !rawList.includes(k.char)) {
-    rawList.unshift(k.char);
   }
   return rawList.slice(0, 5);
 }
@@ -5042,11 +5010,11 @@ function renderKana() {
         </div>
         <div class="kanji-stage kana-draw-stage" id="kana-draw-stage">
           <svg class="stage-grid-bg" viewBox="0 0 109 109" aria-hidden="true">
-            <line x1="0" y1="0" x2="109" y2="109" stroke="rgba(255,255,255,0.04)" stroke-dasharray="2,4" />
-            <line x1="109" y1="0" x2="0" y2="109" stroke="rgba(255,255,255,0.04)" stroke-dasharray="2,4" />
-            <line x1="0" y1="54.5" x2="109" y2="54.5" stroke="rgba(255,255,255,0.11)" stroke-dasharray="3,3" />
-            <line x1="54.5" y1="0" x2="54.5" y2="109" stroke="rgba(255,255,255,0.11)" stroke-dasharray="3,3" />
-            <rect x="0.5" y="0.5" width="108" height="108" fill="none" stroke="rgba(255,255,255,0.1)" rx="8" />
+            <line x1="0" y1="0" x2="109" y2="109" stroke="rgba(var(--white-rgb), 0.04)" stroke-dasharray="2,4" />
+            <line x1="109" y1="0" x2="0" y2="109" stroke="rgba(var(--white-rgb), 0.04)" stroke-dasharray="2,4" />
+            <line x1="0" y1="54.5" x2="109" y2="54.5" stroke="rgba(var(--white-rgb), 0.11)" stroke-dasharray="3,3" />
+            <line x1="54.5" y1="0" x2="54.5" y2="109" stroke="rgba(var(--white-rgb), 0.11)" stroke-dasharray="3,3" />
+            <rect x="0.5" y="0.5" width="108" height="108" fill="none" stroke="rgba(var(--white-rgb), 0.1)" rx="8" />
           </svg>
           <div class="stage-static-char guide-watermark" id="kana-guide-watermark" lang="ja">${displayChar}</div>
           <canvas class="practice-canvas" id="kana-practice-canvas" style="display:block"></canvas>
@@ -5472,7 +5440,7 @@ function renderQuizActive() {
     <div class="quiz-head">
       <button class="icon-btn" data-action="quit-quiz" aria-label="Quit quiz">${icon("x", 18)}</button>
       <div class="quiz-track"><span style="width:${progress}%"></span></div>
-      ${isMock ? `<span class="mock-timer" id="mock-timer-display" style="font-family:monospace;font-size:12px;font-weight:700;color:var(--amber);background:rgba(255,183,77,0.12);padding:3px 8px;border-radius:999px;border:1px solid rgba(255,183,77,0.3)">⏱ ${formatMockTime(quiz.timeLeft)}</span>` : ""}
+      ${isMock ? `<span class="mock-timer" id="mock-timer-display" style="font-family:monospace;font-size:12px;font-weight:700;color:var(--amber);background:rgba(var(--accent-rgb), 0.12);padding:3px 8px;border-radius:var(--radius-chip);border:1px solid rgba(var(--accent-rgb), 0.3)">⏱ ${formatMockTime(quiz.timeLeft)}</span>` : ""}
       <span class="quiz-step">${quiz.index + 1}/${total}</span>
     </div>
 
@@ -5513,7 +5481,7 @@ function renderQuizActive() {
           const rd = ((t.kun && t.kun[0]) || (t.on && t.on[0]) || "").split(".")[0];
           return `${ch} (${primaryMeaning(t)} · ${rd})`;
         }).join("; ");
-        return `<div class="twin-diff-feedback" style="margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(255,183,77,0.08);font-size:13px;line-height:1.5;text-align:left">💡 <strong>পার্থক্য:</strong> ${escapeHtml(q.twinTipBn)} — ${escapeHtml(parts)}</div>`;
+        return `<div class="twin-diff-feedback" style="margin-top:8px;padding:8px 10px;border-radius:var(--radius-sm);background:rgba(var(--accent-rgb), 0.08);font-size:13px;line-height:1.5;text-align:left">💡 <strong>পার্থক্য:</strong> ${escapeHtml(q.twinTipBn)} — ${escapeHtml(parts)}</div>`;
       })() : ""}
 
       ${answered ? `
@@ -6192,11 +6160,11 @@ function sheetMarkup(k) {
       <div class="kanji-stage" id="kanji-stage">
         <!-- 8-way Japanese calligraphy dashed practice grid -->
         <svg class="stage-grid-bg" viewBox="0 0 109 109" aria-hidden="true">
-          <line x1="0" y1="0" x2="109" y2="109" stroke="rgba(255,255,255,0.04)" stroke-dasharray="2,4" />
-          <line x1="109" y1="0" x2="0" y2="109" stroke="rgba(255,255,255,0.04)" stroke-dasharray="2,4" />
-          <line x1="0" y1="54.5" x2="109" y2="54.5" stroke="rgba(255,255,255,0.11)" stroke-dasharray="3,3" />
-          <line x1="54.5" y1="0" x2="54.5" y2="109" stroke="rgba(255,255,255,0.11)" stroke-dasharray="3,3" />
-          <rect x="0.5" y="0.5" width="108" height="108" fill="none" stroke="rgba(255,255,255,0.1)" rx="8" />
+          <line x1="0" y1="0" x2="109" y2="109" stroke="rgba(var(--white-rgb), 0.04)" stroke-dasharray="2,4" />
+          <line x1="109" y1="0" x2="0" y2="109" stroke="rgba(var(--white-rgb), 0.04)" stroke-dasharray="2,4" />
+          <line x1="0" y1="54.5" x2="109" y2="54.5" stroke="rgba(var(--white-rgb), 0.11)" stroke-dasharray="3,3" />
+          <line x1="54.5" y1="0" x2="54.5" y2="109" stroke="rgba(var(--white-rgb), 0.11)" stroke-dasharray="3,3" />
+          <rect x="0.5" y="0.5" width="108" height="108" fill="none" stroke="rgba(var(--white-rgb), 0.1)" rx="8" />
         </svg>
 
         <!-- Stroke Animation SVG Layer -->
@@ -6545,8 +6513,8 @@ function sheetMarkup(k) {
               }).join("")}
             </div>
             ${soundFam.exceptions && soundFam.exceptions.length ? `
-              <div class="sound-family-exceptions" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--line, rgba(255,255,255,0.16))">
-                <p class="small" style="margin:0 0 8px;color:var(--amber, #ffb74d)"><strong>⚠️ ব্যতিক্রম (দাবি করা ধ্বনি মেলে না):</strong></p>
+              <div class="sound-family-exceptions" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--line, rgba(var(--white-rgb), 0.16))">
+                <p class="small" style="margin:0 0 8px;color:var(--amber, var(--accent))"><strong>⚠️ ব্যতিক্রম (দাবি করা ধ্বনি মেলে না):</strong></p>
                 <div class="sound-family-grid">
                   ${soundFam.exceptions.map((item) => {
                     const isCur = item.char === k.char;
@@ -6572,7 +6540,7 @@ function sheetMarkup(k) {
       const lookAlikes = typeof getLookAlikeCharsForKanji === "function" ? getLookAlikeCharsForKanji(k) : [];
       const curGroup = typeof getConfusableGroupForChar === "function" ? getConfusableGroupForChar(k.char) : null;
       if (!lookAlikes.length && !curGroup) return "";
-      const compareItems = lookAlikes.map((ch) => byChar[ch]).filter(Boolean);
+      const compareItems = [...new Set(lookAlikes.filter((ch) => ch !== k.char))].map((ch) => byChar[ch]).filter(Boolean);
       if (!compareItems.length) return "";
       return `
         <section class="detail-panel sheet-lookalike-panel">

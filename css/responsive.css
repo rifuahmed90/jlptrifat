@@ -81,7 +81,7 @@
   }
 
   .kc-meaning {
-    font-size: 10.5px;
+    font-size: 11.5px;
   }
 
   .chips {
@@ -168,8 +168,8 @@
     width: min(94vw, 880px);
     max-height: 88dvh;
     padding: 14px 32px 30px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 28px;
+    border: 1px solid rgba(var(--white-rgb), 0.12);
+    border-radius: var(--radius-card);
     opacity: 0;
     transform: translate(-50%, -46%) scale(0.97);
     transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.24s ease, visibility 0.32s;
@@ -346,7 +346,7 @@
     grid-template-rows: auto minmax(0, 1fr);
     max-width: 1500px;
     padding-bottom: 0;
-    border-inline: 1px solid rgba(255, 255, 255, 0.05);
+    border-inline: 1px solid rgba(var(--white-rgb), 0.05);
   }
 
   .topbar {
@@ -389,14 +389,14 @@
     transform: none;
     border-top: 0;
     border-right: 1px solid var(--border);
-    background: rgba(12, 17, 22, 0.62);
+    background: rgba(var(--bg-rgb), 0.62);
   }
 
   .nav-item {
     flex: 0 0 auto;
     width: 100%;
     padding: 9px 0;
-    border-radius: 18px;
+    border-radius: var(--radius-card);
   }
 
   .nav-icon {
@@ -405,7 +405,7 @@
   }
 
   .nav-item > span:last-child {
-    font-size: 10.5px;
+    font-size: 11.5px;
   }
 
   .home-head h2,
@@ -534,7 +534,7 @@
     align-self: center;
     margin-top: 0;
     padding: 16px;
-    border-radius: 26px;
+    border-radius: var(--radius-card);
     background: var(--surface);
     border: 1px solid var(--border);
   }
@@ -666,7 +666,7 @@
 
 @media (hover: hover) and (min-width: 1200px) and (pointer: fine) {
   .nav-item:hover .nav-icon {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(var(--white-rgb), 0.05);
     color: var(--text-2);
   }
 
