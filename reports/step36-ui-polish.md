@@ -1,7 +1,7 @@
 # ধাপ-৩৬: UI polish · Home hybrid · এক রঙ সিস্টেম · বাগ ফিক্স
 
-- **Commit:** `ed814fd` (পুশ: `git push origin master:main`)
-- **Cache v144:** `index.html` (`?v=144`, ৮টি) ও `sw.js` (`kanji-dark-v144`)
+- **Commit:** `ed814fd` (feat, v144) → `<live-fix>` (desktop responsive fix, v145); পুশ: `git push origin master:main`
+- **Cache v145:** `index.html` (`?v=145`, ৮টি) ও `sw.js` (`kanji-dark-v145`) — v144 পুশের পর লাইভ টেস্টে desktop grid বাগ ধরা পড়ায় v145-এ ঠিক করা হয়েছে
 - **ফাইল:** `index.html`, `manifest.json`, `sw.js`, `css/styles.css`, `css/responsive.css`, `js/views.js`, `js/app.js`, `js/data-core.js` (শুধু build timestamp), `scripts/verify-build.js`, `reports/step36-ui-polish.md`
 - **ডেটা / FSRS:** কোনো ডেটা, FSRS-6 ওয়েট, ফর্মুলা বা saved state ফিল্ড বদলানো হয়নি।
 
@@ -64,4 +64,12 @@
 - কাঞ্জি শিটের «যমজ কাঞ্জি» প্যানেলে বর্তমান কাঞ্জি একবারই দেখানো।
 - নতুন প্যালেট/বাটনে কনট্রাস্ট, মোবাইলে অনুভূমিক overflow না থাকা, পুরোনো saved state (localStorage/Firebase) লোড।
 
-বিল্ডার লাইভ সাইট test করেনি।
+## ৭. লাইভ টেস্টে পাওয়া বাগ ও ফিক্স (v145)
+মালিকের অনুরোধে লাইভ সাইট ব্রাউজারে খুলে মোবাইল (390×844) ও ডেস্কটপ (1280×800) পরীক্ষা করা হয়েছে:
+
+- **মোবাইল:** CTA → stat strip → hero → ভাঁজ ক্রম ঠিক; «শিখুন» ট্যাবে স্ক্রল করলে sticky ট্যাব বারের ওপরে ক্যানভাস/লেখা ভাসে না (`elementFromPoint` → `.sheet-tab-btn`, `z-index 20 > 3`); «তথ্য» ট্যাবের যমজ প্যানেলে বর্তমান কাঞ্জি `話` একবারই (৪টি আলাদা যমজ); কোনো কনসোল errors বা অনুভূমিক overflow নেই।
+- **ডেস্কটপ বাগ (v144):** `css/responsive.css`-এ ≥860px-এর পুরোনো `.view[data-view="home"]` grid (`grid-template-areas: head/account/hero/stats/srs/up/levels`) নতুন hybrid কাঠামোর সাথে মেলেনি — ফলে CTA বামে, fold summary ডানে, stat strip hero-র নিচে চলে গিয়েছিল।
+- **ফিক্স:** desktop Home-এ `display: block; max-width: 960px; margin-inline: auto` সেট করে CTA → stat strip → hero → fold ক্রম সব স্ক্রিনে নিশ্চিত করা হয়েছে; খোলা fold-এর ভেতর ≥860px-এ ২-কলাম bento গ্রিড (SRS, Life, account bar পূর্ণ প্রস্থ) প্রয়োগ। CDN-এ নতুন CSS পৌঁছাতে cache **v144 → v145** করা হয়েছে।
+- **পুনরায় যাচাই:** v145-এ `verify-ruby.js` (৩৭০৩/০) ও `verify-build.js` (সব চেক পাস, `cache145: true`) সফল; ডেস্কটপ Home-এ [`home-next-card`, `home-stat-strip stat-row`, `hero-card`, `home-more-fold`] ক্রম ও `scrollWidth == clientWidth` নিশ্চিত।
+
+বিল্ডার এখন লাইভ সাইটে উপরের সব পয়েন্ট পরীক্ষা করেছে; auditor-এর চূড়ান্ত যাচাই বাকি।

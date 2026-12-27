@@ -194,55 +194,47 @@
   }
 }
 
-/* ---------- Tablet: two-column home ---------- */
+/* ---------- Tablet/Desktop: Home hybrid keeps CTA → stats → hero → fold order ---------- */
 
 @media (min-width: 860px) {
   .view[data-view="home"] {
+    display: block;
+    max-width: 960px;
+    margin-inline: auto;
+  }
+
+  .view[data-view="home"] .home-next-card {
+    max-width: 720px;
+  }
+
+  /* Fold contents: 2-column bento on wide screens, in the exact named order */
+  .view[data-view="home"] .home-more-body {
     display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
-    grid-template-areas:
-      "head head"
-      "account account"
-      "hero progress"
-      "stats progress"
-      "srs srs"
-      "up levels";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px 22px;
     align-items: start;
   }
 
-  .view[data-view="home"] .home-head {
-    grid-area: head;
-    padding-bottom: 4px;
+  .view[data-view="home"] .home-more-body > .srs-card,
+  .view[data-view="home"] .home-more-body > .life-card,
+  .view[data-view="home"] .home-more-body > .home-account-bar {
+    grid-column: 1 / -1;
   }
 
-  .view[data-view="home"] .home-account-bar {
-    grid-area: account;
-    margin-bottom: 0;
-  }
-
-  .view[data-view="home"] .srs-card {
-    grid-area: srs;
+  .view[data-view="home"] .home-more-body > .srs-card,
+  .view[data-view="home"] .home-more-body > .life-card,
+  .view[data-view="home"] .home-more-body > .progress-card,
+  .view[data-view="home"] .home-more-body > .up-next-section,
+  .view[data-view="home"] .home-more-body > .levels-section {
     margin-top: 0;
   }
 
-  .view[data-view="home"] .hero-card {
-    grid-area: hero;
-  }
-
-  .view[data-view="home"] .stat-row {
-    grid-area: stats;
-    margin-top: 0;
-  }
-
-  .view[data-view="home"] .progress-card {
-    grid-area: progress;
+  .view[data-view="home"] .home-more-body > .progress-card {
     align-self: stretch;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
     gap: 18px;
-    margin-top: 0;
     padding: 24px;
   }
 
@@ -260,19 +252,6 @@
 
   .view[data-view="home"] .progress-copy p {
     font-size: 13px;
-  }
-
-  .view[data-view="home"] .up-next-section,
-  .view[data-view="home"] .levels-section {
-    margin-top: 0;
-  }
-
-  .view[data-view="home"] .up-next-section {
-    grid-area: up;
-  }
-
-  .view[data-view="home"] .levels-section {
-    grid-area: levels;
   }
 
   .view[data-view="home"] .hscroll {
