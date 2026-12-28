@@ -93,7 +93,7 @@ const PARTS_OF_SPEECH_CHIPS = PARTS_OF_SPEECH.filter((p, idx, arr) => arr.findIn
 function matchesWordPos(wordPosRaw, selectedPos) {
   if (selectedPos === "all") return true;
   const targets = WORD_POS_ALIASES[selectedPos] || [selectedPos];
-  const parts = String(wordPosRaw || "").split(";").map((s) => s.trim());
+  const parts = String(wordPosRaw || "").split(/[;,]/).map((s) => s.trim());
   return parts.some((p) => targets.includes(p));
 }
 const SITUATION_EXTRA = {
