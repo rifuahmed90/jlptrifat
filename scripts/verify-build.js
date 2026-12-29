@@ -570,7 +570,7 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache148 = indexHtml.includes("?v=148") && swJs.includes("kanji-dark-v148")
+step14Check.cache149 = indexHtml.includes("?v=149") && swJs.includes("kanji-dark-v149")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
@@ -582,7 +582,7 @@ if (step14Check.domainCount !== 7 || !step14Check.idsMatch || !step14Check.refCo
   || !step14Check.homeCard || !Object.values(step14Check.lifeView).every(Boolean)
   || !step14Check.srsReviewUsesExistingGradePath || step14Check.fsrsWeights !== 21
   || !step14Check.fsrsWeightsExact || !step14Check.srsShapeUntouched
-  || !step14Check.cache148 || !step14Check.lifeCss) {
+  || !step14Check.cache149 || !step14Check.lifeCss) {
   throw new Error("Step 14 check failed");
 }
 
@@ -635,7 +635,7 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache148 = indexHtml.includes("?v=148") && swJs.includes("kanji-dark-v148")
+step15Check.cache149 = indexHtml.includes("?v=149") && swJs.includes("kanji-dark-v149")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
@@ -651,7 +651,7 @@ if (step15Check.newWords !== 110 || step15Check.withPitch !== 60 || step15Check.
   || !perDomainOk || step15Check.meta.uniqueWords !== 605 || step15Check.meta.uniqueSentences !== 638
   || step15Check.meta.totalWords !== 624 || step15Check.meta.totalSentences !== 656
   || step15Check.jmdictRefCount !== 110 || !step15Check.jmdictLicenseOk
-  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache148) {
+  || !step15Check.aboutAttribution || !step15Check.aboutCountsUpdated || !step15Check.cache149) {
   throw new Error("Step 15 check failed");
 }
 
@@ -715,13 +715,13 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache148 = indexHtml.includes("?v=148") && swJs.includes("kanji-dark-v148")
+step19Check.cache149 = indexHtml.includes("?v=149") && swJs.includes("kanji-dark-v149")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
 if (step19Check.kanjiN54 !== 247 || step19Check.compiledNewNoteCount !== 247 || step19Check.compiledNoteWithLatin !== 0
   || step19Check.srcN5Exact !== 80 || step19Check.srcN4Exact !== 167
-  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache148) {
+  || step19Check.srcStoryWithDhoniN5 !== 4 || step19Check.srcStoryWithDhoniN4 !== 13 || !step19Check.cache149) {
   throw new Error("Step 19 story_note_bn check failed");
 }
 
@@ -969,7 +969,7 @@ const step35Check = vm.runInContext(`(() => {
 })()`, ctx);
 step35Check.dialogSingle = step35DialogCount === 1;
 step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
-step35Check.cache148 = step32IndexHtml.includes("?v=148") && swJs.includes("kanji-dark-v148")
+step35Check.cache149 = step32IndexHtml.includes("?v=149") && swJs.includes("kanji-dark-v149")
   && !step32IndexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("32. Step 35 Layers Check:", step35Check);
 if (!Object.values(step35Check).every(Boolean)) throw new Error("Step 35 check failed");
@@ -983,15 +983,16 @@ const s36RootStart = s36Styles.indexOf(":root {");
 const s36Root = s36Styles.slice(s36RootStart, s36Styles.indexOf("\n}", s36RootStart));
 const s36Body = s36Styles.slice(s36Styles.indexOf("\n}", s36RootStart));
 const s36Palette = [
-  "--bg: #11141A", "--surface: #181C24", "--surface-2: #202632", "--text: #E4E8F0",
-  "--muted: #8D97A8", "--primary: #7C93FF", "--primary-strong: #6379F5",
-  "--accent: #F2B34A", "--success: #5FD0A0", "--danger: #FF8080",
+  "--bg: #0F1420", "--bg-deep: #0B0F19", "--surface: #182033", "--surface-2: #202A42",
+  "--surface-3: #2B3754", "--text: #F4F6FB", "--muted: #AAB4C8",
+  "--primary: #8EA2FF", "--primary-strong: #6D84F5",
+  "--accent: #F5B84B", "--success: #62D29B", "--info: #38BDF8", "--danger: #FF7A7A",
   "--level-n5: #5FD0A0", "--level-n4: #5BC0EB", "--level-n3: #F2B34A",
   "--level-n2: #FF9A6B", "--level-n1: #FF7A8A"
 ].every((t) => s36Root.includes(t));
-const s36Theme = indexHtml.includes('<meta name="theme-color" content="#11141A" />')
-  && s36Manifest.includes('"theme_color": "#11141A"')
-  && s36Manifest.includes('"background_color": "#11141A"');
+const s36Theme = indexHtml.includes('<meta name="theme-color" content="#0F1420" />')
+  && s36Manifest.includes('"theme_color": "#0F1420"')
+  && s36Manifest.includes('"background_color": "#0F1420"');
 const s36Legacy = /143,\s*231,\s*198|95,\s*211,\s*172|#8fe7c6|#5fd3ac|rgba\(201,\s*197,\s*255|rgba\(124,\s*92,\s*255/;
 const s36NoLegacy = !s36Legacy.test(s36Styles + s36Resp + viewsJs + appJs + indexHtml);
 const s36NoBodyLiterals = !/rgba?\(\s*\d+|#[0-9a-fA-F]{3,8}\b/.test(s36Body);
@@ -1046,7 +1047,7 @@ const step36Check = {
   ...s36Home, ...s36Twin,
   palette: s36Palette, themeColor: s36Theme, noLegacyColors: s36NoLegacy, noBodyColorLiterals: s36NoBodyLiterals,
   buttonTokens: s36Button, tabsMin44: s36Tabs44, minFont11_5: s36MinFont, stickyAboveCanvas: s36StickyOk,
-  cache148: indexHtml.includes("?v=148") && swJs.includes("kanji-dark-v148")
+  cache149: indexHtml.includes("?v=149") && swJs.includes("kanji-dark-v149")
     && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144"),
 };
 console.log("33. Step 36 UI Polish Check:", step36Check);

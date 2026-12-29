@@ -5848,7 +5848,7 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
   width: 100%;
   padding: 13px 15px;
   border-radius: var(--radius-card);
-  background: linear-gradient(155deg, rgba(var(--level-n4-rgb), 0.92) 0%, rgba(var(--bg-rgb), 0.96) 100%);
+  background: linear-gradient(155deg, var(--surface-2) 0%, var(--surface) 100%);
   border: 1px solid rgba(var(--white-rgb), 0.08);
   box-shadow: 0 8px 22px rgba(var(--black-rgb), 0.24), inset 0 1px 0 rgba(var(--white-rgb), 0.05);
   text-align: left;
@@ -5858,7 +5858,7 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 .ref-entry:hover {
   transform: translateY(-2px);
   border-color: rgba(var(--success-rgb), 0.28);
-  background: linear-gradient(155deg, rgba(var(--level-n4-rgb), 0.96) 0%, rgba(var(--bg-rgb), 0.98) 100%);
+  background: linear-gradient(155deg, var(--surface-3) 0%, var(--surface-2) 100%);
   box-shadow: 0 12px 28px rgba(var(--black-rgb), 0.34), inset 0 1px 0 rgba(var(--white-rgb), 0.08);
 }
 
@@ -6311,14 +6311,14 @@ body[data-view="home"] .streak-pill {
   margin: 0 0 14px;
   padding: 12px 15px;
   border-radius: var(--radius-card);
-  background: linear-gradient(145deg, rgba(var(--level-n4-rgb), 0.92), rgba(var(--bg-rgb), 0.95));
+  background: linear-gradient(145deg, var(--surface-2), var(--surface));
   border: 1px solid rgba(var(--white-rgb), 0.08);
   box-shadow: 0 8px 20px rgba(var(--black-rgb), 0.22);
 }
 
 .home-account-bar.connected {
   border-color: rgba(var(--success-rgb), 0.24);
-  background: linear-gradient(145deg, rgba(var(--success-rgb), 0.55), rgba(var(--bg-rgb), 0.95));
+  background: linear-gradient(145deg, var(--surface-2), var(--surface));
 }
 
 .hab-user {
@@ -7070,7 +7070,7 @@ dialog.install-dialog::backdrop {
   margin-top: 14px;
   padding: 15px 16px;
   border-radius: var(--radius-card);
-  background: linear-gradient(155deg, rgba(var(--level-n4-rgb), 0.94), rgba(var(--bg-rgb), 0.96));
+  background: linear-gradient(155deg, var(--surface-2), var(--surface));
   border: 1px solid rgba(var(--white-rgb), 0.08);
   box-shadow: 0 10px 26px rgba(var(--black-rgb), 0.24);
   display: flex;

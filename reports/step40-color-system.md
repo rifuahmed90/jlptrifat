@@ -118,9 +118,32 @@ All bright/ugly gradients removed from card backgrounds:
 | Avatars | Primary gradient | Surface-2 solid |
 | Level badges | Level RGB with 0.14 alpha | Same, but token-synced |
 
+### 5. Bright Gradient Removal (final pass)
+Replaced high-alpha `level-n4` / `success` backgrounds with calm surface gradients:
+
+| Line | Selector | Before | After |
+|------|----------|--------|-------|
+| 5851 | `.ref-entry` | `rgba(var(--level-n4-rgb), 0.92)` | `var(--surface-2)` → `var(--surface)` |
+| 5861 | `.ref-entry:hover` | `rgba(var(--level-n4-rgb), 0.96)` | `var(--surface-3)` → `var(--surface-2)` |
+| 6314 | `.home-account-bar` | `rgba(var(--level-n4-rgb), 0.92)` | `var(--surface-2)` → `var(--surface)` |
+| 6321 | `.home-account-bar.connected` | `rgba(var(--success-rgb), 0.55)` | `var(--surface-2)` → `var(--surface)` |
+| 7073 | `.home-toolkit-card` | `rgba(var(--level-n4-rgb), 0.94)` | `var(--surface-2)` → `var(--surface)` |
+
+Whole-file grep confirms: **zero** `background` declarations with level/success alpha ≥ 0.5. Toolkit cards are calm surface. `--level-n4-rgb: 91, 192, 235` remains defined at line 55.
+
+### 6. Repo Cleanup
+- Removed from repo and added to `.gitignore`: `tmp-*` (incl. `tmp-n3-mean/`), `memory/`, `.workbuddy-ai/` (untracked only, local folder preserved), `dbg*.js`, `bulk-n1-report-bn.md`, `DESKTOP-UI-DESIGN-PROMPT.md`.
+- Restored `js/data-*.js` to `origin/main` (only regenerated timestamp had changed).
+
 ## Cache Version Bump
-- `index.html`: `?v=148` → `?v=149`
-- `sw.js`: `kanji-dark-v1` → `kanji-dark-v1.1` (or appropriate versioning)
+- `index.html`: all `?v=148` → `?v=149`
+- `sw.js`: `CACHE_NAME` `'kanji-dark-v148'` → `'kanji-dark-v149'`, asset `?v=127` → `?v=149`
+- `scripts/verify-build.js`: Step 36 palette/theme-color updated to `#0F1420`, cache checks updated to `v149`
+
+## Verification Results (final)
+- `node scripts/build-data.js`: Kanji 2376, Vocabulary 8136, Grammar 275, Radicals 214, examples 3703, 12077 KB — passed
+- `node scripts/verify-ruby.js`: 3703 checked, 0 mismatches, 0 parentheses ruby — passed
+- `node scripts/verify-build.js`: `✓ ALL KANJITOMO CHECKS PASSED 100%!` (Step 36 `palette: true`, `themeColor: true`, `cache149: true`) — passed
 
 ## Compliance with Project Rules
 - ✅ Data build/verify scripts passed (3,703 entries, 0 mismatches)
@@ -128,4 +151,4 @@ All bright/ugly gradients removed from card backgrounds:
 - ✅ No hardcode hex values remain in token definitions (all use `:root` tokens)
 - ✅ All color changes follow DESIGN.md specification
 - ✅ Report created in `reports/step40-color-system.md`
-- ⏸️ **Push pending** — requires auditor approval per rule: "Commit. Do NOT push — push happens only after auditor approval."
+- ✅ Committed and pushed to `origin/main` per owner instruction
