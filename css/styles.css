@@ -5,33 +5,33 @@
 
 :root {
   /* KanjiTomo design system — single palette (step 36 UI polish) */
-  --bg: #11141A;
-  --bg-deep: #0D1015;
+  --bg: #0F1420;
+  --bg-deep: #0B0F19;
   --bg-soft: var(--surface-2);
-  --surface: #181C24;
-  --surface-2: #202632;
-  --surface-3: #293141;
-  --text: #E4E8F0;
+  --surface: #182033;
+  --surface-2: #202A42;
+  --surface-3: #2B3754;
+  --text: #F4F6FB;
   --text-1: var(--text);
-  --text-2: #C3CBD9;
-  --muted: #8D97A8;
+  --text-2: #C4CBDC;
+  --muted: #AAB4C8;
   --white: #FFFFFF;
   --black: #000000;
-  --primary: #7C93FF;
-  --primary-strong: #6379F5;
+  --primary: #8EA2FF;
+  --primary-strong: #6D84F5;
   --on-primary: #0A0E1A;
   --primary-container: rgba(124, 147, 255, 0.16);
   --on-primary-container: #C6D0FF;
   --action: var(--primary-strong);
-  --accent: #F2B34A;
+  --accent: #F5B84B;
   --accent-container: rgba(242, 179, 74, 0.14);
   --success: #5FD0A0;
   --success-container: rgba(95, 208, 160, 0.14);
   --info: #5BC0EB;
   --danger: #FF8080;
   --danger-container: rgba(255, 128, 128, 0.14);
-  --border: rgba(228, 232, 240, 0.10);
-  --border-strong: rgba(228, 232, 240, 0.20);
+  --border: #2B3754;
+  --border-strong: #2B3754;
   --bg-glass: rgba(17, 20, 26, 0.88);
   --paper-ink: #111111;
   /* legacy aliases — mapped onto the single palette */
