@@ -24,11 +24,11 @@
   --on-primary-container: #C6D0FF;
   --action: var(--primary-strong);
   --accent: #F5B84B;
-  --accent-container: rgba(242, 179, 74, 0.14);
-  --success: #5FD0A0;
-  --success-container: rgba(95, 208, 160, 0.14);
-  --info: #5BC0EB;
-  --danger: #FF8080;
+  --accent-container: #3A2A12;
+  --success: #62D29B;
+  --success-container: rgba(96, 210, 155, 0.14);
+  --info: #38BDF8;
+  --danger: #FF7A7A;
   --danger-container: rgba(255, 128, 128, 0.14);
   --border: #2B3754;
   --border-strong: #2B3754;
@@ -141,10 +141,7 @@ body {
   overflow-x: hidden;
   position: relative;
   min-height: 100dvh;
-  background:
-    radial-gradient(900px 520px at 12% -8%, rgba(var(--success-rgb), 0.11), transparent 62%),
-    radial-gradient(760px 520px at 108% 8%, rgba(var(--primary-rgb), 0.08), transparent 62%),
-    var(--bg-deep);
+  background: var(--bg-deep);
   color: var(--text);
   font-family: "BnDigits", "Outfit", var(--font-bn), var(--font-jp), system-ui, -apple-system, sans-serif;
   font-size: 15px;
@@ -699,7 +696,7 @@ button:focus-visible {
   border-radius: var(--radius-xl);
   border: 1px solid var(--border);
   background:
-    radial-gradient(120% 130% at 100% 0%, rgba(var(--primary-rgb), 0.15), transparent 56%),
+    radial-gradient(120% 130% at 100% 0%, rgba(var(--navy-rgb), 0.08), transparent 56%),
     linear-gradient(160deg, var(--surface-2) 0%, var(--bg) 62%);
   box-shadow: 0 20px 44px rgba(var(--black-rgb), 0.25);
 }
@@ -1414,8 +1411,9 @@ button:focus-visible {
   height: 152px;
   border-radius: var(--radius-card);
   border: 1px solid rgba(var(--success-rgb), 0.18);
-  background: radial-gradient(120% 120% at 30% 10%, rgba(var(--success-rgb), 0.12) 0%, rgba(var(--level-n4-rgb), 0.12) 70%);
-  box-shadow: inset 0 0 44px rgba(var(--success-rgb), 0.05), 0 22px 46px rgba(var(--black-rgb), 0.38);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 0 44px rgba(var(--black-rgb), 0.05), 0 22px 46px rgba(var(--black-rgb), 0.38);
   font-family: var(--font-jp);
   font-size: 88px;
   font-weight: 600;
@@ -1518,7 +1516,7 @@ button:focus-visible {
   padding: 15px 16px;
   border-radius: var(--radius-card);
   border: 1px solid rgba(var(--primary-rgb), 0.15);
-  background: linear-gradient(150deg, rgba(var(--primary-rgb), 0.09), rgba(var(--primary-rgb), 0.02));
+  background: var(--surface);
 }
 
 .example-card .eyebrow {

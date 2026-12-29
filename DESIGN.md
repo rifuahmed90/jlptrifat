@@ -30,9 +30,13 @@
 | `--action` | `#465BD8` | প্রাইমারি বাটনের ব্যাকগ্রাউন্ড |
 | `--accent` | `#F5B84B` | streak pill, warning, highlight (আম্বার) |
 | `--accent-container` | `#3A2A12` | amber pill-র ভিত্তি |
+| `--navy` | `#081522` | হERO section deep background, primary surface |
 | `--success` | `#62D29B` | সঠিক উত্তর, complete |
 | `--danger` | `#FF7A7A` | ভুল উত্তর, delete |
 | `--info` | `#38BDF8` | info/level tag (N4-এর মতো sky) |
+
+**নੌভি টোকেন (`--navy`) aclaration:**
+`--navy (#081522)` হলো হERO সেকশন বা পূর্ণ صفحه ব্যাকগ্রাউন্ডের গভার সারফেস কালার। এটি `--bg-deep` এর darker ভার্সন, bright accent নয়। সIlluminate intentional depth খুঁজে পাওয়ার জন্য ব্যবহার করা হয়, brightness বা accent হিসেবে নয়।--
 
 পুরনো mint/amber/lav/coral টোকেনের জায়গায় এই টোকেন — পুরনো নাম থাকবে alias
 (যাতে বাকি সেকশনগুলো এখনই না ভাঙে), ধাপে ধাপে বদলে দেওয়া হবে।

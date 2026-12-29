@@ -1,0 +1,100 @@
+k_n3_0012 | 回 | ঘোরা, বার (টাইমস) | カイ, エ | まわ.る, -まわ.る, -まわ.り, まわ.す, -まわ.す, まわ.し-, -まわ.し, もとお.る, か.える | 囗 | ||OJLPT|| | カイ,エ | まわ.る,-まわ.る,-まわ.り,まわ.す,-まわ.す,まわ.し-,-まわ.し,もとお.る,か.える | 囗 | -times;round;game;revolve;counter for occurrences
+k_n3_0013 | 選 | বাছাই করা, নির্বাচন | セン | えら.ぶ, え.る, よ.る | 辵 | ||OJLPT|| | セン | えら.ぶ,え.る,よ.る | 辵 | elect;select;choose;prefer
+k_n3_0014 | 米 | চাল, আমেরিকা, মিটার | ベイ, マイ, メエトル | こめ, よね | 米 | ||OJLPT|| | ベイ,マイ,メエトル | こめ,よね | 米 | rice;USA;metre
+k_n3_0016 | 関 | সম্পর্কিত, সংযোগ | カン | せき, -ぜき, かか.わる, からくり, かんぬき | 門 | ||OJLPT|| | カン | せき,-ぜき,かか.わる,からくり,かんぬき | 門 | connection;barrier;gateway;involve;concerning
+k_n3_0031 | 的 | লক্ষ্য, -মূলক | テキ | まと | 白 | ||OJLPT|| | テキ | まと | 白 | bull's eye;mark;target;object;adjective ending
+k_n3_0119 | 職 | চাকরি, পেশা, কাজ | ショク, ソク |  | 耳 | ||OJLPT|| | ショク,ソク |  | 耳 | post;employment;work
+k_n3_0120 | 与 | দেওয়া, প্রদান করা | ヨ | あた.える, あずか.る, くみ.する, ともに | 一 | ||OJLPT|| | ヨ | あた.える,あずか.る,くみ.する,ともに | 一 | bestow;participate in;give;award;impart;provide;cause;gift;godsend
+k_n3_0121 | 供 | প্রদান, সহচর, সাথে | キョウ, ク, クウ, グ | そな.える, とも, -ども | 人 | ||OJLPT|| | キョウ,ク,クウ,グ | そな.える,とも,-ども | 人 | submit;offer;present;serve (meal);accompany
+k_n3_0122 | 可 | সম্ভব, অনুমোদন | カ, コク | -べ.き, -べ.し | 口 | ||OJLPT|| | カ,コク | -べ.き,-べ.し | 口 | can;passable;approval
+k_n3_0124 | 構 | গঠন, পরোয়া করা | コウ | かま.える, かま.う | 木 | ||OJLPT|| | コウ | かま.える,かま.う | 木 | posture;stance;appearance;build;set up
+k_n3_0125 | 割 | ভাগ করা, অনুপাত, ভাঙ্গা | カツ | わ.る, わり, わ.り, わ.れる, さ.く | 刀 | ||OJLPT|| | カツ | わ.る,わり,わ.り,わ.れる,さ.く | 刀 | proportion;comparatively;divide;cut;separate;split
+k_n3_0126 | 身 | শরীর, ব্যক্তি, নিজের | シン | み | 身 | ||OJLPT|| | シン | み | 身 | somebody;person;one's station in life
+k_n3_0127 | 費 | খরচ, ব্যয় | ヒ | つい.やす, つい.える | 貝 | ||OJLPT|| | ヒ | つい.やす,つい.える | 貝 | expense;cost;spend;consume;waste
+k_n3_0128 | 付 | সংযুক্ত করা, লাগানো | フ | つ.ける, -つ.ける, -づ.ける, つ.け, つ.け-, -つ.け, -づ.け, -づけ, つ.く, -づ.く, つ.き, -つ.き, -つき, -づ.き, -づき | 人 | ||OJLPT|| | フ | つ.ける,-つ.ける,-づ.ける,つ.け,つ.け-,-つ.け,-づ.け,-づけ,つ.く,-づ.く,つ.き,-つ.き,-つき,-づ.き,-づき | 人 | adhere;attach;refer to;append
+k_n3_0129 | 由 | কারণ, উৎস, দ্বারা/মাধ্যমে | ユ, ユウ, ユイ | よし, よ.る | 田 | ||OJLPT|| | ユ,ユウ,ユイ | よし,よ.る | 田 | wherefore;a reason
+k_n3_0130 | 説 | ব্যাখ্যা, তত্ত্ব, কথা | セツ, ゼイ | と.く | 言 | ||OJLPT|| | セツ,ゼイ | と.く | 言 | opinion;theory;explanation;rumor
+k_n3_0131 | 難 | কঠিন, বিপদ, দুর্যোগ | ナン | かた.い, -がた.い, むずか.しい, むづか.しい, むつか.しい, -にく.い | 隹 | ||OJLPT|| | ナン | かた.い,-がた.い,むずか.しい,むづか.しい,むつか.しい,-にく.い | 隹 | difficult;impossible;trouble;accident;defect
+k_n3_0132 | 優 | উত্তম, সদয়, অভিনেতা | ユウ, ウ | やさ.しい, すぐ.れる, まさ.る | 人 | ||OJLPT|| | ユウ,ウ | やさ.しい,すぐ.れる,まさ.る | 人 | tenderness;excel;surpass;actor;superiority;gentleness
+k_n3_0133 | 夫 | স্বামী, পুরুষ | フ, フウ, ブ | おっと, それ | 大 | ||OJLPT|| | フ,フウ,ブ | おっと,それ | 大 | husband;man
+k_n3_0134 | 収 | আয়, সংগ্রহ করা, মেটানো | シュウ | おさ.める, おさ.まる | 又 | ||OJLPT|| | シュウ | おさ.める,おさ.まる | 又 | income;obtain;reap;pay;supply;store
+k_n3_0135 | 断 | প্রত্যাখ্যান, বিচ্ছিন্ন, সিদ্ধান্ত | ダン | た.つ, ことわ.る, さだ.める | 斤 | ||OJLPT|| | ダン | た.つ,ことわ.る,さだ.める | 斤 | severance;decline;refuse;apologize;warn;dismiss;prohibit;decision;judgement;cutting
+k_n3_0136 | 石 | পাথর | セキ, シャク, コク | いし | 石 | ||OJLPT|| | セキ,シャク,コク | いし | 石 | stone
+k_n3_0137 | 違 | পার্থক্য, ভুল হওয়া, অমিল | イ | ちが.う, ちが.い, ちが.える, -ちが.える, たが.う, たが.える | 辵 | ||OJLPT|| | イ | ちが.う,ちが.い,ちが.える,-ちが.える,たが.う,たが.える | 辵 | difference;differ
+k_n3_0138 | 消 | মুছে ফেলা, নিভিয়ে ফেলা | ショウ | き.える, け.す | 水 | ||OJLPT|| | ショウ | き.える,け.す | 水 | extinguish;blow out;turn off;neutralize;cancel
+k_n3_0139 | 神 | ঈশ্বর, দেবতা | シン, ジン | かみ, かん-, こう- | 示 | ||OJLPT|| | シン,ジン | かみ,かん-,こう- | 示 | gods;mind;soul
+k_n3_0140 | 番 | নম্বর, পালা, পাহারা | バン | つが.い | 田 | ||OJLPT|| | バン | つが.い | 田 | turn;number in a series
+k_n3_0141 | 規 | নিয়ম, মান, শৃঙ্খলা | キ |  | 見 | ||OJLPT|| | キ |  | 見 | standard;measure
+k_n3_0142 | 術 | কৌশল, শিল্প, বিদ্যা | ジュツ | すべ | 行 | ||OJLPT|| | ジュツ | すべ | 行 | art;technique;skill;means;trick;resources;magic
+k_n3_0143 | 備 | প্রস্তুতি, সজ্জিত করা | ビ | そな.える, そな.わる, つぶさ.に | 人 | ||OJLPT|| | ビ | そな.える,そな.わる,つぶさ.に | 人 | equip;provision;preparation
+k_n3_0144 | 宅 | বাড়ি, বাসস্থান | タク |  | 宀 | ||OJLPT|| | タク |  | 宀 | home;house;residence;our house;my husband
+k_n3_0145 | 害 | ক্ষতি, আঘাত, অপকার | ガイ |  | 宀 | ||OJLPT|| | ガイ |  | 宀 | harm;injury
+k_n3_0146 | 配 | বণ্টন/বিতরণ করা, সাজানো, জীবনসঙ্গী | ハイ | くば.る | 酉 | ||OJLPT|| | ハイ | くば.る | 酉 | distribute;spouse;exile;rationing
+k_n3_0147 | 警 | সতর্কতা, পুলিশ | ケイ | いまし.める | 言 | ||OJLPT|| | ケイ | いまし.める | 言 | admonish;commandment
+k_n3_0148 | 育 | লালন-পালন, শিক্ষা | イク | そだ.つ, そだ.ち, そだ.てる, はぐく.む | 肉 | ||OJLPT|| | イク | そだ.つ,そだ.ち,そだ.てる,はぐく.む | 肉 | bring up;grow up;raise;rear
+k_n3_0149 | 席 | আসন, বসার জায়গা | セキ | むしろ | 巾 | ||OJLPT|| | セキ | むしろ | 巾 | seat;mat;occasion;place
+k_n3_0150 | 訪 | পরিদর্শন, দেখা করা | ホウ | おとず.れる, たず.ねる, と.う | 言 | ||OJLPT|| | ホウ | おとず.れる,たず.ねる,と.う | 言 | call on;visit;look up;offer sympathy
+k_n3_0151 | 乗 | চড়া, আরোহণ করা | ジョウ, ショウ | の.る, -の.り, の.せる | 丿 | ||OJLPT|| | ジョウ,ショウ | の.る,-の.り,の.せる | 丿 | ride;power;multiplication;record;counter for vehicles;board;mount;join
+k_n3_0152 | 残 | অবশিষ্ট, থেকে যাওয়া | ザン, サン | のこ.る, のこ.す, そこな.う, のこ.り | 歹 | ||OJLPT|| | ザン,サン | のこ.る,のこ.す,そこな.う,のこ.り | 歹 | remainder;leftover;balance
+k_n3_0153 | 想 | চিন্তা, কল্পনা, ধারণা | ソウ, ソ | おも.う | 心 | ||OJLPT|| | ソウ,ソ | おも.う | 心 | idea;thought;conception;think
+k_n3_0154 | 声 | কণ্ঠস্বর, শব্দ | セイ, ショウ | こえ, こわ- | 士 | ||OJLPT|| | セイ,ショウ | こえ,こわ- | 士 | voice
+k_n3_0155 | 念 | ধ্যান, অনুভূতি, ইচ্ছা | ネン |  | 心 | ||OJLPT|| | ネン |  | 心 | wish;sense;idea;thought;feeling;desire;attention
+k_n3_0156 | 助 | সাহায্য করা, বাঁচানো | ジョ | たす.ける, たす.かる, す.ける, すけ | 力 | ||OJLPT|| | ジョ | たす.ける,たす.かる,す.ける,すけ | 力 | help;rescue;assist
+k_n3_0157 | 労 | শ্রম, পরিশ্রম, ক্লান্তি | ロウ | ろう.する, いたわ.る, いた.ずき, ねぎら, つか.れる, ねぎら.う | 力 | ||OJLPT|| | ロウ | ろう.する,いたわ.る,いた.ずき,ねぎら,つか.れる,ねぎら.う | 力 | labor;thank for;reward for;toil;trouble
+k_n3_0158 | 例 | উদাহরণ, নমুনা | レイ | たと.える | 人 | ||OJLPT|| | レイ | たと.える | 人 | example;custom;usage;precedent
+k_n3_0159 | 然 | এমন, এরকম, তবে/কিন্তু | ゼン, ネン | しか, しか.り, しか.し, さ | 火 | ||OJLPT|| | ゼン,ネン | しか,しか.り,しか.し,さ | 火 | sort of thing;so;if so;in that case;well
+k_n3_0160 | 限 | সীমা, সীমাবদ্ধতা | ゲン | かぎ.る, かぎ.り, -かぎ.り | 阜 | ||OJLPT|| | ゲン | かぎ.る,かぎ.り,-かぎ.り | 阜 | limit;restrict;to best of ability
+k_n3_0161 | 追 | তাড়া করা, অনুসরণ করা | ツイ | お.う | 辵 | ||OJLPT|| | ツイ | お.う | 辵 | chase;drive away;follow;pursue;meanwhile
+k_n3_0162 | 商 | ব্যবসা, বাণিজ্য | ショウ | あきな.う | 口 | ||OJLPT|| | ショウ | あきな.う | 口 | make a deal;selling;dealing in;merchant
+k_n3_0163 | 葉 | পাতা, পত্র | ヨウ | は | 艸 | ||OJLPT|| | ヨウ | は | 艸 | leaf;plane;lobe;needle;blade;spear;counter for flat things;fragment;piece
+k_n3_0164 | 伝 | পৌঁছে দেওয়া, জানানো, ঐতিহ্য/কিংবদন্তি | デン, テン | つた.わる, つた.える, つた.う, つだ.う, -づた.い, つて | 人 | ||OJLPT|| | デン,テン | つた.わる,つた.える,つた.う,つだ.う,-づた.い,つて | 人 | transmit;go along;walk along;follow;report;communicate;legend;tradition
+k_n3_0165 | 働 | কাজ করা, পরিশ্রম করা | ドウ | はたら.く | 人 | ||OJLPT|| | ドウ | はたら.く | 人 | work;(kokuji)
+k_n3_0166 | 形 | আকৃতি, রূপ, চেহারা | ケイ, ギョウ | かた, -がた, かたち, なり | 彡 | ||OJLPT|| | ケイ,ギョウ | かた,-がた,かたち,なり | 彡 | shape;form;style
+k_n3_0167 | 景 | দৃশ্য, পরিবেশ, দৃশ্যপট | ケイ |  | 日 | ||OJLPT|| | ケイ |  | 日 | scenery;view
+k_n3_0168 | 落 | পড়া, ঝরে যাওয়া, ফেলে দেওয়া | ラク | お.ちる, お.ち, お.とす | 艸 | ||OJLPT|| | ラク | お.ちる,お.ち,お.とす | 艸 | fall;drop;come down;village;hamlet
+k_n3_0169 | 好 | পছন্দ করা, ভালো লাগা | コウ | この.む, す.く, よ.い, い.い | 女 | ||OJLPT|| | コウ | この.む,す.く,よ.い,い.い | 女 | fond;pleasing;like something
+k_n3_0170 | 退 | পিছু হটা, পদত্যাগ, অবসর | タイ | しりぞ.く, しりぞ.ける, ひ.く, の.く, の.ける, ど.く | 辵 | ||OJLPT|| | タイ | しりぞ.く,しりぞ.ける,ひ.く,の.く,の.ける,ど.く | 辵 | retreat;withdraw;retire;resign;repel;expel;reject
+k_n3_0171 | 頭 | মাথা, প্রধান, নেতা | トウ, ズ, ト | あたま, かしら, -がしら, かぶり | 頁 | ||OJLPT|| | トウ,ズ,ト | あたま,かしら,-がしら,かぶり | 頁 | head;counter for large animals
+k_n3_0172 | 負 | পরাজিত হওয়া, বহন করা | フ | ま.ける, ま.かす, お.う | 貝 | ||OJLPT|| | フ | ま.ける,ま.かす,お.う | 貝 | defeat;negative;-;minus;bear;owe;assume a responsibility
+k_n3_0173 | 渡 | পার হওয়া, হস্তান্তর করা | ト | わた.る, -わた.る, わた.す | 水 | ||OJLPT|| | ト | わた.る,-わた.る,わた.す | 水 | transit;ford;ferry;cross;import;deliver;diameter;migrate
+k_n3_0174 | 失 | হারানো, ক্ষতি, ভুল | シツ | うしな.う, う.せる | 大 | ||OJLPT|| | シツ | うしな.う,う.せる | 大 | lose;error;fault;disadvantage;loss
+k_n3_0175 | 差 | পার্থক্য, ব্যবধান | サ | さ.す, さ.し | 工 | ||OJLPT|| | サ | さ.す,さ.し | 工 | distinction;difference;variation;discrepancy;margin;balance
+k_n3_0176 | 末 | শেষ, প্রান্ত, ভবিষ্যত | マツ, バツ | すえ, うら, うれ | 木 | ||OJLPT|| | マツ,バツ | すえ,うら,うれ | 木 | end;close;tip;powder;posterity
+k_n3_0177 | 守 | রক্ষা করা, পাহারা দেওয়া | シュ, ス | まも.る, まも.り, もり, -もり, かみ | 宀 | ||OJLPT|| | シュ,ス | まも.る,まも.り,もり,-もり,かみ | 宀 | guard;protect;defend;obey
+k_n3_0178 | 若 | তরুণ, যুবক, যদি | ジャク, ニャク, ニャ | わか.い, わか-, も.しくわ, も.し, も.しくは, ごと.し | 艸 | ||OJLPT|| | ジャク,ニャク,ニャ | わか.い,わか-,も.しくわ,も.し,も.しくは,ごと.し | 艸 | young;if;perhaps;possibly;low number;immature
+k_n3_0179 | 種 | বীজ, প্রজাতি, ধরন | シュ | たね, -ぐさ | 禾 | ||OJLPT|| | シュ | たね,-ぐさ | 禾 | species;kind;class;variety;seed
+k_n3_0180 | 美 | সুন্দর, সৌন্দর্য | ビ, ミ | うつく.しい | 羊 | ||OJLPT|| | ビ,ミ | うつく.しい | 羊 | beauty;beautiful
+k_n3_0181 | 命 | জীবন, আদেশ, ভাগ্য | メイ, ミョウ | いのち | 口 | ||OJLPT|| | メイ,ミョウ | いのち | 口 | fate;command;decree;destiny;life;appoint
+k_n3_0182 | 福 | ভাগ্য, সুখ, কল্যাণ | フク |  | 示 | ||OJLPT|| | フク |  | 示 | blessing;fortune;luck;wealth
+k_n3_0183 | 望 | আশা, আকাঙ্ক্ষা, দেখা | ボウ, モウ | のぞ.む, もち | 月 | ||OJLPT|| | ボウ,モウ | のぞ.む,もち | 月 | ambition;full moon;hope;desire;aspire to;expect
+k_n3_0184 | 非 | ভুল, অন্যায়, অ- | ヒ | あら.ず | 非 | ||OJLPT|| | ヒ | あら.ず | 非 | un-;mistake;negative;injustice;non-
+k_n3_0185 | 観 | পর্যবেক্ষণ, দেখা, দৃষ্টিভঙ্গি | カン | み.る, しめ.す | 見 | ||OJLPT|| | カン | み.る,しめ.す | 見 | outlook;look;appearance;condition;view
+k_n3_0186 | 察 | তদন্ত, অনুমান, বোঝা | サツ |  | 宀 | ||OJLPT|| | サツ |  | 宀 | guess;presume;surmise;judge;understand
+k_n3_0187 | 段 | ধাপ, সিঁড়ি, পর্যায় | ダン, タン |  | 殳 | ||OJLPT|| | ダン,タン |  | 殳 | grade;steps;stairs
+k_n3_0188 | 横 | পাশ, আনুভূমিক, চওড়া | オウ | よこ | 木 | ||OJLPT|| | オウ | よこ | 木 | sideways;side;horizontal;width;woof;unreasonable;perverse
+k_n3_0189 | 深 | গভীর, নিবিড় | シン | ふか.い, -ぶか.い, ふか.まる, ふか.める, み- | 水 | ||OJLPT|| | シン | ふか.い,-ぶか.い,ふか.まる,ふか.める,み- | 水 | deep;heighten;intensify;strengthen
+k_n3_0190 | 申 | বলা (নম্র), আবেদন করা | シン | もう.す, もう.し-, さる | 田 | ||OJLPT|| | シン | もう.す,もう.し-,さる | 田 | have the honor to;sign of the monkey;3-5PM;ninth sign of Chinese zodiac
+k_n3_0191 | 様 | মহাশয়/মহাশয়া, ধরন, রূপ | ヨウ, ショウ | さま, さん | 木 | ||OJLPT|| | ヨウ,ショウ | さま,さん | 木 | Esq.;way;manner;situation;polite suffix
+k_n3_0192 | 財 | সম্পদ, অর্থ, সম্পত্তি | ザイ, サイ, ゾク | たから | 貝 | ||OJLPT|| | ザイ,サイ,ゾク | たから | 貝 | property;money;wealth;assets
+k_n3_0193 | 港 | বন্দর | コウ | みなと | 水 | ||OJLPT|| | コウ | みなと | 水 | harbor
+k_n3_0194 | 識 | জ্ঞান, সচেতনতা, চেনা | シキ | し.る, しる.す | 言 | ||OJLPT|| | シキ | し.る,しる.す | 言 | discriminating;know;write
+k_n3_0195 | 呼 | ডাকা, ডেকে আনা, শ্বাস ছাড়া | コ | よ.ぶ | 口 | ||OJLPT|| | コ | よ.ぶ | 口 | call;call out to;invite
+k_n3_0196 | 達 | পৌঁছানো, দক্ষ, বহুবচন (-রা) | タツ, ダ | -たち | 辵 | ||OJLPT|| | タツ,ダ | -たち | 辵 | accomplished;reach;arrive;attain
+k_n3_0197 | 良 | ভালো, উত্তম | リョウ | よ.い, -よ.い, い.い, -い.い | 艮 | ||OJLPT|| | リョウ | よ.い,-よ.い,い.い,-い.い | 艮 | good;pleasing;skilled
+k_n3_0198 | 候 | আবহাওয়া, লক্ষণ, ঋতু | コウ | そうろう | 人 | ||OJLPT|| | コウ | そうろう | 人 | climate;season;weather;wait for;expect
+k_n3_0199 | 程 | মাত্রা, পরিমাণ, প্রায়/নাগাদ | テイ | ほど, -ほど | 禾 | ||OJLPT|| | テイ | ほど,-ほど | 禾 | extent;degree;law;formula;distance;limits;amount
+k_n3_0200 | 満 | পূর্ণ, তৃপ্ত, ভরাট | マン, バン | み.ちる, み.つ, み.たす | 水 | ||OJLPT|| | マン,バン | み.ちる,み.つ,み.たす | 水 | full;fullness;enough;satisfy
+k_n3_0201 | 敗 | পরাজয়, ব্যর্থতা | ハイ | やぶ.れる | 攴 | ||OJLPT|| | ハイ | やぶ.れる | 攴 | failure;defeat;reversal
+k_n3_0202 | 値 | মান, মূল্য, দাম | チ | ね, あたい | 人 | ||OJLPT|| | チ | ね,あたい | 人 | price;cost;value
+k_n3_0203 | 突 | খোঁচা/ছিদ্র করা, ধাক্কা দেওয়া, হঠাৎ | トツ, カ | つ.く | 穴 | ||OJLPT|| | トツ,カ | つ.く | 穴 | stab;protruding;thrust;pierce;prick;collision;sudden
+k_n3_0204 | 光 | আলো, উজ্জ্বলতা | コウ | ひか.る, ひかり | 儿 | ||OJLPT|| | コウ | ひか.る,ひかり | 儿 | ray;light
+k_n3_0205 | 路 | পথ, রাস্তা | ロ, ル | -じ, みち | 足 | ||OJLPT|| | ロ,ル | -じ,みち | 足 | path;route;road;distance
+k_n3_0206 | 科 | বিভাগ, বিষয়/শাখা, পাঠ্যক্রম | カ |  | 禾 | ||OJLPT|| | カ |  | 禾 | department;course;section
+k_n3_0207 | 積 | জমে থাকা, স্তূপ করা | セキ | つ.む, -づ.み, つ.もる, つ.もり | 禾 | ||OJLPT|| | セキ | つ.む,-づ.み,つ.もる,つ.もり | 禾 | volume;product (x*y);acreage;contents;pile up;stack;load;amass
+k_n3_0208 | 他 | অন্যান্য, অপর | タ | ほか | 人 | ||OJLPT|| | タ | ほか | 人 | other;another;the others
+k_n3_0209 | 処 | ব্যবস্থা নেওয়া, স্থান | ショ | ところ, -こ, お.る | 几 | ||OJLPT|| | ショ | ところ,-こ,お.る | 几 | dispose;manage;deal with;sentence;condemn;act;behave;place
+k_n3_0210 | 太 | মোটা, পুরু, বড়/মহা- | タイ, タ | ふと.い, ふと.る | 大 | ||OJLPT|| | タイ,タ | ふと.い,ふと.る | 大 | plump;thick;big around
+k_n3_0211 | 客 | অতিথি, গ্রাহক, খদ্দের | キャク, カク |  | 宀 | ||OJLPT|| | キャク,カク |  | 宀 | guest;visitor;customer;client
+k_n3_0212 | 否 | না, অস্বীকার, নেতিবাচক | ヒ | いな, いや | 口 | ||OJLPT|| | ヒ | いな,いや | 口 | negate;no;noes;refuse;decline;deny
+k_n3_0213 | 師 | শিক্ষক, ওস্তাদ, বিশেষজ্ঞ | シ | いくさ | 巾 | ||OJLPT|| | シ | いくさ | 巾 | expert;teacher;master;model;exemplar;army (incl. counter);war
+k_n3_0214 | 登 | আরোহণ করা, চড়া | トウ, ト, ドウ, ショウ, チョウ | のぼ.る, あ.がる | 癶 | ||OJLPT|| | トウ,ト,ドウ,ショウ,チョウ | のぼ.る,あ.がる | 癶 | ascend;climb up

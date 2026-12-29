@@ -2,14 +2,15 @@
    KanjiTomo — app state, quiz engine and interactions
    ========================================================= */
 
-/* Single palette tokens for Canvas/SVG (mirrors css/styles.css :root, step 36) */
+/* Single palette tokens for Canvas/SVG (mirrors css/styles.css :root, step 40) */
 const UI_PALETTE = Object.freeze({
-  bg: "#11141A", surface: "#181C24", surface2: "#202632",
-  text: "#E4E8F0", muted: "#8D97A8",
-  primary: "#7C93FF", primaryStrong: "#6379F5",
-  accent: "#F2B34A", success: "#5FD0A0", danger: "#FF8080",
+  bg: "#0F1420", surface: "#182033", surface2: "#202A42",
+  text: "#F4F6FB", muted: "#AAB4C8",
+  primary: "#8EA2FF", primaryStrong: "#6D84F5",
+  accent: "#F5B84B", success: "#62D29B", danger: "#FF7A7A",
   levelN5: "#5FD0A0", levelN4: "#5BC0EB", levelN3: "#F2B34A", levelN2: "#FF9A6B", levelN1: "#FF7A8A",
-  successGlow: "rgba(95, 208, 160, 0.35)",
+  navy: "#081522",
+  successGlow: "rgba(96, 210, 155, 0.1)",  // reduced alpha
   paperInk: "#111111", paperMid: "#222222", paperLine: "#333333", paperSub: "#444444",
   paperLight: "#555555", paperFaint: "#666666", paperGray: "#c4c8ce", paperBorder: "#e0e4e8",
   white: "#ffffff", black: "#000000",

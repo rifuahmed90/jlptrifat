@@ -1,0 +1,102 @@
+WORK_TOTAL 573 | plain(no-reading-or-plain) 243 | empty(with-reading) 330
+PAGE 0 + 100 = 100
+{"i":0,"id":"k_n1_0097_s1","kind":"plain","kanji":"k_n1_0097","ch":"遣","japanese":"ひとことで言えば、彼はおべっか使いだ。","reading":"(none)"}
+{"i":1,"id":"k_n1_0097_s2","kind":"plain","kanji":"k_n1_0097","ch":"遣","japanese":"使いの途中道草をくうな。","reading":"(none)"}
+{"i":2,"id":"k_n1_0100_s2","kind":"plain","kanji":"k_n1_0100","ch":"雄","japanese":"谷雄がそのパーティーに出席していた。","reading":"(none)"}
+{"i":3,"id":"k_n1_0102_s1","kind":"plain","kanji":"k_n1_0102","ch":"緊","japanese":"緊急の場合は、１１９番に電話しなさい。","reading":"(none)"}
+{"i":4,"id":"k_n1_0103_s1","kind":"plain","kanji":"k_n1_0103","ch":"標","japanese":"「注意周到」を僕は標語としている。","reading":"(none)"}
+{"i":5,"id":"k_n1_0103_s2","kind":"plain","kanji":"k_n1_0103","ch":"標","japanese":"標語は「未来へ！！夢に向かってさあ走ろう！！」である。","reading":"(none)"}
+{"i":6,"id":"k_n1_0109_s1","kind":"plain","kanji":"k_n1_0109","ch":"僚","japanese":"彼の辞職で官僚の席に空きができた。","reading":"(none)"}
+{"i":7,"id":"k_n1_0109_s2","kind":"plain","kanji":"k_n1_0109","ch":"僚","japanese":"官僚達は大企業との強固な関係を維持している。","reading":"(none)"}
+{"i":8,"id":"k_n1_0110_s1","kind":"plain","kanji":"k_n1_0110","ch":"吉","japanese":"１３日の金曜日は不吉な日だと言われている。","reading":"(none)"}
+{"i":9,"id":"k_n1_0110_s2","kind":"plain","kanji":"k_n1_0110","ch":"吉","japanese":"１３は不吉な数であるという人がいる。","reading":"(none)"}
+{"i":10,"id":"k_n1_0111_s1","kind":"plain","kanji":"k_n1_0111","ch":"盛","japanese":"お刺身を盛るお皿は、どれにする？","reading":"(none)"}
+{"i":11,"id":"k_n1_0111_s2","kind":"plain","kanji":"k_n1_0111","ch":"盛","japanese":"彼女は盛装してパーティーに出かけて行った。","reading":"(none)"}
+{"i":12,"id":"k_n1_0112_s1","kind":"plain","kanji":"k_n1_0112","ch":"皇","japanese":"天皇は国民の統合の象徴である。","reading":"(none)"}
+{"i":13,"id":"k_n1_0112_s2","kind":"plain","kanji":"k_n1_0112","ch":"皇","japanese":"だが、概ね天皇は世俗権力を追求することなく存続してきたようです。","reading":"(none)"}
+{"i":14,"id":"k_n1_0113_s1","kind":"plain","kanji":"k_n1_0113","ch":"臨","japanese":"彼はレースにのぞんで精神統一した。","reading":"(none)"}
+{"i":15,"id":"k_n1_0113_s2","kind":"plain","kanji":"k_n1_0113","ch":"臨","japanese":"心身共にベストのコンディションで新人養成合宿に臨みましょう。","reading":"(none)"}
+{"i":16,"id":"k_n1_0114_s1","kind":"plain","kanji":"k_n1_0114","ch":"踏","japanese":"この段階を踏まえ、抑圧という概念をさらに詳細に検証していくことになります。","reading":"(none)"}
+{"i":17,"id":"k_n1_0118_s1","kind":"plain","kanji":"k_n1_0118","ch":"源","japanese":"その川の源は日本アルプス山中にある。","reading":"(none)"}
+{"i":18,"id":"k_n1_0118_s2","kind":"plain","kanji":"k_n1_0118","ch":"源","japanese":"青い色は喜びの源として神によって永久に定められている。","reading":"(none)"}
+{"i":19,"id":"k_n1_0121_s1","kind":"plain","kanji":"k_n1_0121","ch":"障","japanese":"彼らは彼のきざな話し方を笑った。","reading":"(none)"}
+{"i":20,"id":"k_n1_0121_s2","kind":"plain","kanji":"k_n1_0121","ch":"障","japanese":"彼のきざな態度は頭にくる。","reading":"(none)"}
+{"i":21,"id":"k_n1_0123_s1","kind":"plain","kanji":"k_n1_0123","ch":"筋","japanese":"その計画に大すじで賛成していただけませんか。","reading":"(none)"}
+{"i":22,"id":"k_n1_0126_s1","kind":"plain","kanji":"k_n1_0126","ch":"避","japanese":"彼は雨を避ける避難場所を捜した。","reading":"(none)"}
+{"i":23,"id":"k_n1_0132_s1","kind":"plain","kanji":"k_n1_0132","ch":"惑","japanese":"この種の事件はよく疑惑を生む。","reading":"(none)"}
+{"i":24,"id":"k_n1_0133_s2","kind":"plain","kanji":"k_n1_0133","ch":"崩","japanese":"今頃の時期はなだれに注意しなければならない。","reading":"(none)"}
+{"i":25,"id":"k_n1_0137_s2","kind":"plain","kanji":"k_n1_0137","ch":"級","japanese":"彼は中流階級の出だ。","reading":"(none)"}
+{"i":26,"id":"k_n1_0139_s1","kind":"plain","kanji":"k_n1_0139","ch":"締","japanese":"あと、戸締りよろしくな。","reading":"(none)"}
+{"i":27,"id":"k_n1_0139_s2","kind":"plain","kanji":"k_n1_0139","ch":"締","japanese":"警察は違法駐車の取り締まりを始めた。","reading":"(none)"}
+{"i":28,"id":"k_n1_0145_s2","kind":"plain","kanji":"k_n1_0145","ch":"密","japanese":"彼らは船長の命令を厳密に実行した。","reading":"(none)"}
+{"i":29,"id":"k_n1_0146_s1","kind":"plain","kanji":"k_n1_0146","ch":"措","japanese":"手後れにならないうちに、必要な措置を取るべきです。","reading":"(none)"}
+{"i":30,"id":"k_n1_0146_s2","kind":"plain","kanji":"k_n1_0146","ch":"措","japanese":"適切なときに適切な措置を講ずるべきです。","reading":"(none)"}
+{"i":31,"id":"k_n1_0149_s1","kind":"empty","kanji":"k_n1_0149","ch":"陣","japanese":"一陣の風が桜の花びらを舞い上げた。","reading":"いちじんの かぜが さくらの はなびらを まいあげた。"}
+{"i":32,"id":"k_n1_0156_s2","kind":"plain","kanji":"k_n1_0156","ch":"傷","japanese":"彼は常時彼の才能をねたむ人々から中傷されることにうんざりしていた。","reading":"(none)"}
+{"i":33,"id":"k_n1_0157_s2","kind":"plain","kanji":"k_n1_0157","ch":"択","japanese":"国連総会は停戦決議案を採択した。","reading":"(none)"}
+{"i":34,"id":"k_n1_0160_s1","kind":"plain","kanji":"k_n1_0160","ch":"弾","japanese":"彼は私の顔を指先でぽんとはじいた。","reading":"(none)"}
+{"i":35,"id":"k_n1_0160_s2","kind":"plain","kanji":"k_n1_0160","ch":"弾","japanese":"このレインコートは水を完全にはじく。","reading":"(none)"}
+{"i":36,"id":"k_n1_0165_s1","kind":"plain","kanji":"k_n1_0165","ch":"拒","japanese":"彼の返答は拒絶も同然だ。","reading":"(none)"}
+{"i":37,"id":"k_n1_0166_s1","kind":"plain","kanji":"k_n1_0166","ch":"刑","japanese":"彼は懲役十年で、女房には三年の刑が下った。","reading":"(none)"}
+{"i":38,"id":"k_n1_0168_s1","kind":"plain","kanji":"k_n1_0168","ch":"致","japanese":"彼の日々の振る舞いは彼の主義主張と合致していない。","reading":"(none)"}
+{"i":39,"id":"k_n1_0178_s1","kind":"plain","kanji":"k_n1_0178","ch":"懸","japanese":"懸賞ってほんとに当たるのかね。","reading":"(none)"}
+{"i":40,"id":"k_n1_0178_s2","kind":"plain","kanji":"k_n1_0178","ch":"懸","japanese":"実はさ、ハワイ旅行が懸賞で当たったんだ。","reading":"(none)"}
+{"i":41,"id":"k_n1_0180_s2","kind":"plain","kanji":"k_n1_0180","ch":"契","japanese":"株価上昇を契機に新工場建設の話が持ち上がった。","reading":"(none)"}
+{"i":42,"id":"k_n1_0181_s1","kind":"plain","kanji":"k_n1_0181","ch":"掲","japanese":"それは昨日の産経新聞に掲載された。","reading":"(none)"}
+{"i":43,"id":"k_n1_0185_s1","kind":"plain","kanji":"k_n1_0185","ch":"縮","japanese":"その橋のおかげで、私達は大いに時間が短縮できた。","reading":"(none)"}
+{"i":44,"id":"k_n1_0186_s1","kind":"plain","kanji":"k_n1_0186","ch":"還","japanese":"ゲイツ会長、広告収入をユーザーに還元する意向表明。","reading":"(none)"}
+{"i":45,"id":"k_n1_0186_s2","kind":"plain","kanji":"k_n1_0186","ch":"還","japanese":"明日は母方の祖父の還暦のお祝いをする。","reading":"(none)"}
+{"i":46,"id":"k_n1_0188_s1","kind":"plain","kanji":"k_n1_0188","ch":"慮","japanese":"看護婦は患者の快適さに配慮しなくてはいけない。","reading":"(none)"}
+{"i":47,"id":"k_n1_0193_s1","kind":"plain","kanji":"k_n1_0193","ch":"緩","japanese":"需給関係が緩和している。","reading":"(none)"}
+{"i":48,"id":"k_n1_0193_s2","kind":"plain","kanji":"k_n1_0193","ch":"緩","japanese":"日米間の摩擦は緩和の方向に向かっています。","reading":"(none)"}
+{"i":49,"id":"k_n1_0196_s1","kind":"plain","kanji":"k_n1_0196","ch":"射","japanese":"目が部屋の明かりを反射したときに彼女の目は輝いた。","reading":"(none)"}
+{"i":50,"id":"k_n1_0197_s1","kind":"plain","kanji":"k_n1_0197","ch":"購","japanese":"あなたは何か雑誌を購読していますか。","reading":"(none)"}
+{"i":51,"id":"k_n1_0201_s2","kind":"plain","kanji":"k_n1_0201","ch":"鹿","japanese":"彼の話はばかばかしいと言ってもいいくらいだった。","reading":"(none)"}
+{"i":52,"id":"k_n1_0203_s1","kind":"plain","kanji":"k_n1_0203","ch":"端","japanese":"君の言うことは極端じゃないか。","reading":"(none)"}
+{"i":53,"id":"k_n1_0209_s1","kind":"plain","kanji":"k_n1_0209","ch":"貴","japanese":"彼は貴族の出である。","reading":"(none)"}
+{"i":54,"id":"k_n1_0211_s2","kind":"plain","kanji":"k_n1_0211","ch":"衝","japanese":"昨日見たニュースに衝撃を受けた。","reading":"(none)"}
+{"i":55,"id":"k_n1_0215_s1","kind":"empty","kanji":"k_n1_0215","ch":"浦","japanese":"浦安の遊園地で一日遊んだ。","reading":"うらやすの ゆうえんちで いちにち あそんだ。"}
+{"i":56,"id":"k_n1_0217_s1","kind":"plain","kanji":"k_n1_0217","ch":"譲","japanese":"あなたの意見が道理に適っていれば彼らは譲歩するだろう。","reading":"(none)"}
+{"i":57,"id":"k_n1_0219_s1","kind":"plain","kanji":"k_n1_0219","ch":"納","japanese":"数日ならまだしも１０日も滞納している。","reading":"(none)"}
+{"i":58,"id":"k_n1_0219_s2","kind":"plain","kanji":"k_n1_0219","ch":"納","japanese":"料金滞納で電話を止められた。","reading":"(none)"}
+{"i":59,"id":"k_n1_0224_s2","kind":"plain","kanji":"k_n1_0224","ch":"至","japanese":"月に三ないし四回映画を見に行く。","reading":"(none)"}
+{"i":60,"id":"k_n1_0225_s1","kind":"empty","kanji":"k_n1_0225","ch":"宗","japanese":"先祖代々この宗を守ってきた。","reading":"せんぞだいだい この しゅうを まもってきた。"}
+{"i":61,"id":"k_n1_0234_s1","kind":"plain","kanji":"k_n1_0234","ch":"渋","japanese":"僕的にはもっと地味ってか渋い服が欲しいんですけどね。","reading":"(none)"}
+{"i":62,"id":"k_n1_0235_s1","kind":"plain","kanji":"k_n1_0235","ch":"銃","japanese":"警察は簡単に銃を使ってはいけない。","reading":"(none)"}
+{"i":63,"id":"k_n1_0235_s2","kind":"plain","kanji":"k_n1_0235","ch":"銃","japanese":"銃はアメリカ人には容易に手に入る。","reading":"(none)"}
+{"i":64,"id":"k_n1_0237_s2","kind":"plain","kanji":"k_n1_0237","ch":"携","japanese":"最近の女子高生は、携帯でメールしているらしい。","reading":"(none)"}
+{"i":65,"id":"k_n1_0241_s1","kind":"empty","kanji":"k_n1_0241","ch":"誕","japanese":"来週の月曜日は私の二十歳の誕生日です。","reading":"らいしゅうの げつようびは わたしの はたちので たんじょうびです。"}
+{"i":66,"id":"k_n1_0244_s1","kind":"plain","kanji":"k_n1_0244","ch":"謝","japanese":"このスイミングスクールの毎月の月謝はいくらですか。","reading":"(none)"}
+{"i":67,"id":"k_n1_0245_s1","kind":"plain","kanji":"k_n1_0245","ch":"駆","japanese":"トムは駆け足で階段を上っていった。","reading":"(none)"}
+{"i":68,"id":"k_n1_0245_s2","kind":"plain","kanji":"k_n1_0245","ch":"駆","japanese":"ぱたぱたと足跡を立てて、エントランスへと駆けてゆく。","reading":"(none)"}
+{"i":69,"id":"k_n1_0246_s1","kind":"empty","kanji":"k_n1_0246","ch":"透","japanese":"このコップは透明で中身がよく見える。","reading":"この こっぷは とうめいで なかみが よく みえる。"}
+{"i":70,"id":"k_n1_0248_s1","kind":"empty","kanji":"k_n1_0248","ch":"壁","japanese":"部屋の壁を白く塗り替えるつもりだ。","reading":"へやの かべを しろく ぬりかえる つもりだ。"}
+{"i":71,"id":"k_n1_0249_s1","kind":"plain","kanji":"k_n1_0249","ch":"稲","japanese":"そのジェット機は稲光より速かった。","reading":"(none)"}
+{"i":72,"id":"k_n1_0250_s1","kind":"plain","kanji":"k_n1_0250","ch":"仮","japanese":"仮のブリッジをいれます。","reading":"(none)"}
+{"i":73,"id":"k_n1_0250_s2","kind":"plain","kanji":"k_n1_0250","ch":"仮","japanese":"仮の議事内容を送付しました。","reading":"(none)"}
+{"i":74,"id":"k_n1_0253_s1","kind":"empty","kanji":"k_n1_0253","ch":"是","japanese":"今度の週末に是非遊びに来てください。","reading":"こんどの しゅうまつに ぜひ あそびに きてください。"}
+{"i":75,"id":"k_n1_0258_s1","kind":"plain","kanji":"k_n1_0258","ch":"芝","japanese":"母は私に芝を刈るように言った。","reading":"(none)"}
+{"i":76,"id":"k_n1_0261_s1","kind":"empty","kanji":"k_n1_0261","ch":"賀","japanese":"毎年、親戚に年賀状を書いて送ります。","reading":"まいねん、しんせきに ねんがじょうを かいて おくります。"}
+{"i":77,"id":"k_n1_0263_s1","kind":"plain","kanji":"k_n1_0263","ch":"顧","japanese":"彼女は費用を顧みず家を飾りたてた。","reading":"(none)"}
+{"i":78,"id":"k_n1_0263_s2","kind":"plain","kanji":"k_n1_0263","ch":"顧","japanese":"顧みられぬ無数の漂流者が家を求めてる。","reading":"(none)"}
+{"i":79,"id":"k_n1_0268_s1","kind":"plain","kanji":"k_n1_0268","ch":"祉","japanese":"彼の福祉の概念はかなり観念的だ。","reading":"(none)"}
+{"i":80,"id":"k_n1_0271_s1","kind":"empty","kanji":"k_n1_0271","ch":"奏","japanese":"彼女のピアノの演奏はとても感動的だった。","reading":"かのじょの ぴあのの えんそうは とても かんどうてきだった。"}
+{"i":81,"id":"k_n1_0277_s2","kind":"plain","kanji":"k_n1_0277","ch":"郷","japanese":"郷愁にふける時、私達は子供時代をこの上なく幸福な時期と考える傾向があるかもしれない。","reading":"(none)"}
+{"i":82,"id":"k_n1_0279_s1","kind":"plain","kanji":"k_n1_0279","ch":"免","japanese":"わたしは、彼女の残業を免除してやった。","reading":"(none)"}
+{"i":83,"id":"k_n1_0283_s1","kind":"plain","kanji":"k_n1_0283","ch":"華","japanese":"結婚の後、アランは黴だらけの小さいアパートを出て、生活が華美に流れた。","reading":"(none)"}
+{"i":84,"id":"k_n1_0284_s2","kind":"plain","kanji":"k_n1_0284","ch":"範","japanese":"それは私たちの道徳的規範には受け入れられない。","reading":"(none)"}
+{"i":85,"id":"k_n1_0289_s1","kind":"plain","kanji":"k_n1_0289","ch":"里","japanese":"私の郷里の町は海に接している。","reading":"(none)"}
+{"i":86,"id":"k_n1_0290_s1","kind":"empty","kanji":"k_n1_0290","ch":"釈","japanese":"証拠が不十分で、彼はすぐに釈放された。","reading":"しょうこが ふじゅうぶんで、かれは すぐに しゃくほうされた。"}
+{"i":87,"id":"k_n1_0294_s1","kind":"plain","kanji":"k_n1_0294","ch":"豪","japanese":"その大富豪は貧しい少年として生涯を始めた。","reading":"(none)"}
+{"i":88,"id":"k_n1_0296_s1","kind":"plain","kanji":"k_n1_0296","ch":"滞","japanese":"数日ならまだしも１０日も滞納している。","reading":"(none)"}
+{"i":89,"id":"k_n1_0296_s2","kind":"plain","kanji":"k_n1_0296","ch":"滞","japanese":"料金滞納で電話を止められた。","reading":"(none)"}
+{"i":90,"id":"k_n1_0297_s2","kind":"plain","kanji":"k_n1_0297","ch":"微","japanese":"すぐそばでかすかな音がした。","reading":"(none)"}
+{"i":91,"id":"k_n1_0299_s1","kind":"plain","kanji":"k_n1_0299","ch":"症","japanese":"メアリーは本当に心配症ね。","reading":"(none)"}
+{"i":92,"id":"k_n1_0300_s1","kind":"empty","kanji":"k_n1_0300","ch":"暫","japanese":"会議の結果、暫定的な案が採用された。","reading":"かいぎの けっか、ざんていてきな あんが さいようされた。"}
+{"i":93,"id":"k_n1_0303_s1","kind":"empty","kanji":"k_n1_0303","ch":"彦","japanese":"七夕の夜、彦星と織姫が再会する。","reading":"たなばたの よる、ひこぼしと おりひめが さいかいする。"}
+{"i":94,"id":"k_n1_0307_s2","kind":"plain","kanji":"k_n1_0307","ch":"妙","japanese":"やつの巧妙な話に僕は簡単にだまされてしまった。","reading":"(none)"}
+{"i":95,"id":"k_n1_0312_s1","kind":"plain","kanji":"k_n1_0312","ch":"襲","japanese":"小泉氏が総理大臣として森氏の後を襲った。","reading":"(none)"}
+{"i":96,"id":"k_n1_0312_s2","kind":"plain","kanji":"k_n1_0312","ch":"襲","japanese":"奇妙な病気が町を襲った。","reading":"(none)"}
+{"i":97,"id":"k_n1_0317_s1","kind":"plain","kanji":"k_n1_0317","ch":"麻","japanese":"けが人は麻酔から覚めた後痛みで泣きわめいた。","reading":"(none)"}
+{"i":98,"id":"k_n1_0319_s1","kind":"empty","kanji":"k_n1_0319","ch":"浩","japanese":"友人の浩二君はスポーツが得い意だ。","reading":"ゆうじんの こうじくんは すぽーつが とくいだ。"}
+{"i":99,"id":"k_n1_0320_s1","kind":"empty","kanji":"k_n1_0320","ch":"剤","japanese":"食器用の洗剤を買いにスーパーへ行く。","reading":"しょっきようの せんざいを かいに すーぱーへ いく。"}
