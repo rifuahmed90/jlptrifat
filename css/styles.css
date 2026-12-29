@@ -9939,22 +9939,22 @@ button.srs-chip:hover {
 .home-stat-strip { margin: 0 0 12px; }
 .home-stat-strip .stat { padding: 10px 12px; border-radius: var(--radius-card); }
 .home-stat-strip .stat-value { font-size: 18px; }
-.home-more-fold { margin-top: 12px; border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); overflow: hidden; }
-.home-more-summary {
-  list-style: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 13px 16px;
-  color: var(--text-2);
-  font-size: 13.5px;
-  font-weight: 600;
+.home-section-title {
+  margin: 0 0 10px;
+  font-family: var(--font-bn);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
-.home-more-summary::-webkit-details-marker { display: none; }
-.home-more-fold[open] .home-more-summary { border-bottom: 1px solid var(--border); }
-.home-more-fold[open] .home-more-summary svg { transform: rotate(90deg); }
-.home-more-body { padding: 14px; }
+.section-head .home-section-title { margin: 0; }
+.home-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+}
+.home-sections > * { margin-top: 0; }
 .sheet-tabs {
   position: sticky;
   top: -10px;

@@ -194,7 +194,7 @@
   }
 }
 
-/* ---------- Tablet/Desktop: Home hybrid keeps CTA → stats → hero → fold order ---------- */
+/* ---------- Tablet/Desktop: open Home bento ---------- */
 
 @media (min-width: 860px) {
   .view[data-view="home"] {
@@ -207,29 +207,21 @@
     max-width: 720px;
   }
 
-  /* Fold contents: 2-column bento on wide screens, in the exact named order */
-  .view[data-view="home"] .home-more-body {
+  /* Open sections: 2-column bento on wide screens, in the exact named order */
+  .view[data-view="home"] .home-sections {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px 22px;
     align-items: start;
   }
 
-  .view[data-view="home"] .home-more-body > .srs-card,
-  .view[data-view="home"] .home-more-body > .life-card,
-  .view[data-view="home"] .home-more-body > .home-account-bar {
+  .view[data-view="home"] .home-sections > .levels-section,
+  .view[data-view="home"] .home-sections > .life-card,
+  .view[data-view="home"] .home-sections > .home-account-bar {
     grid-column: 1 / -1;
   }
 
-  .view[data-view="home"] .home-more-body > .srs-card,
-  .view[data-view="home"] .home-more-body > .life-card,
-  .view[data-view="home"] .home-more-body > .progress-card,
-  .view[data-view="home"] .home-more-body > .up-next-section,
-  .view[data-view="home"] .home-more-body > .levels-section {
-    margin-top: 0;
-  }
-
-  .view[data-view="home"] .home-more-body > .progress-card {
+  .view[data-view="home"] .home-sections > .progress-card {
     align-self: stretch;
     flex-direction: column;
     align-items: flex-start;
@@ -313,6 +305,99 @@
   .view[data-view="profile"] .app-footer {
     grid-column: 1 / -1;
     margin-top: 8px;
+  }
+}
+
+/* ---------- Desktop (≥1024px): spacious open Home ---------- */
+
+@media (min-width: 1024px) {
+  .view[data-view="home"] {
+    max-width: 1200px;
+    padding-inline: 24px;
+  }
+
+  .view[data-view="home"] .home-next-card,
+  .view[data-view="home"] .hero-card {
+    max-width: none;
+    width: 100%;
+  }
+
+  .view[data-view="home"] .hero-card {
+    padding: 22px 28px 24px;
+  }
+
+  .view[data-view="home"] .hero-tap {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 28px;
+    padding: 18px 0 10px;
+  }
+
+  .view[data-view="home"] .hero-char {
+    display: block;
+    text-align: center;
+    font-size: 132px;
+    line-height: 1.05;
+  }
+
+  .view[data-view="home"] .hero-info {
+    gap: 8px;
+    padding-left: 28px;
+    border-left: 1px solid var(--border);
+  }
+
+  .view[data-view="home"] .hero-meaning {
+    font-size: 28px;
+  }
+
+  .view[data-view="home"] .hero-en {
+    font-size: 13px;
+  }
+
+  .view[data-view="home"] .hero-reading {
+    font-size: 15px;
+  }
+
+  .view[data-view="home"] .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 64px;
+    gap: 12px;
+  }
+
+  .view[data-view="home"] .hero-actions .btn {
+    width: 100%;
+  }
+
+  .view[data-view="home"] .home-sections {
+    gap: 20px 24px;
+  }
+
+  /* Row 1: SRS + Study Toolkit · Row 2: অগ্রগতি + পরবর্তী কাঞ্জি */
+  .view[data-view="home"] .home-sections > .srs-card {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .view[data-view="home"] .home-sections > .home-toolkit-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .view[data-view="home"] .home-sections > .progress-card {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .view[data-view="home"] .home-sections > .up-next-section {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .view[data-view="home"] .home-sections > .levels-section,
+  .view[data-view="home"] .home-sections > .life-card,
+  .view[data-view="home"] .home-sections > .home-account-bar {
+    grid-column: 1 / -1;
   }
 }
 

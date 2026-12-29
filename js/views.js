@@ -195,6 +195,7 @@ function lifeHomeCardMarkup() {
   const dueCount = lifeAllDueCount();
   return `
     <section class="life-card">
+      <h2 class="home-section-title">জীবন-ধারা</h2>
       <div class="life-card-head">
         <span class="srs-badge">${icon("pin", 13)} Life track</span>
         <span class="small muted">${LIFE_DOMAINS.length} ক্ষেত্র</span>
@@ -1022,6 +1023,7 @@ function homeNextActionMarkup() {
   if (due > 0) {
     return `
       <section class="home-next-card" aria-label="আজকের রিভিশন">
+        <h2 class="home-section-title">আজকের পাঠ</h2>
         <span class="eyebrow">আজকের প্রথম পাঠ · Spaced Repetition</span>
         <button type="button" class="btn primary home-next-btn" data-action="start-srs-review">
           ${icon("sparkles", 20)} আজকের রিভিশন · ${due} due
@@ -1032,6 +1034,7 @@ function homeNextActionMarkup() {
   const nextChars = upcomingNewKanji(3);
   return `
     <section class="home-next-card" aria-label="নতুন কাঞ্জি শিখুন">
+      <h2 class="home-section-title">আজকের পাঠ</h2>
       <span class="eyebrow">আজকের প্রথম পাঠ · নতুন কাঞ্জি</span>
       <button type="button" class="btn primary home-next-btn" data-action="start-new-lesson" ${nextChars.length ? `data-char="${nextChars[0].char}"` : ""}>
         ${icon("book", 20)} নতুন ৩টি শিখুন
@@ -1047,8 +1050,9 @@ function heroCardMarkup() {
 
   return `
     <section class="hero-card" id="home-hero-card">
+      <h2 class="home-section-title">আজকের কাঞ্জি</h2>
       <div class="hero-head">
-        <span class="eyebrow"><span class="live-dot"></span>Today's kanji · আজকের কাঞ্জি</span>
+        <span class="eyebrow"><span class="live-dot"></span>Today's kanji</span>
         <div class="hero-head-tools">
           <button class="hero-pill-btn" data-action="next-daily-kanji" title="নতুন আরেকটি কাঞ্জি দেখুন" aria-label="Next kanji">
             ${icon("refresh", 13)}
@@ -1128,6 +1132,7 @@ function formatStudyDuration(sec = 0) {
 function studySessionHomeCardMarkup() {
   return `
     <section class="home-toolkit-card">
+      <h2 class="home-section-title">স্টাডি টুলকিট</h2>
       <div class="home-quick-drills">
         <button type="button" class="hqd-btn flashcard" data-action="quick-flashcards">
           <span class="hqd-icon">🃏</span>
@@ -1185,10 +1190,9 @@ function renderHome() {
 
     ${heroCardMarkup()}
 
-    <details class="home-more-fold">
-      <summary class="home-more-summary">${icon("chevron", 15)} <span>আরও দেখুন · রিভিশন ড্যাশবোর্ড, জীবন-ধারা, অগ্রগতি, পরবর্তী কাঞ্জি ও লেভেল</span></summary>
-      <div class="home-more-body">
+    <div class="home-sections">
     <section class="srs-card ${dueList.length ? "is-due" : ""}">
+      <h2 class="home-section-title">রিভিশন ড্যাশবোর্ড</h2>
       <div class="srs-head">
         <span class="srs-badge">${icon(dueList.length ? "refresh" : "check", 13)} Spaced Repetition (FSRS)</span>
         <span class="small muted">${dueList.length} due</span>
@@ -1239,9 +1243,10 @@ function renderHome() {
         </button>` : ""}
     </section>
 
-    ${lifeHomeCardMarkup()}
+    ${studySessionHomeCardMarkup()}
 
     <section class="progress-card">
+      <h2 class="home-section-title">অগ্রগতি</h2>
       <div class="ring" style="--p:${pct}">
         <div class="ring-inner"><strong>${pct}%</strong><span>of ${totalPoolLen}</span></div>
       </div>
@@ -1254,7 +1259,7 @@ function renderHome() {
 
     <section class="section up-next-section">
       <div class="section-head">
-        <h3>Up next (${selectedLevels.join(" · ")})</h3>
+        <h2 class="home-section-title">পরবর্তী কাঞ্জি <span class="small muted">(${selectedLevels.join(" · ")})</span></h2>
         <button class="text-link" data-action="see-all">See all ${icon("arrowRight", 14)}</button>
       </div>
       ${upcoming.length ? `
@@ -1275,15 +1280,16 @@ function renderHome() {
 
     <section class="section levels-section">
       <div class="section-head">
-        <h3>Levels</h3>
+        <h2 class="home-section-title">লেভেল</h2>
         <span class="small muted">JLPT</span>
       </div>
       <div class="level-list">${levelRows()}</div>
     </section>
 
+    ${lifeHomeCardMarkup()}
+
     ${homeAccountBarMarkup()}
-      </div>
-    </details>
+    </div>
   `;
 }
 
