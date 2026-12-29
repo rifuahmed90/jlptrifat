@@ -311,6 +311,12 @@
 /* ---------- Desktop (≥1024px): spacious open Home ---------- */
 
 @media (min-width: 1024px) {
+  /* Whole app (sidebar + content) centered with equal left/right margins */
+  .app-shell {
+    max-width: min(calc(100% - 48px), 1500px);
+    margin-inline: auto;
+  }
+
   .view[data-view="home"] {
     max-width: 1200px;
     padding-inline: 24px;
@@ -322,47 +328,56 @@
     width: 100%;
   }
 
+  /* Compact hero: vertically centered content, no excess height */
   .view[data-view="home"] .hero-card {
-    padding: 22px 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 16px 26px 18px;
+  }
+
+  .view[data-view="home"] .hero-card .home-section-title {
+    margin-bottom: 6px;
   }
 
   .view[data-view="home"] .hero-tap {
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
     align-items: center;
-    gap: 28px;
-    padding: 18px 0 10px;
+    gap: 24px;
+    padding: 6px 0 4px;
   }
 
   .view[data-view="home"] .hero-char {
     display: block;
     text-align: center;
-    font-size: 132px;
-    line-height: 1.05;
+    font-size: 112px;
+    line-height: 1.02;
   }
 
   .view[data-view="home"] .hero-info {
-    gap: 8px;
-    padding-left: 28px;
+    gap: 6px;
+    padding-left: 24px;
     border-left: 1px solid var(--border);
   }
 
   .view[data-view="home"] .hero-meaning {
-    font-size: 28px;
+    font-size: 26px;
   }
 
   .view[data-view="home"] .hero-en {
-    font-size: 13px;
+    font-size: 12.5px;
   }
 
   .view[data-view="home"] .hero-reading {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .view[data-view="home"] .hero-actions {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 64px;
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 56px;
+    gap: 10px;
+    margin-top: 8px;
   }
 
   .view[data-view="home"] .hero-actions .btn {
@@ -394,10 +409,58 @@
     grid-row: 2;
   }
 
+  .view[data-view="home"] .home-sections > .progress-card {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 24px;
+  }
+
+  .view[data-view="home"] .progress-insights {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    margin-top: 4px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+
+  .view[data-view="home"] .progress-insight {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: var(--radius-chip);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-2);
+  }
+
+  .view[data-view="home"] .progress-insight strong {
+    font-size: 13px;
+    color: var(--text);
+  }
+
   .view[data-view="home"] .home-sections > .levels-section,
   .view[data-view="home"] .home-sections > .life-card,
   .view[data-view="home"] .home-sections > .home-account-bar {
     grid-column: 1 / -1;
+  }
+
+  /* Life card follows content height; nothing clipped */
+  .view[data-view="home"] .life-card {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .view[data-view="home"] .life-card p {
+    max-width: none;
   }
 }
 
@@ -408,7 +471,7 @@
     display: grid;
     grid-template-columns: 96px minmax(0, 1fr);
     grid-template-rows: auto minmax(0, 1fr);
-    max-width: 1500px;
+    max-width: min(calc(100% - 48px), 1500px);
     padding-bottom: 0;
     border-inline: 1px solid rgba(var(--white-rgb), 0.05);
   }

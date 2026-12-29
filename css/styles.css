@@ -32,6 +32,9 @@
   --danger-container: rgba(255, 128, 128, 0.14);
   --border: #2B3754;
   --border-strong: #2B3754;
+  --google-ink: #1F1F1F;
+  --google-surface: #FFFFFF;
+  --google-hover: #F1F3F4;
   --bg-glass: rgba(17, 20, 26, 0.88);
   --paper-ink: #111111;
   /* legacy aliases — mapped onto the single palette */
@@ -852,6 +855,8 @@ button:focus-visible {
   background: var(--surface);
   border: 1px solid var(--border);
 }
+
+.progress-insights { display: none; }
 
 .ring {
   --p: 0;
@@ -4908,18 +4913,20 @@ body.pref-no-emojivisuals .kanji-visual-formula-card {
 }
 
 .btn.google-btn {
-  background: var(--white);
-  color: var(--surface);
-  font-weight: 600;
-  border: 1px solid var(--text);
+  background: var(--google-surface);
+  color: var(--google-ink);
+  font-weight: 700;
+  border: 1px solid rgba(var(--black-rgb), 0.14);
   padding: 0 16px;
-  height: 44px;
+  min-height: 44px;
+  white-space: normal;
   box-shadow: 0 2px 6px rgba(var(--black-rgb), 0.15);
   transition: all 0.2s ease;
 }
 
 .btn.google-btn:hover {
-  background: var(--text);
+  background: var(--google-hover);
+  color: var(--google-ink);
   box-shadow: 0 4px 12px rgba(var(--black-rgb), 0.2);
 }
 
@@ -6353,6 +6360,12 @@ body[data-view="home"] .streak-pill {
   flex-shrink: 0;
 }
 
+.hab-google-badge {
+  background: var(--google-surface);
+  border: 1px solid rgba(var(--black-rgb), 0.12);
+  color: var(--google-ink);
+}
+
 .hab-copy {
   display: flex;
   flex-direction: column;
@@ -6395,19 +6408,26 @@ body[data-view="home"] .streak-pill {
 .google-mini-btn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  height: 34px;
-  padding: 0 13px;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 8px 15px;
   border-radius: var(--radius-chip);
-  background: var(--white);
-  color: rgba(var(--primary-rgb), 0.12);
-  font-size: 12.5px;
+  background: var(--google-surface);
+  color: var(--google-ink);
+  border: 1px solid rgba(var(--black-rgb), 0.14);
+  font-size: 13.5px;
   font-weight: 700;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
   box-shadow: 0 4px 12px rgba(var(--black-rgb), 0.25);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
 .google-mini-btn:hover {
+  background: var(--google-hover);
+  color: var(--google-ink);
   transform: translateY(-1px);
   box-shadow: 0 6px 16px rgba(var(--black-rgb), 0.35);
 }

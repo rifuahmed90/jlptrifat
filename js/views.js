@@ -204,7 +204,7 @@ function lifeHomeCardMarkup() {
       <p>দোকান, হাসপাতাল, ব্যাংক, কাজ, যাতায়াত, বাসা ও সরকারি কাগজ — বিদ্যমান শব্দ ও বাক্য দিয়ে ক্ষেত্রভিত্তিক অনুশীলন।</p>
       <div class="life-card-foot">
         <span class="small muted">${totalWords} শব্দ · ${totalSentences} বাক্য · ${dueCount} due কাঞ্জি</span>
-        <button class="btn tonal" data-action="open-life">${icon("arrowRight", 15)} Life track</button>
+        <button class="btn tonal" data-action="open-life">${icon("arrowRight", 15)} জীবন-ধারা দেখুন</button>
       </div>
     </section>`;
 }
@@ -1254,6 +1254,11 @@ function renderHome() {
         <h3>${remaining === 0 ? `${selectedLevels.join(" + ")} সম্পন্ন!` : `লক্ষ্য: ${selectedLevels.join(" + ")}`}</h3>
         <p>${remaining === 0 ? "আপনার নির্বাচিত লেভেলের সব কাঞ্জি শেখা শেষ! নতুন লেভেল যোগ করুন।" : `${selectedLevels.join(" ও ")} লেভেলে আরও ${remaining}টি কাঞ্জি বাকি আছে (${targetLearnedCount}/${totalPoolLen})।`}</p>
         <span class="level-badge N4">${currentRank(learned.length)}</span>
+      </div>
+      <div class="progress-insights" aria-label="সাপ্তাহিক অগ্রগতি ও ধারা">
+        <span class="progress-insight"><strong>${streakCount}</strong> দিনের ধারা</span>
+        <span class="progress-insight"><strong>${dueList.length}</strong> আজকের due</span>
+        <span class="progress-insight"><strong>${learned.length}</strong> মোট শিখা</span>
       </div>
     </section>
 
