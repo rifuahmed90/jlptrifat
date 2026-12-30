@@ -1017,6 +1017,24 @@ function upcomingNewKanji(limit = 3) {
   return KANJI.filter((k) => targetSet.has(k.level) && !learnedSet.has(k.char)).slice(0, limit);
 }
 
+function homeGreetingMarkup() {
+  const hour = new Date().getHours();
+  const greeting = hour >= 5 && hour < 12 ? "শুভ সকাল"
+    : hour >= 12 && hour < 16 ? "শুভ দুপুর"
+    : hour >= 16 && hour < 19 ? "শুভ বিকেল"
+    : "শুভ রাত";
+  const dueList = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
+  const line = dueList.length
+    ? `আজ ${dueList.length}টি কাঞ্জির রিভিশন বাকি আছে — একটু করে শুরু করুন।`
+    : "আজকের রিভিশন শেষ — চাইলে নতুন কাঞ্জি শিখতে পারেন।";
+  return `
+    <header class="home-head home-greeting">
+      <span class="eyebrow"><span class="live-dot"></span> আজ · KanjiTomo</span>
+      <h2 class="greeting-title">${greeting}</h2>
+      <p class="greeting-sub">${line}</p>
+    </header>`;
+}
+
 function homeNextActionMarkup() {
   const dueList = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
   const due = dueList.length;
@@ -1024,7 +1042,6 @@ function homeNextActionMarkup() {
     return `
       <section class="home-next-card" aria-label="আজকের রিভিশন">
         <h2 class="home-section-title">আজকের পাঠ</h2>
-        <span class="eyebrow">আজকের প্রথম পাঠ · Spaced Repetition</span>
         <button type="button" class="btn primary home-next-btn" data-action="start-srs-review">
           ${icon("sparkles", 20)} আজকের রিভিশন · ${due} due
         </button>
@@ -1035,7 +1052,6 @@ function homeNextActionMarkup() {
   return `
     <section class="home-next-card" aria-label="নতুন কাঞ্জি শিখুন">
       <h2 class="home-section-title">আজকের পাঠ</h2>
-      <span class="eyebrow">আজকের প্রথম পাঠ · নতুন কাঞ্জি</span>
       <button type="button" class="btn primary home-next-btn" data-action="start-new-lesson" ${nextChars.length ? `data-char="${nextChars[0].char}"` : ""}>
         ${icon("book", 20)} নতুন ৩টি শিখুন
       </button>
@@ -1052,7 +1068,7 @@ function heroCardMarkup() {
     <section class="hero-card" id="home-hero-card">
       <h2 class="home-section-title">আজকের কাঞ্জি</h2>
       <div class="hero-head">
-        <span class="eyebrow"><span class="live-dot"></span>Today's kanji</span>
+        <span class="eyebrow"><span class="live-dot"></span> আজকের কাঞ্জি</span>
         <div class="hero-head-tools">
           <button class="hero-pill-btn" data-action="next-daily-kanji" title="নতুন আরেকটি কাঞ্জি দেখুন" aria-label="Next kanji">
             ${icon("refresh", 13)}
@@ -1079,13 +1095,10 @@ function heroCardMarkup() {
       </button>
       <div class="hero-actions">
         <button class="btn primary" data-action="open-kanji" data-char="${today.char}">
-          ${icon("book", 18)} Study · বিস্তারিত
+          ${icon("book", 18)} বিস্তারিত শিখুন
         </button>
         <button class="btn ${isLearned ? "tonal" : "ghost"}" data-action="hero-learn" data-char="${today.char}">
-          ${isLearned ? `${icon("check", 17)} Learned · পরেরটি` : `${icon("check", 17)} শিখলাম · পরেরটি`}
-        </button>
-        <button class="btn ghost hero-next-btn" data-action="next-daily-kanji" aria-label="Show another kanji" title="পরের নতুন কাঞ্জি আনুন">
-          ${icon("refresh", 17)}
+          ${isLearned ? `${icon("check", 17)} শিখা হয়েছে · পরেরটি` : `${icon("check", 17)} শিখলাম · পরেরটি`}
         </button>
       </div>
       <div class="hero-watermark" lang="ja" aria-hidden="true">${today.char}</div>
@@ -1135,28 +1148,28 @@ function studySessionHomeCardMarkup() {
       <h2 class="home-section-title">স্টাডি টুলকিট</h2>
       <div class="home-quick-drills">
         <button type="button" class="hqd-btn flashcard" data-action="quick-flashcards">
-          <span class="hqd-icon">🃏</span>
+          <span class="hqd-icon">${icon("grid", 18)}</span>
           <span class="hqd-copy">
             <strong>ফ্ল্যাশকার্ড ড্রিল</strong>
             <span>দ্রুত রিভিশন</span>
           </span>
         </button>
         <button type="button" class="hqd-btn listening" data-action="quick-listening">
-          <span class="hqd-icon">🎧</span>
+          <span class="hqd-icon">${icon("volume", 18)}</span>
           <span class="hqd-copy">
             <strong>লিসেনিং কুইজ</strong>
             <span>শুনে কাঞ্জি চেনা</span>
           </span>
         </button>
         <button type="button" class="hqd-btn lookalike" data-action="open-confusable">
-          <span class="hqd-icon">🔍</span>
+          <span class="hqd-icon">${icon("search", 18)}</span>
           <span class="hqd-copy">
             <strong>যমজ কাঞ্জি</strong>
             <span>এক রকম কাঞ্জি</span>
           </span>
         </button>
         <button type="button" class="hqd-btn kana" data-action="open-kana">
-          <span class="hqd-icon" lang="ja">あア</span>
+          <span class="hqd-icon">${icon("lang", 18)}</span>
           <span class="hqd-copy">
             <strong>কানা চার্ট ও বোর্ড</strong>
             <span>ভয়েস ও হ্যান্ডরাইটিং</span>
@@ -1180,12 +1193,16 @@ function renderHome() {
   const dueList = (typeof srsDueKanji === "function") ? srsDueKanji() : [];
 
   return `
-    ${homeNextActionMarkup()}
+    ${homeGreetingMarkup()}
 
-    <div class="home-stat-strip stat-row" aria-label="আজকের সংক্ষিপ্ত পরিসংখ্যান">
-      <div class="stat"><span class="stat-value">${learned.length}</span><span class="stat-label">শিখা কাঞ্জি</span></div>
-      <div class="stat"><span class="stat-value">${streakCount}</span><span class="stat-label">দিনের ধারা</span></div>
-      <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">কুইজ সঠিকতা</span></div>
+    <div class="home-focus-band">
+      ${homeNextActionMarkup()}
+
+      <div class="home-stat-strip stat-row" aria-label="আজকের সংক্ষিপ্ত পরিসংখ্যান">
+        <div class="stat"><span class="stat-value">${learned.length}</span><span class="stat-label">শিখা কাঞ্জি</span></div>
+        <div class="stat"><span class="stat-value">${streakCount}</span><span class="stat-label">দিনের ধারা</span></div>
+        <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">কুইজ সঠিকতা</span></div>
+      </div>
     </div>
 
     ${heroCardMarkup()}

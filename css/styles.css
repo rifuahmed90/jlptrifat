@@ -10204,3 +10204,170 @@ button.srs-chip:hover {
 .lookalike {
   min-width: 0;
 }
+
+/* =========================================================
+   Step 45: Home UX — clear greeting, one primary focus,
+   calm featured kanji, consistent section rhythm
+   ========================================================= */
+
+.home-greeting {
+  padding: 10px 2px 16px;
+}
+.home-greeting .eyebrow {
+  color: var(--primary);
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+.greeting-title {
+  margin-top: 6px;
+  font-family: var(--font-bn);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+.greeting-sub {
+  margin-top: 6px;
+  font-family: var(--font-bn);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+.home-focus-band {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.home-next-card {
+  margin: 0;
+  padding: 18px 18px 16px;
+  border-color: rgba(var(--primary-rgb), 0.34);
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.12) 0%, var(--surface-2) 62%);
+  box-shadow: 0 12px 30px rgba(var(--black-rgb), 0.18);
+}
+.home-next-card .home-section-title {
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--on-primary-container);
+}
+.home-next-btn {
+  min-height: 56px;
+  font-size: 16px;
+  border-radius: var(--radius-button);
+  box-shadow: var(--shadow-primary);
+}
+.home-next-sub {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+.home-stat-strip {
+  margin: 0;
+  gap: 8px;
+}
+.home-stat-strip .stat {
+  padding: 11px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.home-stat-strip .stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.home-stat-strip .stat-label {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.hero-card {
+  padding: 18px 18px 20px;
+}
+.hero-card > .home-section-title {
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hero-card .hero-level-bar {
+  background: rgba(var(--white-rgb), 0.03);
+  border-color: var(--border);
+}
+.hero-tap {
+  gap: 16px;
+  padding: 14px 0 10px;
+}
+.hero-char {
+  display: grid;
+  place-items: center;
+  width: 108px;
+  height: 108px;
+  flex: 0 0 108px;
+  border-radius: var(--radius-card);
+  border: 1px solid rgba(var(--primary-rgb), 0.24);
+  background: linear-gradient(150deg, rgba(var(--primary-rgb), 0.1), rgba(var(--white-rgb), 0.02));
+  font-size: 68px;
+  text-shadow: none;
+}
+.hero-meaning {
+  font-size: 22px;
+}
+.hero-reading {
+  font-size: 13px;
+  color: var(--text-2);
+}
+.hero-actions {
+  margin-top: 12px;
+  gap: 8px;
+}
+.hero-actions .btn {
+  height: 46px;
+  font-size: 13px;
+}
+
+.home-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+.home-section-title::before {
+  content: "";
+  width: 3px;
+  height: 14px;
+  flex: 0 0 3px;
+  border-radius: 2px;
+  background: var(--primary);
+}
+.home-next-card .home-section-title::before,
+.hero-card > .home-section-title::before {
+  display: none;
+}
+.home-sections {
+  gap: 12px;
+  margin-top: 14px;
+}
+.home-sections > * {
+  border-radius: var(--radius-card);
+}
+.hqd-icon {
+  background: rgba(var(--primary-rgb), 0.12);
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+  color: var(--primary);
+}
+.hqd-btn:hover {
+  background: var(--primary-container);
+  border-color: rgba(var(--primary-rgb), 0.35);
+}

@@ -1161,3 +1161,111 @@
     column-gap: 36px;
   }
 }
+
+/* =========================================================
+   Step 45: Home — intentional learning desk on desktop
+   ========================================================= */
+
+@media (min-width: 860px) {
+  .home-focus-band {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+  }
+}
+
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+  .view[data-view="home"] {
+    max-width: 1240px;
+    padding: 24px 44px 72px;
+  }
+
+  .home-greeting {
+    padding: 0 0 22px;
+  }
+  .greeting-title {
+    font-size: 32px;
+  }
+  .greeting-sub {
+    font-size: 14px;
+  }
+
+  .home-focus-band {
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .home-next-card {
+    padding: 22px 24px;
+    justify-content: center;
+    gap: 12px;
+  }
+  .home-next-btn {
+    min-height: 60px;
+    font-size: 18px;
+  }
+  .home-stat-strip .stat {
+    justify-content: center;
+    padding: 18px 14px;
+  }
+  .home-stat-strip .stat-value {
+    font-size: 26px;
+  }
+
+  .view[data-view="home"] .hero-card {
+    padding: 22px 26px 24px;
+  }
+  .view[data-view="home"] .hero-tap {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 26px;
+    padding: 10px 0 6px;
+  }
+  .view[data-view="home"] .hero-char {
+    width: 150px;
+    height: 150px;
+    font-size: 100px;
+  }
+  .view[data-view="home"] .hero-meaning {
+    font-size: 26px;
+  }
+  .view[data-view="home"] .hero-actions .btn {
+    height: 50px;
+  }
+  .view[data-view="home"] .hero-level-bar {
+    margin: 12px 0 4px;
+  }
+
+  /* Two balanced rows + a two-column reference row: no endless full-width strips */
+  .view[data-view="home"] .home-sections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+    margin-top: 20px;
+  }
+  .view[data-view="home"] .home-sections > .progress-card {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .view[data-view="home"] .home-sections > .srs-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .view[data-view="home"] .home-sections > .up-next-section {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .view[data-view="home"] .home-sections > .home-toolkit-card {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .view[data-view="home"] .home-sections > .levels-section {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  .view[data-view="home"] .home-sections > .life-card {
+    grid-column: 2;
+    grid-row: 3;
+  }
+  .view[data-view="home"] .home-sections > .home-account-bar {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+}
