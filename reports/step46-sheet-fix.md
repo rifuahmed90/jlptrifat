@@ -55,4 +55,5 @@ noBottomGap: true, sentenceSpace: true, cache155: true
 - বাক্যের বাংলা ও English অনুবাদের মাঝে পরিষ্কার ফাঁকা।
 
 ## Commit
-- `step46`: (commit হ্যাশ নিচে যোগ করা হবে)
+- `596db89` — fix(step46): sheet scroll reset, tab isolation, stroke layering, tight height, sentence space, cache v155
+- `step46-report` — এই রিপোর্টে commit হ্যাশ যোগ (`git push origin master:main` করা হয়েছে)
