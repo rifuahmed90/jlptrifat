@@ -1864,6 +1864,9 @@ ruby rt {
   line-height: 1.55;
   color: var(--text-2);
 }
+.sentence-meaning-bn + .sentence-meaning-en {
+  margin-left: 0.4em;
+}
 
 .stroke-panel {
   display: flex;

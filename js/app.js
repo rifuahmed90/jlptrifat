@@ -1225,7 +1225,7 @@ function openKanji(char, fromHistory = false) {
 
   const sheet = document.getElementById("sheet");
   sheet.innerHTML = sheetMarkup(k);
-  sheet.scrollTop = 0;
+  resetSheetScroll(sheet);
   sheet.classList.add("open");
   document.getElementById("scrim").classList.add("open");
   document.body.classList.add("sheet-open");
@@ -1265,13 +1265,24 @@ function sheetBack() {
   }
 }
 
+function resetSheetScroll(sheet) {
+  if (!sheet) return;
+  sheet.scrollTop = 0;
+  sheet.querySelectorAll(".sheet-aside, .sheet-tab-panel").forEach((el) => {
+    el.scrollTop = 0;
+  });
+}
+
 function refreshSheet() {
   if (!sheetChar) return;
   const sheet = document.getElementById("sheet");
-  const scroll = sheet.scrollTop;
+  const activeBefore = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
+  const panelScroll = activeBefore ? activeBefore.scrollTop : 0;
   const k = byChar[sheetChar];
   sheet.innerHTML = sheetMarkup(k);
-  sheet.scrollTop = scroll;
+  resetSheetScroll(sheet);
+  const activeAfter = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
+  if (activeAfter) activeAfter.scrollTop = panelScroll;
   if (sheetTab === "learn") initStrokeViewer(k);
 }
 
@@ -1289,7 +1300,7 @@ function switchSheetTab(tab) {
     btn.setAttribute("aria-selected", active ? "true" : "false");
   });
   if (tab === "learn" && sheetChar && byChar[sheetChar]) initStrokeViewer(byChar[sheetChar]);
-  sheet.scrollTop = 0;
+  resetSheetScroll(sheet);
 }
 
 function closeSheet(fromPopState = false) {

@@ -979,12 +979,12 @@
   /* 4. Kanji detail sheet = two-column dictionary page */
   .sheet {
     width: min(96vw, 1280px);
-    height: min(88dvh, 900px);
-    max-height: none;
-    padding: 0 28px 18px;
+    height: auto;
+    max-height: min(88dvh, 900px);
+    padding: 0 28px 12px;
     display: grid;
     grid-template-columns: 320px minmax(0, 1fr);
-    grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;
+    grid-template-rows: auto auto auto auto auto auto;
     column-gap: 28px;
     align-items: stretch;
     overflow: hidden;
@@ -1007,21 +1007,21 @@
   .sheet-top {
     grid-column: 1 / -1;
     grid-row: 1;
-    padding: 14px 0 12px;
+    padding: 12px 0 10px;
     border-bottom: 1px solid var(--border);
   }
 
   .kanji-hierarchy-bar {
     grid-column: 1 / -1;
     grid-row: 2;
-    margin-top: 10px;
+    margin-top: 8px;
     padding: 5px 10px;
   }
 
   .sheet-breadcrumb-bar {
     grid-column: 1 / -1;
     grid-row: 3;
-    margin-top: 6px;
+    margin-top: 4px;
   }
 
   .sheet-aside {
@@ -1029,7 +1029,8 @@
     grid-column: 1;
     grid-row: 4 / span 2;
     min-height: 0;
-    padding: 20px 20px 20px 0;
+    max-height: calc(min(88dvh, 900px) - 280px);
+    padding: 16px 20px 12px 0;
     border-right: 1px solid var(--border);
     overflow-y: auto;
   }
@@ -1092,7 +1093,7 @@
     top: 0;
     z-index: 12;
     margin: 0;
-    padding: 16px 0 12px;
+    padding: 12px 0 10px;
     display: flex;
     justify-content: flex-start;
     gap: 8px;
@@ -1110,11 +1111,18 @@
   .sheet-tab-panel {
     grid-column: 2;
     grid-row: 5;
-    align-self: stretch;
+    align-self: start;
     min-height: 0;
-    padding: 16px 14px 20px 0;
+    max-height: calc(min(88dvh, 900px) - 280px);
+    padding: 14px 14px 8px 0;
     overflow-y: auto;
     overscroll-behavior: contain;
+  }
+
+  .sheet-tab-panel[hidden] {
+    display: none !important;
+    visibility: hidden;
+    pointer-events: none;
   }
 
   .sheet-tab-panel > .detail-panel:first-child {
@@ -1150,8 +1158,41 @@
     grid-column: 1 / -1;
     grid-row: 6;
     margin-top: 0;
-    padding-top: 12px;
+    padding-top: 10px;
     border-top: 1px solid var(--border);
+  }
+}
+
+/* ---------- Step 46: sheet pane isolation & stroke board layering ---------- */
+
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+  .sheet-tab-panel {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .sheet-tab-panel .kanji-stage-container {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    margin: 8px auto 14px;
+  }
+
+  .sheet-tab-panel .kanji-stage {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+  }
+
+  .sheet-tab-panel .stage-toolbar,
+  .sheet-tab-panel .stage-action-bar,
+  .sheet-tab-panel .practice-coach-banner,
+  .sheet-tab-panel .practice-studio-panel,
+  .sheet-tab-panel .practice-notebook,
+  .sheet-tab-panel .quick-lang-pill-bar,
+  .sheet-tab-panel .stage-status-line {
+    position: relative;
+    z-index: 4;
   }
 }
 

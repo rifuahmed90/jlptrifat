@@ -312,10 +312,7 @@ function sentenceMarkup(ex) {
         ${ex.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(ex.tts)}" aria-label="Speak example sentence">${icon("volume", 15)}</button>` : ""}
       </div>
       <p class="sentence-reading" lang="ja">${escapeHtml(ex.reading)}</p>
-      <p class="sentence-meaning">
-        ${ex.meaning_bn ? `<span class="sentence-meaning-bn">${escapeHtml(ex.meaning_bn)}</span>` : ""}
-        ${ex.meaningEn ? `<span class="sentence-meaning-en">${escapeHtml(ex.meaningEn)}</span>` : ""}
-      </p>
+      <p class="sentence-meaning">${ex.meaning_bn ? `<span class="sentence-meaning-bn">${escapeHtml(ex.meaning_bn)}</span>` : ""}${ex.meaning_bn && ex.meaningEn ? " " : ""}${ex.meaningEn ? `<span class="sentence-meaning-en">${escapeHtml(ex.meaningEn)}</span>` : ""}</p>
       ${ex.situationBn ? `<p class="sentence-situation">${icon("pin", 12)}<span>${escapeHtml(ex.situationBn)}</span></p>` : ""}
     </div>`;
 }
