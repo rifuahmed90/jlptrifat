@@ -57,4 +57,5 @@
 - কোনো horizontally overflow বা ট্যাব/স্ক্রল আটকানো আছে কিনা।
 
 ## Commit
-- `step44`: (commit হ্যাশ নিচে যোগ করা হবে)
+- `40e080b` — feat(step44): desktop reading mode, complete card styles, cache v153
+- `step44-report` — এই রিপোর্টে commit হ্যাশ যোগ (push করা হয়নি; auditor অনুমোদনের পর `git push origin master:main`)
