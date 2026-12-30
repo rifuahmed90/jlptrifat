@@ -6121,7 +6121,8 @@ function sheetMarkup(k) {
       </div>
     ` : ""}
 
-    <!-- Japanese-First Hero Header -->
+    <!-- Japanese-First Hero Header (desktop reading mode: sticky left column) -->
+    <div class="sheet-aside">
     <div class="sheet-hero-header">
       <div class="shh-jp-hero">
         <h1 class="shh-kanji-char" lang="ja">${k.char}</h1>
@@ -6152,6 +6153,7 @@ function sheetMarkup(k) {
           ${k.radical ? `<span class="shh-tag rad-tag" title="Radical">মূল: ${escapeHtml(k.radical)}</span>` : ""}
         </div>
       </div>
+    </div>
     </div>
 
     <div class="sheet-tabs" role="tablist" aria-label="কাঞ্জি বিস্তারিত ট্যাব">
