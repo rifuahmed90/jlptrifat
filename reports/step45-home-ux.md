@@ -59,4 +59,5 @@
 - «বদলান» একবার টিপলে কাঞ্জি বদলায় এবং «শিখলাম · পরেরটি» আগের মতোই কাজ করে।
 
 ## Commit
-- `step45`: (commit হ্যাশ নিচে যোগ করা হবে)
+- `a400a92` — feat(step45): home UX hierarchy, focus band, icon toolkit, cache v154
+- `step45-report` — এই রিপোর্টে commit হ্যাশ যোগ (push করা হয়নি; auditor অনুমোদনের পর `git push origin master:main`)
