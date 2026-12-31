@@ -1065,7 +1065,6 @@ function heroCardMarkup() {
     <section class="hero-card" id="home-hero-card">
       <h2 class="home-section-title">আজকের কাঞ্জি</h2>
       <div class="hero-head">
-        <span class="eyebrow"><span class="live-dot"></span> আজকের কাঞ্জি</span>
         <div class="hero-head-tools">
           <button class="hero-pill-btn" data-action="next-daily-kanji" title="নতুন আরেকটি কাঞ্জি দেখুন" aria-label="Next kanji">
             ${icon("refresh", 13)}
@@ -1757,7 +1756,7 @@ function wordListMarkup(list) {
     const en = w.meaning_bn ? (w.meaningEn || w.meaning) : w.meaningEn;
     const pos = w.pos ? String(w.pos).split(";")[0].trim() : "";
     return `
-      <article class="word-card">
+      <article class="word-card${w.tts ? " has-speak" : ""}">
         <span class="word-jp">
           ${pitchAccentMarkup(w)}
           <span class="vocab-word">${w.ruby || escapeHtml(w.word)}</span>
@@ -1842,7 +1841,7 @@ function renderWords() {
 
     <div class="results-meta">
       <span id="word-count">${all.length} word${all.length === 1 ? "" : "s"}${wordsQuery.trim() ? " found" : ""}</span>
-      <span class="results-meta-hint">Tap ${icon("volume", 11)} to listen</span>
+      <span class="results-meta-hint">${icon("volume", 11)}<span>Tap to listen</span></span>
     </div>
 
     <div class="word-list" id="word-list">${wordListMarkup(shown)}</div>
@@ -6636,7 +6635,7 @@ function sheetMarkup(k) {
         <details class="detail-panel okurigana-panel collapsible-detail-panel" open>
           <summary class="panel-summary-head">
             <div class="psh-left">
-              <span class="eyebrow">🧩 ওকুরিগানা বনাম জোড়-কাঞ্জি মাস্টারি · Word Builder</span>
+              <span class="eyebrow">🧩 পড়ার ধরন: একা বনাম জোড়ায়</span>
               <strong>একক/হিরাগানা লেজ (Kun) বনাম যৌগিক শব্দ (On)</strong>
             </div>
             <div class="psh-right">

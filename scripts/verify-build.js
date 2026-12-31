@@ -570,7 +570,7 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache155 = indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+step14Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
@@ -635,7 +635,7 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache155 = indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+step15Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
@@ -715,7 +715,7 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache155 = indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+step19Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
@@ -969,7 +969,7 @@ const step35Check = vm.runInContext(`(() => {
 })()`, ctx);
 step35Check.dialogSingle = step35DialogCount === 1;
 step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
-step35Check.cache155 = step32IndexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+step35Check.cache155 = step32IndexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
   && !step32IndexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("32. Step 35 Layers Check:", step35Check);
 if (!Object.values(step35Check).every(Boolean)) throw new Error("Step 35 check failed");
@@ -1049,7 +1049,7 @@ const step36Check = {
   ...s36Home, ...s36Twin,
   palette: s36Palette, themeColor: s36Theme, noLegacyColors: s36NoLegacy, noBodyColorLiterals: s36NoBodyLiterals,
   buttonTokens: s36Button, tabsMin44: s36Tabs44, minFont11_5: s36MinFont, stickyAboveCanvas: s36StickyOk,
-  cache155: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
     && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144"),
 };
 console.log("33. Step 36 UI Polish Check:", step36Check);
@@ -1091,7 +1091,7 @@ const step44Check = {
     && /\.sheet-panels\s*\{\s*grid-column:\s*2/.test(s36Resp)
     && /\.sheet-aside\s*\{\s*display:\s*block/.test(s36Resp),
   desktopLists: s36Resp.includes("grid-template-columns: repeat(2, minmax(0, 1fr))"),
-  cache155: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
     && !indexHtml.includes("?v=152") && !swJs.includes("kanji-dark-v152"),
 };
 console.log("35. Step 44 Desktop Reading Check:", step44Check);
@@ -1117,7 +1117,7 @@ const step45Check = {
   desktopDesk: s36Resp.includes(".view[data-view=\"home\"] .home-sections > .levels-section")
     && s36Resp.includes(".view[data-view=\"home\"] .home-sections > .life-card")
     && s36Resp.includes("grid-row: 3;"),
-  cache155: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
     && !indexHtml.includes("?v=153") && !swJs.includes("kanji-dark-v153"),
 };
 console.log("36. Step 45 Home UX Check:", step45Check);
@@ -1143,7 +1143,7 @@ const step46Check = {
     && !s36Resp.includes("grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;"),
   sentenceSpace: step46Sentence
     && s36Styles.includes(".sentence-meaning-bn + .sentence-meaning-en"),
-  cache155: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
     && !indexHtml.includes("?v=155") && !swJs.includes("kanji-dark-v155"),
 };
 console.log("37. Step 46 Sheet Fix Check:", step46Check);
@@ -1173,7 +1173,7 @@ const step47Check = {
   panelsNoShrink: /\.sheet-tab-panel\s*\{\s*flex:\s*0 0 auto/.test(s36Resp),
   scrollReset: appJs.includes('".sheet-aside, .sheet-panels, .sheet-tab-panel"')
     && appJs.includes("panelsAfter.scrollTop = panelsScroll"),
-  cache156: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
+  cache156: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
     && !indexHtml.includes("?v=156") && !swJs.includes("kanji-dark-v156"),
 };
 console.log("38. Step 47 Sheet Root Cause Check:", step47Check);
@@ -1218,9 +1218,9 @@ const step48Check = {
     && s36Root.includes("--border: rgba(var(--text-rgb), 0.08)")
     && s36Root.includes("--press-scale: 0.97")
     && /\.bottom-nav\s*\{[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.8\)[^}]*backdrop-filter:\s*blur\(20px\)/.test(s36Styles),
-  cache157: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
-    && (indexHtml.match(/\?v=160/g) || []).length === 8
-    && (swJs.match(/\?v=160/g) || []).length === 5
+  cache157: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+    && (indexHtml.match(/\?v=161/g) || []).length === 8
+    && (swJs.match(/\?v=161/g) || []).length === 5
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157")
     && !indexHtml.includes("?v=156") && !swJs.includes("?v=156"),
 };
@@ -1261,9 +1261,9 @@ const step49Check = {
   tabBandSurface: s49TabBand,
   prevNextBarContrast: s49SheetNav,
   darkThinScrollbar: s49Scrollbar,
-  cache158: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
-    && (indexHtml.match(/\?v=160/g) || []).length === 8
-    && (swJs.match(/\?v=160/g) || []).length === 5
+  cache158: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+    && (indexHtml.match(/\?v=161/g) || []).length === 8
+    && (swJs.match(/\?v=161/g) || []).length === 5
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158")
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157"),
 };
@@ -1283,9 +1283,9 @@ const step50Markup = vm.runInContext(`(() => {
 })()`, ctx);
 const step50Check = {
   ...step50Markup,
-  cache159: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
-    && (indexHtml.match(/\?v=160/g) || []).length === 8
-    && (swJs.match(/\?v=160/g) || []).length === 5
+  cache159: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+    && (indexHtml.match(/\?v=161/g) || []).length === 8
+    && (swJs.match(/\?v=161/g) || []).length === 5
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159")
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158"),
 };
@@ -1327,9 +1327,9 @@ const step51Markup = vm.runInContext(`(() => {
 const step51Check = {
   ...step51Markup,
   lookalikeStillInInfo: viewsJs.includes('class="detail-panel sheet-lookalike-panel"'),
-  cache160: indexHtml.includes("?v=160") && swJs.includes("kanji-dark-v160")
-    && (indexHtml.match(/\?v=160/g) || []).length === 8
-    && (swJs.match(/\?v=160/g) || []).length === 5
+  cache160: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+    && (indexHtml.match(/\?v=161/g) || []).length === 8
+    && (swJs.match(/\?v=161/g) || []).length === 5
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159"),
 };
 console.log("42. Step 51 Vocabulary On Main Check:", step51Check);
@@ -1355,6 +1355,40 @@ if (!Object.values(step51Check).every(Boolean)) {
   console.error("Step 51 details:", dbg);
   throw new Error("Step 51 check failed");
 }
+
+// Step 52: live-verified polish — 6 targeted UI fixes, data/FSRS/progress/palette untouched
+const s52Aside = /\.sheet-aside\s*\{[^}]*align-self:\s*start[^}]*height:\s*auto/.test(s36Resp);
+const s52ReadingLabel = viewsJs.includes("🧩 পড়ার ধরন: একা বনাম জোড়ায়")
+  && !viewsJs.includes("Word Builder</span>");
+const s52HomeTitle = (viewsJs.match(/আজকের কাঞ্জি/g) || []).length === 1;
+const s52StatCentered = /\.home-focus-band\s*\{[^}]*align-items:\s*center/.test(s36Resp)
+  && /\.home-stat-strip \.stat\s*\{[^}]*align-items:\s*center[^}]*justify-content:\s*center[^}]*text-align:\s*center[^}]*padding:\s*var\(--space-3\)/.test(s36Resp)
+  && !/\.home-stat-strip \.stat\s*\{[^}]*padding:\s*var\(--space-5\)/.test(s36Resp);
+const s52WordCards = /\.word-card\s*\{[^}]*position:\s*relative/.test(s36Styles)
+  && /\.word-card\.has-speak\s*\{[^}]*padding-right:\s*calc\(var\(--space-4\) \+ var\(--space-8\)\)/.test(s36Styles)
+  && /\.word-card > \.speak-btn\s*\{[^}]*position:\s*absolute[^}]*right:\s*var\(--space-4\)[^}]*top:\s*50%[^}]*transform:\s*translateY\(-50%\)/.test(s36Styles)
+  && viewsJs.includes('<article class="word-card${w.tts ? " has-speak" : ""}">')
+  && viewsJs.includes('<span class="results-meta-hint">${icon("volume", 11)}<span>Tap to listen</span></span>')
+  && !viewsJs.includes('Tap ${icon("volume", 11)} to listen');
+const s52StickySidebar = /html\s*\{[^}]*overflow-x:\s*clip/.test(s36Styles)
+  && /body\s*\{[^}]*overflow-x:\s*clip/.test(s36Styles)
+  && !/html\s*\{[^}]*overflow-x:\s*hidden/.test(s36Styles)
+  && !/body\s*\{[^}]*overflow-x:\s*hidden/.test(s36Styles)
+  && /\.bottom-nav\s*\{[^}]*position:\s*sticky[^}]*align-self:\s*start/.test(s36Resp);
+const step52Check = {
+  asideContentHeight: s52Aside,
+  readingTypeLabel: s52ReadingLabel,
+  singleTodayKanjiLabel: s52HomeTitle,
+  statCardsCompactCentered: s52StatCentered,
+  wordCardsSpeakerAligned: s52WordCards,
+  desktopSidebarSticky: s52StickySidebar,
+  cache161: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+    && (indexHtml.match(/\?v=161/g) || []).length === 8
+    && (swJs.match(/\?v=161/g) || []).length === 5
+    && !indexHtml.includes("?v=160") && !swJs.includes("?v=160"),
+};
+console.log("43. Step 52 Live Polish Check:", step52Check);
+if (!Object.values(step52Check).every(Boolean)) throw new Error("Step 52 check failed");
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
