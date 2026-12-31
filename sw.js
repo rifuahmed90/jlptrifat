@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kanji-dark-v156';
+const CACHE_NAME = 'kanji-dark-v157';
 const DATA_CACHE = 'openjlpt-data-v2';
 
 // Core app shell assets (relative paths for GitHub Pages subpath compatibility)
@@ -9,11 +9,11 @@ const APP_ASSETS = [
   './css/responsive.css',
   './js/firebase-config.js',
   './js/firebase-sync.js',
-  './js/data-core.js?v=155',
-  './js/kanji-extra-loader.js?v=155',
-  './js/data-kanji-extra.js?v=155',
-  './js/data-vocab.js?v=155',
-  './js/data-grammar.js?v=155',
+  './js/data-core.js?v=157',
+  './js/kanji-extra-loader.js?v=157',
+  './js/data-kanji-extra.js?v=157',
+  './js/data-vocab.js?v=157',
+  './js/data-grammar.js?v=157',
   './js/views.js',
   './js/app.js',
   './manifest.json',

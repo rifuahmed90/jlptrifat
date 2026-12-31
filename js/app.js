@@ -4,13 +4,13 @@
 
 /* Single palette tokens for Canvas/SVG (mirrors css/styles.css :root, step 40) */
 const UI_PALETTE = Object.freeze({
-  bg: "#0F1420", surface: "#182033", surface2: "#202A42",
-  text: "#F4F6FB", muted: "#AAB4C8",
-  primary: "#8EA2FF", primaryStrong: "#6D84F5",
-  accent: "#F5B84B", success: "#62D29B", danger: "#FF7A7A",
-  levelN5: "#5FD0A0", levelN4: "#5BC0EB", levelN3: "#F2B34A", levelN2: "#FF9A6B", levelN1: "#FF7A8A",
-  navy: "#081522",
-  successGlow: "rgba(96, 210, 155, 0.1)",  // reduced alpha
+  bg: "#0E1116", surface: "#1B2436", surface2: "#24304A",
+  text: "#F2EFE9", muted: "rgba(242, 239, 233, 0.62)",
+  primary: "#6E8BFF", primaryStrong: "#6E8BFF",
+  accent: "#E4572E", success: "#6E8BFF", danger: "#E4572E",
+  levelN5: "#9AB0FF", levelN4: "#849DFF", levelN3: "#6E8BFF", levelN2: "#5C76EB", levelN1: "#4A62D2",
+  navy: "#0E1116",
+  successGlow: "rgba(110, 139, 255, 0.1)",  // reduced alpha
   paperInk: "#111111", paperMid: "#222222", paperLine: "#333333", paperSub: "#444444",
   paperLight: "#555555", paperFaint: "#666666", paperGray: "#c4c8ce", paperBorder: "#e0e4e8",
   white: "#ffffff", black: "#000000",
@@ -5152,7 +5152,7 @@ function analyzeReaderText() {
           ? escapeHtml(wordMeaningBn)
           : escapeHtml(primaryMeaning(byChar[matchedWord[0]]));
         const titleLabel = wordMeaningBn ? `${matchedWord}: ${wordMeaningBn}` : `${matchedWord}: ${primaryMeaning(byChar[matchedWord[0]])} (1st-kanji)`;
-        html += `<ruby class="reader-ruby" data-action="reader-word-popup" data-word="${escapeHtml(matchedWord)}" data-reading="${escapeHtml(matchedReading)}" data-meaning="${escapeHtml(wordMeaningBn || primaryMeaning(byChar[matchedWord[0]]) || "")}" title="${escapeHtml(titleLabel)}" style="cursor:pointer;padding:0 2px">${matchedWord}<rt style="font-size:12px;color:var(--primary);font-weight:600">${matchedReading}</rt></ruby>`;
+        html += `<ruby class="reader-ruby" data-action="reader-word-popup" data-word="${escapeHtml(matchedWord)}" data-reading="${escapeHtml(matchedReading)}" data-meaning="${escapeHtml(wordMeaningBn || primaryMeaning(byChar[matchedWord[0]]) || "")}" title="${escapeHtml(titleLabel)}" style="cursor:pointer;padding:0 var(--space-1)">${matchedWord}<rt style="font-size: var(--font-label);color:var(--primary);font-weight: var(--fw-bold)">${matchedReading}</rt></ruby>`;
         s = matchStart + matchedWord.length;
       } else {
         const singleCh = seg[s];
@@ -5161,7 +5161,7 @@ function analyzeReaderText() {
           if (k) {
             const reading = kataToHira(cleanReading((k.kun && k.kun[0]) || (k.on && k.on[0]) || ""));
             const meaning = escapeHtml(primaryMeaning(k));
-            html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${singleCh}" title="${singleCh}: কাঞ্জি অর্থ: ${meaning}" style="cursor:pointer;padding:0 2px">${singleCh}<rt style="font-size:12px;color:var(--primary);font-weight:600">${reading}</rt></ruby>`;
+            html += `<ruby class="reader-ruby" data-action="open-kanji" data-char="${singleCh}" title="${singleCh}: কাঞ্জি অর্থ: ${meaning}" style="cursor:pointer;padding:0 var(--space-1)">${singleCh}<rt style="font-size: var(--font-label);color:var(--primary);font-weight: var(--fw-bold)">${reading}</rt></ruby>`;
           } else {
             html += singleCh;
           }

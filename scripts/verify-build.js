@@ -570,7 +570,7 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache155 = indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+step14Check.cache155 = indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
@@ -635,7 +635,7 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache155 = indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+step15Check.cache155 = indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
@@ -715,7 +715,7 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache155 = indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+step19Check.cache155 = indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
@@ -969,7 +969,7 @@ const step35Check = vm.runInContext(`(() => {
 })()`, ctx);
 step35Check.dialogSingle = step35DialogCount === 1;
 step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
-step35Check.cache155 = step32IndexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+step35Check.cache155 = step32IndexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
   && !step32IndexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("32. Step 35 Layers Check:", step35Check);
 if (!Object.values(step35Check).every(Boolean)) throw new Error("Step 35 check failed");
@@ -983,24 +983,22 @@ const s36RootStart = s36Styles.indexOf(":root {");
 const s36Root = s36Styles.slice(s36RootStart, s36Styles.indexOf("\n}", s36RootStart));
 const s36Body = s36Styles.slice(s36Styles.indexOf("\n}", s36RootStart));
 const s36Palette = [
-  "--bg: #0F1420", "--bg-deep: #0B0F19", "--surface: #182033", "--surface-2: #202A42",
-  "--surface-3: #2B3754", "--text: #F4F6FB", "--muted: #AAB4C8",
-  "--primary: #8EA2FF", "--primary-strong: #6D84F5",
-  "--accent: #F5B84B", "--success: #62D29B", "--info: #38BDF8", "--danger: #FF7A7A",
-  "--level-n5: #5FD0A0", "--level-n4: #5BC0EB", "--level-n3: #F2B34A",
-  "--level-n2: #FF9A6B", "--level-n1: #FF7A8A"
+  "--bg: #0E1116", "--surface: #1B2436", "--surface-2: #24304A", "--surface-3: #2E3C5C",
+  "--primary: #6E8BFF", "--accent: #E4572E", "--text: #F2EFE9",
+  "--success: var(--primary)", "--danger: var(--accent)", "--info: var(--primary)",
+  "--level-n5: rgb(var(--level-n5-rgb))", "--level-n1: rgb(var(--level-n1-rgb))"
 ].every((t) => s36Root.includes(t));
-const s36Theme = indexHtml.includes('<meta name="theme-color" content="#0F1420" />')
-  && s36Manifest.includes('"theme_color": "#0F1420"')
-  && s36Manifest.includes('"background_color": "#0F1420"');
+const s36Theme = indexHtml.includes('<meta name="theme-color" content="#0E1116" />')
+  && s36Manifest.includes('"theme_color": "#0E1116"')
+  && s36Manifest.includes('"background_color": "#0E1116"');
 const s36Legacy = /143,\s*231,\s*198|95,\s*211,\s*172|#8fe7c6|#5fd3ac|rgba\(201,\s*197,\s*255|rgba\(124,\s*92,\s*255/;
 const s36NoLegacy = !s36Legacy.test(s36Styles + s36Resp + viewsJs + appJs + indexHtml);
 const s36NoBodyLiterals = !/rgba?\(\s*\d+|#[0-9a-fA-F]{3,8}\b/.test(s36Body);
 const s36Button = s36Styles.includes("linear-gradient(135deg, var(--primary) 0%, var(--primary-strong) 100%)")
-  && s36Root.includes("--on-primary: #0A0E1A")
-  && s36Root.includes("--shadow-primary: 0 8px 24px rgba(99, 121, 245, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.28)")
+  && s36Root.includes("--on-primary: var(--bg)")
+  && s36Root.includes("--shadow-primary: 0 8px 24px rgba(var(--primary-rgb), 0.24), inset 0 1px 0 rgba(var(--text-rgb), 0.10)")
   && s36Root.includes("--radius-button: 14px") && s36Root.includes("--radius-card: 20px")
-  && s36Root.includes("--radius-chip: 999px") && s36Root.includes("--press-scale: 0.96")
+  && s36Root.includes("--radius-chip: 999px") && s36Root.includes("--press-scale: 0.97")
   && s36Root.includes("--press-duration: 120ms");
 const s36Tabs44 = /\.sheet-tab-btn\s*\{[^}]*min-height:\s*44px/.test(s36Styles)
   && /\.stage-tab-btn\s*\{[^}]*min-height:\s*44px/.test(s36Styles)
@@ -1051,7 +1049,7 @@ const step36Check = {
   ...s36Home, ...s36Twin,
   palette: s36Palette, themeColor: s36Theme, noLegacyColors: s36NoLegacy, noBodyColorLiterals: s36NoBodyLiterals,
   buttonTokens: s36Button, tabsMin44: s36Tabs44, minFont11_5: s36MinFont, stickyAboveCanvas: s36StickyOk,
-  cache155: indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+  cache155: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
     && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144"),
 };
 console.log("33. Step 36 UI Polish Check:", step36Check);
@@ -1093,7 +1091,7 @@ const step44Check = {
     && /\.sheet-panels\s*\{\s*grid-column:\s*2/.test(s36Resp)
     && /\.sheet-aside\s*\{\s*display:\s*block/.test(s36Resp),
   desktopLists: s36Resp.includes("grid-template-columns: repeat(2, minmax(0, 1fr))"),
-  cache155: indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+  cache155: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
     && !indexHtml.includes("?v=152") && !swJs.includes("kanji-dark-v152"),
 };
 console.log("35. Step 44 Desktop Reading Check:", step44Check);
@@ -1119,7 +1117,7 @@ const step45Check = {
   desktopDesk: s36Resp.includes(".view[data-view=\"home\"] .home-sections > .levels-section")
     && s36Resp.includes(".view[data-view=\"home\"] .home-sections > .life-card")
     && s36Resp.includes("grid-row: 3;"),
-  cache155: indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+  cache155: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
     && !indexHtml.includes("?v=153") && !swJs.includes("kanji-dark-v153"),
 };
 console.log("36. Step 45 Home UX Check:", step45Check);
@@ -1145,7 +1143,7 @@ const step46Check = {
     && !s36Resp.includes("grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;"),
   sentenceSpace: step46Sentence
     && s36Styles.includes(".sentence-meaning-bn + .sentence-meaning-en"),
-  cache155: indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
+  cache155: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
     && !indexHtml.includes("?v=155") && !swJs.includes("kanji-dark-v155"),
 };
 console.log("37. Step 46 Sheet Fix Check:", step46Check);
@@ -1175,11 +1173,68 @@ const step47Check = {
   panelsNoShrink: /\.sheet-tab-panel\s*\{\s*flex:\s*0 0 auto/.test(s36Resp),
   scrollReset: appJs.includes('".sheet-aside, .sheet-panels, .sheet-tab-panel"')
     && appJs.includes("panelsAfter.scrollTop = panelsScroll"),
-  cache156: indexHtml.includes("?v=156") && swJs.includes("kanji-dark-v156")
-    && !indexHtml.includes("?v=155") && !swJs.includes("kanji-dark-v155"),
+  cache156: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
+    && !indexHtml.includes("?v=156") && !swJs.includes("kanji-dark-v156"),
 };
 console.log("38. Step 47 Sheet Root Cause Check:", step47Check);
 if (!Object.values(step47Check).every(Boolean)) throw new Error("Step 47 check failed");
+
+// Step 48: 4-color Japanese palette + iOS spacing/font system
+const s48OldHex = /#(0F1420|0B0F19|182033|202A42|2B3754|F4F6FB|C4CBDC|AAB4C8|8EA2FF|6D84F5|F5B84B|62D29B|38BDF8|FF7A7A|5FD0A0|5BC0EB|F2B34A|FF9A6B|FF7A8A|3A2A12|0A0E1A|C6D0FF)\b/gi;
+const s48OldHexHits = (s36Styles + s36Resp + viewsJs + appJs + indexHtml + s36Manifest + fs.readFileSync("DESIGN.md", "utf8")).match(s48OldHex) || [];
+const s48SpacingProps = "(?:padding|margin|gap|row-gap|column-gap|grid-gap)(?:-(?:top|right|bottom|left|inline|inline-start|inline-end|block|block-start|block-end))?";
+const s48SpacingRe = new RegExp(`(?:^|[;{])[ \\t\\r\\n]*${s48SpacingProps}[ \\t]*:[ \\t]*([^;}]+)`, "gm");
+const s48OutOfScale = [];
+for (const src of [s36Body, s36Resp]) {
+  for (const m of src.matchAll(s48SpacingRe)) {
+    if ((m[1].match(/[0-9.]+px/g) || []).length) s48OutOfScale.push(m[0].trim());
+  }
+}
+const s48FontPx = (s36Styles + "\n" + s36Resp + "\n" + viewsJs + "\n" + appJs).match(/font-size:\s*([0-9.]+)px/g) || [];
+const s48NonGlyphSizes = s48FontPx.filter((x) => parseFloat(x.split(":")[1]) <= 32);
+const s48FontWeights = (s36Styles + "\n" + s36Resp + "\n" + viewsJs + "\n" + appJs).match(/font-weight:\s*[^;"'}]+/g) || [];
+const s48BadWeights = s48FontWeights.filter((x) => !/^font-weight:\s*(?:var\(--fw-(?:regular|bold)\)|400 700)(?:\s*!important)?\s*$/.test(x.trim()));
+const step48Check = {
+  fourColorPalette: s36Palette && s36Theme
+    && s36Root.includes("--text: #F2EFE9") && s36Root.includes("--bg: #0E1116")
+    && s36Root.includes("--surface: #1B2436") && s36Root.includes("--primary: #6E8BFF")
+    && s36Root.includes("--accent: #E4572E")
+    && s36Root.includes("--success-rgb: 110, 139, 255")
+    && s36Root.includes("--danger-rgb: 228, 87, 46"),
+  noOldHex: s48OldHexHits.length === 0,
+  uiPaletteSync: appJs.includes('bg: "#0E1116", surface: "#1B2436", surface2: "#24304A"')
+    && appJs.includes('text: "#F2EFE9"') && appJs.includes('primary: "#6E8BFF"')
+    && appJs.includes('accent: "#E4572E"') && appJs.includes('success: "#6E8BFF"')
+    && appJs.includes('danger: "#E4572E"'),
+  spacingTokens: [4, 8, 12, 16, 20, 24, 32, 40].every((v, i) => s36Root.includes(`--space-${i + 1}: ${v}px`))
+    && s36Root.includes("--page-edge: var(--space-5)")
+    && s36Root.includes("--section-gap: var(--space-7)"),
+  spacingScaleClean: s48OutOfScale.length === 0,
+  fontTokens: ["--font-title: 28px", "--font-heading: 20px", "--font-body: 16px",
+    "--font-small: 14px", "--font-label: 12px", "--fw-regular: 400", "--fw-bold: 700"]
+    .every((t) => s36Root.includes(t))
+    && s48NonGlyphSizes.length === 0 && s48BadWeights.length === 0,
+  iosTouch: s36Root.includes("--radius-card: 20px") && s36Root.includes("--radius-button: 14px")
+    && s36Root.includes("--border: rgba(var(--text-rgb), 0.08)")
+    && s36Root.includes("--press-scale: 0.97")
+    && /\.bottom-nav\s*\{[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.8\)[^}]*backdrop-filter:\s*blur\(20px\)/.test(s36Styles),
+  cache157: indexHtml.includes("?v=157") && swJs.includes("kanji-dark-v157")
+    && (indexHtml.match(/\?v=157/g) || []).length === 8
+    && (swJs.match(/\?v=157/g) || []).length === 5
+    && !indexHtml.includes("?v=156") && !swJs.includes("?v=156")
+    && !indexHtml.includes("?v=155") && !swJs.includes("?v=155"),
+};
+console.log("39. Step 48 Palette + iOS Check:", {
+  ...step48Check,
+  oldHexCount: s48OldHexHits.length,
+  outOfScaleSpacing: s48OutOfScale.length,
+  nonGlyphFontPx: s48NonGlyphSizes.length,
+  badWeights: s48BadWeights.length,
+});
+if (!Object.values(step48Check).every(Boolean)) {
+  console.error("Step 48 details:", { s48OldHexHits, s48OutOfScale, s48NonGlyphSizes, s48BadWeights });
+  throw new Error("Step 48 check failed");
+}
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 

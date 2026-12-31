@@ -1852,7 +1852,7 @@ function renderWords() {
       <p>Try another topic, grammar type or search word.</p>
     </div>
 
-    <button class="btn tonal wide ${remaining > 0 ? "" : "hidden"}" id="words-more" data-action="words-more" style="margin-top:14px">
+    <button class="btn tonal wide ${remaining > 0 ? "" : "hidden"}" id="words-more" data-action="words-more" style="margin-top:var(--space-4)">
       Show ${Math.min(remaining, 60)} more · ${remaining} left
     </button>
   `;
@@ -1919,7 +1919,7 @@ function renderLife() {
         </div>
         <div class="word-list" id="life-word-list">${wordListMarkup(shownWords)}</div>
         ${wordsLeft > 0 ? `
-          <button class="btn tonal wide" data-action="life-words-more" style="margin-top:12px">
+          <button class="btn tonal wide" data-action="life-words-more" style="margin-top:var(--space-3)">
             আরও ${Math.min(wordsLeft, 60)}টি শব্দ · ${wordsLeft} বাকি
           </button>` : ""}
       </section>
@@ -1937,7 +1937,7 @@ function renderLife() {
             </div>`).join("")}
         </div>
         ${examplesLeft > 0 ? `
-          <button class="btn tonal wide" data-action="life-examples-more" style="margin-top:12px">
+          <button class="btn tonal wide" data-action="life-examples-more" style="margin-top:var(--space-3)">
             আরও ${Math.min(examplesLeft, 20)}টি বাক্য · ${examplesLeft} বাকি
           </button>` : ""}
       </section>` : ""}
@@ -2064,7 +2064,7 @@ function renderRadicals() {
             <div class="radical-copy">
               <div class="radical-copy-title-row">
                 <strong>${escapeHtml(r.meaning_bn)}</strong>
-                ${r.meaning_en ? `<span class="radical-en-meaning" style="font-size:11.5px;color:var(--muted);font-weight:500">${escapeHtml(r.meaning_en)}</span>` : ""}
+                ${r.meaning_en ? `<span class="radical-en-meaning" style="font-size: var(--font-label);color:var(--muted);font-weight: var(--fw-regular)">${escapeHtml(r.meaning_en)}</span>` : ""}
                 ${r.variant ? `<span class="variant-tag-chip">রূপ: ${escapeHtml(r.variant)}</span>` : ""}
                 ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
               </div>
@@ -2099,10 +2099,10 @@ function renderRadicals() {
                 <span class="pedagogy-label">ঐতিহ্যবাহী অবস্থান:</span>
                 <span class="pedagogy-val">
                   ${pos ? `
-                    <span class="bushu-pos-badge pos-${pos.id}" style="margin-right:6px">${pos.kanji} (${pos.kana})</span>
+                    <span class="bushu-pos-badge pos-${pos.id}" style="margin-right:var(--space-2)">${pos.kanji} (${pos.kana})</span>
                     <strong>${pos.labelBn}</strong>: ${pos.descBn}
                   ` : `
-                    <span class="bushu-pos-badge pos-single" style="margin-right:6px">একক</span>
+                    <span class="bushu-pos-badge pos-single" style="margin-right:var(--space-2)">একক</span>
                     <strong>একক বা স্বাধীন রূপ</strong>: কাঞ্জির মূল দেহ হিসেবে ব্যবহৃত হয়।
                   `}
                 </span>
@@ -2117,7 +2117,7 @@ function renderRadicals() {
             </div>
 
             <div class="radical-family-head">
-              <span class="eyebrow" style="font-size:11.5px">এই র‍্যাডিক্যালের কাঞ্জি পরিবার (${r.kanji.length} টি)</span>
+              <span class="eyebrow" style="font-size: var(--font-label)">এই র‍্যাডিক্যালের কাঞ্জি পরিবার (${r.kanji.length} টি)</span>
             </div>
             <div class="radical-family">${radicalFamilyChips(r)}</div>
           </div>
@@ -2138,15 +2138,15 @@ let grammarTab = "list"; // "list" | "guide" | "traps"
 
 function renderConjugationGuide() {
   return `
-    <div class="guide-container" style="display:flex;flex-direction:column;gap:18px">
+    <div class="guide-container" style="display:flex;flex-direction:column;gap:var(--space-5)">
       
       <!-- Intro Banner -->
-      <div style="background:linear-gradient(135deg, rgba(var(--success-rgb), 0.15) 0%, rgba(var(--level-n4-rgb), 0.1) 100%);border:1px solid var(--border);border-radius:var(--radius-card);padding:20px 22px">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-          <span style="font-size:24px">📖</span>
-          <h3 style="margin:0;font-size:18px;color:var(--text);font-weight:700">রূপান্তরই জাপানি ভাষার আসল প্রাণ!</h3>
+      <div style="background:linear-gradient(135deg, rgba(var(--success-rgb), 0.15) 0%, rgba(var(--level-n4-rgb), 0.1) 100%);border:1px solid var(--border);border-radius:var(--radius-card);padding:var(--space-5) var(--space-6)">
+        <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-2)">
+          <span style="font-size: var(--font-title)">📖</span>
+          <h3 style="margin:0;font-size: var(--font-heading);color:var(--text);font-weight: var(--fw-bold)">রূপান্তরই জাপানি ভাষার আসল প্রাণ!</h3>
         </div>
-        <p style="margin:0;font-size:13.5px;line-height:1.6;color:var(--text-2)">
+        <p style="margin:0;font-size: var(--font-small);line-height:1.6;color:var(--text-2)">
           জাপানি ব্যাকরণে মুখস্থ করার চেয়ে রূপান্তরের ছন্দটা (Conjugation Pattern) একবার বুঝে নেওয়া হাজার গুণ সহজ। এই সহায়িকায় ক্রিয়াপদ, বিশেষণ ও বিশেষ্যের নিয়মগুলো গল্প, ছড়া এবং বাস্তব উদাহরণের মাধ্যমে সাজানো হয়েছে — যা আয়ত্ত করলে N5 থেকে N3-এর পথ অত্যন্ত সহজ হয়ে যাবে।
         </p>
       </div>
@@ -2161,22 +2161,22 @@ function renderConjugationGuide() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি ভাষার অভিধানের (Dictionary form) প্রতিটি ক্রিয়াপদ শেষ হয় <strong>'U' (উ) ধ্বনি</strong> দিয়ে। কাজের ধরন ও রূপান্তরের নিয়ম অনুযায়ী এদের তিনটি পরিবার বা গ্রুপে ভাগ করা হয়েছে:
         </p>
 
         <!-- Verb Groups Explanation -->
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:16px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:var(--space-3);margin-bottom:var(--space-4)">
           
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
-              <strong style="color:var(--primary);font-size:15px">গ্রুপ ১: গোদান (五段動詞)</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-2)">
+              <strong style="color:var(--primary);font-size: var(--font-body)">গ্রুপ ১: গোদান (五段動詞)</strong>
               <span class="chip-pill">U-ending</span>
             </div>
-            <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 8px">
+            <p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-2)">
               <strong>"পাঁচ সুরের দল":</strong> রূপান্তরের সময় এদের শেষ ধ্বনি ৫টি স্তরে (a, i, u, e, o) ওঠানামা করে। জাপানি বর্ণমালার ৯টি শেষ অক্ষর নিয়ে এই গ্রুপ গঠিত:
             </p>
-            <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px">
+            <div style="display:flex;flex-wrap:wrap;gap:var(--space-1);margin-bottom:var(--space-2)">
               <span class="chip-pill">う (u)</span>
               <span class="chip-pill">つ (tsu)</span>
               <span class="chip-pill">る (ru)</span>
@@ -2187,38 +2187,38 @@ function renderConjugationGuide() {
               <span class="chip-pill">ぐ (gu)</span>
               <span class="chip-pill">す (su)</span>
             </div>
-            <div style="font-size:12px;color:var(--muted)">
+            <div style="font-size: var(--font-label);color:var(--muted)">
               যেমন: <code>買う (kau)</code>, <code>待つ (matsu)</code>, <code>飲む (nomu)</code>, <code>書く (kaku)</code>, <code>話す (hanasu)</code>।
             </div>
           </div>
 
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
-              <strong style="color:var(--level-n4);font-size:15px">গ্রুপ ২: ইচিদান (一段動詞)</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-2)">
+              <strong style="color:var(--level-n4);font-size: var(--font-body)">গ্রুপ ২: ইচিদান (一段動詞)</strong>
               <span class="chip-pill">iru / eru</span>
             </div>
-            <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 8px">
+            <p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-2)">
               <strong>"ভদ্র ও সহজ দল":</strong> এদের চেনার সোনার কাঠি মাত্র দুটি:
               <br>১. শেষ অক্ষরটি <strong>অবশ্যই 'る' (ru)</strong> হবে।
               <br>২. তার আগের অক্ষরের ধ্বনি <strong>'ই' (I) বা 'এ' (E)</strong> হবে!
             </p>
-            <p style="font-size:12.5px;color:var(--text-2);margin:0 0 8px">
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:0 0 var(--space-2)">
               রূপান্তর সবচেয়ে সহজ: শুধু শেষ <code>る</code> মুছে যা খুশি লাগান!
             </p>
-            <div style="font-size:12px;color:var(--muted)">
+            <div style="font-size: var(--font-label);color:var(--muted)">
               যেমন: <code>食べる (taberu)</code> [be = e sound], <code>見る (miru)</code> [mi = i sound], <code>起きる (okiru)</code>।
             </div>
           </div>
 
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
-              <strong style="color:var(--accent);font-size:15px">গ্রুপ ৩: অনিয়মিত (不規則)</strong>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-2)">
+              <strong style="color:var(--accent);font-size: var(--font-body)">গ্রুপ ৩: অনিয়মিত (不規則)</strong>
               <span class="chip-pill">মাত্র ২টি!</span>
             </div>
-            <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 8px">
+            <p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-2)">
               <strong>"বেয়াড়া দুই বন্ধু":</strong> পুরো জাপানি ডিকশনারিতে মাত্র দুটি শব্দ এই গ্রুপে আছে। এরা কোনো সাধারণ নিয়ম মানে না, এদের সরাসরি মনে রাখতে হয়:
             </p>
-            <div style="font-size:13px;line-height:1.6;color:var(--text)">
+            <div style="font-size: var(--font-small);line-height:1.6;color:var(--text)">
               1. <strong>する (suru)</strong> - করা ➔ <code>します</code>, <code>して</code>, <code>した</code>, <code>しない</code>
               <br>2. <strong>来る (くる - kuru)</strong> - আসা ➔ <code>きます</code>, <code>きて</code>, <code>きた</code>, <code>こない</code>
             </div>
@@ -2228,10 +2228,10 @@ function renderConjugationGuide() {
 
         <!-- The 8 Imposters Warning -->
         <div class="guide-callout warning">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--accent);font-size:14px;margin-bottom:6px">
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-weight: var(--fw-bold);color:var(--accent);font-size: var(--font-small);margin-bottom:var(--space-2)">
             ${icon("alert", 16)} <span>সাবধান! ছদ্মবেশী ৮টি ট্র্যাপ (Group 1 Imposters)</span>
           </div>
-          <p style="margin:0 0 10px;font-size:13px">
+          <p style="margin:0 0 var(--space-3);font-size: var(--font-small)">
             এই ৮টি শব্দের শেষে <strong>る</strong> আছে এবং আগের ধ্বনি <strong>I বা E</strong>, দেখতে অবিকল গ্রুপ ২-এর মতো! কিন্তু রক্তের দিক থেকে এরা খাঁটি <strong>গ্রুপ ১ (Godan)</strong>! পরীক্ষায় শিক্ষার্থীদের ফাঁদে ফেলতে এগুলোই বারবার দেওয়া হয়:
           </p>
           <div class="guide-table-wrap">
@@ -2247,56 +2247,56 @@ function renderConjugationGuide() {
               </thead>
               <tbody>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">帰る</strong> (かえる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">帰る</strong> (かえる)</td>
                   <td>ফেরা / Return</td>
                   <td>'e' + ru দেখে গ্রুপ ২ মনে হয়</td>
                   <td><code style="color:var(--primary)">帰ります</code> (❌ 帰ます নয়)</td>
                   <td><code style="color:var(--primary)">帰って</code> (❌ 帰て নয়)</td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">走る</strong> (はしる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">走る</strong> (はしる)</td>
                   <td>দৌড়ানো / Run</td>
                   <td>'i' + ru দেখে গ্রুপ ২ মনে হয়</td>
                   <td><code style="color:var(--primary)">走ります</code></td>
                   <td><code style="color:var(--primary)">走って</code></td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">入る</strong> (はいる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">入る</strong> (はいる)</td>
                   <td>প্রবেশ করা / Enter</td>
                   <td>'i' + ru দেখে গ্রুপ ২ মনে হয়</td>
                   <td><code style="color:var(--primary)">入ります</code></td>
                   <td><code style="color:var(--primary)">入って</code></td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">切る</strong> (きる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">切る</strong> (きる)</td>
                   <td>কাটা / Cut</td>
                   <td>জামা পরা <code>着る</code> (Group 2) এর যমজ!</td>
                   <td><code style="color:var(--primary)">切ります</code> (জামা পরা: 着ます)</td>
                   <td><code style="color:var(--primary)">切って</code> (জামা পরা: 着て)</td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">知る</strong> (しる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">知る</strong> (しる)</td>
                   <td>জানা / Know</td>
                   <td>'i' + ru গ্রুপ ১</td>
                   <td><code style="color:var(--primary)">知ります</code></td>
                   <td><code style="color:var(--primary)">知って</code></td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">喋る</strong> (しゃべる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">喋る</strong> (しゃべる)</td>
                   <td>আড্ডা দেওয়া / Chat</td>
                   <td>'e' + ru গ্রুপ ১</td>
                   <td><code style="color:var(--primary)">喋ります</code></td>
                   <td><code style="color:var(--primary)">喋って</code></td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">要る</strong> (いる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">要る</strong> (いる)</td>
                   <td>দরকার হওয়া / Need</td>
                   <td>থাকা <code>居る</code> (Group 2) এর যমজ!</td>
                   <td><code style="color:var(--primary)">要ります</code> (থাকা: 居ます)</td>
                   <td><code style="color:var(--primary)">要って</code> (থাকা: 居て)</td>
                 </tr>
                 <tr>
-                  <td><strong lang="ja" style="font-size:15px">減る</strong> (へる)</td>
+                  <td><strong lang="ja" style="font-size: var(--font-body)">減る</strong> (へる)</td>
                   <td>কমে যাওয়া / Decrease</td>
                   <td>'e' + ru গ্রুপ ১</td>
                   <td><code style="color:var(--primary)">減ります</code></td>
@@ -2318,21 +2318,21 @@ function renderConjugationGuide() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি কিন্ডারগার্টেন এবং ভাষা শিক্ষার ক্লাসে এই ছড়াটি গেয়ে গেয়ে লাখ লাখ শিক্ষার্থী এক বসাতেই তে-ফর্ম শিখে ফেলে। এটি সুর দিয়ে মনে রাখুন:
         </p>
 
         <!-- Rhyme box -->
         <div class="rhyme-box">
-          <div style="font-weight:700;color:var(--primary);margin-bottom:8px;font-size:15px">
+          <div style="font-weight: var(--fw-bold);color:var(--primary);margin-bottom:var(--space-2);font-size: var(--font-body)">
             🎵 তে-ফর্মের সুরের জাদু (The Te-Form Rhyme):
           </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:10px">
-            <div>🎶 <strong>う・つ・る</strong> (উ-ৎসু-রু) ➔ <code style="color:var(--primary);font-size:15px">って (tte)</code></div>
-            <div>🎶 <strong>む・ぶ・ぬ</strong> (মু-বু-নু) ➔ <code style="color:var(--primary);font-size:15px">んで (nde)</code></div>
-            <div>🎶 <strong>く</strong> (কু) ➔ <code style="color:var(--primary);font-size:15px">いて (ite)</code></div>
-            <div>🎶 <strong>ぐ</strong> (গু) ➔ <code style="color:var(--primary);font-size:15px">いで (ide)</code></div>
-            <div>🎶 <strong>す</strong> (সু) ➔ <code style="color:var(--primary);font-size:15px">して (shite)</code></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:var(--space-3)">
+            <div>🎶 <strong>う・つ・る</strong> (উ-ৎসু-রু) ➔ <code style="color:var(--primary);font-size: var(--font-body)">って (tte)</code></div>
+            <div>🎶 <strong>む・ぶ・ぬ</strong> (মু-বু-নু) ➔ <code style="color:var(--primary);font-size: var(--font-body)">んで (nde)</code></div>
+            <div>🎶 <strong>く</strong> (কু) ➔ <code style="color:var(--primary);font-size: var(--font-body)">いて (ite)</code></div>
+            <div>🎶 <strong>ぐ</strong> (গু) ➔ <code style="color:var(--primary);font-size: var(--font-body)">いで (ide)</code></div>
+            <div>🎶 <strong>す</strong> (সু) ➔ <code style="color:var(--primary);font-size: var(--font-body)">して (shite)</code></div>
             <div>✨ <strong>গ্রুপ ২</strong> ➔ <code>る</code> ফেলে দিয়ে সোজা <code>て</code>!</div>
             <div>✨ <strong>গ্রুপ ৩</strong> ➔ <code>する</code> হয় <code>して</code>, <code>くる</code> হয় <code>きて</code>!</div>
           </div>
@@ -2340,20 +2340,20 @@ function renderConjugationGuide() {
 
         <!-- Super Exception Alert -->
         <div class="guide-callout danger">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--danger);font-size:14px;margin-bottom:4px">
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-weight: var(--fw-bold);color:var(--danger);font-size: var(--font-small);margin-bottom:var(--space-1)">
             ${icon("alert", 16)} <span>চরম ব্যতিক্রম ফাঁদ (Super Exception Alert)</span>
           </div>
-          <div style="font-size:13px;line-height:1.6">
+          <div style="font-size: var(--font-small);line-height:1.6">
             <strong>行く (いく - যাওয়া):</strong> শেষ অক্ষর 'く' থাকা সত্ত্বেও নিয়ম ভেঙে এটি <code>いいて</code> হবে না! এটি হবে <strong>「いって」 (itte)</strong>! JLPT N5 ও N4 পরীক্ষায় এটি নিয়মিত আসে।
           </div>
         </div>
 
         <!-- Ta form tip -->
         <div class="guide-callout success">
-          <div style="font-weight:700;color:var(--success);font-size:14px;margin-bottom:4px">
+          <div style="font-weight: var(--fw-bold);color:var(--success);font-size: var(--font-small);margin-bottom:var(--space-1)">
             💡 তা-ফর্ম (Ta-form - অতীত কাল) শেখার শর্টকাট:
           </div>
-          <div style="font-size:13px;line-height:1.6">
+          <div style="font-size: var(--font-small);line-height:1.6">
             তে-ফর্ম যার মুখস্থ, তার তা-ফর্ম শেখা শেষ! শুধু <strong>'て'</strong> এর জায়গায় <strong>'た'</strong> এবং <strong>'で'</strong> এর জায়গায় <strong>'だ'</strong> বসিয়ে দিন!
             <br>যেমন: <code>買って (katte)</code> ➔ <code>買った (katta - কিনেছিলাম)</code>, <code>飲んで (nonde)</code> ➔ <code>飲んだ (nonda - পান করেছিলাম)</code>, <code>行って (itte)</code> ➔ <code>行った (itta - গিয়েছিলাম)</code>।
           </div>
@@ -2484,20 +2484,20 @@ function renderConjugationGuide() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি ভাষায় বিশেষণ দুই জাতের। এদের রূপান্তর একদম আলাদা নিয়মে চলে:
         </p>
 
         <!-- Adjectives comparison -->
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:14px;margin-bottom:14px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:var(--space-4);margin-bottom:var(--space-4)">
           
           <!-- I-adj -->
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px">
-            <h4 style="margin:0 0 8px;color:var(--primary);font-size:16px">১. い-বিশেষণ (True Adjectives)</h4>
-            <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 10px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <h4 style="margin:0 0 var(--space-2);color:var(--primary);font-size: var(--font-body)">১. い-বিশেষণ (True Adjectives)</h4>
+            <p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-3)">
               শব্দের শেষ অক্ষরটি <strong>い</strong> (যেমন: 高い, 寒い, 暑い, 美味しい)। শেষ 'い' অক্ষরটি পরিবর্তন করে ৪টি রূপ তৈরি হয়:
             </p>
-            <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.8;color:var(--text)">
+            <ul style="margin:0;padding-left:var(--space-5);font-size: var(--font-small);line-height:1.8;color:var(--text)">
               <li><strong>বর্তমান হ্যাঁ (+):</strong> <code>暑い</code> (গরম)</li>
               <li><strong>বর্তমান না (-):</strong> い তুলে <strong>くない</strong> ➔ <code>暑くない</code> (গরম নয়)</li>
               <li><strong>অতীত হ্যাঁ (+):</strong> い তুলে <strong>かった</strong> ➔ <code>暑かった</code> (গরম ছিল)</li>
@@ -2508,12 +2508,12 @@ function renderConjugationGuide() {
           </div>
 
           <!-- Na-adj -->
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px">
-            <h4 style="margin:0 0 8px;color:var(--level-n4);font-size:16px">২. な-বিশেষণ (Nominal Adjectives)</h4>
-            <p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 10px">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <h4 style="margin:0 0 var(--space-2);color:var(--level-n4);font-size: var(--font-body)">২. な-বিশেষণ (Nominal Adjectives)</h4>
+            <p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-3)">
               এরা বিশেষণের কাজ করলেও ব্যাকরণে বিশেষ্যের মতো আচরণ করে (যেমন: 静か, きれい, 元気, 親切)। বিশেষ্যের সাথে বসলে মাঝখানে <strong>な</strong> লাগে!
             </p>
-            <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.8;color:var(--text)">
+            <ul style="margin:0;padding-left:var(--space-5);font-size: var(--font-small);line-height:1.8;color:var(--text)">
               <li><strong>বিশেষ্যের সাথে:</strong> <code>きれいな花</code> (সুন্দর ফুল), <code>静かな部屋</code> (শান্ত রুম)</li>
               <li><strong>বর্তমান হ্যাঁ (+):</strong> <code>静かです / だ</code> (শান্ত)</li>
               <li><strong>বর্তমান না (-):</strong> <code>静かじゃない / ではありません</code></li>
@@ -2527,12 +2527,12 @@ function renderConjugationGuide() {
 
         <!-- The II Trap -->
         <div class="guide-callout danger">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--danger);font-size:14px;margin-bottom:6px">
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-weight: var(--fw-bold);color:var(--danger);font-size: var(--font-small);margin-bottom:var(--space-2)">
             ${icon("alert", 16)} <span>শতাব্দীর সেরা ট্র্যাপ: 「いい」 (ভালো)</span>
           </div>
-          <div style="font-size:13px;line-height:1.6">
+          <div style="font-size: var(--font-small);line-height:1.6">
             <code>いい</code> শব্দটি এসেছে প্রাচীন জাপানি শব্দ <strong>「よい」 (yoi)</strong> থেকে! তাই বর্তমান হ্যাঁ-বোধক ছাড়া আর সব রূপান্তরে <code>よい</code>-এর ওপর সূত্র প্রয়োগ করতে হবে। পরীক্ষায় <code>いくない</code> লিখলেই শূন্য!
-            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+            <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-2)">
               <span class="chip-pill" style="border-color:var(--success);color:var(--success)">না-বোধক: よくない (❌ いくない নয়)</span>
               <span class="chip-pill" style="border-color:var(--success);color:var(--success)">অতীত: よかった (❌ いかった নয়)</span>
               <span class="chip-pill" style="border-color:var(--success);color:var(--success)">অতীত না: よくなかった</span>
@@ -2553,7 +2553,7 @@ function renderConjugationGuide() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি ভাষায় বিশেষ্যের রূপান্তর হুবহু <strong>な-বিশেষণের মতো</strong> কাজ করে:
         </p>
 
@@ -2619,15 +2619,15 @@ function renderConjugationGuide() {
 
 function renderGrammarTraps() {
   return `
-    <div class="guide-container" style="display:flex;flex-direction:column;gap:18px">
+    <div class="guide-container" style="display:flex;flex-direction:column;gap:var(--space-5)">
       
       <!-- Intro Banner -->
-      <div style="background:linear-gradient(135deg, rgba(var(--danger-rgb), 0.12) 0%, rgba(var(--accent-rgb), 0.1) 100%);border:1px solid rgba(var(--danger-rgb), 0.25);border-radius:var(--radius-card);padding:20px 22px">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-          <span style="font-size:24px">⚠️</span>
-          <h3 style="margin:0;font-size:18px;color:var(--text);font-weight:700">JLPT পরীক্ষায় মানুষ যেগুলোতে সবচেয়ে বেশি ভুল করে!</h3>
+      <div style="background:linear-gradient(135deg, rgba(var(--danger-rgb), 0.12) 0%, rgba(var(--accent-rgb), 0.1) 100%);border:1px solid rgba(var(--danger-rgb), 0.25);border-radius:var(--radius-card);padding:var(--space-5) var(--space-6)">
+        <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-2)">
+          <span style="font-size: var(--font-title)">⚠️</span>
+          <h3 style="margin:0;font-size: var(--font-heading);color:var(--text);font-weight: var(--fw-bold)">JLPT পরীক্ষায় মানুষ যেগুলোতে সবচেয়ে বেশি ভুল করে!</h3>
         </div>
-        <p style="margin:0;font-size:13.5px;line-height:1.6;color:var(--text-2)">
+        <p style="margin:0;font-size: var(--font-small);line-height:1.6;color:var(--text-2)">
           JLPT N5 থেকে N3 পরীক্ষায় প্রতিবছর পরীক্ষার্থীরা যে প্রশ্নগুলোতে বিভ্রান্ত হয়ে মার্ক হারায় — সেগুলোর গভীরে গিয়ে ৭টি মারাত্মক ফাঁদ (Deadly Traps) এখানে গল্পের মতো ও তুলনামূলক উদাহরণ দিয়ে পরিষ্কার করে দেওয়া হলো।
         </p>
       </div>
@@ -2642,20 +2642,20 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           টর্চলাইটের আলো কল্পনা করুন। বাক্যের কোন অংশে আলো ফেলছেন — সেটাই হলো は ও が এর আসল পার্থক্য:
         </p>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--primary);font-size:15px">A は B (আলো B-এর ওপর)</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:var(--space-3);margin-bottom:var(--space-4)">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--primary);font-size: var(--font-body)">A は B (আলো B-এর ওপর)</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               "A সম্পর্কে বলছি (Topic), আসল নতুন খবরটা হলো B!" যেমন: <code>私は田中です</code> (আমি হলাম তানাকা - নামটাই আসল খবর)।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--level-n4);font-size:15px">A が B (আলো A-এর ওপর)</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--level-n4);font-size: var(--font-body)">A が B (আলো A-এর ওপর)</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               "আসল নায়ক হলো A! কে কাজটা করেছে? A করেছে!" যেমন: <code>田中さんが来ました</code> (তানাকা সাহেব এসেছেন - তিনিই নায়ক!)।
             </p>
           </div>
@@ -2664,13 +2664,13 @@ function renderGrammarTraps() {
         <div class="wrong-right-box">
           <div class="wrong-item">
             <span class="comparison-tag-wrong">❌ ভুল (Common Mistake)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">だれは来ましたか？</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">প্রশ্নবোধক শব্দের সাথে は লাগানো কঠোরভাবে নিষিদ্ধ!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">だれは来ましたか？</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">প্রশ্নবোধক শব্দের সাথে は লাগানো কঠোরভাবে নিষিদ্ধ!</div>
           </div>
           <div class="right-item">
             <span class="comparison-tag-right">⭕ সঠিক (JLPT Standard)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">だれが来ましたか？ ➔ 田中さんが来ました。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">প্রশ্নবোধক শব্দ ও তার উত্তরে সবসময় が বসবে!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">だれが来ましたか？ ➔ 田中さんが来ました。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">প্রশ্নবোধক শব্দ ও তার উত্তরে সবসময় が বসবে!</div>
           </div>
         </div>
 
@@ -2690,21 +2690,21 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           স্থান বোঝাতে এই দুটি পার্টিকেল ছাত্ররা সবচেয়ে বেশি গুলিয়ে ফেলে:
         </p>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--primary);font-size:15px">で (কাজের স্থান / Action Location)</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:var(--space-3);margin-bottom:var(--space-4)">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--primary);font-size: var(--font-body)">で (কাজের স্থান / Action Location)</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               যেখানে মানুষ বা প্রাণী সক্রিয়ভাবে কোনো কর্ম করে।
               <br><code>図書館で勉強する</code> (লাইব্রেরিতে পড়াশোনা করা)।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--level-n4);font-size:15px">に (থাকার স্থান / Static Existence)</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--level-n4);font-size: var(--font-body)">に (থাকার স্থান / Static Existence)</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               যেখানে কোনো ব্যক্তি বা বস্তু কেবল অবস্থান করে বা থাকে (いる / ある / 住む)।
               <br><code>部屋に猫がいる</code> (রুমে বিড়াল আছে)।
             </p>
@@ -2714,13 +2714,13 @@ function renderGrammarTraps() {
         <div class="wrong-right-box">
           <div class="wrong-item">
             <span class="comparison-tag-wrong">❌ ভুল (পার্টি বা ইভেন্ট ফাঁদ)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">明日、東京にコンサートがある。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">ある দেখে に বসালে শূন্য পাবেন! কনসার্ট কোনো জড়বস্তু নয়!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">明日、東京にコンサートがある。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">ある দেখে に বসালে শূন্য পাবেন! কনসার্ট কোনো জড়বস্তু নয়!</div>
           </div>
           <div class="right-item">
             <span class="comparison-tag-right">⭕ সঠিক (JLPT Standard)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">明日、東京でコンサートがある。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">কনসার্ট, পার্টি, মিটিং হলো ইভেন্ট বা কর্মযজ্ঞ, তাই で হবে!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">明日、東京でコンサートがある。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">কনসার্ট, পার্টি, মিটিং হলো ইভেন্ট বা কর্মযজ্ঞ, তাই で হবে!</div>
           </div>
         </div>
       </article>
@@ -2735,12 +2735,12 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি সংস্কৃতিতে সুবিধার দিক (Direction of Benefit) অত্যন্ত স্পর্শকাতর। এই কম্পাসটি মনে রাখুন:
         </p>
 
-        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:16px;margin-bottom:14px">
-          <div style="font-size:13.5px;line-height:1.8;color:var(--text)">
+        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4);margin-bottom:var(--space-4)">
+          <div style="font-size: var(--font-small);line-height:1.8;color:var(--text)">
             👉 <strong>あげる (বাইরের দিকে):</strong> আমি অন্যকে দিই (বা একজন অপরজনকে দেয়)। <strong>কেউ আমাকে দিলে কখনোই あげる বলা যাবে না!</strong>
             <br>👉 <strong>くれる (ভেতরের দিকে):</strong> কেউ আমাকে বা আমার পরিবারের কাউকে দিলে বা উপকার করলে।
             <br>👉 <strong>もらう (গ্রহীতার চোখ দিয়ে):</strong> আমি বা কেউ অন্য কারও থেকে উপহার/উপকার গ্রহণ করেছি।
@@ -2750,13 +2750,13 @@ function renderGrammarTraps() {
         <div class="wrong-right-box">
           <div class="wrong-item">
             <span class="comparison-tag-wrong">❌ মারাত্মক ভুল (পরীক্ষায় নিয়মিত আসে)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">田中さんが私に本をあげました。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">আমাকে কেউ দিলে あげる বলা জাপানি ব্যাকরণে চরম ভুল!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">田中さんが私に本をあげました。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">আমাকে কেউ দিলে あげる বলা জাপানি ব্যাকরণে চরম ভুল!</div>
           </div>
           <div class="right-item">
             <span class="comparison-tag-right">⭕ সঠিক (JLPT Standard)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">田中さんが私に本をくれました。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">আমাকে দিলে সবসময় くれる (kureru) হবে! অথবা もらいました।</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">田中さんが私に本をくれました。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">আমাকে দিলে সবসময় くれる (kureru) হবে! অথবা もらいました।</div>
           </div>
         </div>
 
@@ -2775,21 +2775,21 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি ভাষায় একই কাজের দুটি আলাদা রূপ থাকে। কে কাজটা করছে তার ওপর ভিত্তি করে পার্টিকেল ও ক্রিয়া বদলে যায়:
         </p>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:12px;margin-bottom:14px">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--primary);font-size:15px">他動詞 (Tadoushi - সকর্মক): を</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:var(--space-3);margin-bottom:var(--space-4)">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--primary);font-size: var(--font-body)">他動詞 (Tadoushi - সকর্মক): を</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               মানুষ ইচ্ছাকৃতভাবে কোনো বস্তুর ওপর কাজটা করে। সাথে <strong>を</strong> বসে।
               <br><code>私がドアを開ける (akeru)</code> ➔ আমি দরজা খুলি।
             </p>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:14px">
-            <strong style="color:var(--level-n4);font-size:15px">自動詞 (Jidoushi - অকর্মক): が</strong>
-            <p style="font-size:12.5px;color:var(--text-2);margin:6px 0">
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-4)">
+            <strong style="color:var(--level-n4);font-size: var(--font-body)">自動詞 (Jidoushi - অকর্মক): が</strong>
+            <p style="font-size: var(--font-label);color:var(--text-2);margin:var(--space-2) 0">
               স্বয়ংক্রিয়ভাবে বা প্রাকৃতিকভাবে কোনো অবস্থা তৈরি হওয়া। সাথে <strong>が</strong> বসে।
               <br><code>ドアが開く (aku)</code> ➔ দরজা খোলে / খোলা আছে।
             </p>
@@ -2865,20 +2865,20 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           সাধারণ বাক্যে <code>日本語を話す</code> (জাপানি ভাষায় কথা বলা - を বসে)। কিন্তু যখনই আপনি বলবেন "আমি জাপানি ভাষায় কথা বলতে <strong>পারি</strong>" (সক্ষমতা) — তখন JLPT-র স্ট্যান্ডার্ড ব্যাকরণে <strong>が</strong> বসাতে হবে!
         </p>
 
         <div class="wrong-right-box">
           <div class="wrong-item">
             <span class="comparison-tag-wrong">❌ JLPT পরীক্ষায় নম্বর কাটা যায়</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">私は日本語を話せます。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">কথ্য ভাষায় চললেও JLPT পরীক্ষার অপশনে を ভুল ধরা হয়!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">私は日本語を話せます。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">কথ্য ভাষায় চললেও JLPT পরীক্ষার অপশনে を ভুল ধরা হয়!</div>
           </div>
           <div class="right-item">
             <span class="comparison-tag-right">⭕ সঠিক (JLPT Standard)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">私は日本語が話せます。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">সক্ষমতার বিষয়বস্তু নির্দেশ করতে সবসময় が বসে!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">私は日本語が話せます。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">সক্ষমতার বিষয়বস্তু নির্দেশ করতে সবসময় が বসে!</div>
           </div>
         </div>
 
@@ -2897,20 +2897,20 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           জাপানি ভাষার লোহার মতো শক্ত নিয়ম: কোনো বাক্যাংশের ভেতরে যখন <code>〜とき (যখন)</code>, <code>〜まえに (আগে)</code>, <code>〜あとで (পরে)</code>, <code>〜から (যেহেতু)</code> ইত্যাদি বসে — তার আগের ক্রিয়াপদটি <strong>অবশ্যই সাধারণ রূপ (Plain Form / 辞書形 / た形 / ない形)</strong> হতে হবে! ভেতরে কখনোই <code>〜ます</code> বা <code>〜です</code> বসবে না! নম্রতা প্রকাশ পাবে কেবল পুরো বাক্যের শেষ ক্রিয়াপদে।
         </p>
 
         <div class="wrong-right-box">
           <div class="wrong-item">
             <span class="comparison-tag-wrong">❌ ভুল (অতি-নম্রতার ফাঁদ)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">学校へ行きます前に、朝ご飯を食べます。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">উপবাক্যে 行きます বসানো সম্পূর্ণ ব্যাকরণবিরুদ্ধ!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">学校へ行きます前に、朝ご飯を食べます。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">উপবাক্যে 行きます বসানো সম্পূর্ণ ব্যাকরণবিরুদ্ধ!</div>
           </div>
           <div class="right-item">
             <span class="comparison-tag-right">⭕ সঠিক (JLPT Standard)</span>
-            <div lang="ja" style="font-size:14px;font-weight:600">学校へ行く前に、朝ご飯を食べます。</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px">ভেতরে অভিধান রূপ 行く বসবে, নম্রতা শেষে 食べます-এ হবে!</div>
+            <div lang="ja" style="font-size: var(--font-small);font-weight: var(--fw-bold)">学校へ行く前に、朝ご飯を食べます。</div>
+            <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">ভেতরে অভিধান রূপ 行く বসবে, নম্রতা শেষে 食べます-এ হবে!</div>
           </div>
         </div>
       </article>
@@ -2925,15 +2925,15 @@ function renderGrammarTraps() {
           </div>
         </div>
 
-        <p style="font-size:13.5px;line-height:1.6;color:var(--text-2);margin-bottom:12px">
+        <p style="font-size: var(--font-small);line-height:1.6;color:var(--text-2);margin-bottom:var(--space-3)">
           N4 ও N3 এর পরীক্ষার্থীদের সবচেয়ে বেশি রাতের ঘুম হারাম করে এই রূপান্তরটি। কিন্তু এর মূল ভাবটি বুঝলে পানির মতো পরিষ্কার:
         </p>
 
         <div class="guide-callout danger">
-          <div style="font-size:14px;font-weight:700;color:var(--danger);margin-bottom:6px">
+          <div style="font-size: var(--font-small);font-weight: var(--fw-bold);color:var(--danger);margin-bottom:var(--space-2)">
             💡 মূল ভাব: "নিজের বিন্দুমাত্র ইচ্ছা ছিল না, কিন্তু কারও চাপে বা নির্দেশে বাধ্য হয়ে করতে হয়েছে!"
           </div>
-          <div style="font-size:13px;line-height:1.6">
+          <div style="font-size: var(--font-small);line-height:1.6">
             উদাহরণ:
             <br>• <strong>母に野菜を食べさせられた。</strong> (মায়ের নির্দেশে বাধ্য হয়ে সবজি খেতে হয়েছে - আমার খেতে একদম মন ছিল না)।
             <br>• <strong>部長に歌を歌わされた。</strong> (ম্যানেজারের চাপে বাধ্য হয়ে পার্টিতে গান গাইতে হয়েছে)।
@@ -3013,7 +3013,7 @@ function renderGrammar() {
     </div>
 
     <!-- Navigation Tabs -->
-    <div class="chips soft-chips grammar-nav-tabs" role="tablist" style="margin-bottom:18px;display:flex;gap:8px;flex-wrap:wrap">
+    <div class="chips soft-chips grammar-nav-tabs" role="tablist" style="margin-bottom:var(--space-5);display:flex;gap:var(--space-2);flex-wrap:wrap">
       <button class="chip ${grammarTab === "list" ? "active" : ""}" data-action="grammar-tab" data-tab="list">
         ${icon("book", 15)} ব্যাকরণ প্যাটার্ন তালিকা (${all.length || (loadingBanner ? "…" : "0")})
       </button>
@@ -3036,7 +3036,7 @@ function renderGrammar() {
         <button class="search-clear ${grammarQuery ? "" : "hidden"}" data-action="clear-grammar-search" aria-label="Clear search">${icon("x", 16)}</button>
       </div>
 
-      <div class="chips soft-chips" role="group" aria-label="Filter grammar by level" style="margin-bottom:14px">
+      <div class="chips soft-chips" role="group" aria-label="Filter grammar by level" style="margin-bottom:var(--space-4)">
         <button class="chip ${grammarLevel === "all" ? "active" : ""}" data-action="grammar-level" data-level="all">All (${all.length})</button>
         ${["N5", "N4", "N3"].map((lvl) => {
           const count = all.filter((g) => g.level === lvl).length;
@@ -3044,36 +3044,36 @@ function renderGrammar() {
         }).join("")}
       </div>
 
-      <div class="grammar-list" style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
+      <div class="grammar-list" style="display:flex;flex-direction:column;gap:var(--space-3);margin-top:var(--space-4)">
         ${filtered.length ? filtered.map((g) => `
-          <article class="grammar-card" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:16px 18px">
-            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
+          <article class="grammar-card" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:var(--space-4) var(--space-5)">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-3);margin-bottom:var(--space-2)">
               <div>
-                <h3 style="font-family:var(--font-jp);font-size:20px;font-weight:700;color:var(--text);margin:0">${escapeHtml(g.pattern)}</h3>
-                <span style="font-size:12px;color:var(--muted);font-family:monospace">${escapeHtml(g.romaji)}</span>
+                <h3 style="font-family:var(--font-jp);font-size: var(--font-heading);font-weight: var(--fw-bold);color:var(--text);margin:0">${escapeHtml(g.pattern)}</h3>
+                <span style="font-size: var(--font-label);color:var(--muted);font-family:monospace">${escapeHtml(g.romaji)}</span>
               </div>
               <span class="level-badge ${g.level}">JLPT ${g.level}</span>
             </div>
 
-            <div style="font-size:14px;font-weight:600;color:var(--primary);margin-bottom:8px">
-              ${g.meaning_bn ? escapeHtml(g.meaning_bn) + " " : ""}<span style="font-size:12px;font-weight:400;color:var(--text-2)">(${escapeHtml(g.meaningEn)})</span>
+            <div style="font-size: var(--font-small);font-weight: var(--fw-bold);color:var(--primary);margin-bottom:var(--space-2)">
+              ${g.meaning_bn ? escapeHtml(g.meaning_bn) + " " : ""}<span style="font-size: var(--font-label);font-weight: var(--fw-regular);color:var(--text-2)">(${escapeHtml(g.meaningEn)})</span>
             </div>
 
-            <div style="background:var(--surface-2);border-radius:var(--radius-sm);padding:8px 12px;font-size:12.5px;color:var(--text);margin-bottom:10px;border-left:3px solid var(--primary)">
+            <div style="background:var(--surface-2);border-radius:var(--radius-sm);padding:var(--space-2) var(--space-3);font-size: var(--font-label);color:var(--text);margin-bottom:var(--space-3);border-left:3px solid var(--primary)">
               <strong>গঠন (Formation):</strong> <code style="font-family:inherit;color:var(--text)">${escapeHtml(g.formation)}</code>
             </div>
 
-            ${(g.explanationBn || g.explanationEn) ? `<p style="font-size:13px;line-height:1.5;color:var(--text-2);margin:0 0 12px">${escapeHtml(g.explanationBn || g.explanationEn)}</p>` : ""}
+            ${(g.explanationBn || g.explanationEn) ? `<p style="font-size: var(--font-small);line-height:1.5;color:var(--text-2);margin:0 0 var(--space-3)">${escapeHtml(g.explanationBn || g.explanationEn)}</p>` : ""}
 
             ${g.examples && g.examples.length ? `
-              <div style="border-top:1px dashed var(--border);padding-top:10px;display:flex;flex-direction:column;gap:8px">
+              <div style="border-top:1px dashed var(--border);padding-top:var(--space-3);display:flex;flex-direction:column;gap:var(--space-2)">
                 ${g.examples.map((ex) => `
-                  <div style="background:rgba(var(--white-rgb), 0.02);border-radius:var(--radius-button);padding:8px 12px">
-                    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                  <div style="background:rgba(var(--white-rgb), 0.02);border-radius:var(--radius-button);padding:var(--space-2) var(--space-3)">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:var(--space-2)">
                       <div class="grammar-ex-jp" lang="ja">${ex.ruby || escapeHtml(ex.japanese)}</div>
                       <button class="speak-btn" data-action="speak" data-text="${escapeHtml(ex.japanese)}" aria-label="Listen">${icon("volume", 13)}</button>
                     </div>
-                    <div style="font-size:12.5px;color:var(--muted);margin-top:2px">${escapeHtml(ex.meaning_bn || ex.meaningEn || "")}</div>
+                    <div style="font-size: var(--font-label);color:var(--muted);margin-top:var(--space-1)">${escapeHtml(ex.meaning_bn || ex.meaningEn || "")}</div>
                   </div>
                 `).join("")}
               </div>
@@ -3104,12 +3104,12 @@ function renderReader() {
       <p>যেকোনো জাপানি প্যারাগ্রাফ বা বাক্য পেস্ট করুন — স্বয়ংক্রিয়ভাবে ফুরিগানা তৈরি হবে এবং কাঞ্জিতে ট্যাপ করলেই ডিটেইলস দেখতে পাবেন।</p>
     </div>
 
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:16px;margin-bottom:14px">
-      <textarea id="reader-textarea" rows="4" style="width:100%;box-sizing:border-box;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-button);padding:12px;font-family:var(--font-jp);font-size:16px;line-height:1.6;resize:vertical" placeholder="এখানে জাপানি টেক্সট পেস্ট করুন (যেমন: 私は毎朝七時に起きて、日本語を勉強します。)">${escapeHtml(readerInputText)}</textarea>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:var(--space-4);margin-bottom:var(--space-4)">
+      <textarea id="reader-textarea" rows="4" style="width:100%;box-sizing:border-box;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-button);padding:var(--space-3);font-family:var(--font-jp);font-size: var(--font-body);line-height:1.6;resize:vertical" placeholder="এখানে জাপানি টেক্সট পেস্ট করুন (যেমন: 私は毎朝七時に起きて、日本語を勉強します。)">${escapeHtml(readerInputText)}</textarea>
 
-      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px">
-        <div style="display:flex;flex-wrap:wrap;gap:6px">
-          <span style="font-size:11.5px;color:var(--muted);align-self:center">নমুনা:</span>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-2);margin-top:var(--space-3)">
+        <div style="display:flex;flex-wrap:wrap;gap:var(--space-2)">
+          <span style="font-size: var(--font-label);color:var(--muted);align-self:center">নমুনা:</span>
           <button class="chip soft-chip" data-action="reader-sample" data-sample="1">N5 বাক্য</button>
           <button class="chip soft-chip" data-action="reader-sample" data-sample="2">N4 বাক্য</button>
           <button class="chip soft-chip" data-action="reader-sample" data-sample="3">N3 বাক্য</button>
@@ -3122,15 +3122,15 @@ function renderReader() {
     </div>
 
     ${readerAnalyzedTokens ? `
-      <section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:20px">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+      <section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:var(--space-5)">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-4)">
           <span class="eyebrow" style="color:var(--primary)">শব্দে ট্যাপ করলে বাংলা অর্থ · কাঞ্জিতে ট্যাপ করলে বিস্তারিত</span>
           <button class="btn tonal small" data-action="speak" data-text="${escapeHtml(readerInputText)}">
             ${icon("volume", 14)} পুরো পাঠ শুনুন
           </button>
         </div>
 
-        <div class="reader-content" style="font-family:var(--font-jp);font-size:24px;line-height:2.2;word-break:break-word">
+        <div class="reader-content" style="font-family:var(--font-jp);font-size: var(--font-title);line-height:2.2;word-break:break-word">
           ${readerAnalyzedTokens}
         </div>
       </section>
@@ -3681,7 +3681,7 @@ function renderPrintable() {
         <div class="school-blocks-list">
           ${items.length > 0
             ? items.map((k, idx) => renderSchoolBlockMarkup(k, baseNum + idx)).join("")
-            : `<div style="padding:32px;text-align:center;color:rgba(var(--surface-rgb), 0.12)">এই সেটে কোনো কাঞ্জি পাওয়া যায়নি। অন্য লেভেল নির্বাচন করুন।</div>`
+            : `<div style="padding:var(--space-7);text-align:center;color:rgba(var(--surface-rgb), 0.12)">এই সেটে কোনো কাঞ্জি পাওয়া যায়নি। অন্য লেভেল নির্বাচন করুন।</div>`
           }
         </div>
       </div>
@@ -4781,13 +4781,13 @@ function renderConfusable() {
       </button>
     </div>
 
-    <div class="search-field" style="margin-bottom:12px">
+    <div class="search-field" style="margin-bottom:var(--space-3)">
       ${icon("search", 20)}
       <input id="confusable-search" type="search" value="${escapeHtml(confusableQuery)}" placeholder="যমজ কাঞ্জি, বাংলা অর্থ বা উচ্চারণ দিয়ে খুঁজুন…" autocomplete="off" spellcheck="false" aria-label="Search look-alike kanji" />
       <button class="search-clear ${confusableQuery ? "" : "hidden"}" data-action="clear-confusable-search" aria-label="Clear search">${icon("x", 16)}</button>
     </div>
 
-    <div class="chips soft-chips" role="group" aria-label="Filter look-alike groups by level" style="margin-bottom:16px">
+    <div class="chips soft-chips" role="group" aria-label="Filter look-alike groups by level" style="margin-bottom:var(--space-4)">
       <button class="chip ${confusableLevel === "all" ? "active" : ""}" data-action="confusable-level" data-level="all">সব লেভেল (${CONFUSABLE_GROUPS.length})</button>
       ${["N5", "N4", "N3", "N2", "N1"].map((lvl) => {
         const cnt = CONFUSABLE_GROUPS.filter((g) => Array.isArray(g.levels) ? g.levels.includes(lvl) : g.level === lvl).length;
@@ -5139,7 +5139,7 @@ function renderQuizSetup() {
         }).join("")}
       </div>
 
-      <span class="eyebrow" style="margin-top:16px;display:block">2. Choose quiz mode</span>
+      <span class="eyebrow" style="margin-top:var(--space-4);display:block">2. Choose quiz mode</span>
       <div class="quiz-mode-grid">
         ${QUIZ_MODES.map((mode) => {
           const selected = quizMode === mode.id;
@@ -5219,7 +5219,7 @@ function renderQuizSetup() {
         </div>
       ` : ""}
 
-      <span class="eyebrow" style="margin-top:16px;display:block">3. Topic / Category (ঐচ্ছিক)</span>
+      <span class="eyebrow" style="margin-top:var(--space-4);display:block">3. Topic / Category (ঐচ্ছিক)</span>
       <div class="quiz-category-scroll">
         <button class="chip ${quizCategory === "all" ? "active" : ""}" data-action="quiz-category" data-category="all">সব বিষয় (All)</button>
         ${KANJI_CATEGORIES.map((cat) => `
@@ -5230,12 +5230,12 @@ function renderQuizSetup() {
       <div class="quiz-info">
         ${icon("target", 16)}<span>${quizMode === "mock" ? "25 questions (25 mins)" : `${quizMode === "flashcard" ? deckSize : 10} questions`}</span><span class="dot-sep"></span><span>${quizMode === "flashcard" ? "Flip & Rate" : "Multiple choice"}</span>
       </div>
-      <button class="btn primary wide" data-action="start-quiz" style="margin-top:18px">
+      <button class="btn primary wide" data-action="start-quiz" style="margin-top:var(--space-5)">
         ${icon("play", 17)} Start ${quizMode === "flashcard" ? "Flashcards · ফ্ল্যাশকার্ড শুরু করুন" : quizMode === "listening" ? "Listening Quiz · লিসেনিং কুইজ শুরু করুন" : "quiz · কুইজ শুরু করুন"}
       </button>
     </div>
 
-    <div class="stat-row" style="margin-top:12px">
+    <div class="stat-row" style="margin-top:var(--space-3)">
       <div class="stat"><span class="stat-value">${state.quiz.total}</span><span class="stat-label">Answered</span></div>
       <div class="stat"><span class="stat-value">${accuracy()}%</span><span class="stat-label">Accuracy</span></div>
       <div class="stat"><span class="stat-value">${state.best}/${10}</span><span class="stat-label">Best score</span></div>
@@ -5300,17 +5300,17 @@ function renderQuizActive() {
             <div class="flashcard-meaning-front">
               <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
               ${readingPrompt ? `<div class="flashcard-meaning-en" lang="ja">${escapeHtml(kataToHiraStr(cleanReading(readingPrompt.split(".")[0])))}</div>` : ""}
-              <div class="flashcard-hint" style="margin-top:6px">এই অর্থ ও পাঠের কাঞ্জিটি মনে করে লিখুন</div>
+              <div class="flashcard-hint" style="margin-top:var(--space-2)">এই অর্থ ও পাঠের কাঞ্জিটি মনে করে লিখুন</div>
             </div>
           ` : kind === "sentence" && sentenceFront ? `
             <div class="flashcard-meaning-front" lang="ja">
-              <div class="flashcard-meaning" style="font-size:20px">${escapeHtml(sentenceFront)}</div>
-              <div class="flashcard-hint" style="margin-top:6px">ফাঁকা জায়গায় কোন কাঞ্জি বসবে?</div>
+              <div class="flashcard-meaning" style="font-size: var(--font-heading)">${escapeHtml(sentenceFront)}</div>
+              <div class="flashcard-hint" style="margin-top:var(--space-2)">ফাঁকা জায়গায় কোন কাঞ্জি বসবে?</div>
             </div>
           ` : frontIsMeaning ? `
             <div class="flashcard-meaning-front">
               <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
-              <div class="flashcard-hint" style="margin-top:6px">এই অর্থের কাঞ্জি ও উচ্চারণ মনে করুন</div>
+              <div class="flashcard-hint" style="margin-top:var(--space-2)">এই অর্থের কাঞ্জি ও উচ্চারণ মনে করুন</div>
             </div>
           ` : `
             <div class="flashcard-char" lang="ja">${q.char}</div>
@@ -5320,24 +5320,24 @@ function renderQuizActive() {
             <div class="flashcard-hint">
               ${icon("sparkles", 15)} প্রথমে নিজে মনে করুন (${frontIsMeaning ? "কাঞ্জি" : kindLabel}), তারপর উত্তর দেখুন
             </div>
-            <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:10px">
+            <button type="button" class="btn primary wide" data-action="flashcard-reveal" style="margin-top:var(--space-3)">
               ${icon("eye", 16)} মনে করে উত্তর দেখাও
             </button>
           ` : `
             <div class="flashcard-back-content">
-              ${frontIsMeaning ? `<div class="flashcard-char" lang="ja" style="margin-bottom:8px">${escapeHtml(q.char)}</div>` : ""}
+              ${frontIsMeaning ? `<div class="flashcard-char" lang="ja" style="margin-bottom:var(--space-2)">${escapeHtml(q.char)}</div>` : ""}
               <div class="flashcard-meaning">${escapeHtml(primaryMeaning(k))}</div>
               ${secondaryMeaning(k) ? `<div class="flashcard-meaning-en">${escapeHtml(secondaryMeaning(k))}</div>` : ""}
 
               <div class="flashcard-readings">
-                <div><small style="color:var(--muted)">On: </small><span lang="ja" style="font-weight:600">${onArr.join(" · ") || "—"}</span></div>
-                <div><small style="color:var(--muted)">Kun: </small><span lang="ja" style="font-weight:600">${kunArr.join(" · ") || "—"}</span></div>
+                <div><small style="color:var(--muted)">On: </small><span lang="ja" style="font-weight: var(--fw-bold)">${onArr.join(" · ") || "—"}</span></div>
+                <div><small style="color:var(--muted)">Kun: </small><span lang="ja" style="font-weight: var(--fw-bold)">${kunArr.join(" · ") || "—"}</span></div>
               </div>
 
               ${k.example ? `
-                <div style="font-size:13px;color:var(--text-2);margin-top:8px">
-                  <span lang="ja" style="font-weight:600;color:var(--text)">${escapeHtml(k.example.word)}</span> (${escapeHtml(k.example.reading)}): ${escapeHtml(k.example.meaning_bn || k.example.meaning)}
-                  ${k.example.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(k.example.tts)}" aria-label="Pronounce" style="display:inline-flex;vertical-align:middle;margin-left:4px">${icon("volume", 13)}</button>` : ""}
+                <div style="font-size: var(--font-small);color:var(--text-2);margin-top:var(--space-2)">
+                  <span lang="ja" style="font-weight: var(--fw-bold);color:var(--text)">${escapeHtml(k.example.word)}</span> (${escapeHtml(k.example.reading)}): ${escapeHtml(k.example.meaning_bn || k.example.meaning)}
+                  ${k.example.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(k.example.tts)}" aria-label="Pronounce" style="display:inline-flex;vertical-align:middle;margin-left:var(--space-1)">${icon("volume", 13)}</button>` : ""}
                 </div>
               ` : ""}
 
@@ -5361,7 +5361,7 @@ function renderQuizActive() {
                 `;
               })()}
 
-              <div style="margin-top:12px">
+              <div style="margin-top:var(--space-3)">
                 <button type="button" class="stage-pill-btn" data-action="open-kanji" data-char="${escapeHtml(k.char)}">
                   ✍️ বড় বোর্ডে লিখে অনুশীলন ও বিস্তারিত দেখুন
                 </button>
@@ -5442,9 +5442,9 @@ function renderQuizActive() {
         ${answered && q.sentenceBn ? `<div class="quiz-sentence-sub">${escapeHtml(q.sentenceBn)}</div>` : ""}
         <div class="quiz-meta">JLPT ${q.level} · দাগ দেওয়া শব্দের সঠিক কাঞ্জি রূপ বাছাই করুন</div>
       ` : `
-        <div class="quiz-char" ${isJpPrompt ? 'lang="ja" style="font-family:var(--font-jp);font-size:46px;font-weight:700;margin:16px 0 8px"' : 'style="font-size:32px;line-height:1.3;margin:18px 0 10px"'}>${escapeHtml(q.promptText)}</div>
+        <div class="quiz-char" ${isJpPrompt ? 'lang="ja" style="font-family:var(--font-jp);font-size:46px;font-weight: var(--fw-bold);margin:var(--space-4) 0 var(--space-2)"' : 'style="font-size: var(--font-title);line-height:1.3;margin:var(--space-5) 0 var(--space-3)"'}>${escapeHtml(q.promptText)}</div>
         ${q.tts ? `
-          <div style="margin-bottom:8px">
+          <div style="margin-bottom:var(--space-2)">
             <button type="button" class="stage-pill-btn" data-action="speak" data-text="${escapeHtml(q.tts)}" title="উচ্চারণ শুনুন">
               ${icon("volume", 13)} শুনুন
             </button>
@@ -5483,7 +5483,7 @@ function renderQuizActive() {
     <div class="quiz-head">
       <button class="icon-btn" data-action="quit-quiz" aria-label="Quit quiz">${icon("x", 18)}</button>
       <div class="quiz-track"><span style="width:${progress}%"></span></div>
-      ${isMock ? `<span class="mock-timer" id="mock-timer-display" style="font-family:monospace;font-size:12px;font-weight:700;color:var(--amber);background:rgba(var(--accent-rgb), 0.12);padding:3px 8px;border-radius:var(--radius-chip);border:1px solid rgba(var(--accent-rgb), 0.3)">⏱ ${formatMockTime(quiz.timeLeft)}</span>` : ""}
+      ${isMock ? `<span class="mock-timer" id="mock-timer-display" style="font-family:monospace;font-size: var(--font-label);font-weight: var(--fw-bold);color:var(--amber);background:rgba(var(--accent-rgb), 0.12);padding:var(--space-1) var(--space-2);border-radius:var(--radius-chip);border:1px solid rgba(var(--accent-rgb), 0.3)">⏱ ${formatMockTime(quiz.timeLeft)}</span>` : ""}
       <span class="quiz-step">${quiz.index + 1}/${total}</span>
     </div>
 
@@ -5506,7 +5506,7 @@ function renderQuizActive() {
           return `
             <button class="option ${cls}" data-action="answer" data-answer="${escapeHtml(opt)}" ${answered ? "disabled" : ""}>
               <span class="option-key">${i + 1}</span>
-              <span class="option-text" ${optionIsJp ? 'lang="ja" style="font-family:var(--font-jp);font-size:18px;font-weight:600"' : ""}>${escapeHtml(opt)}</span>
+              <span class="option-text" ${optionIsJp ? 'lang="ja" style="font-family:var(--font-jp);font-size: var(--font-heading);font-weight: var(--fw-bold)"' : ""}>${escapeHtml(opt)}</span>
               ${mark}
             </button>`;
         }).join("")}
@@ -5524,19 +5524,19 @@ function renderQuizActive() {
           const rd = ((t.kun && t.kun[0]) || (t.on && t.on[0]) || "").split(".")[0];
           return `${ch} (${primaryMeaning(t)} · ${rd})`;
         }).join("; ");
-        return `<div class="twin-diff-feedback" style="margin-top:8px;padding:8px 10px;border-radius:var(--radius-sm);background:rgba(var(--accent-rgb), 0.08);font-size:13px;line-height:1.5;text-align:left">💡 <strong>পার্থক্য:</strong> ${escapeHtml(q.twinTipBn)} — ${escapeHtml(parts)}</div>`;
+        return `<div class="twin-diff-feedback" style="margin-top:var(--space-2);padding:var(--space-2) var(--space-3);border-radius:var(--radius-sm);background:rgba(var(--accent-rgb), 0.08);font-size: var(--font-small);line-height:1.5;text-align:left">💡 <strong>পার্থক্য:</strong> ${escapeHtml(q.twinTipBn)} — ${escapeHtml(parts)}</div>`;
       })() : ""}
 
       ${answered ? `
-        <div style="text-align:center;margin-top:14px">
+        <div style="text-align:center;margin-top:var(--space-4)">
           <button class="stage-pill-btn primary" data-action="quiz-next">
             ${quiz.index + 1 >= total ? "ফলাফল দেখুন" : "পরবর্তী"} ${icon("chevron", 14)}
           </button>
         </div>
       ` : ""}
       ${isMock ? `
-        <div style="text-align:center;margin-top:14px">
-          <button class="btn ghost small" data-action="mock-submit" style="color:var(--muted);font-size:11.5px">
+        <div style="text-align:center;margin-top:var(--space-4)">
+          <button class="btn ghost small" data-action="mock-submit" style="color:var(--muted);font-size: var(--font-label)">
             পরীক্ষা সমাপ্ত ও ফলাফল দেখুন (Submit Exam)
           </button>
         </div>
@@ -5902,7 +5902,7 @@ function renderSettings() {
         <span class="small muted">Multi-select</span>
       </div>
       <div class="settings-goal-box">
-        <p class="settings-note" style="margin:0 0 10px">এক বা একাধিক লেভেল সিলেক্ট করে রাখুন — হোম পেজের Today's Kanji, প্রগ্রেস কার্ড ও সাজেশন শুধুমাত্র এই লেভেলগুলো থেকেই আসবে:</p>
+        <p class="settings-note" style="margin:0 0 var(--space-3)">এক বা একাধিক লেভেল সিলেক্ট করে রাখুন — হোম পেজের Today's Kanji, প্রগ্রেস কার্ড ও সাজেশন শুধুমাত্র এই লেভেলগুলো থেকেই আসবে:</p>
         ${studyLevelSelectorMarkup(false)}
       </div>
     </section>
@@ -5924,7 +5924,7 @@ function renderSettings() {
         <span class="small muted">${displayPrefs().kanjiSize === "xl" ? "খুব বড় (XL)" : displayPrefs().kanjiSize === "normal" ? "স্বাভাবিক" : "বড় (Large)"}</span>
       </div>
       <div class="settings-goal-box">
-        <p class="settings-note" style="margin:0 0 10px">মোবাইলে কাঞ্জি হরফ ও ফুরিগানা স্পষ্ট ও সহজে পড়ার জন্য সাইজ নির্বাচন করুন:</p>
+        <p class="settings-note" style="margin:0 0 var(--space-3)">মোবাইলে কাঞ্জি হরফ ও ফুরিগানা স্পষ্ট ও সহজে পড়ার জন্য সাইজ নির্বাচন করুন:</p>
         <div class="size-choice-row">
           <button type="button" class="btn tonal size-btn ${displayPrefs().kanjiSize === "large" || !displayPrefs().kanjiSize ? "active" : ""}" data-action="set-kanji-size" data-size="large">
             <strong>বড় (Large)</strong>
@@ -6502,9 +6502,9 @@ function sheetMarkup(k) {
             ${radical.variant ? `<span class="radical-head-variant-badge" title="কাঞ্জিতে রূপ">${radical.variant}</span>` : ""}
           </div>
           <div class="radical-head-copy">
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+            <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap">
               <strong>${escapeHtml(radical.meaning_bn)}</strong>
-              ${radical.meaning_en ? `<span class="muted" style="font-size:11.5px">${escapeHtml(radical.meaning_en)}</span>` : ""}
+              ${radical.meaning_en ? `<span class="muted" style="font-size: var(--font-label)">${escapeHtml(radical.meaning_en)}</span>` : ""}
               ${radical.variant ? `<span class="variant-tag-chip">রূপ: ${radical.variant}</span>` : ""}
               ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
             </div>
@@ -6559,8 +6559,8 @@ function sheetMarkup(k) {
               }).join("")}
             </div>
             ${soundFam.exceptions && soundFam.exceptions.length ? `
-              <div class="sound-family-exceptions" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--line, rgba(var(--white-rgb), 0.16))">
-                <p class="small" style="margin:0 0 8px;color:var(--amber, var(--accent))"><strong>⚠️ ব্যতিক্রম (দাবি করা ধ্বনি মেলে না):</strong></p>
+              <div class="sound-family-exceptions" style="margin-top:var(--space-3);padding-top:var(--space-3);border-top:1px dashed var(--line, rgba(var(--white-rgb), 0.16))">
+                <p class="small" style="margin:0 0 var(--space-2);color:var(--amber, var(--accent))"><strong>⚠️ ব্যতিক্রম (দাবি করা ধ্বনি মেলে না):</strong></p>
                 <div class="sound-family-grid">
                   ${soundFam.exceptions.map((item) => {
                     const isCur = item.char === k.char;
@@ -6594,7 +6594,7 @@ function sheetMarkup(k) {
             <span class="eyebrow">🔍 দেখতে একই রকম কাঞ্জি · Look-Alike Twins</span>
             <button type="button" class="text-link" data-action="open-confusable">সব যমজ কাঞ্জি ${icon("arrowRight", 13)}</button>
           </div>
-          <p class="small muted" style="margin:0 0 10px">পরীক্ষায় যে কাঞ্জিগুলোর সাথে <strong>「${k.char}」</strong> গুলিয়ে যায় — ট্যাপ করে তুলনা করুন:</p>
+          <p class="small muted" style="margin:0 0 var(--space-3)">পরীক্ষায় যে কাঞ্জিগুলোর সাথে <strong>「${k.char}」</strong> গুলিয়ে যায় — ট্যাপ করে তুলনা করুন:</p>
           <div class="sheet-lookalike-grid">
             <div class="slk-card current">
               <span class="slk-tag">বর্তমান</span>
@@ -6656,7 +6656,7 @@ function sheetMarkup(k) {
                       </div>
                     `).join("")}
                   </div>
-                ` : `<p class="small muted" style="margin:6px 0 0">এই কাঞ্জিটি সাধারণত যৌগিক শব্দে (Jukugo) বেশি ব্যবহৃত হয়।</p>`}
+                ` : `<p class="small muted" style="margin:var(--space-2) 0 0">এই কাঞ্জিটি সাধারণত যৌগিক শব্দে (Jukugo) বেশি ব্যবহৃত হয়।</p>`}
               </div>
 
               <div class="okuri-col on-col">
@@ -6667,8 +6667,8 @@ function sheetMarkup(k) {
                 ${jukugoWords.length ? `
                   <div class="okuri-word-list">
                     ${jukugoWords.map((v) => `
-                      <div class="okuri-word-item" style="flex-direction:column;align-items:stretch;gap:4px">
-                        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                      <div class="okuri-word-item" style="flex-direction:column;align-items:stretch;gap:var(--space-1)">
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:var(--space-2)">
                           <div class="owi-main">
                             ${pitchAccentMarkup(v)}<span class="owi-word" lang="ja">${formatJukugoHighlight(v.word, k.char)}</span>
                             ${v.reading ? `<span class="owi-reading" lang="ja">${escapeHtml(v.reading)}</span>` : ""}
@@ -6680,7 +6680,7 @@ function sheetMarkup(k) {
                       </div>
                     `).join("")}
                   </div>
-                ` : `<p class="small muted" style="margin:6px 0 0">এই কাঞ্জিটি একক বা ওকুরিগানা রূপে বেশি ব্যবহৃত হয়।</p>`}
+                ` : `<p class="small muted" style="margin:var(--space-2) 0 0">এই কাঞ্জিটি একক বা ওকুরিগানা রূপে বেশি ব্যবহৃত হয়।</p>`}
               </div>
             </div>
           </div>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="113" fill="#465BD8"/>
-  <text x="246" y="372" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif" font-size="320" font-weight="700" fill="#FFFFFF">友</text>
-  <circle cx="410" cy="102" r="33" fill="#F5B84B"/>
+  <rect width="512" height="512" rx="113" fill="#6E8BFF"/>
+  <text x="246" y="372" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif" font-size="320" font-weight="700" fill="#F2EFE9">友</text>
+  <circle cx="410" cy="102" r="33" fill="#E4572E"/>
 </svg>
