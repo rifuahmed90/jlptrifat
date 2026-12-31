@@ -1549,7 +1549,7 @@ function renderBrowse() {
           <span class="eyebrow">JLPT Level</span>
           <span class="small muted">Filter by proficiency</span>
         </div>
-        <div class="chips scroll-hint-chips" role="tablist" aria-label="Filter kanji">
+        <div class="chips seg-track scroll-hint-chips" role="tablist" aria-label="Filter kanji">
           <button class="chip ${browseFilter === "goal" ? "active" : ""}" data-action="filter" data-filter="goal" role="tab" aria-selected="${browseFilter === "goal"}">
             🎯 লক্ষ্য (${((typeof activeStudyLevels === "function") ? activeStudyLevels() : ["N4"]).join("·")})
           </button>
@@ -1808,7 +1808,7 @@ function renderWords() {
       <div class="filter-block-head">
         <span class="eyebrow">Level</span>
       </div>
-      <div class="chips soft-chips" role="group" aria-label="Filter words by level">
+      <div class="chips soft-chips seg-track" role="group" aria-label="Filter words by level">
         <button class="chip ${wordsLevel === "all" ? "active" : ""}" data-action="word-level" data-level="all" aria-pressed="${wordsLevel === "all"}">All</button>
         ${WORD_LEVELS.map((level) => `
           <button class="chip ${wordsLevel === level ? "active" : ""}" data-action="word-level" data-level="${level}" aria-pressed="${wordsLevel === level}">${level}</button>`).join("")}
@@ -6169,7 +6169,7 @@ function sheetMarkup(k) {
     </div>
     </div>
 
-    <div class="sheet-tabs" role="tablist" aria-label="কাঞ্জি বিস্তারিত ট্যাব">
+    <div class="sheet-tabs seg-track" role="tablist" aria-label="কাঞ্জি বিস্তারিত ট্যাব">
       <button type="button" class="sheet-tab-btn ${activeTab === "main" ? "active" : ""}" role="tab" aria-selected="${activeTab === "main"}" data-action="sheet-tab" data-tab="main">মূল</button>
       <button type="button" class="sheet-tab-btn ${activeTab === "learn" ? "active" : ""}" role="tab" aria-selected="${activeTab === "learn"}" data-action="sheet-tab" data-tab="learn">শিখুন</button>
       <button type="button" class="sheet-tab-btn ${activeTab === "info" ? "active" : ""}" role="tab" aria-selected="${activeTab === "info"}" data-action="sheet-tab" data-tab="info">তথ্য</button>
@@ -6243,7 +6243,7 @@ function sheetMarkup(k) {
       </div>
 
       <!-- Tabs: Watch Animation vs Large Practice Studio -->
-      <div class="stage-toolbar">
+      <div class="stage-toolbar seg-track">
         ${strokePaths.length ? `
           <button class="stage-tab-btn active" data-action="stage-mode-watch" id="tab-watch-btn">
             ${icon("play", 13)} <span>অ্যানিমেশন (Watch)</span>

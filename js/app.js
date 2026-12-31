@@ -964,6 +964,29 @@ function greetingText() {
 
 const viewEl = document.getElementById("view");
 
+/* Step 53: position the floating pill of every iOS segmented control */
+function syncSegmentedThumbs() {
+  if (typeof document === "undefined" || !document.querySelectorAll) return;
+  document.querySelectorAll(".seg-track").forEach((track) => {
+    let thumb = track.querySelector(":scope > .seg-thumb");
+    if (!thumb) {
+      thumb = document.createElement("span");
+      thumb.className = "seg-thumb";
+      thumb.setAttribute("aria-hidden", "true");
+      track.insertBefore(thumb, track.firstChild);
+    }
+    const active = track.querySelector(":scope > .chip.active, :scope > .sheet-tab-btn.active, :scope > .stage-tab-btn.active");
+    if (!active) { thumb.style.opacity = "0"; return; }
+    const tRect = track.getBoundingClientRect();
+    const aRect = active.getBoundingClientRect();
+    if (!aRect.width || !tRect.width) { thumb.style.opacity = "0"; return; }
+    thumb.style.opacity = "1";
+    thumb.style.width = aRect.width + "px";
+    thumb.style.height = aRect.height + "px";
+    thumb.style.transform = "translate(" + (aRect.left - tRect.left - track.clientLeft) + "px, " + (aRect.top - tRect.top - track.clientTop) + "px)";
+  });
+}
+
 function render(animate = false) {
   const isQuizActive = !!(quiz && quiz.active);
   document.body.classList.toggle("quiz-focus", isQuizActive);
@@ -1008,6 +1031,7 @@ function render(animate = false) {
 
   viewEl.innerHTML = html;
   updateChrome();
+  syncSegmentedThumbs();
 
   if (currentView === "radicals") filterRadicals();
   if (currentView === "browse") setupKanjiInfiniteScroll();
@@ -1227,6 +1251,7 @@ function openKanji(char, fromHistory = false) {
   sheet.innerHTML = sheetMarkup(k);
   resetSheetScroll(sheet);
   sheet.classList.add("open");
+  syncSegmentedThumbs();
   document.getElementById("scrim").classList.add("open");
   document.body.classList.add("sheet-open");
   if (sheetTab === "learn") initStrokeViewer(k);
@@ -1283,6 +1308,7 @@ function refreshSheet() {
   const k = byChar[sheetChar];
   sheet.innerHTML = sheetMarkup(k);
   resetSheetScroll(sheet);
+  syncSegmentedThumbs();
   const activeAfter = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
   if (activeAfter) activeAfter.scrollTop = panelScroll;
   const panelsAfter = sheet.querySelector(".sheet-panels");
@@ -1305,6 +1331,7 @@ function switchSheetTab(tab) {
   });
   if (tab === "learn" && sheetChar && byChar[sheetChar]) initStrokeViewer(byChar[sheetChar]);
   resetSheetScroll(sheet);
+  syncSegmentedThumbs();
 }
 
 function closeSheet(fromPopState = false) {
@@ -6132,6 +6159,10 @@ function init() {
   }
   if (typeof KanjiDataLoader !== "undefined") {
     KanjiDataLoader.startBackgroundLoad();
+  }
+
+  if (typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("resize", syncSegmentedThumbs);
   }
 
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

@@ -570,7 +570,7 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
   return p && p.words === d.wordIds.length + addW && p.sentences === d.exampleIds.length + addS
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
-step14Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+step14Check.cache155 = indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
@@ -635,7 +635,7 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("reference/JMDICT-LICENSE.txt")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
-step15Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+step15Check.cache155 = indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
@@ -715,7 +715,7 @@ step19Check.srcN5Exact = s19N5.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).length;
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
-step19Check.cache155 = indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+step19Check.cache155 = indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
@@ -969,7 +969,7 @@ const step35Check = vm.runInContext(`(() => {
 })()`, ctx);
 step35Check.dialogSingle = step35DialogCount === 1;
 step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
-step35Check.cache155 = step32IndexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+step35Check.cache155 = step32IndexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
   && !step32IndexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("32. Step 35 Layers Check:", step35Check);
 if (!Object.values(step35Check).every(Boolean)) throw new Error("Step 35 check failed");
@@ -998,8 +998,8 @@ const s36Button = s36Styles.includes("linear-gradient(135deg, var(--primary) 0%,
   && s36Root.includes("--on-primary: var(--bg)")
   && s36Root.includes("--shadow-primary: 0 8px 24px rgba(var(--primary-rgb), 0.24), inset 0 1px 0 rgba(var(--text-rgb), 0.10)")
   && s36Root.includes("--radius-button: 14px") && s36Root.includes("--radius-card: 20px")
-  && s36Root.includes("--radius-chip: 999px") && s36Root.includes("--press-scale: 0.97")
-  && s36Root.includes("--press-duration: 120ms");
+  && s36Root.includes("--radius-chip: 999px") && s36Root.includes("--press-scale: 0.96")
+  && s36Root.includes("--press-duration: 150ms");
 const s36Tabs44 = /\.sheet-tab-btn\s*\{[^}]*min-height:\s*44px/.test(s36Styles)
   && /\.stage-tab-btn\s*\{[^}]*min-height:\s*44px/.test(s36Styles)
   && /\.nav-item\s*\{[^}]*min-height:\s*44px/.test(s36Styles);
@@ -1049,7 +1049,7 @@ const step36Check = {
   ...s36Home, ...s36Twin,
   palette: s36Palette, themeColor: s36Theme, noLegacyColors: s36NoLegacy, noBodyColorLiterals: s36NoBodyLiterals,
   buttonTokens: s36Button, tabsMin44: s36Tabs44, minFont11_5: s36MinFont, stickyAboveCanvas: s36StickyOk,
-  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+  cache155: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
     && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144"),
 };
 console.log("33. Step 36 UI Polish Check:", step36Check);
@@ -1091,7 +1091,7 @@ const step44Check = {
     && /\.sheet-panels\s*\{\s*grid-column:\s*2/.test(s36Resp)
     && /\.sheet-aside\s*\{\s*display:\s*block/.test(s36Resp),
   desktopLists: s36Resp.includes("grid-template-columns: repeat(2, minmax(0, 1fr))"),
-  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+  cache155: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
     && !indexHtml.includes("?v=152") && !swJs.includes("kanji-dark-v152"),
 };
 console.log("35. Step 44 Desktop Reading Check:", step44Check);
@@ -1117,7 +1117,7 @@ const step45Check = {
   desktopDesk: s36Resp.includes(".view[data-view=\"home\"] .home-sections > .levels-section")
     && s36Resp.includes(".view[data-view=\"home\"] .home-sections > .life-card")
     && s36Resp.includes("grid-row: 3;"),
-  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+  cache155: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
     && !indexHtml.includes("?v=153") && !swJs.includes("kanji-dark-v153"),
 };
 console.log("36. Step 45 Home UX Check:", step45Check);
@@ -1143,7 +1143,7 @@ const step46Check = {
     && !s36Resp.includes("grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;"),
   sentenceSpace: step46Sentence
     && s36Styles.includes(".sentence-meaning-bn + .sentence-meaning-en"),
-  cache155: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+  cache155: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
     && !indexHtml.includes("?v=155") && !swJs.includes("kanji-dark-v155"),
 };
 console.log("37. Step 46 Sheet Fix Check:", step46Check);
@@ -1173,7 +1173,7 @@ const step47Check = {
   panelsNoShrink: /\.sheet-tab-panel\s*\{\s*flex:\s*0 0 auto/.test(s36Resp),
   scrollReset: appJs.includes('".sheet-aside, .sheet-panels, .sheet-tab-panel"')
     && appJs.includes("panelsAfter.scrollTop = panelsScroll"),
-  cache156: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
+  cache156: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
     && !indexHtml.includes("?v=156") && !swJs.includes("kanji-dark-v156"),
 };
 console.log("38. Step 47 Sheet Root Cause Check:", step47Check);
@@ -1216,11 +1216,11 @@ const step48Check = {
     && s48NonGlyphSizes.length === 0 && s48BadWeights.length === 0,
   iosTouch: s36Root.includes("--radius-card: 20px") && s36Root.includes("--radius-button: 14px")
     && s36Root.includes("--border: rgba(var(--text-rgb), 0.08)")
-    && s36Root.includes("--press-scale: 0.97")
-    && /\.bottom-nav\s*\{[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.8\)[^}]*backdrop-filter:\s*blur\(20px\)/.test(s36Styles),
-  cache157: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
-    && (indexHtml.match(/\?v=161/g) || []).length === 8
-    && (swJs.match(/\?v=161/g) || []).length === 5
+    && s36Root.includes("--press-scale: 0.96")
+    && /\.bottom-nav\s*\{[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.65\)[^}]*backdrop-filter:\s*blur\(24px\)/.test(s36Styles),
+  cache157: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157")
     && !indexHtml.includes("?v=156") && !swJs.includes("?v=156"),
 };
@@ -1240,10 +1240,11 @@ if (!Object.values(step48Check).every(Boolean)) {
 const s49WordsChips = /\.view\[data-view="words"\]\s*\.chips[^{]*\{[^}]*flex-wrap:\s*wrap[^}]*mask-image:\s*none/.test(s36Styles);
 const s49WordsPanels = /\.view\[data-view="words"\]\s*\.filter-block\s*\{[^}]*height:\s*auto[^}]*min-height:\s*0/.test(s36Styles);
 const s49Placeholder = /\.search-field input::placeholder\s*\{\s*color:\s*var\(--text-2\)/.test(s36Styles);
-const s49SheetTabs = /\.sheet-tab-btn\s*\{[^}]*background:\s*var\(--surface\)[^}]*color:\s*var\(--muted\)/.test(s36Styles)
-  && /\.sheet-tab-btn\.active\s*\{[^}]*background:\s*var\(--primary\)[^}]*color:\s*var\(--on-primary\)/.test(s36Styles);
-const s49TabBand = /\.sheet-tabs\s*\{[^}]*background:\s*var\(--surface\)/.test(s36Resp)
-  && !/\.sheet-tabs\s*\{[^}]*background:\s*var\(--bg\)/.test(s36Resp);
+// Step 53 supersedes Step 49's solid tab fill with an iOS segmented control
+const s49SheetTabs = /\.sheet-tab-btn\s*\{[^}]*background:\s*transparent[^}]*color:\s*var\(--muted\)/.test(s36Styles)
+  && /\.sheet-tab-btn\.active\s*\{[^}]*color:\s*var\(--text\)/.test(s36Styles);
+const s49TabBand = /\.sheet-tabs\s*\{[^}]*background:\s*rgba\(var\(--bg-rgb\), 0\.62\)/.test(s36Resp)
+  && !/\.sheet-tabs\s*\{[^}]*background:\s*var\(--surface\)/.test(s36Resp);
 const s49SheetNav = /\.sheet-nav\s*\{[^}]*background:\s*var\(--surface\)/.test(s36Styles)
   && /\.sheet-nav \.btn\s*\{[^}]*color:\s*var\(--text\)/.test(s36Styles);
 const s49Scrollbar = s36Styles.includes("scrollbar-width: thin;")
@@ -1261,9 +1262,9 @@ const step49Check = {
   tabBandSurface: s49TabBand,
   prevNextBarContrast: s49SheetNav,
   darkThinScrollbar: s49Scrollbar,
-  cache158: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
-    && (indexHtml.match(/\?v=161/g) || []).length === 8
-    && (swJs.match(/\?v=161/g) || []).length === 5
+  cache158: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158")
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157"),
 };
@@ -1283,9 +1284,9 @@ const step50Markup = vm.runInContext(`(() => {
 })()`, ctx);
 const step50Check = {
   ...step50Markup,
-  cache159: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
-    && (indexHtml.match(/\?v=161/g) || []).length === 8
-    && (swJs.match(/\?v=161/g) || []).length === 5
+  cache159: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159")
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158"),
 };
@@ -1327,9 +1328,9 @@ const step51Markup = vm.runInContext(`(() => {
 const step51Check = {
   ...step51Markup,
   lookalikeStillInInfo: viewsJs.includes('class="detail-panel sheet-lookalike-panel"'),
-  cache160: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
-    && (indexHtml.match(/\?v=161/g) || []).length === 8
-    && (swJs.match(/\?v=161/g) || []).length === 5
+  cache160: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159"),
 };
 console.log("42. Step 51 Vocabulary On Main Check:", step51Check);
@@ -1382,13 +1383,44 @@ const step52Check = {
   statCardsCompactCentered: s52StatCentered,
   wordCardsSpeakerAligned: s52WordCards,
   desktopSidebarSticky: s52StickySidebar,
-  cache161: indexHtml.includes("?v=161") && swJs.includes("kanji-dark-v161")
-    && (indexHtml.match(/\?v=161/g) || []).length === 8
-    && (swJs.match(/\?v=161/g) || []).length === 5
+  cache161: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
     && !indexHtml.includes("?v=160") && !swJs.includes("?v=160"),
 };
 console.log("43. Step 52 Live Polish Check:", step52Check);
 if (!Object.values(step52Check).every(Boolean)) throw new Error("Step 52 check failed");
+
+// Step 53: iOS glass feeling (mobile/tablet first), palette/data/FSRS untouched
+const s53TabBar = /\.bottom-nav\s*\{[^}]*bottom:\s*calc\(var\(--space-4\) \+ var\(--safe-bottom\)\)[^}]*left:\s*var\(--space-4\)[^}]*right:\s*var\(--space-4\)[^}]*border-radius:\s*28px[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.65\)[^}]*backdrop-filter:\s*blur\(24px\) saturate\(160%\)[^}]*inset 0 1px 0 rgba\(var\(--text-rgb\), 0\.1\)/.test(s36Styles)
+  && !/\.bottom-nav\s*\{\s*left:\s*50%/.test(s36Resp.replace(/\r\n/g, "\n"));
+const s53Header = /\.topbar\s*\{[^}]*background:\s*rgba\(var\(--bg-rgb\), 0\.65\)[^}]*backdrop-filter:\s*blur\(24px\) saturate\(160%\)/.test(s36Styles);
+const s53CardLayers = s36Styles.includes("--card-highlight: inset 0 1px 0 rgba(var(--text-rgb), 0.06)")
+  && s36Styles.includes("--card-shadow: 0 8px 24px rgba(var(--black-rgb), 0.22), inset 0 1px 0 rgba(var(--text-rgb), 0.06)")
+  && /\.stat,\s*\.detail-panel[^}]*box-shadow:\s*var\(--card-shadow\)/.test(s36Styles);
+const s53SheetGlass = /\.sheet\s*\{[^}]*background:\s*linear-gradient\(180deg, rgba\(var\(--surface-rgb\), 0\.85\) 0%, rgba\(var\(--bg-rgb\), 0\.85\) 100%\)[^}]*backdrop-filter:\s*blur\(24px\) saturate\(160%\)/.test(s36Styles)
+  && /\.sheet\.open\s*\{[^}]*transition:\s*transform 0\.46s cubic-bezier\(0\.22, 1\.18, 0\.36, 1\)/.test(s36Styles)
+  && /\.sheet-handle\s*\{[^}]*background:\s*rgba\(var\(--text-rgb\), 0\.26\)/.test(s36Styles);
+const s53Segmented = (viewsJs.match(/class="[^"]*seg-track[^"]*"/g) || []).length === 4
+  && /\.seg-track\s*\{[^}]*background:\s*rgba\(var\(--bg-rgb\), 0\.62\)/.test(s36Styles)
+  && /\.seg-track > \.seg-thumb\s*\{[^}]*transition:\s*transform 0\.28s cubic-bezier\(0\.32, 0\.72, 0, 1\)/.test(s36Styles)
+  && appJs.includes("function syncSegmentedThumbs()");
+const s53Press = s36Root.includes("--press-scale: 0.96") && s36Root.includes("--press-duration: 150ms")
+  && /\.btn:active,\s*\.chip:active[^}]*transform:\s*scale\(var\(--press-scale\)\)[^}]*filter:\s*brightness\(1\.1\)/.test(s36Styles);
+const step53Check = {
+  floatingGlassTabBar: s53TabBar,
+  glassHeader: s53Header,
+  layeredCards: s53CardLayers,
+  glassSpringSheet: s53SheetGlass,
+  segmentedControls: s53Segmented,
+  pressScale96Brightness: s53Press,
+  cache162: indexHtml.includes("?v=162") && swJs.includes("kanji-dark-v162")
+    && (indexHtml.match(/\?v=162/g) || []).length === 8
+    && (swJs.match(/\?v=162/g) || []).length === 5
+    && !indexHtml.includes("?v=161") && !swJs.includes("?v=161"),
+};
+console.log("44. Step 53 iOS Glass Check:", step53Check);
+if (!Object.values(step53Check).every(Boolean)) throw new Error("Step 53 check failed");
 
 console.log("\n✓ ALL KANJITOMO CHECKS PASSED 100%!");
 
