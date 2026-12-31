@@ -1268,7 +1268,7 @@ function sheetBack() {
 function resetSheetScroll(sheet) {
   if (!sheet) return;
   sheet.scrollTop = 0;
-  sheet.querySelectorAll(".sheet-aside, .sheet-tab-panel").forEach((el) => {
+  sheet.querySelectorAll(".sheet-aside, .sheet-panels, .sheet-tab-panel").forEach((el) => {
     el.scrollTop = 0;
   });
 }
@@ -1278,11 +1278,15 @@ function refreshSheet() {
   const sheet = document.getElementById("sheet");
   const activeBefore = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
   const panelScroll = activeBefore ? activeBefore.scrollTop : 0;
+  const panelsBefore = sheet.querySelector(".sheet-panels");
+  const panelsScroll = panelsBefore ? panelsBefore.scrollTop : 0;
   const k = byChar[sheetChar];
   sheet.innerHTML = sheetMarkup(k);
   resetSheetScroll(sheet);
   const activeAfter = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
   if (activeAfter) activeAfter.scrollTop = panelScroll;
+  const panelsAfter = sheet.querySelector(".sheet-panels");
+  if (panelsAfter) panelsAfter.scrollTop = panelsScroll;
   if (sheetTab === "learn") initStrokeViewer(k);
 }
 

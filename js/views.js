@@ -6176,6 +6176,7 @@ function sheetMarkup(k) {
       <button type="button" class="sheet-tab-btn ${activeTab === "info" ? "active" : ""}" role="tab" aria-selected="${activeTab === "info"}" data-action="sheet-tab" data-tab="info">তথ্য</button>
     </div>
 
+    <div class="sheet-panels">
     <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
       ${primaryWord ? `
         <section class="detail-panel main-word-panel">
@@ -6878,6 +6879,7 @@ function sheetMarkup(k) {
           </div>
         </div>`;
     })()}
+    </div>
     </div>
 
     <div class="sheet-nav">
