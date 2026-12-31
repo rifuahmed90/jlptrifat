@@ -109,4 +109,5 @@ CSS brace balance: `styles.css` 1460/1460, `responsive.css` 234/234 ✅
 - চার-রঙের প্যালেটে পুরো অ্যাপের পড়ার স্বচ্ছতা, accent শুধু ছোট জায়গায় পড়ছে কিনা, এবং iOS spacing/font precision।
 
 ## Commit
-- `step48` — 4-color palette + iOS spacing/font system, cache v157, DESIGN.md, verify-build (commit hash নিচে যোগ করা হবে)।
+- `a6c6d49` — feat(step48): 4-color Japanese palette + iOS spacing/font system, cache v157
+- `step48-report` — এই রিপোর্টে commit হ্যাশ যোগ (`git push origin master:main` করা হয়েছে)
