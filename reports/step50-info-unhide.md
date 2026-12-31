@@ -35,4 +35,4 @@ Cache sync: `index.html` 8 × `?v=159`; `sw.js` `kanji-dark-v159` + 5 × `?v=159
 - তথ্য ট্যাবে সব উচ্চারণ ও সব শব্দ প্রথম থেকেই দৃশ্যমান, স্ক্রল/ওভারল্যাপ ঠিক আছে কিনা।
 
 ## Commit
-- `step50` — unhide readings & vocabulary on তথ্য tab, cache v159 (commit hash যোগ করা হবে)।
+- `51b05a8` — fix(step50): open readings and full vocabulary by default on info tab, cache v159 (push এখনো করা হয়নি — অনুমোদনের অপেক্ষায়)
