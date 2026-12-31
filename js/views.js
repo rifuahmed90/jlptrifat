@@ -6199,6 +6199,14 @@ function sheetMarkup(k) {
           </div>
           <div class="sentence-list">${sentenceMarkup(primaryExample)}</div>
         </section>` : ""}
+      ${vocab.length ? `
+        <section class="detail-panel all-vocab-panel">
+          <div class="panel-head">
+            <span class="eyebrow">সব শব্দ · ${vocab.length}টি</span>
+            <span class="small muted">পিচ অ্যাকসেন্ট শব্দের পাশে দেখানো হয়েছে</span>
+          </div>
+          <div class="vocab-list">${vocab.map((v) => vocabRowMarkup(v, k)).join("")}</div>
+        </section>` : ""}
     </div>
 
     <div class="sheet-tab-panel" data-sheet-panel="learn" ${activeTab === "learn" ? "" : "hidden"}>
@@ -6779,35 +6787,6 @@ function sheetMarkup(k) {
         </div>
       </section>` : ""}
 
-    ${vocab.length ? `
-      <section class="detail-panel">
-        <div class="panel-head">
-          <span class="eyebrow">Vocabulary</span>
-          <span class="small muted">${vocab.length} words</span>
-        </div>
-        <div class="vocab-list">
-          ${(() => {
-            const rowHtml = (v) => vocabRowMarkup(v, k);
-            const primary = vocab.find((v) => v.is_primary) || vocab[0];
-            const rest = vocab.filter((v) => v !== primary);
-            if (!rest.length) return rowHtml(primary);
-            return rowHtml(primary) + `
-          <details class="more-vocab" open>
-            <summary>আরও শব্দ দেখুন (Show ${rest.length} more words)</summary>
-            <div class="vocab-list">
-              ${rest.map(rowHtml).join("")}
-            </div>
-          </details>`;
-          })()}
-        </div>
-      </section>` : ""}
-
-    ${!vocab.length && k.example ? `
-      <div class="example-card">
-        <span class="eyebrow">Example word</span>
-        <div class="example-word" lang="ja">${escapeHtml(k.example.word)}<span>${escapeHtml(k.example.reading)}</span></div>
-        <p>${escapeHtml(k.example.meaning_bn || k.example.meaning)}</p>
-      </div>` : ""}
     </div>
 
     <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
