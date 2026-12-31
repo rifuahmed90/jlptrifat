@@ -79,4 +79,5 @@ Cache sync: `index.html` 8 × `?v=161`; `sw.js` `kanji-dark-v161` + 5 × `?v=161
 - দীর্ঘ পেজ স্ক্রল করলে desktop sidebar (বাম nav rail) স্টিকি থাকছে কিনা; মোবাইলে কোনো horizontal overflow তৈরি হয়নি কিনা।
 
 ## Commit
-- (এই রিপোর্ট commit-এর পর হ্যাশ যোগ করা হবে)
+- `f17851c` — fix(step52): polish sheet aside, home stats, words speaker, sticky sidebar, cache v161
+- `git push origin master:main` — auditor অনুমোদন/নির্দেশ অনুযায়ী করা হয়েছে।
