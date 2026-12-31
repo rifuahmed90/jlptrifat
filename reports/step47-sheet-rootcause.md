@@ -79,4 +79,5 @@ Desktop-এ `css/responsive.css`-এ `.sheet` হলো `display: grid` (`grid-t
 - লাইভ push-এর পর Service Worker v156 সক্রিয় হয়ে পুরনো v155 ক্যাশ বাদ দিচ্ছে কিনা।
 
 ## Commit
-- `fix(step47): sheet panel flow root cause, cache v156` — এই রিপোর্টে commit হ্যাশ যোগ করা হবে।
+- `293de69` — fix(step47): sheet panel flow root cause, cache v156
+- `step47-report` — এই রিপোর্টে commit হ্যাশ যোগ (`git push origin master:main` করা হয়েছে)
