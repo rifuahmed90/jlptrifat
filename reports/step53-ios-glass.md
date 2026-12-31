@@ -82,4 +82,5 @@ Cache sync: `index.html` 8 × `?v=162`; `sw.js` `kanji-dark-v162` + 5 × `?v=162
 - `মূল/শিখুন/তথ্য` ও LEVEL segmented pill বদলালে স্লাইড অ্যানিমেশন সঠিক অবস্থানে চলছে কিনা; সব বাটন/chip press-এ `.96` + উজ্জ্বলতা কিনা; কোনো horizontal overflow নেই কিনা।
 
 ## Commit
-- (এই রিপোর্ট commit-এর পর হ্যাশ যোগ করা হবে)
+- `94029c9` — feat(step53): iOS glass tab bar, header, cards, sheet, segmented controls, cache v162
+- `git push origin master:main` — করা হয়েছে।
