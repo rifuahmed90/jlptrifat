@@ -61,4 +61,5 @@ darkThinScrollbar: true, cache158: true
 - শিটে selected/unselected tab, tab band, Prev/Next bar ও thin dark scrollbar (Chrome + Firefox)।
 
 ## Commit
-- `step49` — 7 visual polish fixes, cache v158 (commit hash নিচে যোগ করা হবে)।
+- `003736e` — fix(step49): words chip/panel/placeholder, sheet tab/bar/scrollbar polish, cache v158
+- `step49-report` — এই রিপোর্টে commit হ্যাশ যোগ (`git push origin master:main` করা হয়েছে)
