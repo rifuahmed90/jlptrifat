@@ -6419,7 +6419,7 @@ function sheetMarkup(k) {
     </div>
 
     <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
-    <details class="advanced-readings">
+    <details class="advanced-readings" open>
       <summary>সব উচ্চারণ দেখুন (Show all readings)</summary>
       <div class="reading-grid">
       <div class="reading-card">
@@ -6792,7 +6792,7 @@ function sheetMarkup(k) {
             const rest = vocab.filter((v) => v !== primary);
             if (!rest.length) return rowHtml(primary);
             return rowHtml(primary) + `
-          <details class="more-vocab">
+          <details class="more-vocab" open>
             <summary>আরও শব্দ দেখুন (Show ${rest.length} more words)</summary>
             <div class="vocab-list">
               ${rest.map(rowHtml).join("")}
