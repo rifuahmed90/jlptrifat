@@ -1099,7 +1099,7 @@
     display: flex;
     justify-content: flex-start;
     gap: var(--space-2);
-    background: var(--bg);
+    background: var(--surface);
     border-bottom: 1px solid var(--border);
   }
 
