@@ -55,4 +55,5 @@ Cache sync: `index.html` 8 × `?v=160`; `sw.js` `kanji-dark-v160` + 5 × `?v=160
 - মূল ট্যাবে ক্রম ও সব শব্দ খোলা দেখা যাচ্ছে কিনা; তথ্য ট্যাবে কোনো শব্দের পুনরাবৃত্তি নেই কিনা; দুই ট্যাবের স্ক্রল/ওভারল্যাপ ঠিক আছে কিনা।
 
 ## Commit
-- `step51` — vocabulary moved to মূল tab, cache v160 (commit hash নিচে যোগ করা হবে)।
+- `eef769e` — feat(step51): move full vocabulary to main tab, remove from info tab, cache v160
+- `step51-report` — এই রিপোর্টে commit হ্যাশ যোগ (`git push origin master:main` করা হয়েছে)
