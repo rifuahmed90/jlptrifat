@@ -6194,7 +6194,7 @@ function sheetMarkup(k) {
         <section class="detail-panel main-sentence-panel">
           <div class="panel-head">
             <span class="eyebrow">উদাহরণ বাক্য · ১টি</span>
-            <span class="small muted">${examples.length > 1 ? `আরও ${examples.length - 1}টি «তথ্য» ট্যাবে` : ""}</span>
+            ${examples.length > 1 ? `<span class="small muted">আরও ${examples.length - 1}টি উদাহরণ নিচে</span>` : ""}
           </div>
           <div class="sentence-list">${sentenceMarkup(primaryExample)}</div>
         </section>` : ""}

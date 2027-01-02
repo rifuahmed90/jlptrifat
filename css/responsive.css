@@ -1285,7 +1285,7 @@
     padding: var(--space-6) var(--space-6) var(--space-6);
   }
   .view[data-view="home"] .hero-tap {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
     gap: var(--space-6);
     padding: var(--space-3) 0 var(--space-2);
   }
@@ -1293,6 +1293,11 @@
     width: 150px;
     height: 150px;
     font-size: 100px;
+  }
+  .view[data-view="home"] .hero-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .view[data-view="home"] .hero-meaning {
     font-size: var(--font-title);
@@ -1412,6 +1417,16 @@
     color: var(--text-2);
   }
 
+  /* Tile meaning: allow wrapping, no ellipsis */
+  .kc-meaning,
+  .mini-meaning {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    line-height: 1.4;
+    max-width: 100%;
+  }
+
   .sentence-meaning,
   .vocab-meaning,
   .word-meaning,
@@ -1454,27 +1469,75 @@
     position: sticky;
     top: 88px;
     z-index: 15;
-    padding: var(--space-3) var(--space-4);
+    padding: var(--space-2) var(--space-3);
     margin-top: 0;
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-2);
     background: rgba(var(--bg-rgb), 0.88);
     backdrop-filter: blur(20px) saturate(150%);
     -webkit-backdrop-filter: blur(20px) saturate(150%);
-    box-shadow: 0 10px 26px rgba(var(--black-rgb), 0.25);
+    box-shadow: 0 8px 20px rgba(var(--black-rgb), 0.2);
   }
 
+  /* Library: search + level chips in one row; toolkit as slim row */
+  .browse-controls-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    gap: var(--space-2);
+    align-items: center;
+  }
+
+  .browse-controls-card .search-bar-row {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 0;
+  }
+
+  .browse-controls-card .browse-level-filter {
+    grid-column: 2;
+    grid-row: 1;
+    margin-bottom: 0;
+  }
+
+  .browse-controls-card .browse-topic-filter {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-bottom: 0;
+  }
+
+  .browse-controls-card .ref-hub {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-top: 0;
+  }
+
+  /* Compress ref-entries toolkit row */
   .ref-entries {
     grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: var(--space-2);
   }
 
   .ref-entry {
-    padding: var(--space-3) var(--space-3);
+    padding: var(--space-2) var(--space-2);
     gap: var(--space-2);
   }
 
   .ref-entry p {
     display: none;
+  }
+
+  /* Words view: 3 filter blocks in one compact row */
+  .view[data-view="words"] .filter-block {
+    display: inline-flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    min-width: 0;
+  }
+
+  .view[data-view="words"] > .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
   }
 
   /* 6. Flashcard centered ~720px, grades directly under card */
@@ -1584,23 +1647,30 @@
     padding: 0;
   }
 
-  /* Each tab's content lives in 3 sequential panel chunks inside
-     .sheet-panels (DOM order: main, learn, info, learn, info, learn,
-     main, info, main). Give every chunk its own row so none overlap:
-     middle column = মূল chunks, right column = শিখুন then তথ্য. */
+  /* Rebalance: middle column gets MAIN + INFO panels (vocab, sentences, readings, sound, lookalikes, okurigana)
+     Right column gets LEARN panels (board, story, components, note, radical family, derived) */
   .sheet-aside {
-    grid-row: 2 / span 6;
+    grid-row: 2 / span 8;
   }
 
+  /* Panel 1: main - primary word + sentence + all vocab */
   .sheet-tab-panel:nth-of-type(1) { grid-column: 2; grid-row: 2; }
-  .sheet-tab-panel:nth-of-type(7) { grid-column: 2; grid-row: 3; }
-  .sheet-tab-panel:nth-of-type(9) { grid-column: 2; grid-row: 4; }
+  /* Panel 2: learn - writing board, visual formula, quick lang */
   .sheet-tab-panel:nth-of-type(2) { grid-column: 3; grid-row: 2; }
+  /* Panel 3: info - all readings, pedagogy tip -> MIDDLE */
+  .sheet-tab-panel:nth-of-type(3) { grid-column: 2; grid-row: 3; }
+  /* Panel 4: learn - personal note */
   .sheet-tab-panel:nth-of-type(4) { grid-column: 3; grid-row: 3; }
+  /* Panel 5: info - sound clues, lookalikes, okurigana -> MIDDLE */
+  .sheet-tab-panel:nth-of-type(5) { grid-column: 2; grid-row: 4; }
+  /* Panel 6: learn - story, components, derived family */
   .sheet-tab-panel:nth-of-type(6) { grid-column: 3; grid-row: 4; }
-  .sheet-tab-panel:nth-of-type(3) { grid-column: 3; grid-row: 5; }
-  .sheet-tab-panel:nth-of-type(5) { grid-column: 3; grid-row: 6; }
-  .sheet-tab-panel:nth-of-type(8) { grid-column: 3; grid-row: 7; }
+  /* Panel 7: main - usage note */
+  .sheet-tab-panel:nth-of-type(7) { grid-column: 2; grid-row: 5; }
+  /* Panel 8: info - example sentences -> MIDDLE */
+  .sheet-tab-panel:nth-of-type(8) { grid-column: 2; grid-row: 6; }
+  /* Panel 9: main - SRS */
+  .sheet-tab-panel:nth-of-type(9) { grid-column: 2; grid-row: 7; }
 
   .sheet .sheet-tab-panel[hidden] {
     display: block !important;
@@ -1639,5 +1709,24 @@
 @media (min-width: 1600px) and (hover: hover) and (pointer: fine) {
   .kanji-grid {
     grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+/* 7. Remove staggered fade-in on desktop grid/sheet chips - content visible immediately */
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+  .kanji-card.kc-reveal {
+    animation: none;
+  }
+
+  .sk-bone {
+    animation: none;
+    background: rgba(var(--success-rgb), 0.13);
+  }
+
+  .sheet-tab-panel,
+  .ref-entry,
+  .word-card,
+  .grammar-card {
+    animation: none;
   }
 }
