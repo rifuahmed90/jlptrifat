@@ -62,7 +62,8 @@ node scripts/verify-build.js    ✓ (44/44 checks passed, cache v167)
 
 ## Commit & Push
 
-- Commit: `cecc210` step57 base → `<this commit>` (code + proof + report); exact hash recorded in follow-up docs commit.
+- Commit: `acf9292` (`fix(step58): desktop hero height <=560px, prev/next full width, cache v167`)
+- Push range: `e6b0745..<this docs commit>`
 - Push: `git push origin master:main`
 
 ## Needs auditor / human verification
