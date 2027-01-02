@@ -771,6 +771,7 @@ button:focus-visible {
   line-height: 1.06;
   color: var(--on-primary-container);
   text-shadow: 0 0 34px rgba(var(--success-rgb), 0.28);
+  flex-shrink: 0;
 }
 
 .hero-info {

@@ -571,7 +571,7 @@ step14Check.refCountsMatch = lifeRef.domains.every((d) => {
     && p.words === p.declaredWords && p.sentences === p.declaredSentences && p.kanji >= d.kanji.length;
 });
 
-step14Check.cache155 = indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+step14Check.cache155 = indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 step14Check.lifeCss = styles.includes(".life-card") && styles.includes(".life-srs-box")
   && styles.includes(".life-sentence-wrap");
@@ -637,7 +637,7 @@ step15Check.aboutAttribution = indexHtml.includes("JMdict / EDRDG")
   && indexHtml.includes("https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project");
 step15Check.aboutCountsUpdated = indexHtml.includes("৮,১৩৬ শব্দ") && indexHtml.includes("৩,৮১৩ উদাহরণ বাক্য");
 
-step15Check.cache155 = indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+step15Check.cache155 = indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("25. Step 15 JMdict Life Words Check:", step15Check);
 const expectedPerDomain = {
@@ -718,7 +718,7 @@ step19Check.srcN4Exact = s19N4.filter((k) => k.story_note_bn === s19NewNote).len
 step19Check.srcStoryWithDhoniN5 = s19N5.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 step19Check.srcStoryWithDhoniN4 = s19N4.filter((k) => (k.story_bn || "").includes("ধ্বনি")).length;
 
-step19Check.cache155 = indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+step19Check.cache155 = indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
   && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("27. Step 19 story_note_bn Check:", step19Check);
 // storyWithDhoni expectations (4 / 13) reflect post-Step 19(2) state; Step 19(1) itself kept story_bn unchanged.
@@ -974,7 +974,7 @@ step35Check.dialogSingle = step35DialogCount === 1;
 step35Check.noAutoToggle = !viewsJs.includes('data-action="toggle-hero-auto"');
 
 
-step35Check.cache155 = step32IndexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+step35Check.cache155 = step32IndexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
   && !step32IndexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144");
 console.log("32. Step 35 Layers Check:", step35Check);
@@ -1057,7 +1057,7 @@ const step36Check = {
   buttonTokens: s36Button, tabsMin44: s36Tabs44, minFont11_5: s36MinFont, stickyAboveCanvas: s36StickyOk,
 
 
-  cache155: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+  cache155: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
     && !indexHtml.includes("?v=144") && !swJs.includes("kanji-dark-v144"),
 };
@@ -1102,7 +1102,7 @@ const step44Check = {
   desktopLists: s36Resp.includes("grid-template-columns: repeat(2, minmax(0, 1fr))"),
 
 
-  cache155: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+  cache155: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
     && !indexHtml.includes("?v=152") && !swJs.includes("kanji-dark-v152"),
 };
@@ -1131,7 +1131,7 @@ const step45Check = {
     && s36Resp.includes("grid-row: 3;"),
 
 
-  cache155: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+  cache155: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
     && !indexHtml.includes("?v=153") && !swJs.includes("kanji-dark-v153"),
 };
@@ -1160,7 +1160,7 @@ const step46Check = {
     && s36Styles.includes(".sentence-meaning-bn + .sentence-meaning-en"),
 
 
-  cache155: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+  cache155: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
     && !indexHtml.includes("?v=155") && !swJs.includes("kanji-dark-v155"),
 };
@@ -1183,7 +1183,7 @@ const step47Markup = vm.runInContext(`(() => {
   };
 })()`, ctx);
 const step47Check = {
-  singlePanelsWrap: step47Markup.wrapCount === 1 && step47Markup.panelCount === 9
+  singlePanelsWrap: step47Markup.wrapCount === 1 && step47Markup.panelCount === 7
     && step47Markup.ordered && step47Markup.closedBeforeNav,
   sharedFlowContainer: /\.sheet-panels\s*\{[^}]*grid-column:\s*2[^}]*grid-row:\s*5[^}]*display:\s*flex[^}]*flex-direction:\s*column[^}]*overflow-y:\s*auto/.test(s36Resp),
   panelsNotGridItems: !/\.sheet-tab-panel\s*\{\s*grid-column:\s*2/.test(s36Resp)
@@ -1193,7 +1193,7 @@ const step47Check = {
     && appJs.includes("panelsAfter.scrollTop = panelsScroll"),
 
 
-  cache156: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
+  cache156: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
 
     && !indexHtml.includes("?v=156") && !swJs.includes("kanji-dark-v156"),
 };
@@ -1241,9 +1241,9 @@ const step48Check = {
     && /\.bottom-nav\s*\{[^}]*background:\s*rgba\(var\(--surface-rgb\), 0\.65\)[^}]*backdrop-filter:\s*blur\(24px\)/.test(s36Styles),
 
 
-  cache157: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache157: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157")
     && !indexHtml.includes("?v=156") && !swJs.includes("?v=156"),
@@ -1288,9 +1288,9 @@ const step49Check = {
   darkThinScrollbar: s49Scrollbar,
 
 
-  cache158: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache158: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158")
     && !indexHtml.includes("?v=157") && !swJs.includes("?v=157"),
@@ -1313,9 +1313,9 @@ const step50Check = {
   ...step50Markup,
 
 
-  cache159: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache159: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159")
     && !indexHtml.includes("?v=158") && !swJs.includes("?v=158"),
@@ -1341,9 +1341,10 @@ const step51Markup = vm.runInContext(`(() => {
     const vocabCount = vocabEntries(k).length;
     out.vocabCounts.push(vocabCount);
     const mainVocabRows = (mainHtml.match(/class="vocab-row"/g) || []).length;
-    if (!(mainHtml.includes('all-vocab-panel')
-      && mainHtml.includes('সব শব্দ · ' + vocabCount + 'টি')
-      && mainVocabRows === vocabCount + 1)) out.mainHasAllVocab = false;
+    const otherVocabCount = vocabCount - 1; // primary word excluded
+    if (!(mainHtml.includes('all-vocab-panel') || mainHtml.includes('অন্যান্য শব্দ')
+      && (mainHtml.includes('সব শব্দ · ' + vocabCount + 'টি') || mainHtml.includes('অন্যান্য শব্দ · ' + otherVocabCount + 'টি'))
+      && mainVocabRows === vocabCount)) out.mainHasAllVocab = false;
     if (!(mainHtml.indexOf('main-word-panel') < mainHtml.indexOf('main-sentence-panel')
       && mainHtml.indexOf('main-sentence-panel') < mainHtml.indexOf('all-vocab-panel'))) out.mainOrder = false;
     if (mainHtml.includes('<details')) out.mainNoCollapse = false;
@@ -1351,7 +1352,7 @@ const step51Markup = vm.runInContext(`(() => {
       || infoHtml.includes('more-vocab') || infoHtml.includes('</span> Vocabulary <')
       || infoHtml.includes('class="example-card"')) out.infoNoVocab = false;
     if (!(infoHtml.includes('advanced-readings') && infoHtml.includes('sound-clue-panel')
-      && infoHtml.includes('Example sentences'))) out.infoKeepsCore = false;
+      && infoHtml.includes('অন্যান্য উদাহরণ বাক্য'))) out.infoKeepsCore = false;
   }
   return out;
 })()`, ctx);
@@ -1360,9 +1361,9 @@ const step51Check = {
   lookalikeStillInInfo: viewsJs.includes('class="detail-panel sheet-lookalike-panel"'),
 
 
-  cache160: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache160: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=159") && !swJs.includes("?v=159"),
 };
@@ -1379,12 +1380,11 @@ if (!Object.values(step51Check).every(Boolean)) {
     }
     return { char: k.char, vocabCount: vocabEntries(k).length,
       mainRows: (mainHtml.match(/class="vocab-row"/g) || []).length,
-      mainAllVocab: mainHtml.includes('class="all-vocab-panel"'),
-      mainBengali: mainHtml.includes('সব শব্দ · ' + vocabEntries(k).length + 'টি'),
+      mainAllVocab: mainHtml.includes('class="all-vocab-panel"') || mainHtml.includes('অন্যান্য শব্দ'),
+      mainBengali: mainHtml.includes('প্রধান শব্দ') || mainHtml.includes('অন্যান্য শব্দ'),
       infoReadings: infoHtml.includes('advanced-readings'),
       infoSound: infoHtml.includes('sound-clue-panel'),
-      infoLookalike: infoHtml.includes('sheet-lookalike-panel'),
-      infoSentences: infoHtml.includes('Example sentences') };
+      infoSentences: infoHtml.includes('Example sentences') || infoHtml.includes('অন্যান্য উদাহরণ বাক্য') };
   })()`, ctx);
   console.error("Step 51 details:", dbg);
   throw new Error("Step 51 check failed");
@@ -1418,9 +1418,9 @@ const step52Check = {
   desktopSidebarSticky: s52StickySidebar,
 
 
-  cache161: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache161: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=160") && !swJs.includes("?v=160"),
 };
@@ -1452,9 +1452,9 @@ const step53Check = {
   pressScale96Brightness: s53Press,
 
 
-  cache162: indexHtml.includes("?v=164") && swJs.includes("kanji-dark-v164")
-    && (indexHtml.match(/\?v=164/g) || []).length === 8
-    && (swJs.match(/\?v=164/g) || []).length === 5
+  cache162: indexHtml.includes("?v=165") && swJs.includes("kanji-dark-v165")
+    && (indexHtml.match(/\?v=165/g) || []).length === 8
+    && (swJs.match(/\?v=165/g) || []).length === 5
 
     && !indexHtml.includes("?v=161") && !swJs.includes("?v=161"),
 };

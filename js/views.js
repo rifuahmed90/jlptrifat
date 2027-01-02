@@ -6035,6 +6035,8 @@ function sheetMarkup(k) {
   const allKunTts = kunList.map((r) => cleanReadingForTts(r)).filter(Boolean).join("、");
   const primaryWord = vocab.find((v) => v.is_primary) || vocab[0] || null;
   const primaryExample = examples[0] || null;
+  const otherVocab = vocab.filter((v) => v !== primaryWord);
+  const otherExamples = examples.slice(1);
 
   const historyList = (typeof sheetHistory !== "undefined" && Array.isArray(sheetHistory))
     ? sheetHistory
@@ -6167,6 +6169,112 @@ function sheetMarkup(k) {
         </div>
       </div>
     </div>
+
+    <!-- LEFT COLUMN EXTRAS: SRS + Radical Family (Step 56 balance) -->
+    <div class="aside-extras">
+      <!-- SRS Card -->
+      ${(() => {
+        const srs = (typeof srsInfoForChar === "function") ? srsInfoForChar(k.char) : { isLearned: learned, stage: learned ? 1 : 0 };
+        if (!srs.isLearned) {
+          return `
+            <div class="detail-panel srs-detail-card aside-srs">
+              <div class="srs-card-top">
+                <span class="srs-status-tag muted"><span class="srs-dot"></span> নতুন কাঞ্জি</span>
+                <span class="srs-countdown-tag">${icon("sparkles", 13)} FSRS মেমোরি শুরু করুন</span>
+              </div>
+              <p class="srs-explanation">
+                বৈজ্ঞানিক <strong>Free Spaced Repetition Scheduler (FSRS)</strong> এর মাধ্যমে কাঞ্জিটি শিখুন। এটি নির্দিষ্ট বিরতিতে রিভিশন মনে করিয়ে দিয়ে দীর্ঘমেয়াদি স্মৃতিতে গেঁথে ফেলে।
+              </p>
+              <div class="srs-action-buttons">
+                <button class="btn primary wide" data-action="srs-start" data-char="${k.char}">
+                  ${icon("plus", 17)} বৈজ্ঞানিক FSRS-এ যুক্ত করুন
+                </button>
+              </div>
+            </div>`;
+        }
+        return `
+          <div class="detail-panel srs-detail-card active aside-srs">
+            <div class="srs-card-top">
+              <span class="srs-status-tag ${srs.color || "teal"}"><span class="srs-dot"></span> ${srs.nameBn || srs.name} (ধাপ ${srs.stage}/6)</span>
+              <span class="srs-countdown-tag ${srs.isDue ? "due" : ""}">${icon(srs.isDue ? "refresh" : "target", 13)} ${srs.dueText}</span>
+            </div>
+            <div class="srs-stepper">
+              ${[1, 2, 3, 4, 5, 6].map((s) => `
+                <div class="srs-step ${s <= srs.stage ? "filled" : ""} ${s === srs.stage ? "current" : ""}"></div>
+              `).join("")}
+            </div>
+            <div class="srs-step-labels">
+              <span>শিক্ষানবিস (১–২ দিন)</span>
+              <span>গুরু (৫ দিন)</span>
+              <span>স্থায়ী (৩০+ দিন)</span>
+            </div>
+            ${(() => {
+              const d = Number(srs.difficulty) || 0;
+              const st = Number(srs.stability) || 0;
+              if (!st) return "";
+              const dPct = Math.round(((d - 1) / 9) * 100);
+              const memoryPct = Math.min(100, Math.round((st / 30) * 100));
+              return `
+                <div class="srs-fsrs-stats">
+                  <div class="srs-fsrs-stat">
+                    <div class="srs-fsrs-stat-head"><span>স্মৃতি শক্তি</span><span>${memoryPct}%</span></div>
+                    <div class="srs-fsrs-bar"><span style="width:${memoryPct}%"></span></div>
+                    <small>Stability ${st.toFixed(1)} দিন</small>
+                  </div>
+                  <div class="srs-fsrs-stat">
+                    <div class="srs-fsrs-stat-head"><span>কাঠিন্য</span><span>${dPct}%</span></div>
+                    <div class="srs-fsrs-bar warn"><span style="width:${dPct}%"></span></div>
+                    <small>Difficulty ${d.toFixed(1)}/১০ ${d >= 7 ? "· কঠিন কাঞ্জি, ঘন ঘন রিভিশন হবে" : ""}</small>
+                  </div>
+                </div>`;
+            })()}
+            <p class="srs-explanation">
+              <strong>FSRS অ্যালগরিদম</strong> আপনার প্রতিটি উত্তরের ভিত্তিতে পরবর্তী রিভিশনের সময় হিসাব করে। পরবর্তী ব্যবধান: <strong>${srs.intervalText}</strong>। ${srs.isDue ? "এখনই রিভিশন দেওয়ার উপযুক্ত সময়!" : "নির্দিষ্ট সময়ে কুইজ দিয়ে স্মৃতি আরও মজবুত করুন।"}
+            </p>
+            <div class="srs-action-buttons">
+              <button class="btn ${srs.isDue ? "primary" : "tonal"}" data-action="srs-review-single" data-char="${k.char}">
+                ${icon("play", 16)} ${srs.isDue ? "এখনই কুইজ রিভিশন দিন" : "অনুশীলন কুইজ"}
+              </button>
+              <button class="btn ghost icon-only" data-action="srs-reset" data-char="${k.char}" title="FSRS থেকে রিসেট করুন" aria-label="FSRS রিসেট">
+                ${icon("trash", 16)}
+              </button>
+            </div>
+          </div>`;
+      })()}
+
+      <!-- Radical Family Panel -->
+      ${radical ? (() => {
+        const pos = getRadicalPosition(radical);
+        return `
+        <section class="detail-panel radical-panel aside-radical-family">
+          <div class="panel-head">
+            <span class="eyebrow">Radical family · 部首</span>
+            <span class="small muted">#${String(radical.number).padStart(3, "0")}${radical.strokes ? ` · ${strokesText(radical.strokes)}` : ""}</span>
+          </div>
+          <div class="radical-head">
+            <div class="radical-head-glyph-box">
+              <span class="radical-head-char" lang="ja" aria-hidden="true">${radical.char}</span>
+              ${radical.variant ? `<span class="radical-head-variant-badge" title="কাঞ্জিতে রূপ">${radical.variant}</span>` : ""}
+            </div>
+            <div class="radical-head-copy">
+              <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap">
+                <strong>${escapeHtml(radical.meaning_bn)}</strong>
+                ${radical.meaning_en ? `<span class="muted" style="font-size: var(--font-label)">${escapeHtml(radical.meaning_en)}</span>` : ""}
+                ${radical.variant ? `<span class="variant-tag-chip">রূপ: ${radical.variant}</span>` : ""}
+                ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
+              </div>
+              <span>${escapeHtml([radical.reading, radical.romaji].filter(Boolean).join(" · "))}${pos ? ` · ${pos.labelBn}` : ""}</span>
+            </div>
+            <button class="text-link" data-action="open-radicals">All radicals ${icon("arrowRight", 13)}</button>
+          </div>
+          ${pos ? `<div class="bushu-sheet-note">💡 <strong>অবস্থান টিপ:</strong> এই র‍্যাডিক্যালটি কাঞ্জির <strong>${pos.shortBn}</strong> থাকে (${pos.descBn})।</div>` : ""}
+          ${family.length ? `
+            <div class="radical-family">
+              ${family.map((item) => `<button class="radical-kanji ${item.level}" lang="ja" data-action="open-kanji" data-char="${item.char}" aria-label="${item.char}, ${escapeHtml(primaryMeaning(item))}, JLPT ${item.level}">${item.char}</button>`).join("")}
+            </div>` : `<p class="small muted radical-empty-copy">No other kanji in this deck share this radical.</p>`}
+        </section>`;
+      })() : ""}
+    </div>
     </div>
 
     <div class="sheet-tabs seg-track" role="tablist" aria-label="কাঞ্জি বিস্তারিত ট্যাব">
@@ -6194,17 +6302,17 @@ function sheetMarkup(k) {
         <section class="detail-panel main-sentence-panel">
           <div class="panel-head">
             <span class="eyebrow">উদাহরণ বাক্য · ১টি</span>
-            ${examples.length > 1 ? `<span class="small muted">আরও ${examples.length - 1}টি উদাহরণ নিচে</span>` : ""}
+            ${otherExamples.length > 0 ? `<span class="small muted">আরও ${otherExamples.length}টি উদাহরণ নিচে</span>` : ""}
           </div>
           <div class="sentence-list">${sentenceMarkup(primaryExample)}</div>
         </section>` : ""}
-      ${vocab.length ? `
+      ${otherVocab.length ? `
         <section class="detail-panel all-vocab-panel">
           <div class="panel-head">
-            <span class="eyebrow">সব শব্দ · ${vocab.length}টি</span>
-            <span class="small muted">পিচ অ্যাকসেন্ট শব্দের পাশে দেখানো হয়েছে</span>
+            <span class="eyebrow">অন্যান্য শব্দ · ${otherVocab.length}টি</span>
+            <span class="small muted">প্রধান শব্দটি উপরে আলাদাভাবে দেখানো হয়েছে</span>
           </div>
-          <div class="vocab-list">${vocab.map((v) => vocabRowMarkup(v, k)).join("")}</div>
+          <div class="vocab-list">${otherVocab.map((v) => vocabRowMarkup(v, k)).join("")}</div>
         </section>` : ""}
     </div>
 
@@ -6494,38 +6602,6 @@ function sheetMarkup(k) {
 
     ${k.radicalInfo?.explanationBn ? `
       <p class="radical-note">${escapeHtml(k.radicalInfo.explanationBn)}</p>` : ""}
-
-    ${radical ? (() => {
-      const pos = getRadicalPosition(radical);
-      return `
-      <section class="detail-panel radical-panel">
-        <div class="panel-head">
-          <span class="eyebrow">Radical family · 部首</span>
-          <span class="small muted">#${String(radical.number).padStart(3, "0")}${radical.strokes ? ` · ${strokesText(radical.strokes)}` : ""}</span>
-        </div>
-        <div class="radical-head">
-          <div class="radical-head-glyph-box">
-            <span class="radical-head-char" lang="ja" aria-hidden="true">${radical.char}</span>
-            ${radical.variant ? `<span class="radical-head-variant-badge" title="কাঞ্জিতে রূপ">${radical.variant}</span>` : ""}
-          </div>
-          <div class="radical-head-copy">
-            <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap">
-              <strong>${escapeHtml(radical.meaning_bn)}</strong>
-              ${radical.meaning_en ? `<span class="muted" style="font-size: var(--font-label)">${escapeHtml(radical.meaning_en)}</span>` : ""}
-              ${radical.variant ? `<span class="variant-tag-chip">রূপ: ${radical.variant}</span>` : ""}
-              ${pos ? `<span class="bushu-pos-badge pos-${pos.id}">${pos.shortBn}</span>` : `<span class="bushu-pos-badge pos-single">একক</span>`}
-            </div>
-            <span>${escapeHtml([radical.reading, radical.romaji].filter(Boolean).join(" · "))}${pos ? ` · ${pos.labelBn}` : ""}</span>
-          </div>
-          <button class="text-link" data-action="open-radicals">All radicals ${icon("arrowRight", 13)}</button>
-        </div>
-        ${pos ? `<div class="bushu-sheet-note">💡 <strong>অবস্থান টিপ:</strong> এই র‍্যাডিক্যালটি কাঞ্জির <strong>${pos.shortBn}</strong> থাকে (${pos.descBn})।</div>` : ""}
-        ${family.length ? `
-          <div class="radical-family">
-            ${family.map((item) => `<button class="radical-kanji ${item.level}" lang="ja" data-action="open-kanji" data-char="${item.char}" aria-label="${item.char}, ${escapeHtml(primaryMeaning(item))}, JLPT ${item.level}">${item.char}</button>`).join("")}
-          </div>` : `<p class="small muted radical-empty-copy">No other kanji in this deck share this radical.</p>`}
-      </section>`;
-    })() : ""}
     </div>
 
     <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
@@ -6773,90 +6849,20 @@ function sheetMarkup(k) {
     })()}
     </div>
 
-    <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
-    ${k.usageBn ? `<p class="usage-note">${escapeHtml(k.usageBn)}</p>` : ""}
-    </div>
-
     <div class="sheet-tab-panel" data-sheet-panel="info" ${activeTab === "info" ? "" : "hidden"}>
-    ${examples.length ? `
+    ${otherExamples.length ? `
       <section class="detail-panel">
-        <span class="eyebrow">Example sentences</span>
-        <div class="sentence-list">
-          ${examples.map((ex) => sentenceMarkup(ex)).join("")}
+        <div class="panel-head">
+          <span class="eyebrow">অন্যান্য উদাহরণ বাক্য · ${otherExamples.length}টি</span>
+          <span class="small muted">প্রধান উদাহরণটি মূল ট্যাবে দেখানো হয়েছে</span>
         </div>
-      </section>` : ""}
+        <div class="sentence-list">${otherExamples.map((ex) => sentenceMarkup(ex)).join("")}</div>
+        ${k.usageBn ? `<p class="usage-note" style="margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--border);">${escapeHtml(k.usageBn)}</p>` : ""}
+      </section>` : (k.usageBn ? `
+      <section class="detail-panel">
+        <p class="usage-note">${escapeHtml(k.usageBn)}</p>
+      </section>` : "")}
 
-    </div>
-
-    <div class="sheet-tab-panel" data-sheet-panel="main" ${activeTab === "main" ? "" : "hidden"}>
-    ${(() => {
-      const srs = (typeof srsInfoForChar === "function") ? srsInfoForChar(k.char) : { isLearned: learned, stage: learned ? 1 : 0 };
-      if (!srs.isLearned) {
-        return `
-          <div class="srs-detail-card">
-            <div class="srs-card-top">
-              <span class="srs-status-tag muted"><span class="srs-dot"></span> নতুন কাঞ্জি</span>
-              <span class="srs-countdown-tag">${icon("sparkles", 13)} FSRS মেমোরি শুরু করুন</span>
-            </div>
-            <p class="srs-explanation">
-              বৈজ্ঞানিক <strong>Free Spaced Repetition Scheduler (FSRS)</strong> এর মাধ্যমে কাঞ্জিটি শিখুন। এটি নির্দিষ্ট বিরতিতে রিভিশন মনে করিয়ে দিয়ে দীর্ঘমেয়াদি স্মৃতিতে গেঁথে ফেলে।
-            </p>
-            <div class="srs-action-buttons">
-              <button class="btn primary wide" data-action="srs-start" data-char="${k.char}">
-                ${icon("plus", 17)} বৈজ্ঞানিক FSRS-এ যুক্ত করুন
-              </button>
-            </div>
-          </div>`;
-      }
-      return `
-        <div class="srs-detail-card active">
-          <div class="srs-card-top">
-            <span class="srs-status-tag ${srs.color || "teal"}"><span class="srs-dot"></span> ${srs.nameBn || srs.name} (ধাপ ${srs.stage}/6)</span>
-            <span class="srs-countdown-tag ${srs.isDue ? "due" : ""}">${icon(srs.isDue ? "refresh" : "target", 13)} ${srs.dueText}</span>
-          </div>
-          <div class="srs-stepper">
-            ${[1, 2, 3, 4, 5, 6].map((s) => `
-              <div class="srs-step ${s <= srs.stage ? "filled" : ""} ${s === srs.stage ? "current" : ""}"></div>
-            `).join("")}
-          </div>
-          <div class="srs-step-labels">
-            <span>শিক্ষানবিস (১–২ দিন)</span>
-            <span>গুরু (৫ দিন)</span>
-            <span>স্থায়ী (৩০+ দিন)</span>
-          </div>
-          ${(() => {
-            const d = Number(srs.difficulty) || 0;
-            const st = Number(srs.stability) || 0;
-            if (!st) return "";
-            const dPct = Math.round(((d - 1) / 9) * 100);
-            const memoryPct = Math.min(100, Math.round((st / 30) * 100));
-            return `
-              <div class="srs-fsrs-stats">
-                <div class="srs-fsrs-stat">
-                  <div class="srs-fsrs-stat-head"><span>স্মৃতি শক্তি</span><span>${memoryPct}%</span></div>
-                  <div class="srs-fsrs-bar"><span style="width:${memoryPct}%"></span></div>
-                  <small>Stability ${st.toFixed(1)} দিন</small>
-                </div>
-                <div class="srs-fsrs-stat">
-                  <div class="srs-fsrs-stat-head"><span>কাঠিন্য</span><span>${dPct}%</span></div>
-                  <div class="srs-fsrs-bar warn"><span style="width:${dPct}%"></span></div>
-                  <small>Difficulty ${d.toFixed(1)}/১০ ${d >= 7 ? "· কঠিন কাঞ্জি, ঘন ঘন রিভিশন হবে" : ""}</small>
-                </div>
-              </div>`;
-          })()}
-          <p class="srs-explanation">
-            <strong>FSRS অ্যালগরিদম</strong> আপনার প্রতিটি উত্তরের ভিত্তিতে পরবর্তী রিভিশনের সময় হিসাব করে। পরবর্তী ব্যবধান: <strong>${srs.intervalText}</strong>। ${srs.isDue ? "এখনই রিভিশন দেওয়ার উপযুক্ত সময়!" : "নির্দিষ্ট সময়ে কুইজ দিয়ে স্মৃতি আরও মজবুত করুন।"}
-          </p>
-          <div class="srs-action-buttons">
-            <button class="btn ${srs.isDue ? "primary" : "tonal"}" data-action="srs-review-single" data-char="${k.char}">
-              ${icon("play", 16)} ${srs.isDue ? "এখনই কুইজ রিভিশন দিন" : "অনুশীলন কুইজ"}
-            </button>
-            <button class="btn ghost icon-only" data-action="srs-reset" data-char="${k.char}" title="FSRS থেকে রিসেট করুন" aria-label="FSRS রিসেট">
-              ${icon("trash", 16)}
-            </button>
-          </div>
-        </div>`;
-    })()}
     </div>
     </div>
 
