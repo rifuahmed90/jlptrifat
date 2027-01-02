@@ -78,7 +78,9 @@ node scripts/verify-build.js    ✓ (44/44 checks passed, cache v166)
 
 ## Commit & Push
 
-- Commit: this commit (code + proof + report); exact hash recorded in the follow-up docs commit.
+- Commit: `cecc210` (`feat(step57): desktop kanji sheet hero grid + balanced multicol masonry, cache v166`)
+- Report hash commit: `<this docs commit>`
+- Push range: `691e6aa..<this docs commit>`
 - Push: `git push origin master:main`
 
 ## Needs auditor / human verification
