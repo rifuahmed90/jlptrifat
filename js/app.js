@@ -1250,13 +1250,13 @@ function openKanji(char, fromHistory = false) {
   const sheet = document.getElementById("sheet");
   const desktopMode = isDesktopSheetMode();
   sheet.innerHTML = sheetMarkup(k, desktopMode);
+  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
   applyDesktopSheetLayout(sheet, desktopMode);
   resetSheetScroll(sheet);
   sheet.classList.add("open");
   syncSegmentedThumbs();
   document.getElementById("scrim").classList.add("open");
   document.body.classList.add("sheet-open");
-  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
 
   const focusTarget = sheet.querySelector('[data-action="sheet-back"]') || sheet.querySelector('[data-action="close-sheet"]');
   if (focusTarget && !wasOpen) {
@@ -1301,9 +1301,84 @@ function resetSheetScroll(sheet) {
 }
 
 /* Step 57: desktop (≥1200px, fine pointer) one-page kanji sheet.
-   Groups existing cards into hero + bottom bands; CSS multicol balances the rest.
+   Groups hero band; all other cards (incl. note/usage/FSRS) flow in balanced CSS multicol masonry.
    Mobile (<1200px) DOM is restored exactly, no data/FSRS/progress changes. */
 let desktopSheetLayoutState = null;
+
+/* Step 59 Option A: deterministic shortest-column packing.
+   Blocks are placed in DOM order into the currently shortest of 3 columns. */
+const MASONRY_LIST_SELECTOR = ".vocab-list, .sentence-list, .okuri-word-list, .sound-family-grid, .sound-family-exceptions, .radical-family, .derived-family-grid, .sheet-lookalike-grid, .component-chips";
+const MASONRY_ATOMIC_SELECTOR = ".okuri-col, .kvf-equation-box, .reading-grid, .advanced-readings";
+const MASONRY_TILE_PER_ROW = {
+  "radical-family": 4,
+  "sound-family-grid": 3,
+  "sound-family-exceptions": 3,
+  "derived-family-grid": 3,
+  "sheet-lookalike-grid": 3,
+  "component-chips": 3,
+};
+
+function expandPackableUnits(el, out, remember, wrappers) {
+  if (!el.querySelector || !el.querySelector(MASONRY_LIST_SELECTOR)) {
+    remember(el);
+    out.push(el);
+    return;
+  }
+  const head = el.querySelector(":scope > .panel-head, :scope > summary, :scope > .eyebrow");
+  if (head) { remember(head); out.push(head); }
+  const walk = (node) => {
+    for (const child of Array.from(node.children)) {
+      if (child === head) continue;
+      if (child.matches(MASONRY_ATOMIC_SELECTOR)) { remember(child); out.push(child); continue; }
+      if (child.matches(MASONRY_LIST_SELECTOR)) {
+        const listName = child.className.split(/\s+/)[0];
+        const perRow = MASONRY_TILE_PER_ROW[listName] || 0;
+        const items = Array.from(child.children);
+        if (perRow) {
+          for (let i = 0; i < items.length; i += perRow) {
+            const row = document.createElement("div");
+            row.className = "masonry-tile-row masonry-tile-" + listName;
+            items.slice(i, i + perRow).forEach((it) => { remember(it); row.append(it); });
+            wrappers.push(row);
+            out.push(row);
+          }
+        } else {
+          items.forEach((it) => { remember(it); out.push(it); });
+        }
+      } else if (child.querySelector(MASONRY_LIST_SELECTOR)) {
+        walk(child);
+      } else {
+        remember(child);
+        out.push(child);
+      }
+    }
+  };
+  walk(el);
+}
+
+function packDesktopMasonry(cols, blocks, panels) {
+  if (!cols || cols.length < 3) return;
+  /* Measure while attached, then assign largest-first to the shortest column
+     (deterministic LPT) and restore DOM order within each column. */
+  const measured = blocks.map((el, idx) => ({ el, idx, h: el.getBoundingClientRect().height }));
+  if (panels) {
+    /* Keep original .sheet-tab-panel chunks attached (empty, display:contents)
+       so mobile restore can put every card back into its original container. */
+    cols.forEach((c) => { if (c.parentNode !== panels) panels.append(c); });
+  }
+  cols.forEach((c) => { c.replaceChildren(); });
+  measured.sort((a, b) => b.h - a.h || a.idx - b.idx);
+  for (const item of measured) {
+    item.el.__masonryIdx = item.idx;
+    let shortest = cols[0];
+    for (const c of cols) if (c.offsetHeight < shortest.offsetHeight) shortest = c;
+    shortest.append(item.el);
+  }
+  cols.forEach((c) => {
+    const ordered = Array.from(c.children).sort((a, b) => (a.__masonryIdx ?? 0) - (b.__masonryIdx ?? 0));
+    c.replaceChildren(...ordered);
+  });
+}
 
 function isDesktopSheetMode() {
   return typeof window !== "undefined" && typeof window.matchMedia === "function"
@@ -1323,7 +1398,9 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
       });
       st.details.forEach((open, el) => { el.open = open; });
       st.hero.remove();
-      st.bottom.remove();
+      if (st.bottom) st.bottom.remove();
+      if (st.cols) st.cols.forEach((c) => c.remove());
+      if (st.wrappers) st.wrappers.forEach((w) => w.remove());
       desktopSheetLayoutState = null;
     }
     sheet.querySelectorAll("[data-sheet-panel]").forEach((el) => {
@@ -1368,19 +1445,7 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   if (mainSentence) colB.append(mainSentence);
   if (board) colC.append(board);
 
-  const bottom = document.createElement("div");
-  bottom.className = "sheet-bottom-band";
-  const botA = document.createElement("div"); botA.className = "sheet-bottom-col";
-  const botB = document.createElement("div"); botB.className = "sheet-bottom-col";
-  const botC = document.createElement("div"); botC.className = "sheet-bottom-col";
-  bottom.append(botA, botB, botC);
-  if (note) botA.append(note);
-  if (usage) botB.append(usage);
-  if (radicalNote) botB.append(radicalNote);
-  if (srs) botC.append(srs);
-
   const panels = sheet.querySelector(".sheet-panels");
-  const nav = sheet.querySelector(".sheet-nav");
   const hierarchy = sheet.querySelector(".kanji-hierarchy-bar");
   const anchor = hierarchy || sheet.querySelector(".sheet-top");
   if (anchor && anchor.nextSibling) anchor.parentNode.insertBefore(hero, anchor.nextSibling);
@@ -1391,17 +1456,54 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
     masonryLead.forEach((el) => frag.append(el));
     panels.prepend(frag);
   }
-  if (nav) sheet.insertBefore(bottom, nav);
-  else sheet.append(bottom);
+  /* Step 59 (Option A): bottom-band cards flow with the masonry; prev/next stays full width. */
+  const masonryTail = [usage, radicalNote, srs, note].filter(Boolean);
+  if (panels && masonryTail.length) {
+    const frag = document.createDocumentFragment();
+    masonryTail.forEach((el) => frag.append(el));
+    panels.append(frag);
+  }
 
-  desktopSheetLayoutState = { sheet, hero, bottom, moves, details };
+  const blocks = [];
+  const wrappers = [];
+  if (panels) {
+    const collect = (parent) => {
+      for (const child of Array.from(parent.children)) {
+        if (child.classList.contains("sheet-tab-panel")) collect(child);
+        else if (!child.classList.contains("sheet-masonry-col")) expandPackableUnits(child, blocks, remember, wrappers);
+      }
+    };
+    collect(panels);
+  }
+  const cols = [0, 1, 2].map(() => {
+    const d = document.createElement("div");
+    d.className = "sheet-masonry-col";
+    return d;
+  });
+  /* Pass 1 attaches tile-row wrappers; pass 2 measures their real heights. */
+  packDesktopMasonry(cols, blocks, panels);
+  packDesktopMasonry(cols, blocks, panels);
+
+  desktopSheetLayoutState = { sheet, hero, moves, details, cols, blocks, wrappers };
 }
 
 if (typeof window !== "undefined") {
+  const repackIfOpen = () => {
+    const sheet = document.getElementById("sheet");
+    const st = desktopSheetLayoutState;
+    if (sheet && sheet.classList.contains("open") && st && st.sheet === sheet && st.cols && isDesktopSheetMode()) {
+      packDesktopMasonry(st.cols, st.blocks, sheet.querySelector(".sheet-panels"));
+    }
+  };
   window.addEventListener("resize", () => {
     const sheet = document.getElementById("sheet");
-    if (sheet && sheet.classList.contains("open")) applyDesktopSheetLayout(sheet, isDesktopSheetMode());
+    if (!sheet || !sheet.classList.contains("open")) return;
+    const st = desktopSheetLayoutState;
+    if (isDesktopSheetMode() && st && st.sheet === sheet && st.cols) repackIfOpen();
+    else applyDesktopSheetLayout(sheet, isDesktopSheetMode());
   });
+  window.addEventListener("load", repackIfOpen);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(repackIfOpen);
 }
 
 function refreshSheet() {
@@ -1414,6 +1516,7 @@ function refreshSheet() {
   const k = byChar[sheetChar];
   const desktopMode = isDesktopSheetMode();
   sheet.innerHTML = sheetMarkup(k, desktopMode);
+  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
   applyDesktopSheetLayout(sheet, desktopMode);
   resetSheetScroll(sheet);
   syncSegmentedThumbs();
@@ -1421,7 +1524,6 @@ function refreshSheet() {
   if (activeAfter) activeAfter.scrollTop = panelScroll;
   const panelsAfter = sheet.querySelector(".sheet-panels");
   if (panelsAfter) panelsAfter.scrollTop = panelsScroll;
-  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
 }
 
 function switchSheetTab(tab) {
