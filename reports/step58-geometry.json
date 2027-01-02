@@ -1,0 +1,438 @@
+{
+  "jin_1920": {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "sheet": {
+      "x": 60,
+      "y": 32,
+      "width": 1800,
+      "height": 1015,
+      "bottom": 1048
+    },
+    "hero": {
+      "x": 85,
+      "y": 100,
+      "width": 1750,
+      "height": 365,
+      "bottom": 465
+    },
+    "heroCols": [
+      {
+        "x": 85,
+        "y": 100,
+        "width": 519,
+        "height": 347,
+        "bottom": 447
+      },
+      {
+        "x": 620,
+        "y": 100,
+        "width": 680,
+        "height": 333,
+        "bottom": 433
+      },
+      {
+        "x": 1316,
+        "y": 100,
+        "width": 519,
+        "height": 365,
+        "bottom": 465
+      }
+    ],
+    "blankUnderIdentityPx": 18,
+    "blankUnderMainPx": 32,
+    "blankUnderIdentityPct": 5,
+    "blankUnderMainPct": 9,
+    "navBtns": [
+      {
+        "x": 85,
+        "y": 2372,
+        "width": 220,
+        "height": 40,
+        "bottom": 2412
+      },
+      {
+        "x": 1615,
+        "y": 2372,
+        "width": 220,
+        "height": 40,
+        "bottom": 2412
+      }
+    ],
+    "panels": {
+      "x": 85,
+      "y": 465,
+      "width": 1750,
+      "height": 1583,
+      "bottom": 2048
+    },
+    "columnCount": "3",
+    "columnGap": "16px",
+    "columnFill": "balance",
+    "columnSpans": [
+      {
+        "x": 85,
+        "width": 573,
+        "minTop": 0,
+        "maxBottom": 1583
+      },
+      {
+        "x": 106,
+        "width": 531,
+        "minTop": 1314,
+        "maxBottom": 1463
+      },
+      {
+        "x": 674,
+        "width": 573,
+        "minTop": 431,
+        "maxBottom": 1583
+      },
+      {
+        "x": 695,
+        "width": 531,
+        "minTop": 0,
+        "maxBottom": 394
+      },
+      {
+        "x": 711,
+        "width": 499,
+        "minTop": 1157,
+        "maxBottom": 1530
+      },
+      {
+        "x": 812,
+        "width": 93,
+        "minTop": 1225,
+        "maxBottom": 1374
+      },
+      {
+        "x": 913,
+        "width": 93,
+        "minTop": 1225,
+        "maxBottom": 1374
+      },
+      {
+        "x": 964,
+        "width": 282,
+        "minTop": 796,
+        "maxBottom": 929
+      },
+      {
+        "x": 1015,
+        "width": 93,
+        "minTop": 1225,
+        "maxBottom": 1374
+      },
+      {
+        "x": 1116,
+        "width": 93,
+        "minTop": 1225,
+        "maxBottom": 1374
+      },
+      {
+        "x": 1262,
+        "width": 573,
+        "minTop": 0,
+        "maxBottom": 1539
+      },
+      {
+        "x": 1299,
+        "width": 243,
+        "minTop": 449,
+        "maxBottom": 959
+      },
+      {
+        "x": 1555,
+        "width": 243,
+        "minTop": 449,
+        "maxBottom": 959
+      }
+    ],
+    "masonryBottom": 1583,
+    "masonryTailBlankPx": 0,
+    "masonryTailBlankPct": 0,
+    "bottom": {
+      "x": 85,
+      "y": 2048,
+      "width": 1750,
+      "height": 302,
+      "bottom": 2351
+    },
+    "bottomCols": [
+      {
+        "x": 85,
+        "y": 2048,
+        "width": 519,
+        "height": 183,
+        "bottom": 2232
+      },
+      {
+        "x": 620,
+        "y": 2048,
+        "width": 680,
+        "height": 302,
+        "bottom": 2351
+      },
+      {
+        "x": 1316,
+        "y": 2048,
+        "width": 519,
+        "height": 167,
+        "bottom": 2216
+      }
+    ],
+    "nav": {
+      "x": 85,
+      "y": 2359,
+      "width": 1750,
+      "height": 61,
+      "bottom": 2420
+    },
+    "finalBlankPx": 50,
+    "finalBlankPct": 3,
+    "collapsedDetails": 0,
+    "detailsTotal": 4,
+    "tabsVisible": false,
+    "vocabRows": 5,
+    "sentences": 2,
+    "wordKeyDuplicates": [],
+    "sentenceDuplicates": [],
+    "vocabNoAudio": 0,
+    "sentNoAudio": 0,
+    "vermilionTotal": 1,
+    "vermilionOutsideTwins": [],
+    "minMeaningReadingFontPx": 13,
+    "stageBg": "radial-gradient(130% 130% at 30% 10%, rgba(110, 139, 255, 0.12) 0%, rgb(14, 17, 22) 75%) / rgba(0, 0, 0, 0)",
+    "stageRect": {
+      "x": 1444,
+      "y": 112,
+      "width": 264,
+      "height": 264,
+      "bottom": 376
+    },
+    "horizontalOverflow": false,
+    "sheetScrollHeight": 2410,
+    "sheetClientHeight": 1013
+  },
+  "go_1920": {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "sheet": {
+      "x": 60,
+      "y": 32,
+      "width": 1800,
+      "height": 1015,
+      "bottom": 1048
+    },
+    "hero": {
+      "x": 85,
+      "y": 100,
+      "width": 1750,
+      "height": 402,
+      "bottom": 503
+    },
+    "heroCols": [
+      {
+        "x": 85,
+        "y": 100,
+        "width": 519,
+        "height": 347,
+        "bottom": 447
+      },
+      {
+        "x": 620,
+        "y": 100,
+        "width": 680,
+        "height": 402,
+        "bottom": 503
+      },
+      {
+        "x": 1316,
+        "y": 100,
+        "width": 519,
+        "height": 365,
+        "bottom": 465
+      }
+    ],
+    "blankUnderIdentityPx": 55,
+    "blankUnderMainPx": 0,
+    "blankUnderIdentityPct": 14,
+    "blankUnderMainPct": 0,
+    "navBtns": [
+      {
+        "x": 85,
+        "y": 2378,
+        "width": 220,
+        "height": 40,
+        "bottom": 2418
+      },
+      {
+        "x": 1615,
+        "y": 2378,
+        "width": 220,
+        "height": 40,
+        "bottom": 2418
+      }
+    ],
+    "panels": {
+      "x": 85,
+      "y": 503,
+      "width": 1750,
+      "height": 1552,
+      "bottom": 2054
+    },
+    "columnCount": "3",
+    "columnGap": "16px",
+    "columnFill": "balance",
+    "columnSpans": [
+      {
+        "x": 85,
+        "width": 573,
+        "minTop": 0,
+        "maxBottom": 1552
+      },
+      {
+        "x": 106,
+        "width": 531,
+        "minTop": 1074,
+        "maxBottom": 1388
+      },
+      {
+        "x": 674,
+        "width": 573,
+        "minTop": 352,
+        "maxBottom": 1552
+      },
+      {
+        "x": 695,
+        "width": 531,
+        "minTop": 0,
+        "maxBottom": 315
+      },
+      {
+        "x": 711,
+        "width": 499,
+        "minTop": 1143,
+        "maxBottom": 1499
+      },
+      {
+        "x": 812,
+        "width": 93,
+        "minTop": 1211,
+        "maxBottom": 1343
+      },
+      {
+        "x": 913,
+        "width": 93,
+        "minTop": 1211,
+        "maxBottom": 1343
+      },
+      {
+        "x": 964,
+        "width": 282,
+        "minTop": 781,
+        "maxBottom": 915
+      },
+      {
+        "x": 1015,
+        "width": 93,
+        "minTop": 1211,
+        "maxBottom": 1343
+      },
+      {
+        "x": 1116,
+        "width": 93,
+        "minTop": 1211,
+        "maxBottom": 1343
+      },
+      {
+        "x": 1262,
+        "width": 573,
+        "minTop": 0,
+        "maxBottom": 1098
+      },
+      {
+        "x": 1299,
+        "width": 243,
+        "minTop": 449,
+        "maxBottom": 1045
+      },
+      {
+        "x": 1555,
+        "width": 243,
+        "minTop": 449,
+        "maxBottom": 1045
+      }
+    ],
+    "masonryBottom": 1552,
+    "masonryTailBlankPx": 588,
+    "masonryTailBlankPct": 34,
+    "bottom": {
+      "x": 85,
+      "y": 2054,
+      "width": 1750,
+      "height": 302,
+      "bottom": 2357
+    },
+    "bottomCols": [
+      {
+        "x": 85,
+        "y": 2054,
+        "width": 519,
+        "height": 183,
+        "bottom": 2238
+      },
+      {
+        "x": 620,
+        "y": 2054,
+        "width": 680,
+        "height": 302,
+        "bottom": 2357
+      },
+      {
+        "x": 1316,
+        "y": 2054,
+        "width": 519,
+        "height": 167,
+        "bottom": 2222
+      }
+    ],
+    "nav": {
+      "x": 85,
+      "y": 2365,
+      "width": 1750,
+      "height": 61,
+      "bottom": 2426
+    },
+    "finalBlankPx": 50,
+    "finalBlankPct": 3,
+    "collapsedDetails": 0,
+    "detailsTotal": 3,
+    "tabsVisible": false,
+    "vocabRows": 5,
+    "sentences": 2,
+    "wordKeyDuplicates": [],
+    "sentenceDuplicates": [],
+    "vocabNoAudio": 0,
+    "sentNoAudio": 0,
+    "vermilionTotal": 1,
+    "vermilionOutsideTwins": [],
+    "minMeaningReadingFontPx": 13,
+    "stageBg": "radial-gradient(130% 130% at 30% 10%, rgba(110, 139, 255, 0.12) 0%, rgb(14, 17, 22) 75%) / rgba(0, 0, 0, 0)",
+    "stageRect": {
+      "x": 1444,
+      "y": 112,
+      "width": 264,
+      "height": 264,
+      "bottom": 376
+    },
+    "horizontalOverflow": false,
+    "sheetScrollHeight": 2416,
+    "sheetClientHeight": 1013
+  }
+}

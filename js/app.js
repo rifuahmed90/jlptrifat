@@ -1337,6 +1337,9 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   const mainWord = sheet.querySelector(".main-word-panel");
   const mainSentence = sheet.querySelector(".main-sentence-panel");
   const board = sheet.querySelector(".kanji-stage-container");
+  const watchControls = sheet.querySelector("#watch-controls");
+  const drawControls = sheet.querySelector("#draw-controls");
+  const stageStatus = sheet.querySelector(".stage-status-line");
   const quickLang = sheet.querySelector(".quick-lang-pill-bar");
   const radicalFamily = sheet.querySelector(".aside-radical-family");
   const srs = sheet.querySelector(".aside-srs");
@@ -1349,7 +1352,7 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   const remember = (el) => {
     if (el && el.parentNode) moves.set(el, { parent: el.parentNode, index: Array.prototype.indexOf.call(el.parentNode.children, el) });
   };
-  [heroHeader, mainWord, mainSentence, board, quickLang, radicalFamily, srs, note, usage, radicalNote].forEach(remember);
+  [heroHeader, mainWord, mainSentence, board, watchControls, drawControls, stageStatus, quickLang, radicalFamily, srs, note, usage, radicalNote].forEach(remember);
 
   const details = new Map();
   sheet.querySelectorAll("details").forEach((d) => { details.set(d, d.open); d.open = true; });
@@ -1364,7 +1367,6 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   if (mainWord) colB.append(mainWord);
   if (mainSentence) colB.append(mainSentence);
   if (board) colC.append(board);
-  if (quickLang) colC.append(quickLang);
 
   const bottom = document.createElement("div");
   bottom.className = "sheet-bottom-band";
@@ -1383,7 +1385,12 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   const anchor = hierarchy || sheet.querySelector(".sheet-top");
   if (anchor && anchor.nextSibling) anchor.parentNode.insertBefore(hero, anchor.nextSibling);
   else sheet.append(hero);
-  if (radicalFamily && panels) panels.prepend(radicalFamily);
+  const masonryLead = [watchControls, drawControls, stageStatus, quickLang, radicalFamily].filter(Boolean);
+  if (panels && masonryLead.length) {
+    const frag = document.createDocumentFragment();
+    masonryLead.forEach((el) => frag.append(el));
+    panels.prepend(frag);
+  }
   if (nav) sheet.insertBefore(bottom, nav);
   else sheet.append(bottom);
 

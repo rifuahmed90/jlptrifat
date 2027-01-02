@@ -1723,6 +1723,13 @@
     max-width: none;
   }
 
+  .sheet-panels #watch-controls,
+  .sheet-panels .practice-studio-panel,
+  .sheet-panels .practice-coach-banner,
+  .sheet-panels .stage-action-bar,
+  .sheet-panels .practice-notebook,
+  .sheet-panels .quick-lang-pill-bar,
+  .sheet-panels .stage-status-line,
   .sheet-panels .sheet-lookalike-panel,
   .sheet-panels .kanji-visual-formula-card,
   .sheet-panels .vocab-row,
@@ -1784,10 +1791,30 @@
     align-items: start;
   }
 
+  .sheet-panels .practice-studio-panel {
+    max-width: 100%;
+    margin-top: 0;
+    margin-bottom: var(--space-4);
+  }
+
+  .sheet-panels #watch-controls,
+  .sheet-panels .quick-lang-pill-bar {
+    margin-bottom: var(--space-4);
+  }
+
+  .sheet-panels .stage-status-line {
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-button);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    margin: 0 0 var(--space-4);
+  }
+
   .sheet-nav {
     grid-column: 1 / -1;
     grid-row: 5;
     margin-top: var(--space-2);
+    justify-content: space-between;
   }
 
   .sheet-nav .btn {
