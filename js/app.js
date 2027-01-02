@@ -1390,6 +1390,7 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   if (!desktopMode) {
     const st = desktopSheetLayoutState;
     if (st && st.sheet === sheet) {
+      sheet.querySelectorAll(".desktop-masonry-shell").forEach((el) => el.classList.remove("desktop-masonry-shell"));
       st.moves.forEach((entry, el) => {
         if (el.parentNode !== entry.parent) {
           const ref = entry.parent.children[entry.index] || null;
@@ -1483,6 +1484,13 @@ function applyDesktopSheetLayout(sheet, desktopMode) {
   /* Pass 1 attaches tile-row wrappers; pass 2 measures their real heights. */
   packDesktopMasonry(cols, blocks, panels);
   packDesktopMasonry(cols, blocks, panels);
+  /* Step 60: emptied original shells must not occupy .sheet-panels grid cells,
+     otherwise the 3 columns wrap into different rows (人: 2433px tail void).
+     Keep them in the DOM (hidden on desktop only) for exact mobile restore. */
+  if (panels) {
+    panels.querySelectorAll(":scope > :not(.sheet-masonry-col), :scope > .sheet-tab-panel > *")
+      .forEach((el) => el.classList.add("desktop-masonry-shell"));
+  }
 
   desktopSheetLayoutState = { sheet, hero, moves, details, cols, blocks, wrappers };
 }

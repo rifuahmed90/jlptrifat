@@ -1732,6 +1732,12 @@
     pointer-events: auto;
   }
 
+  /* Step 60: original parent shells are emptied into masonry columns;
+     hide them so they cannot take grid cells in .sheet-panels. */
+  .sheet .sheet-panels .desktop-masonry-shell {
+    display: none !important;
+  }
+
   .sheet details summary {
     cursor: default;
     list-style: none;

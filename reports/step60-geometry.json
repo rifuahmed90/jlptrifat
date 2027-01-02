@@ -1,0 +1,115 @@
+{
+  "jin_1920": {
+    "heroHeight": 365,
+    "heroColsHeight": [
+      347,
+      333,
+      365
+    ],
+    "panelsTop": 465,
+    "panelsBottom": 2870,
+    "colTops": [
+      465,
+      465,
+      465
+    ],
+    "colBottoms": [
+      2841,
+      2870,
+      2854
+    ],
+    "colHeights": [
+      2376,
+      2405,
+      2389
+    ],
+    "tailVoidPx": 29,
+    "visibleShells": 0,
+    "blocksPerCol": [
+      23,
+      24,
+      24
+    ],
+    "radicalRows": 28,
+    "radicalTiles": 111,
+    "vocabRows": 5,
+    "sentences": 2,
+    "wordKeyDuplicates": 0,
+    "sentenceDuplicates": 0,
+    "vocabNoAudio": 0,
+    "sentNoAudio": 0,
+    "collapsedDetails": 0,
+    "detailsTotal": 4,
+    "vermilionTotal": 0,
+    "vermilionOutsideTwins": 0,
+    "minMeaningReadingFontPx": 16,
+    "stageBg": "rgba(0, 0, 0, 0)",
+    "horizontalOverflow": false,
+    "sheetScrollHeight": 2929,
+    "sheetClientHeight": 1013,
+    "kanjiStatus": "ready",
+    "vocabStatus": "ready",
+    "mediaDesktop": true
+  },
+  "go_1920": {
+    "heroHeight": 402,
+    "heroColsHeight": [
+      347,
+      402,
+      365
+    ],
+    "panelsTop": 503,
+    "panelsBottom": 2493,
+    "colTops": [
+      503,
+      503,
+      503
+    ],
+    "colBottoms": [
+      2461,
+      2480,
+      2493
+    ],
+    "colHeights": [
+      1959,
+      1977,
+      1990
+    ],
+    "tailVoidPx": 32,
+    "visibleShells": 0,
+    "blocksPerCol": [
+      18,
+      17,
+      17
+    ],
+    "radicalRows": 18,
+    "radicalTiles": 70,
+    "vocabRows": 5,
+    "sentences": 2,
+    "wordKeyDuplicates": 0,
+    "sentenceDuplicates": 0,
+    "vocabNoAudio": 0,
+    "sentNoAudio": 0,
+    "collapsedDetails": 0,
+    "detailsTotal": 3,
+    "vermilionTotal": 0,
+    "vermilionOutsideTwins": 0,
+    "minMeaningReadingFontPx": 16,
+    "stageBg": "rgba(0, 0, 0, 0)",
+    "horizontalOverflow": false,
+    "sheetScrollHeight": 2553,
+    "sheetClientHeight": 1013,
+    "kanjiStatus": "ready",
+    "vocabStatus": "ready",
+    "mediaDesktop": true
+  },
+  "mobileRestore": {
+    "cols": 0,
+    "wrappers": 0,
+    "shells": 0,
+    "vocabRowsInMain": 5,
+    "inactiveHidden": true,
+    "tabsDisplay": "grid",
+    "horizontalOverflow": false
+  }
+}
