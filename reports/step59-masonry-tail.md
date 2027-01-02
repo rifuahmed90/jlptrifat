@@ -64,7 +64,8 @@ node scripts/verify-build.js    ✓ (44/44 checks passed, cache v168)
 
 ## Commit & Push
 
-- Commit: `<this commit>` (code + proof + report); exact hash recorded in follow-up docs commit.
+- Commit: `d08bbf4` (`feat(step59): deterministic shortest-column masonry packing, cache v168`)
+- Push range: `0f65cf6..<this docs commit>`
 - Push: `git push origin master:main`
 
 ## Needs auditor / human verification
