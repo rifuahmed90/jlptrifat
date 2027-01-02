@@ -1,0 +1,181 @@
+{
+  "home": {
+    "vw": 1920,
+    "shellW": 1800,
+    "navW": 200,
+    "viewW": 1598,
+    "viewLeft": 261,
+    "titleFs": "32px",
+    "sw": 1920
+  },
+  "library": {
+    "cols": 12,
+    "cardW": 118,
+    "cardH": 112,
+    "ctrlPos": "sticky",
+    "ctrlTopBeforeScroll": 261,
+    "topbarH": 87,
+    "sw": 1920
+  },
+  "librarySticky": {
+    "ctrlTop": 88,
+    "topbarBottom": 87,
+    "gap": 1,
+    "overlap": false
+  },
+  "words": {
+    "cols": 3,
+    "cardH": 103,
+    "cardW": 509,
+    "meaningFs": "14px",
+    "sw": 1920
+  },
+  "grammar": {
+    "cols": 3,
+    "cardH": 410,
+    "sw": 1920
+  },
+  "sheet_jin": {
+    "sheetW": 1720,
+    "sheetH": 1015,
+    "sheetLeft": 100,
+    "sheetTop": 32,
+    "aside": {
+      "w": 300,
+      "h": 370,
+      "left": 125,
+      "top": 100,
+      "right": 425,
+      "bottom": 470,
+      "disp": "block"
+    },
+    "main": {
+      "w": 694,
+      "h": 1017,
+      "left": 449,
+      "top": 100,
+      "right": 1143,
+      "bottom": 1117,
+      "disp": "block"
+    },
+    "learn": {
+      "w": 628,
+      "h": 1005,
+      "left": 1167,
+      "top": 112,
+      "right": 1795,
+      "bottom": 1117,
+      "disp": "block"
+    },
+    "info": {
+      "w": 628,
+      "h": 245,
+      "left": 1167,
+      "top": 2199,
+      "right": 1795,
+      "bottom": 2444,
+      "disp": "block"
+    },
+    "overlapAsideMain": false,
+    "overlapMainLearn": false,
+    "overlapMainInfo": false,
+    "overlapLearnInfo": false,
+    "glyphFs": "72px",
+    "meaningFs": "24px",
+    "meaningText": "মানুষ",
+    "tabsDisp": "none",
+    "board": {
+      "w": 264,
+      "h": 264,
+      "fullyInSheet": true
+    },
+    "topRowH": 67,
+    "scrollH": 4916,
+    "clientH": 1013,
+    "sw": 1920
+  },
+  "sheet_go": {
+    "sheetW": 1720,
+    "sheetH": 1015,
+    "sheetLeft": 100,
+    "sheetTop": 32,
+    "aside": {
+      "w": 300,
+      "h": 370,
+      "left": 125,
+      "top": 100,
+      "right": 425,
+      "bottom": 470,
+      "disp": "block"
+    },
+    "main": {
+      "w": 694,
+      "h": 1242,
+      "left": 449,
+      "top": 100,
+      "right": 1143,
+      "bottom": 1342,
+      "disp": "block"
+    },
+    "learn": {
+      "w": 628,
+      "h": 1230,
+      "left": 1167,
+      "top": 112,
+      "right": 1795,
+      "bottom": 1342,
+      "disp": "block"
+    },
+    "info": {
+      "w": 628,
+      "h": 245,
+      "left": 1167,
+      "top": 2248,
+      "right": 1795,
+      "bottom": 2493,
+      "disp": "block"
+    },
+    "overlapAsideMain": false,
+    "overlapMainLearn": false,
+    "overlapMainInfo": false,
+    "overlapLearnInfo": false,
+    "glyphFs": "72px",
+    "meaningFs": "24px",
+    "meaningText": "ভাষা / শব্দ",
+    "tabsDisp": "none",
+    "board": {
+      "w": 264,
+      "h": 264,
+      "fullyInSheet": true
+    },
+    "topRowH": 67,
+    "scrollH": 5231,
+    "clientH": 1013,
+    "sw": 1920
+  },
+  "flashcard": {
+    "boxW": 720,
+    "boxLeft": 600,
+    "boxBottom": 430,
+    "rowW": 720,
+    "rowLeft": 600,
+    "rowTop": 462,
+    "widthDiff": 0,
+    "leftDiff": 0,
+    "gapBelow": 32,
+    "meaningFs": "20px",
+    "inViewport": true,
+    "vh": 1080,
+    "sw": 1920
+  },
+  "mobile390": {
+    "vw": 390,
+    "sheetW": 390,
+    "tabsDisp": "grid",
+    "mainDisp": "block",
+    "learnDisp": "none",
+    "appShellCols": "none",
+    "kanjiGridCols": 3,
+    "sw": 390
+  }
+}
