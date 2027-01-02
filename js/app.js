@@ -1248,13 +1248,15 @@ function openKanji(char, fromHistory = false) {
   } catch {}
 
   const sheet = document.getElementById("sheet");
-  sheet.innerHTML = sheetMarkup(k);
+  const desktopMode = isDesktopSheetMode();
+  sheet.innerHTML = sheetMarkup(k, desktopMode);
+  applyDesktopSheetLayout(sheet, desktopMode);
   resetSheetScroll(sheet);
   sheet.classList.add("open");
   syncSegmentedThumbs();
   document.getElementById("scrim").classList.add("open");
   document.body.classList.add("sheet-open");
-  if (sheetTab === "learn") initStrokeViewer(k);
+  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
 
   const focusTarget = sheet.querySelector('[data-action="sheet-back"]') || sheet.querySelector('[data-action="close-sheet"]');
   if (focusTarget && !wasOpen) {
@@ -1298,6 +1300,103 @@ function resetSheetScroll(sheet) {
   });
 }
 
+/* Step 57: desktop (≥1200px, fine pointer) one-page kanji sheet.
+   Groups existing cards into hero + bottom bands; CSS multicol balances the rest.
+   Mobile (<1200px) DOM is restored exactly, no data/FSRS/progress changes. */
+let desktopSheetLayoutState = null;
+
+function isDesktopSheetMode() {
+  return typeof window !== "undefined" && typeof window.matchMedia === "function"
+    && window.matchMedia("(min-width: 1200px) and (hover: hover) and (pointer: fine)").matches;
+}
+
+function applyDesktopSheetLayout(sheet, desktopMode) {
+  if (!sheet) return;
+  if (!desktopMode) {
+    const st = desktopSheetLayoutState;
+    if (st && st.sheet === sheet) {
+      st.moves.forEach((entry, el) => {
+        if (el.parentNode !== entry.parent) {
+          const ref = entry.parent.children[entry.index] || null;
+          entry.parent.insertBefore(el, ref);
+        }
+      });
+      st.details.forEach((open, el) => { el.open = open; });
+      st.hero.remove();
+      st.bottom.remove();
+      desktopSheetLayoutState = null;
+    }
+    sheet.querySelectorAll("[data-sheet-panel]").forEach((el) => {
+      el.hidden = el.dataset.sheetPanel !== sheetTab;
+    });
+    return;
+  }
+  if (desktopSheetLayoutState && desktopSheetLayoutState.sheet === sheet && desktopSheetLayoutState.hero.isConnected) return;
+
+  const heroHeader = sheet.querySelector(".sheet-hero-header");
+  const mainWord = sheet.querySelector(".main-word-panel");
+  const mainSentence = sheet.querySelector(".main-sentence-panel");
+  const board = sheet.querySelector(".kanji-stage-container");
+  const quickLang = sheet.querySelector(".quick-lang-pill-bar");
+  const radicalFamily = sheet.querySelector(".aside-radical-family");
+  const srs = sheet.querySelector(".aside-srs");
+  const note = sheet.querySelector(".personal-note-panel");
+  const usageNote = sheet.querySelector(".usage-note");
+  const usage = usageNote ? (usageNote.closest("section.detail-panel") || usageNote.parentElement) : null;
+  const radicalNote = sheet.querySelector(".radical-note");
+
+  const moves = new Map();
+  const remember = (el) => {
+    if (el && el.parentNode) moves.set(el, { parent: el.parentNode, index: Array.prototype.indexOf.call(el.parentNode.children, el) });
+  };
+  [heroHeader, mainWord, mainSentence, board, quickLang, radicalFamily, srs, note, usage, radicalNote].forEach(remember);
+
+  const details = new Map();
+  sheet.querySelectorAll("details").forEach((d) => { details.set(d, d.open); d.open = true; });
+
+  const hero = document.createElement("div");
+  hero.className = "sheet-hero-band";
+  const colA = document.createElement("div"); colA.className = "sheet-hero-col hero-col-a";
+  const colB = document.createElement("div"); colB.className = "sheet-hero-col hero-col-b";
+  const colC = document.createElement("div"); colC.className = "sheet-hero-col hero-col-c";
+  hero.append(colA, colB, colC);
+  if (heroHeader) colA.append(heroHeader);
+  if (mainWord) colB.append(mainWord);
+  if (mainSentence) colB.append(mainSentence);
+  if (board) colC.append(board);
+  if (quickLang) colC.append(quickLang);
+
+  const bottom = document.createElement("div");
+  bottom.className = "sheet-bottom-band";
+  const botA = document.createElement("div"); botA.className = "sheet-bottom-col";
+  const botB = document.createElement("div"); botB.className = "sheet-bottom-col";
+  const botC = document.createElement("div"); botC.className = "sheet-bottom-col";
+  bottom.append(botA, botB, botC);
+  if (note) botA.append(note);
+  if (usage) botB.append(usage);
+  if (radicalNote) botB.append(radicalNote);
+  if (srs) botC.append(srs);
+
+  const panels = sheet.querySelector(".sheet-panels");
+  const nav = sheet.querySelector(".sheet-nav");
+  const hierarchy = sheet.querySelector(".kanji-hierarchy-bar");
+  const anchor = hierarchy || sheet.querySelector(".sheet-top");
+  if (anchor && anchor.nextSibling) anchor.parentNode.insertBefore(hero, anchor.nextSibling);
+  else sheet.append(hero);
+  if (radicalFamily && panels) panels.prepend(radicalFamily);
+  if (nav) sheet.insertBefore(bottom, nav);
+  else sheet.append(bottom);
+
+  desktopSheetLayoutState = { sheet, hero, bottom, moves, details };
+}
+
+if (typeof window !== "undefined") {
+  window.addEventListener("resize", () => {
+    const sheet = document.getElementById("sheet");
+    if (sheet && sheet.classList.contains("open")) applyDesktopSheetLayout(sheet, isDesktopSheetMode());
+  });
+}
+
 function refreshSheet() {
   if (!sheetChar) return;
   const sheet = document.getElementById("sheet");
@@ -1306,14 +1405,16 @@ function refreshSheet() {
   const panelsBefore = sheet.querySelector(".sheet-panels");
   const panelsScroll = panelsBefore ? panelsBefore.scrollTop : 0;
   const k = byChar[sheetChar];
-  sheet.innerHTML = sheetMarkup(k);
+  const desktopMode = isDesktopSheetMode();
+  sheet.innerHTML = sheetMarkup(k, desktopMode);
+  applyDesktopSheetLayout(sheet, desktopMode);
   resetSheetScroll(sheet);
   syncSegmentedThumbs();
   const activeAfter = sheet.querySelector('[data-sheet-panel="' + sheetTab + '"]');
   if (activeAfter) activeAfter.scrollTop = panelScroll;
   const panelsAfter = sheet.querySelector(".sheet-panels");
   if (panelsAfter) panelsAfter.scrollTop = panelsScroll;
-  if (sheetTab === "learn") initStrokeViewer(k);
+  if (sheetTab === "learn" || desktopMode) initStrokeViewer(k);
 }
 
 function switchSheetTab(tab) {

@@ -309,7 +309,7 @@ function sentenceMarkup(ex) {
     <div class="sentence">
       <div class="sentence-head">
         <p class="sentence-jp" lang="ja">${ex.ruby || escapeHtml(ex.japanese)}</p>
-        ${ex.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(ex.tts)}" aria-label="Speak example sentence">${icon("volume", 15)}</button>` : ""}
+        ${(() => { const tts = ex.tts || ex.reading || ex.japanese || ""; return tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(tts)}" aria-label="Speak example sentence">${icon("volume", 15)}</button>` : ""; })()}
       </div>
       <p class="sentence-reading" lang="ja">${escapeHtml(ex.reading)}</p>
       <p class="sentence-meaning">${ex.meaning_bn ? `<span class="sentence-meaning-bn">${escapeHtml(ex.meaning_bn)}</span>` : ""}${ex.meaning_bn && ex.meaningEn ? " " : ""}${ex.meaningEn ? `<span class="sentence-meaning-en">${escapeHtml(ex.meaningEn)}</span>` : ""}</p>
@@ -6010,13 +6010,13 @@ function vocabRowMarkup(v, k) {
           ${(v.meaning_bn || v.meaning) ? `<span class="vocab-meaning-bn">${escapeHtml(v.meaning_bn || v.meaning)}</span>` : ""}
           ${v.meaningEn ? `<small class="vocab-meaning-en">${escapeHtml(v.meaningEn)}</small>` : ""}
         </span>
-        ${v.tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(v.tts)}" aria-label="Speak ${escapeHtml(v.word)}">${icon("volume", 15)}</button>` : ""}
+        ${(() => { const tts = v.tts || v.reading || v.word || ""; return tts ? `<button class="speak-btn" data-action="speak" data-text="${escapeHtml(tts)}" aria-label="Speak ${escapeHtml(v.word)}">${icon("volume", 15)}</button>` : ""; })()}
       </div>
       ${renderJukugoEquationMarkup(v.word, k.char)}
     </div>`;
 }
 
-function sheetMarkup(k) {
+function sheetMarkup(k, desktopMode = false) {
   const fav = state.favorites.includes(k.char);
   const learned = state.learned.includes(k.char);
   const activeTab = (typeof sheetTab !== "undefined" && ["main", "learn", "info"].includes(sheetTab)) ? sheetTab : "main";
@@ -6037,6 +6037,7 @@ function sheetMarkup(k) {
   const primaryExample = examples[0] || null;
   const otherVocab = vocab.filter((v) => v !== primaryWord);
   const otherExamples = examples.slice(1);
+  const renderedWordKeys = new Set(vocab.map((v) => String(v.word || "") + "|" + String(v.reading || "")).filter((s) => !s.startsWith("|")));
 
   const historyList = (typeof sheetHistory !== "undefined" && Array.isArray(sheetHistory))
     ? sheetHistory
@@ -6705,8 +6706,24 @@ function sheetMarkup(k) {
 
     <!-- Okurigana vs Jukugo Mastery Panel (Feature 4) -->
     ${displayPrefs().advancedKanji !== false ? (() => {
-      const { okuriganaWords, jukugoWords } = typeof getOkuriganaVsJukugoForKanji === "function" ? getOkuriganaVsJukugoForKanji(k) : { okuriganaWords: [], jukugoWords: [] };
-      if (!okuriganaWords.length && !jukugoWords.length) return "";
+      let { okuriganaWords, jukugoWords } = typeof getOkuriganaVsJukugoForKanji === "function" ? getOkuriganaVsJukugoForKanji(k) : { okuriganaWords: [], jukugoWords: [] };
+      if (desktopMode) {
+        const used = new Set(renderedWordKeys);
+        const pick = (arr) => {
+          const out = [];
+          for (const v of arr) {
+            const key = String(v.word || "") + "|" + String(v.reading || "");
+            if (!v.word || used.has(key)) continue;
+            used.add(key);
+            out.push(v);
+            if (out.length >= 2) break;
+          }
+          return out;
+        };
+        okuriganaWords = pick(okuriganaWords);
+        jukugoWords = pick(jukugoWords);
+      }
+      if (!desktopMode && !okuriganaWords.length && !jukugoWords.length) return "";
       return `
         <details class="detail-panel okurigana-panel collapsible-detail-panel" open>
           <summary class="panel-summary-head">
@@ -6814,7 +6831,7 @@ function sheetMarkup(k) {
       if (!derived || !derived.length) return "";
       const showOpen = derived.length <= 6;
       return `
-        <details class="detail-panel derived-family-panel collapsible-detail-panel" ${showOpen ? "open" : ""}>
+        <details class="detail-panel derived-family-panel collapsible-detail-panel" ${desktopMode || showOpen ? "open" : ""}>
           <summary class="panel-summary-head">
             <div class="psh-left">
               <span class="eyebrow">🌱 এই কাঞ্জি দিয়ে গঠিত পরিবার · Building Blocks</span>

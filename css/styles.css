@@ -9,6 +9,8 @@
   --surface: #1B2436;        /* 藍 ai */
   --primary: #6E8BFF;        /* indigo */
   --accent: #E4572E;         /* 朱 shu — small accents only */
+  --shu-original: var(--accent);
+  --shu-rgb-original: var(--accent-rgb);
   --text: #F2EFE9;           /* washi */
 
   /* Lighter shades of ai */

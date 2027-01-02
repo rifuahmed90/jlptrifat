@@ -1583,16 +1583,26 @@
     max-width: 68ch;
   }
 
-  /* 3. Kanji sheet = one page, 3 columns, no tabs, one scroll */
+  /* 3. Kanji sheet = one page: hero grid + balanced multicol masonry (Step 57) */
   .sheet {
-    width: min(97vw, 1720px);
+    width: min(100% - 48px, 1800px);
     max-height: 94dvh;
     overflow-y: auto;
     overflow-x: hidden;
-    grid-template-columns: 300px minmax(0, 1.05fr) minmax(0, 0.95fr);
-    grid-template-rows: auto auto auto auto auto auto auto auto;
-    column-gap: var(--space-6);
-    padding: 0 var(--space-6) var(--space-5);
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.18fr) minmax(0, 0.9fr);
+    grid-template-rows: auto auto auto auto auto;
+    column-gap: var(--space-4);
+    padding: 0 var(--space-6) var(--space-6);
+    /* Palette tokens untouched; vermilion confined to twin-difference warnings below */
+    --accent: var(--primary);
+    --accent-rgb: var(--primary-rgb);
+    --accent-container: var(--primary-container);
+    --danger: var(--primary);
+    --danger-rgb: var(--primary-rgb);
+    --danger-container: var(--primary-container);
+    --amber: var(--primary);
+    --amber-container: var(--primary-container);
   }
 
   .sheet-top {
@@ -1610,23 +1620,38 @@
     border-bottom: 1px solid var(--border);
   }
 
-  .sheet-breadcrumb-bar {
+  .sheet-breadcrumb-bar,
+  .sheet-tabs,
+  .sheet-aside,
+  .sheet-handle {
     display: none;
   }
 
-  .sheet-aside {
-    grid-column: 1;
-    grid-row: 2 / span 8;
-    max-height: none;
-    overflow: visible;
-    padding-right: 0;
+  .sheet-hero-band {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.18fr) minmax(0, 0.9fr);
+    gap: var(--space-4);
+    align-items: start;
+  }
+
+  .sheet-hero-col,
+  .sheet-bottom-col {
+    min-width: 0;
+  }
+
+  .hero-col-b {
+    display: grid;
+    gap: var(--space-4);
   }
 
   .sheet-hero-header {
-    position: sticky;
-    top: 12px;
+    position: static;
     padding: var(--space-5) var(--space-4);
     gap: var(--space-4);
+    max-height: none;
+    overflow: visible;
   }
 
   .shh-kanji-char {
@@ -1634,65 +1659,135 @@
   }
 
   .shh-bn-meaning {
-    font-size: calc(var(--font-heading) + 4px);
+    font-size: var(--font-title);
   }
 
-  .sheet-tabs {
-    display: none;
+  .sheet-hero-col .detail-panel,
+  .sheet-bottom-col .detail-panel {
+    margin: 0;
   }
 
-  .sheet-panels {
-    display: contents;
-    max-height: none;
-    overflow: visible;
-    padding: 0;
-  }
-
-  /* Step 56: SRS + radical family moved to LEFT (aside). 7 panels remain:
-     MIDDLE (col 2): Panel 1 (main word+vocab), Panel 3 (readings), Panel 7 (sentences)
-     RIGHT (col 3): Panel 2 (board), Panel 4 (note), Panel 5 (sound+lookalikes+okurigana), Panel 6 (story+components+derived) */
-
-  /* Panel 1: main - primary word + sentence + all vocab -> MIDDLE */
-  .sheet-tab-panel:nth-of-type(1) { grid-column: 2; grid-row: 2; }
-  /* Panel 2: learn - writing board, visual formula, quick lang -> RIGHT */
-  .sheet-tab-panel:nth-of-type(2) { grid-column: 3; grid-row: 2; }
-  /* Panel 3: info - all readings, pedagogy tip -> MIDDLE */
-  .sheet-tab-panel:nth-of-type(3) { grid-column: 2; grid-row: 3; }
-  /* Panel 4: learn - personal note -> RIGHT */
-  .sheet-tab-panel:nth-of-type(4) { grid-column: 3; grid-row: 3; }
-  /* Panel 5: info - sound clues, lookalikes, okurigana -> RIGHT (Step 56) */
-  .sheet-tab-panel:nth-of-type(5) { grid-column: 3; grid-row: 4; }
-  /* Panel 6: learn - story, components, derived family -> RIGHT */
-  .sheet-tab-panel:nth-of-type(6) { grid-column: 3; grid-row: 5; }
-  /* Panel 7: info - example sentences -> MIDDLE */
-  .sheet-tab-panel:nth-of-type(7) { grid-column: 2; grid-row: 4; }
-
-  .sheet .sheet-tab-panel[hidden] {
-    display: block !important;
-    visibility: visible;
-    pointer-events: auto;
-  }
-
-  .sheet-tab-panel .detail-panel {
-    max-width: none;
-  }
-
-  .sheet-tab-panel .kanji-stage-container {
-    max-width: 300px;
+  .hero-col-c .kanji-stage-container {
+    max-width: 320px;
     margin-inline: auto;
   }
 
-  .sheet-tab-panel .kanji-stage,
-  .sheet-tab-panel .kanji-stage-container.is-practice-mode .kanji-stage,
-  .sheet-tab-panel .kanji-stage-container.is-practice-mode.is-xl-board .kanji-stage {
+  .hero-col-c .kanji-stage,
+  .hero-col-c .kanji-stage-container.is-practice-mode .kanji-stage,
+  .hero-col-c .kanji-stage-container.is-practice-mode.is-xl-board .kanji-stage {
     width: 264px;
     height: 264px;
     min-height: 0;
   }
 
+  .hero-col-c .quick-lang-pill-bar {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  /* Balanced masonry: leaf cards only avoid breaks; long lists may fragment */
+  .sheet-panels {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    display: block;
+    columns: 3;
+    column-gap: var(--space-4);
+    column-fill: balance;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .sheet-tab-panel,
+  .sheet .sheet-tab-panel[hidden] {
+    display: contents !important;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .sheet details summary {
+    cursor: default;
+    list-style: none;
+  }
+
+  .sheet details summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .sheet details .psh-chev,
+  .sheet details summary .chev {
+    display: none;
+  }
+
+  .sheet-panels .detail-panel {
+    max-width: none;
+  }
+
+  .sheet-panels .sheet-lookalike-panel,
+  .sheet-panels .kanji-visual-formula-card,
+  .sheet-panels .vocab-row,
+  .sheet-panels .sentence,
+  .sheet-panels .reading-card,
+  .sheet-panels .reading-pedagogy-tip,
+  .sheet-panels .sf-card,
+  .sheet-panels .slk-card,
+  .sheet-panels .derived-kanji-card,
+  .sheet-panels .okuri-word-item,
+  .sheet-panels .okuri-col,
+  .sheet-panels .component-chip-btn,
+  .sheet-panels .component-chip-static,
+  .sheet-panels .radical-kanji,
+  .sheet-panels .radical-head,
+  .sheet-panels .bushu-sheet-note,
+  .sheet-panels .sound-clue-tip,
+  .sheet-panels .kvf-part-pill,
+  .sheet-panels .kvf-result-pill,
+  .sheet-panels .kvf-story-box,
+  .sheet-panels .slk-tip,
+  .sheet-panels .usage-note {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: var(--space-4);
+  }
+
+  .sheet-panels .panel-head,
+  .sheet-panels .panel-summary-head,
+  .sheet-panels .eyebrow,
+  .sheet-panels .okuri-col-head,
+  .sheet-panels .radical-head,
+  .sheet-panels .sound-clue-tip {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Vermilion ONLY for twin-difference warnings; restored from untouched root tokens */
+  .sheet-lookalike-panel {
+    --accent: var(--shu-original);
+    --accent-rgb: var(--shu-rgb-original);
+    --danger: var(--shu-original);
+    --danger-rgb: var(--shu-rgb-original);
+    --amber: var(--shu-original);
+  }
+
+  .sheet-lookalike-panel .slk-tip {
+    border-color: rgba(var(--accent-rgb), 0.45);
+    background: rgba(var(--accent-rgb), 0.10);
+    color: var(--text);
+  }
+
+  .sheet-bottom-band {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.18fr) minmax(0, 0.9fr);
+    gap: var(--space-4);
+    align-items: start;
+  }
+
   .sheet-nav {
     grid-column: 1 / -1;
-    grid-row: 8;
+    grid-row: 5;
+    margin-top: var(--space-2);
   }
 
   .sheet-nav .btn {
